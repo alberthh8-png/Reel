@@ -18,7 +18,7 @@ import wave
 from multiprocessing import Pool
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import ImageEnhance, Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from albertesonrrei.efectos import VEL_GRAVE, frase_lenta, voz_grave  # noqa: E402
@@ -327,6 +327,10 @@ class Editor:
                 juego = fondo_j
             else:
                 juego = src.resize((W, H_J2), Image.LANCZOS, box=box)
+            if m.get("brillo"):  # escenas muy oscuras: se aclara solo la partida (gamma + algo de color)
+                g = float(m["brillo"])
+                lut = [min(255, int(round(255 * (v / 255) ** (1 / g)))) for v in range(256)]
+                juego = ImageEnhance.Color(juego.point(lut * 3)).enhance(1.15)
             frame.paste(juego.filter(ImageFilter.UnsharpMask(radius=1.6, percent=60, threshold=2)), (0, Y_J2))
         if FORMATO == "juego" and not m.get("sin_cam"):
             # cámara en miniatura; crece un poco en las reacciones (voz grave / zoom)
