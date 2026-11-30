@@ -2,7 +2,7 @@
 """Marco neón de la cámara de Albert (azul eléctrico -> morado, logo de Twitch y su usuario).
 
 Genera un PNG transparente para poner encima de la cámara en el vídeo largo.
-Uso: python3 albertesonrrei/marco_cam.py ANCHO ALTO salida.png [--escala 4]
+Uso: python3 albertesonrrei/marco_cam.py ANCHO ALTO salida.png [--escala 4] [--logo logo.png]
   ANCHO x ALTO = tamaño del hueco de la cámara en el vídeo final (p. ej. 324 245).
   El PNG sale con margen alrededor (MARGEN * escala) para el brillo; colocarlo en (x - MARGEN, y - MARGEN).
 """
@@ -40,7 +40,7 @@ def glitch(t):
     return im
 
 
-def marco(w, h, escala=4):
+def marco(w, h, escala=4, logo=None):
     s = escala
     M, W, H = MARGEN * s, w * s, h * s
     TW, TH = W + 2 * M, H + 2 * M
@@ -92,6 +92,22 @@ def marco(w, h, escala=4):
     pild.alpha_composite(gl, (int(eh * 0.28), (eh - gl.height) // 2 + max(1, s // 2)))
     ImageDraw.Draw(pild).text((int(eh * 1.02), eh // 2), USUARIO, font=fuente, fill="white", anchor="lm")
     out.alpha_composite(pild, (ex, ey))
+    if logo:
+        # logo del juego arriba a la derecha, montado sobre el borde, con sombra para que se lea
+        lg = Image.open(logo).convert("RGBA")
+        lh = int(h * 0.26 * s)
+        lw = int(lg.width * lh / lg.height)
+        if lw > W * 0.55:
+            lw = int(W * 0.55)
+            lh = int(lg.height * lw / lg.width)
+        lg = lg.resize((lw, lh), Image.LANCZOS)
+        lx, ly = M + W - lw - int(8 * s), M - lh // 2 - int(2 * s)
+        sh = Image.new("RGBA", (lw + 40 * s, lh + 40 * s), (0, 0, 0, 0))
+        sa = Image.new("L", sh.size, 0)
+        sa.paste(lg.getchannel("A"), (20 * s, 20 * s))
+        sh.putalpha(sa.filter(ImageFilter.GaussianBlur(5 * s)).point(lambda v: int(v * 0.85)))
+        out.alpha_composite(sh, (lx - 20 * s, ly - 20 * s + 2 * s))
+        out.alpha_composite(lg, (lx, ly))
     return out
 
 
@@ -101,6 +117,7 @@ if __name__ == "__main__":
     ap.add_argument("alto", type=int)
     ap.add_argument("salida")
     ap.add_argument("--escala", type=int, default=4)
+    ap.add_argument("--logo", help="PNG transparente del logo del juego (va arriba a la derecha)")
     a = ap.parse_args()
-    marco(a.ancho, a.alto, a.escala).save(a.salida)
+    marco(a.ancho, a.alto, a.escala, a.logo).save(a.salida)
     print(a.salida)

@@ -105,9 +105,11 @@ def render_tramo(args):
         return u
     zonas = [(u_de(t), u_de(t) + d) for n, t, d in extras.get("chat", []) if n == nombre and a <= t < b and not es_avance]
     fc, vs = [], []
+    # salto rápido al tramo (con un VOD entero de horas no se decodifica desde el principio)
+    off = max(0.0, a - ini - 2.0)
     for i, (s0, s1, lento) in enumerate(trozos):
-        vt = f"[0:v]trim={s0 - ini:.3f}:{s1 - ini:.3f},setpts=PTS-STARTPTS"
-        at = f"[0:a]atrim={s0 - ini:.3f}:{s1 - ini:.3f},asetpts=PTS-STARTPTS"
+        vt = f"[0:v]trim={s0 - ini - off:.3f}:{s1 - ini - off:.3f},setpts=PTS-STARTPTS"
+        at = f"[0:a]atrim={s0 - ini - off:.3f}:{s1 - ini - off:.3f},asetpts=PTS-STARTPTS"
         if lento:
             vt += f",setpts=PTS/{VEL_GRAVE}"
             at += "," + GRAVE_AF
@@ -115,15 +117,27 @@ def render_tramo(args):
         fc.append(at + f",aresample=48000[a{i}]")
         vs.append(f"[v{i}][a{i}]")
     fc.append("".join(vs) + f"concat=n={len(trozos)}:v=1:a=1[vc][ac]")
+    entradas = ["-ss", f"{off:.3f}", "-i", src]
+    marco = extras.get("marco")   # {"png": ruta, "x": .., "y": ..} en 1920x1080: marco de la cámara
+    if marco:
+        entradas += ["-loop", "1", "-i", marco["png"]]
+        fc.append(f"[vc]scale={W}:{H}:flags=lanczos[vc0];[vc0][1:v]"
+                  f"overlay={marco['x']}:{marco['y']}:shortest=1[vcm]")
+        vbase = "[vcm]"
+    else:
+        vbase = "[vc]"
     k = zoom_expr(zonas)
     if k:
         kt = k.replace("t,", "it,").replace("-t)", "-it)").replace("(t-", "(it-")
         # zoompan (tamaño de salida fijo): se escala a 4K para que el movimiento sea suave y se acerca al chat
         cx = f"(({CHAT_CX})*{kt}+640*(1-{kt}))"
         cy = f"(({CHAT_CY})*{kt}+360*(1-{kt}))"
-        fc.append(f"[vc]scale=3840:2160:flags=bicubic,"
+        fc.append(f"{vbase}scale=3840:2160:flags=bicubic,"
                   f"zoompan=z='1+({ZOOM_CHAT}-1)*{kt}':d=1:fps={FPS}:s={W}x{H}:"
                   f"x='max(0,min(iw-iw/zoom,{cx}*iw/1280-iw/zoom/2))':y='max(0,min(ih-ih/zoom,{cy}*ih/720-ih/zoom/2))'[vz]")
+        vlast = "[vz]"
+    elif marco:
+        fc.append(f"{vbase}null[vz]")
         vlast = "[vz]"
     else:
         fc.append(f"[vc]scale={W}:{H}:flags=lanczos[vz]")
@@ -133,12 +147,12 @@ def render_tramo(args):
         fc.append(f"{vlast}split[tc0][tc1];[tc1]crop=500:500:15:572,boxblur=18:3[tcb];[tc0][tcb]overlay=15:572[vtc]")
         vlast = "[vtc]"
     dur = sum((s1 - s0) / (VEL_GRAVE if l else 1) for s0, s1, l in trozos)
-    entradas = ["-i", src]
     if titulo and not es_avance:
         png = os.path.join(salida, "tramos", f"tit_{nombre}.png")
         tarjeta(titulo, png)
+        n_in = len([e for e in entradas if e == "-i"])
         entradas += ["-loop", "1", "-t", f"{dur:.3f}", "-i", png]
-        fc.append(f"[1:v]format=rgba,fade=t=in:st=0.2:d=0.35:alpha=1,fade=t=out:st=2.9:d=0.4:alpha=1[tc];"
+        fc.append(f"[{n_in}:v]format=rgba,fade=t=in:st=0.2:d=0.35:alpha=1,fade=t=out:st=2.9:d=0.4:alpha=1[tc];"
                   f"{vlast}[tc]overlay=0:0:shortest=1[vt]")
         vlast = "[vt]"
     fd = 0.12
