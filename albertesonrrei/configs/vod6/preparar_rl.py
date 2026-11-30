@@ -23,11 +23,11 @@ segs = [
     ("", 6010, 6090),
     ("", 6130, 6175),
 ]
-avance = [(2496.5, 2502.2), (3323, 3329), (6066, 6074.5), (3276.5, 3283), (528, 534)]
+avance = [(528, 534.5), (2496.5, 2502.2), (3323, 3329), (6066, 6074.5), (3276.5, 3283)]   # empieza con "gonorrea" (pedido de Albert)
 graves = [(528, "alberte", "mierda"), (2057, "arriba", "cabrones"), (2271.5, "el", "baneado"),
           (2603, "el", "nazi"), (3301.5, "vaya", "estúpido"), (3325, "te", "1930"),
           (4457, "toma", "mano"), (6021, "me", "ano")]
 chat = [(2265.5, 4.5), (2499.5, 4.0), (2604.5, 4.0), (3297.0, 3.5)]
-preparar(segs, avance, graves, chat, "SI DIGO UNA PALABROTA ME BANEAN",
-         "Rocket League con 8 panas, una raid y el chat en mi contra",
+preparar(segs, avance, graves, chat, "EL ALBERTE CREA UN MODO INJUGABLE",
+         "en Rocket League: si dices una palabrota, te banean",
          "marco_rocket_league.png", "rl")

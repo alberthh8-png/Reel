@@ -17,15 +17,18 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import reel  # noqa: E402
 from reel import ajustar_fuente, texto_con_estilo  # noqa: E402
-from albertesonrrei.efectos import VEL_GRAVE  # noqa: E402
+from albertesonrrei.efectos import GRAVE_AF, VEL_GRAVE  # noqa: E402
 
 W, H, FPS = 1920, 1080, 60
 ROSA, AMARILLO, BLANCO, OSCURO = (255, 61, 139), (255, 210, 63), (255, 255, 255), (12, 8, 24)
 # zona del chat en el directo (1280x720) y zoom al que se acerca la cámara
 CHAT_CX, CHAT_CY, ZOOM_CHAT = 175, 545, 2.3
-GRAVE_AF = f"asetrate=48000*{VEL_GRAVE},aresample=48000,bass=g=14:f=90,acrusher=bits=10:mix=0.25,alimiter"
-ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
+# tramos casi sin pérdida (se recomprimen al unir); el vídeo final sale a 1440p para que YouTube use VP9 y más bitrate
+SALIDA_W, SALIDA_H = 2560, 1440
+ENC = ["-c:v", "libx264", "-preset", "fast", "-crf", "15", "-pix_fmt", "yuv420p", "-r", str(FPS),
        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
+ENC_FINAL = ["-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", str(FPS),
+             "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-ac", "2"]
 
 
 def tarjeta(texto, ruta):
@@ -204,10 +207,11 @@ def main():
         dur_av = sum(t1 - t0 for _, t0, t1 in extras.get("avance", []))
         # portada al final del avance (2,8 s) + sonido normalizado a -14 LUFS
         fc = (f"[1:v]format=rgba,fade=t=in:st={dur_av - 3.2:.2f}:d=0.3:alpha=1,fade=t=out:st={dur_av - 0.3:.2f}:d=0.3:alpha=1[p];"
-              f"[0:v][p]overlay=0:0:enable='between(t,{dur_av - 3.2:.2f},{dur_av:.2f})',format=yuv420p[v];"
+              f"[0:v][p]overlay=0:0:enable='between(t,{dur_av - 3.2:.2f},{dur_av:.2f})',"
+              f"scale={SALIDA_W}:{SALIDA_H}:flags=lanczos,format=yuv420p[v];"
               f"[0:a]loudnorm=I=-14:TP=-1.5:LRA=11[a]")
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", crudo, "-loop", "1", "-t", f"{dur_av + 0.1:.2f}", "-i",
-                        portada_png, "-filter_complex", fc, "-map", "[v]", "-map", "[a]"] + ENC +
+                        portada_png, "-filter_complex", fc, "-map", "[v]", "-map", "[a]"] + ENC_FINAL +
                        ["-movflags", "+faststart", os.path.join(a.salida, "video.mp4")], check=True)
         os.remove(crudo)
         print("listo", os.path.join(a.salida, "video.mp4"))

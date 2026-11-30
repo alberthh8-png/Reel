@@ -27,6 +27,13 @@ def frase_lenta(ws, k, max_antes=2.0, max_despues=2.4, pausa=1.0):
 
 
 VEL_GRAVE, TONO_GRAVE = 0.78, 0.78  # voz grave "bass boost" (opción E, elegida por Albert el 20 nov):
+# 30 nov (Albert: "a veces no se me entiende"): misma lentitud y tono, pero con rubberband conservando los
+# formantes (el timbre que hace entender las vocales), menos barro en 320 Hz, más presencia en 2,6-5,5 kHz y
+# casi sin saturación. Scribe pasó de entender "el piso sucio, una raya asquerosa" a la frase entera.
+GRAVE_AF = (f"rubberband=tempo={VEL_GRAVE}:pitch={TONO_GRAVE}:formant=preserved:pitchq=quality,"
+            "highpass=f=60,bass=g=9:f=100,equalizer=f=320:t=o:w=1:g=-4,equalizer=f=2600:t=o:w=1.5:g=7,"
+            "equalizer=f=5500:t=o:w=1:g=3,acrusher=bits=12:mix=0.06,"
+            "acompressor=threshold=-18dB:ratio=3:attack=5:release=80,alimiter")
 # cinta lenta al 78 % (más lenta y más grave a la vez, como los virales) + graves a tope + un poco de saturación
 # (antes, 17 nov: rubberband tempo 0,89 y tono 0,66)
 
@@ -48,6 +55,7 @@ def voz_grave(seg, sr, vel=VEL_GRAVE, tono=TONO_GRAVE):
             w.setframerate(sr)
             w.writeframes((np.clip(seg, -1, 1) * 32767).astype(np.int16).tobytes())
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a, "-af",
+                        GRAVE_AF if (vel, tono) == (VEL_GRAVE, TONO_GRAVE) else
                         f"asetrate={int(sr * vel)},aresample={sr},bass=g=14:f=90,acrusher=bits=10:mix=0.25,alimiter",
                         "-ar", str(sr), "-ac", "1", b], check=True)
         with wave.open(b) as w:

@@ -9,12 +9,12 @@ Subir entre las **21:00 y las 22:00 (España)**. Un vídeo cada día, no los dos
 
 **Título:**
 ```
-Si digo una PALABROTA me BANEAN 🤬 (Rocket League con 8 panas)
+El ALBERTE crea un modo en Rocket League INJUGABLE 🤬
 ```
 
 **Descripción:**
 ```
-El chat canjea el "no palabrotas" en pleno directo y al que suelte una… BANEO. Yo, que no sé hablar sin decir tacos, jugando Rocket League con 8 panas, una raid de 9 personas y el chat entero en mi contra. 🤬🚗⚽
+Me invento un modo de Rocket League injugable: 4 contra 4 en privadas, sin turbo infinito… y el chat canjea el "no palabrotas": al que suelte una, BANEO. Yo, que no sé hablar sin decir tacos, con 8 panas, una raid de 9 personas y el chat entero en mi contra. 🤬🚗⚽
 
 🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
 📸 Instagram: @albertesonrrei
@@ -38,7 +38,7 @@ Capítulos:
 
 **Etiquetas:**
 ```
-rocket league, rocket league español, rocket league momentos graciosos, rocket league con amigos, palabrotas, baneo en directo, twitch españa, albertesonrrei, rocket league fails, rocket league funny, privadas rocket league, gameplay rocket league, streamer español, humor gamer
+rocket league, rocket league español, rocket league momentos graciosos, rocket league con amigos, modo injugable, palabrotas, baneo en directo, twitch españa, albertesonrrei, rocket league fails, rocket league funny, privadas rocket league, gameplay rocket league, streamer español, humor gamer
 ```
 
 **Comentario fijado:**

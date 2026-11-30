@@ -24,7 +24,7 @@ segs = [
     ("La muerte más manca de la historia", 10440, 10475),
     ("", 11019, 11050),
 ]
-avance = [(8486, 8496), (8929, 8933.5), (9373, 9384), (7596.5, 7601), (6975.5, 6978)]
+avance = [(9373.2, 9385.7), (8486, 8496), (8929, 8933.5), (7596.5, 7601), (6975.5, 6978)]   # empieza con la IA (pedido de Albert)
 graves = [(6993, "quiero", "directo"), (7954, "coger", "tiro"), (8491, "peor", "nigeria"),
           (8732, "alopro", "persona"), (8813, "cuatro", "perú"), (8995, "hostia", "ventana"),
           (9376, "y", "homosexuales"), (9799, "joaquín", "peruano")]
