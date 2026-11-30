@@ -1,6 +1,6 @@
 # Publicar: "POV: vas a vender un auto pero ponen tremendo temaxo por la radio" (GTA 6)
 
-Clip de consola de 25 s: drift con el coche rojo delante del taller Watkins al ritmo de la radio. Al final, zoom al diálogo ("Fijo que has sudado tinta para conseguir este").
+Clip de consola de 24 s: drift con el coche rojo delante del taller Watkins al ritmo de la radio, con zoom al diálogo "¿Entras?". Acaba justo antes de la escena del coche entrando al taller.
 Súbelo entre las **21:00 y las 22:00 (España)**.
 
 ---
