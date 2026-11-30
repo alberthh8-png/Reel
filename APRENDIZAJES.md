@@ -116,6 +116,20 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 3. **Situaciones con las que se identifica el jugador** (ranked, el compañero inútil, el tiro que te paran) > historias concretas de una partida.
 4. Además de los clips de 30 s, sacar en cada directo **2-3 "microclips" de 10-15 s**: un solo chiste, texto meme, sin introducción, y que el final enganche con el inicio.
 
+### 🆕 REFERENCIA NUEVA PARA LOS LARGOS (30 nov, captura de Albert del GTA 6 #4 de Auron)
+**Formato del vídeo largo (GTA y Rocket League):**
+- Partida a **pantalla completa 16:9**, limpia, con el HUD del juego y **sin el chat encima**.
+- Su cámara **pequeña a la izquierda, a media altura**, con un **marco** (en la referencia es neón morado). Albert solo quiere cambiar el marco por uno suyo.
+- Choca con el "zoom al chat" de `largo_directo.py` y con el diseño actual, que es el directo tal cual con el chat. Pendiente de que Albert diga si el chat desaparece del todo.
+- Problema técnico: en el VOD de Twitch el chat tapa la partida y lo que hay debajo no se puede recuperar. Soluciones: (a) que cambie la escena de OBS a este formato para el directo; (b) grabar la partida limpia y la cámara por separado con Source Record de OBS (mejor calidad); (c) con los VOD ya grabados, ampliar un poco la partida o difuminar la zona del chat.
+
+**Miniatura de referencia (estilo "key art" de GTA 6):**
+- **Ilustración generada**, no un fotograma: arte tipo portada oficial (pintado y realista), cielo azul, palmeras, coche de policía, helicóptero y polvo. Una acción concreta (moto con un personaje que dispara).
+- **Su cara grande e integrada en el cuerpo de un personaje**, con cascos de gamer y cara de sorpresa exagerada, mirando a cámara. Ocupa ~40 % de la miniatura.
+- Lleva **logo de GTA VI arriba a la izquierda y "#4" arriba a la derecha**. Choca con la regla "sin texto": preguntar a Albert si el logo y el número sí van.
+- El título también sigue la regla: historia concreta + serie ("LO HAGO TODO POR CONSEGUIR IBUPROFENO 🌴 GTA 6 #4", 855 K).
+- **Cómo hacerla:** generar con IA (Higgsfield: generador de imagen con fotos suyas de referencia, o un personaje entrenado con sus fotos) usando de base un fotograma del momento del vídeo. Con el recorte de la cámara del directo (216×163) no hay calidad para una cara tan grande. **Hacen falta fotos suyas en alta**, nítidas, con buena luz y varias expresiones exageradas (sorpresa, grito, risa), mejor con sus cascos. Además, **créditos en Higgsfield** (el 30 nov tenía 0,56 créditos, plan basic: no alcanza ni para una imagen).
+
 ### ⚠️ REGLA DE MINIATURAS (30 nov, decisión de Albert)
 - **Miniaturas SIN TEXTO.** Un frame épico del vídeo (GTA: persecución, robo, explosión…) + **la cara de Albert recortada de la cámara y pegada en la cabeza de un personaje, dentro de un coche, etc.** **SIN contorno blanco (no le gustó): la cara INTEGRADA en la escena** (color igualado a la luz del frame, tono cálido, bordes suaves, barbilla fundida, sombra de contacto), algo más grande que la cabeza real para que se reconozca.
 - **El frame: el momento más luminoso e impactante** (atardecer, cielo, coche protagonista grande). Revelado fuerte: nitidez (unsharp), más luz, sombras levantadas, saturación ×1,45, tono cálido, bloom en el cielo y viñeta suave. Borrar avisos del HUD con cv2.inpaint.
