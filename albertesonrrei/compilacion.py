@@ -26,6 +26,7 @@ from reel import ajustar_fuente, clamp, ease_out_back, ease_out_cubic, fuente, p
 
 W, H, FPS = 1080, 1920, 60
 CAM = (46, 230, 314, 378)
+CAM_ENTERA = False
 JUEGO = (335, 0, 1145, 720)
 Y_CAM, H_CAM = 300, 597
 Y_JUEGO, H_JUEGO = 900, 960
@@ -68,10 +69,11 @@ Y_SUBS2 = 1785
 
 def cargar_config(ruta):
     """Lee momentos y títulos de un JSON (si no, se usan los de "El directo más pobre")."""
-    global MOMENTOS, TITULOS, FORMATO, CAM
+    global MOMENTOS, TITULOS, FORMATO, CAM, CAM_ENTERA
     cfg = json.load(open(ruta))
     if cfg.get("cam"):  # posición de la cámara en el 1280x720 (cambia según la escena del directo)
         CAM = tuple(cfg["cam"])
+    CAM_ENTERA = bool(cfg.get("cam_entera"))  # cámara con su forma real, sin recortar ni ampliar de más
     MOMENTOS = cfg["momentos"]
     TITULOS = tuple(cfg["titulos"])
     FORMATO = cfg.get("formato", "camara")
@@ -334,16 +336,28 @@ class Editor:
             frame.paste(juego.filter(ImageFilter.UnsharpMask(radius=1.6, percent=60, threshold=2)), (0, Y_J2))
         if FORMATO == "juego" and not m.get("sin_cam"):
             # cámara en miniatura; crece un poco en las reacciones (voz grave / zoom)
-            esc = 1 + 0.45 * min(1.0, (zoom - 1) / 0.22)
-            pw, ph = int(PIP_W * esc), int(PIP_H * esc)
             x0, y0, x1, y1 = CAM
-            pip = src.resize((pw, ph), Image.LANCZOS, box=(x0, y0 + (y1 - y0 - (x1 - x0) * PIP_H / PIP_W) / 2,
-                                                         x1, y0 + (y1 - y0 + (x1 - x0) * PIP_H / PIP_W) / 2))
+            if CAM_ENTERA:
+                # cámara entera con su forma real (sin recortar arriba/abajo), poca ampliación y limpieza suave
+                esc = 1 + 0.15 * min(1.0, (zoom - 1) / 0.22)
+                pw = int(PIP_W * 0.92 * esc); ph = int(pw * (y1 - y0) / (x1 - x0))
+                pip = src.crop((x0 + 1, y0 + 1, x1 - 1, y1 - 1)).filter(ImageFilter.GaussianBlur(0.45))
+                pip = pip.resize((pw, ph), Image.LANCZOS)
+                r, g, b = pip.split()  # piel menos rojiza
+                pip = Image.merge("RGB", (r.point(lambda v: int(v * 0.95)), g, b.point(lambda v: min(255, int(v * 1.03)))))
+                pip = ImageEnhance.Contrast(pip).enhance(1.05)
+            else:
+                esc = 1 + 0.45 * min(1.0, (zoom - 1) / 0.22)
+                pw, ph = int(PIP_W * esc), int(PIP_H * esc)
+                pip = src.resize((pw, ph), Image.LANCZOS, box=(x0, y0 + (y1 - y0 - (x1 - x0) * PIP_H / PIP_W) / 2,
+                                                             x1, y0 + (y1 - y0 + (x1 - x0) * PIP_H / PIP_W) / 2))
             borde = Image.new("RGB", (pw + 12, ph + 12), ROSA)
             mk = self.pip_mask.resize((pw + 12, ph + 12))
             px, py = W - pw - 28 - 6, Y_J2 + 20
             frame.paste(borde, (px, py), mk)
-            frame.paste(pip.filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2)), (px + 6, py + 6),
+            nit = ImageFilter.UnsharpMask(radius=1.4, percent=40, threshold=3) if CAM_ENTERA else \
+                ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2)
+            frame.paste(pip.filter(nit), (px + 6, py + 6),
                         self.pip_mask.resize((pw, ph)))
         elif FORMATO != "juego":
             frame.paste(cam.filter(ImageFilter.UnsharpMask(radius=2.2, percent=90, threshold=2)), (0, Y_CAM))

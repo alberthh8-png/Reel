@@ -1,0 +1,53 @@
+{
+ "titulos": [
+  "EL TIRO ELECTRO",
+  "PATRIARCAL DE LA MUERTE"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "momentos": [
+  {
+   "id": "k_e15a",
+   "frames": "p_k_e1",
+   "s_frames": 5821.7,
+   "wav": "electro.wav",
+   "wav_inicio": 5810.0,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 5824.0,
+   "s1": 5833.85,
+   "graves": [],
+   "stickers": [],
+   "zooms": [
+    5831.0
+   ]
+  },
+  {
+   "id": "k_e15b",
+   "frames": "p_k_e1",
+   "s_frames": 5821.7,
+   "wav": "electro.wav",
+   "wav_inicio": 5810.0,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 5837.9,
+   "s1": 5842.5,
+   "graves": [
+    [
+     5839.5,
+     5841.15
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    5839.6
+   ]
+  }
+ ],
+ "cam_entera": true
+}
