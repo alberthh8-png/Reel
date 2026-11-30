@@ -103,6 +103,16 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 3. **~1 suscriptor por cada 1.000 visualizaciones:** conversión muy baja. Ideas: frase final o comentario fijado que invite a suscribirse ("cada día un clip nuevo, pelotuditos"), canal con trailer, listas y descripción clara.
 4. Recomendado cambiar en el canal: handle sin tilde (@albertesonrrei, como en Twitch), descripción nueva, enlaces (Twitch, Instagram, TikTok), trailer para no suscritos (el largo de la fiesta, el que mejor retiene) y listas "GTA 6" y "Rocket League".
 
+### ⭐ Su mejor Short: "Nunca llegaré a Diamante💎😕" (Rocket League, 16 abr 2026)
+- **15 s**, **32,0 K visualizaciones** (su rango normal es 520-1.100), **112,5 % medio visto** (la gente lo ve más de una vez), 313 me gusta, **71,3 % se quedan / 28,7 % deslizan** (el camión tenía 45 % / 55 %). La retención empieza en ~140 % y acaba en ~90 %: casi nadie se va. Comentarios de sorpresa ("Que cojones?", "Ostia").
+- **Formato:** cámara arriba (con la barra de objetivo de subs del directo), Rocket League abajo, y texto meme en el centro: "POV: Estás intentando salir de Brócoli 3 / Mi pana en el Mic:" → el chiste se entiende ANTES de que pase nada, y es una situación con la que se identifica cualquier jugador (ranked, el amigo que no ayuda). No depende de una historia.
+
+**Conclusiones (regla nueva):**
+1. **Lo que hace explotar un Short es la duración corta + que se repita:** 15 s con remate al final que enlaza con el principio → más del 100 % visto → YouTube lo reparte 30 veces más.
+2. **Texto "POV: [situación] / Mi pana: / Yo:"** arriba desde el fotograma 1: plantea el chiste en 1 s. Mejor que contar una historia.
+3. **Situaciones con las que se identifica el jugador** (ranked, el compañero inútil, el tiro que te paran) > historias concretas de una partida.
+4. Además de los clips de 30 s, sacar en cada directo **2-3 "microclips" de 10-15 s**: un solo chiste, texto meme, sin introducción, y que el final enganche con el inicio.
+
 ### Albertesonrrei: primer clip editado, "Le está revisando el VAR" (17 nov)
 - Fuente: VOD de Twitch (2 h 47 min). **Cómo se sacó:** solo el audio con yt-dlp → picos de energía (gritos y risas) → transcripción **solo de esos tramos** con ElevenLabs Scribe (para no gastar créditos) → descarga de los trozos .ts del 720p60 con curl (ffmpeg no pasa por el proxy). En el entorno "Reel" se permitieron gql.twitch.tv, usher.ttvnw.net y d3stzm2eumvgb4.cloudfront.net (el servidor de los VOD puede cambiar).
 - Montaje (`albertesonrrei/clip_var.py`): 1080×1920 a **60 fps**; gancho arriba ("EMPATE A 3 Y QUEDAN 24 SEGUNDOS…"), cámara arriba (recorte 268×148 → ancho completo, con enfoque), partida en el centro (recorte sin chat ni turbo), **arranque en frío con el gol**, rebobinado de "20 SEGUNDOS ANTES", karaoke con su voz y censura con puntitos, zoom a la cara en la reacción, golpe en el gol, sticker "VAR REVISANDO" y audio a -14 LUFS.
