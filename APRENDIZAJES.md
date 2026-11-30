@@ -17,7 +17,7 @@ Todo lo aprendido para el canal de Albert (directos de Twitch → vídeo largo d
 ## Cámara "rara" en los clips (1 dic, queja de Albert en el tiro electro)
 - En el 4.º directo su cámara del stream es más estrecha (216×163, casi 4:3). `compilacion.py` la recortaba arriba y abajo para llenar el hueco 16:9 y la ampliaba casi ×2 (más aún en las reacciones) con mucha nitidez → borrosa, aspecto "pintado" y piel rojiza.
 - **Solución: `"cam_entera": true` en la config** → cámara entera con su forma real, ampliación pequeña (crece solo un 15 % en reacciones), un poco de limpieza de ruido, nitidez suave y piel menos roja. **Usarlo siempre que la cámara del directo no sea 16:9.**
-- Versión de 15 s del electro: 5824,0-5833,85 (tiro y parada) + 5837,9-5842,5 (la frase, voz grave solo en "electro patriarcal de la muerte"). La frase "estoy con la p•lla en directo" queda dentro porque la dice justo durante el tiro.
+- Versión de 15 s del electro: 5824,0-5833,85 (tiro y parada) + 5837,9-5842,5 (la frase; voz grave en "He metido un tiro transversal electro patriarcal de la muerte", y "y me lo salvan, tío" con voz normal: así lo pidió Albert). La frase "estoy con la p•lla en directo" queda dentro porque la dice justo durante el tiro.
 
 ## ⚠️ DECISIÓN (30 nov): GNews queda aparcada. Todo el foco en Albertesonrrei
 Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei (directos de Twitch → vídeos largos de YouTube + clips para Shorts, TikTok e Instagram). Lo de GNews de este archivo se queda como referencia (reglas de gancho, retención, compartidos), pero ya no se producen vídeos de GNews salvo que él lo pida.
