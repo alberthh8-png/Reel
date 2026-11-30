@@ -113,6 +113,12 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 3. **Situaciones con las que se identifica el jugador** (ranked, el compañero inútil, el tiro que te paran) > historias concretas de una partida.
 4. Además de los clips de 30 s, sacar en cada directo **2-3 "microclips" de 10-15 s**: un solo chiste, texto meme, sin introducción, y que el final enganche con el inicio.
 
+### ⚠️ REGLA DE MINIATURAS (30 nov, decisión de Albert)
+- **Miniaturas SIN TEXTO.** Un frame épico del vídeo (GTA: persecución, robo, explosión…) + **la cara de Albert recortada de la cámara y pegada en la cabeza de un personaje, dentro de un coche, etc.** (estilo meme, cabeza grande con contorno blanco y sombra).
+- Cómo: `albertesonrrei/recortar_cabeza.py FOTOGRAMA_CAM salida.png x0,y0,x1,y1` (recorte AJUSTADO a la cabeza: con el fotograma entero de la cámara el modelo confunde la pared; modelo selfie_multiclass de MediaPipe con ai-edge-litert, clases pelo+cara+accesorios, se corta por debajo de la barbilla). Montaje de ejemplo: `albertesonrrei/configs/vod4/miniatura_porsche_cabeza.py`. El modelo se baja de storage.googleapis.com/mediapipe-models/... (el paquete mediapipe 1.2.3 no funciona aquí).
+- Recortar el frame del juego para que no salgan el chat, la cámara, los subtítulos ni avisos del HUD ("Mapa actualizado").
+- Instagram: no se puede leer el perfil sin login → pedir a Albert capturas de Estadísticas → Contenido ordenado por reproducciones.
+
 ### Análisis de TODO su contenido público (30 nov): 61 Shorts de YouTube + 98 TikToks
 (Sacado con yt-dlp: `--flat-playlist -J` del canal de YouTube y de tiktok.com/@albertesonrrei. Se añadieron www.youtube.com, i.ytimg.com y www.tiktok.com al entorno. YouTube pide login para el detalle de cada vídeo, pero la lista da título y visualizaciones, y las portadas salen de i.ytimg.com/vi/ID/hq2.jpg. Instagram no es accesible sin login.)
 
