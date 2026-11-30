@@ -20,7 +20,7 @@ im = im.crop(((im.width - W) // 2, 0, (im.width - W) // 2 + W, H)).convert("RGBA
 
 # cara: grande, cálida, con brillo; se funde con el cielo (bordes muy suaves y transparencia que baja hacia abajo)
 cab = Image.open(cabeza).convert("RGBA")
-cw = 400          # pequeña, en la esquina de arriba a la izquierda, entre las nubes (pedido de Albert)
+cw = 470          # en las esquinas de arriba, entre las nubes; la de la derecha en espejo (se miran)
 cab = cab.resize((cw, int(cab.height * cw / cab.width)), Image.LANCZOS)
 # margen transparente para que el difuminado de los bordes no choque con el borde de la imagen
 P = 120
@@ -37,15 +37,19 @@ a = np.asarray(Image.fromarray((a * 255).astype(np.uint8)).filter(ImageFilter.Ga
 yy = np.linspace(0, 1, a.shape[0])[:, None]
 a = a * np.clip((0.74 - yy) / 0.22, 0, 1) * 0.7   # muy difuminada y se funde antes de la barbilla
 cab = Image.merge("RGBA", (*rgb.split(), Image.fromarray((a * 255).astype(np.uint8))))
-cx, cy = 40 - P, 30 - P
-# resplandor dorado detrás (rayos de luz de "dios")
-glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-gl = Image.new("L", (W, H), 0)
-ImageDraw.Draw(gl).ellipse((cx + P - 40, cy + P - 20, cx + P + cw + 40, cy + P + 380), fill=120)
-glow.paste((255, 200, 140, 255), (0, 0, W, H))
-glow.putalpha(gl.filter(ImageFilter.GaussianBlur(70)))
-im.alpha_composite(glow)
-im.alpha_composite(cab, (cx, cy))
+def poner(capa, cx, cy):
+    """Resplandor dorado suave detrás y la cara encima."""
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    gl = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(gl).ellipse((cx + P - 40, cy + P - 20, cx + P + cw + 40, cy + P + 420), fill=120)
+    glow.paste((255, 200, 140, 255), (0, 0, W, H))
+    glow.putalpha(gl.filter(ImageFilter.GaussianBlur(70)))
+    im.alpha_composite(glow)
+    im.alpha_composite(capa, (cx, cy))
+
+
+poner(cab, 20 - P, 20 - P)                                                  # izquierda: mira a la derecha
+poner(cab.transpose(Image.FLIP_LEFT_RIGHT), W - 20 - cw - P, 20 - P)       # derecha, en espejo: mira a la izquierda
 
 # oscurecer la parte de abajo para el texto
 sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
