@@ -131,6 +131,7 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 **Correcciones de Albert al largo de RL del 6.º directo (30 nov):**
 - **Voz grave que no se entendía:** ahora `GRAVE_AF` en `efectos.py` (lo usan el largo y los clips). Misma lentitud y tono (78 %), pero con rubberband conservando los formantes, menos 320 Hz, más 2,6-5,5 kHz y casi sin saturación. Probado con Scribe: con la antigua no se entendía "gonorrea" y con la nueva sale la frase entera.
 - **Calidad del gameplay:** el VOD de Twitch es 720p a 6 Mbps (no hay más). Desde ahora, tramos a crf 15 y vídeo final a **1440p** (YouTube le da VP9 y más bitrate). Para mejorar de verdad: emitir a 1080p o grabar en local.
+- **Render a 1440p:** la unión final con `-preset medium` superó las 2 h que dura como máximo una tarea en segundo plano y se cortó. Ahora `fast` (crf 17): lanzar los tramos y la unión (`--unir`) de cada vídeo como tareas separadas.
 - **Logo cortado:** el recorte del fotograma a 720p se comía el borde. Ahora logo limpio generado (`logos/rocket_league.png`).
 - **Ganchos:** él elige con qué frase empieza (RL: "el Alberte es un sucio gonorrea…"; Fortnite: la pregunta a la IA con su respuesta entera). Preguntarle con qué momento quiere abrir si no lo dice.
 - **Título que puso él:** "El ALBERTE crea un modo en Rocket League INJUGABLE".

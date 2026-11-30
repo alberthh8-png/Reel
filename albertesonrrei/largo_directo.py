@@ -27,7 +27,7 @@ CHAT_CX, CHAT_CY, ZOOM_CHAT = 175, 545, 2.3
 SALIDA_W, SALIDA_H = 2560, 1440
 ENC = ["-c:v", "libx264", "-preset", "fast", "-crf", "15", "-pix_fmt", "yuv420p", "-r", str(FPS),
        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
-ENC_FINAL = ["-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-r", str(FPS),
+ENC_FINAL = ["-c:v", "libx264", "-preset", "fast", "-crf", "17", "-pix_fmt", "yuv420p", "-r", str(FPS),
              "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-ac", "2"]
 
 
