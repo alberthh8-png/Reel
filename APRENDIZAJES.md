@@ -113,6 +113,21 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 3. **Situaciones con las que se identifica el jugador** (ranked, el compañero inútil, el tiro que te paran) > historias concretas de una partida.
 4. Además de los clips de 30 s, sacar en cada directo **2-3 "microclips" de 10-15 s**: un solo chiste, texto meme, sin introducción, y que el final enganche con el inicio.
 
+### Análisis de TODO su contenido público (30 nov): 61 Shorts de YouTube + 98 TikToks
+(Sacado con yt-dlp: `--flat-playlist -J` del canal de YouTube y de tiktok.com/@albertesonrrei. Se añadieron www.youtube.com, i.ytimg.com y www.tiktok.com al entorno. YouTube pide login para el detalle de cada vídeo, pero la lista da título y visualizaciones, y las portadas salen de i.ytimg.com/vi/ID/hq2.jpg. Instagram no es accesible sin login.)
+
+**YouTube Shorts, top:** Diamante 32 K (RL) · "Battlefield 6 es cine" 9,8 K (texto "Pov: le das al que te ha jodido toda la partida") · perro "No quiero ir a trabajar, quiero quedarme con él" 3,6 K ("Pov: te levantas para trabajar y ves al consentido…") · "Esto es Rocket League" 2,6 K ("POV: eres malísimo pero te lo pasas de p*** madre") · "Hoy no se duerme soldado" 2,6 K ("Pov: son las 5 am y tu pana dice que ya está cansado") · perro Apolo 2,1 K · Año nuevo 2,1 K · Overwatch 2,0 K · Brócoli 2 1,7 K ("Yo a las 4 AM con mi pana subiendo de Brócoli 2") · "Gritos y ansiedad para bajar de rango" 1,6 K ("POV: intentas mantener la calma / tu pana gritando en el micro"). Los de GTA 6 de ahora: 1,1-1,3 K (su media).
+**YouTube, los peores:** clips de Twitch exportados tal cual ("… | #albertesonrrei de #Twitch": 8-12), God of War 17, anuncios ("Empieza la Temporada 2" 21), "Resumen del directo" 197, viajes sin gancho (Venecia 182, Andorra mundial 22).
+
+**TikTok, top:** boda 7,8 K · "La rutina del mejor fontanero de Andorra" 3,8 K · caricatura con ChatGPT 3,6 K · "Vaya experiencia trabajando en Andorra" 3,4 K (237 me gusta) · "Salvadita épica" (RL, 14 s) 1,6 K · "Que nos bendiga la diosa del Rocket League" 1,3 K (209 me gusta). El gaming normal en TikTok se queda en 150-650; los GTA 6 nuevos: contenedor 433, el resto 100-190.
+
+**Conclusiones:**
+1. **La fórmula ganadora de YouTube es el meme de jugador "POV + tu pana"**: los 5 mejores Shorts de gaming lo usan (Diamante, Battlefield, soldado, Esto es RL, Gritos). Texto arriba en 2 líneas, cámara visible, situación con la que se identifica cualquiera, 15 s más o menos. Da igual el juego (RL, Battlefield, Overwatch).
+2. **Los clips de historia de GTA 6 se quedan en su media (~1 K)**; nunca han pasado de ahí. Hay que presentar los momentos de GTA también como POV meme corto.
+3. **Su perro Apolo funciona en YouTube** (3,6 K, 2,1 K y 1,2 K) y **su vida real (fontanero en Andorra, boda) es lo mejor en TikTok** (3,4-7,8 K, 10 veces más que su gaming). En TikTok engancha la persona: "fontanero de día, streamer de noche" es su marca.
+4. **Lo que nunca funciona:** clips sin editar exportados de Twitch, anuncios del canal, resúmenes, viajes sin un chiste.
+5. TikTok ahora mismo es su red más floja para gaming: priorizar YouTube Shorts y probar en TikTok el contenido de vida/fontanero + Apolo.
+
 ### Albertesonrrei: primer clip editado, "Le está revisando el VAR" (17 nov)
 - Fuente: VOD de Twitch (2 h 47 min). **Cómo se sacó:** solo el audio con yt-dlp → picos de energía (gritos y risas) → transcripción **solo de esos tramos** con ElevenLabs Scribe (para no gastar créditos) → descarga de los trozos .ts del 720p60 con curl (ffmpeg no pasa por el proxy). En el entorno "Reel" se permitieron gql.twitch.tv, usher.ttvnw.net y d3stzm2eumvgb4.cloudfront.net (el servidor de los VOD puede cambiar).
 - Montaje (`albertesonrrei/clip_var.py`): 1080×1920 a **60 fps**; gancho arriba ("EMPATE A 3 Y QUEDAN 24 SEGUNDOS…"), cámara arriba (recorte 268×148 → ancho completo, con enfoque), partida en el centro (recorte sin chat ni turbo), **arranque en frío con el gol**, rebobinado de "20 SEGUNDOS ANTES", karaoke con su voz y censura con puntitos, zoom a la cara en la reacción, golpe en el gol, sticker "VAR REVISANDO" y audio a -14 LUFS.
