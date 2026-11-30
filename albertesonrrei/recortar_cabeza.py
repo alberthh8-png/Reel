@@ -1,10 +1,14 @@
 # Recorta la cabeza (pelo + cara + cascos) de un fotograma de la cámara. Uso: cabeza.py img out x0,y0,x1,y1
-import sys, numpy as np
+import os, sys, subprocess, numpy as np
 from PIL import Image, ImageFilter, ImageEnhance
 from ai_edge_litert.interpreter import Interpreter
 src, out, box = sys.argv[1], sys.argv[2], tuple(map(int, sys.argv[3].split(',')))
 im = Image.open(src).convert('RGB').crop(box)
-it = Interpreter(model_path='modelos/selfie_multiclass.tflite'); it.allocate_tensors()
+MODELO = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'modelos', 'selfie_multiclass.tflite')
+if not os.path.exists(MODELO):  # se descarga una vez (no va en git)
+    os.makedirs(os.path.dirname(MODELO), exist_ok=True)
+    subprocess.run(['curl', '-sfL', '-o', MODELO, 'https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/latest/selfie_multiclass_256x256.tflite'], check=True)
+it = Interpreter(model_path=MODELO); it.allocate_tensors()
 x = np.asarray(im.resize((256, 256), Image.BILINEAR), np.float32)[None] / 255.0
 it.set_tensor(it.get_input_details()[0]['index'], x); it.invoke()
 p = it.get_tensor(it.get_output_details()[0]['index'])[0]
