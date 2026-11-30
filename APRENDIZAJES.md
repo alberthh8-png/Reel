@@ -125,6 +125,7 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 
 **Marco de la cámara (30 nov, pedido de Albert):** universal para todos los juegos, neón con degradado de azul eléctrico a morado, esquinas redondeadas, brillo y una píldora morada abajo a la izquierda con el logo de Twitch y "albertesonrrei". Script: `albertesonrrei/marco_cam.py ANCHO ALTO salida.png` (hueco de la cámara en el vídeo final; el PNG lleva un margen de 30 px × escala para el brillo).
 **5.º directo (29 nov): Rocket League + Fortnite** → dos vídeos largos, uno por juego. Foto de la cara para la miniatura: la de Albert del 30 nov (3468×4624, mirada de reojo con cara de sospecha; un poco movida, sirve de referencia para la IA). Albert recarga créditos de Higgsfield.
+**Voz grave en directo (30 nov):** desde el 6.º directo (29 nov, RL + Fortnite) Albert usa a veces un efecto de voz grave en pleno directo. **En esos tramos no se añade nuestra voz grave E** (se quedaría doble). Para localizarlos, medir el tono (F0) de su voz y buscar los tramos muy por debajo de lo normal; elegir las frases graves solo fuera de ellos.
 **Fotos de la cara para las miniaturas:** Albert mandará en cada vídeo una foto suya en alta, con una cara que encaje con la historia. No pedirle una sesión de fotos.
 
 **Miniatura de referencia (estilo "key art" de GTA 6):**
