@@ -7,11 +7,11 @@ Todo lo aprendido para el canal de Albert (directos de Twitch → vídeo largo d
 ---
 
 ## Pendiente (actualizar al retomar)
-1. Albert tiene que dar el ok a la miniatura sin texto del Porsche (`salida/albertesonrrei/gta6_directo3_largo/miniatura_sin_texto.jpg`); después, rehacer con ese estilo las de los otros vídeos largos.
-2. Instagram: Albert pasará capturas de Estadísticas (o conectará Windsor.ai). Analizarlas y guardar conclusiones aquí.
-3. Ofrecidos los 4 microclips POV de 15 s con material ya descargado (pelícano, el mejor tiro, el futuro, Tyson): enseñar primero el boceto de textos.
-4. Faltan: métricas de TikTok/Instagram de los clips nuevos, seguidores actuales en cada red, días y horas de directo y objetivos de Albert → con eso, el calendario semanal definitivo.
-5. Vídeo largo de Rocket League del tercer directo: aplazado ("ya haremos otro").
+- **Cómo trabajamos (30 nov):** una sesión nueva de Claude Code por cada directo o tarea, con el repositorio Reel y el entorno "Reel". La rama `claude/crear-reel-desde-cero-3uv69x` es la rama por defecto del repo, así que cada sesión nueva ya trae `CLAUDE.md` y este archivo. Al acabar cada entrega: guardar lo aprendido aquí, commit y push.
+(30 nov: Albert descarta la miniatura del Porsche y el análisis de Instagram; no insistir.)
+1. Ofrecidos los 4 microclips POV de 15 s con material ya descargado (pelícano, el mejor tiro, el futuro, Tyson): enseñar primero el boceto de textos.
+2. Faltan: métricas de TikTok/Instagram de los clips nuevos, seguidores actuales en cada red, días y horas de directo y objetivos de Albert → con eso, el calendario semanal definitivo.
+3. Vídeo largo de Rocket League del tercer directo: aplazado ("ya haremos otro").
 
 ## ⚠️ DECISIÓN (30 nov): GNews queda aparcada. Todo el foco en Albertesonrrei
 Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei (directos de Twitch → vídeos largos de YouTube + clips para Shorts, TikTok e Instagram). Lo de GNews de este archivo se queda como referencia (reglas de gancho, retención, compartidos), pero ya no se producen vídeos de GNews salvo que él lo pida.
