@@ -87,6 +87,22 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 9. Arreglos propuestos: retitular el largo 2 (tiene "¡UN OSO!" en la miniatura) y el 3 (aprovechar que el Short del Porsche hizo 1,3 K) con historias concretas y miniaturas a juego.
 10. Faltan: TikTok e Instagram de los clips nuevos, retención de los Shorts, seguidores, horario de directos y objetivos de Albert.
 
+### Shorts y canal de YouTube (capturas del 30 nov, 2.ª tanda)
+- **Canal:** @AlberteSonrreí (con tilde; Twitch e Instagram van sin ella), **57 suscriptores**, 98.029 visualizaciones totales desde ene 2025. La descripción tiene erratas ("Twich", "sonrria"), no dice qué contenido hay (GTA 6 / Rocket League) ni cuándo hay directo, y no enlaza TikTok.
+- **Su rango normal por Short es de 520 a 1.100 visualizaciones** (lo dice YouTube): todos los Shorts arrancan con ese empujón y solo destaca el que retiene más.
+
+| Short | Duración | Tiempo | Visual. | % medio visto | Subs | Notas |
+|---|---|---|---|---|---|---|
+| Pelícano con rabia (RL) | 30 s | 14 h | 870 (normal) | **62,3 %** ↑ | +1 | 4 me gusta |
+| Porsche (POV chat) | 47 s | 7 días | **1,3 K** (+25 %, menos deslizamientos) | 56,3 % (0:26) | +1 | arranca al ~125 % (se repite), cae al ~65 % en el s 15 y se queda en ~40 % |
+| Contenedor | 49 s | 6 días | **144** (326 menos de lo normal) | 57,6 % (0:28) | 0 | 9 me gusta; cae del ~125 % al ~55 % en los primeros 12 s |
+
+**Conclusiones:**
+1. **Rocket League funciona en Shorts igual que GTA 6** (pelícano: 870 en 14 h y el mejor % visto). Seguir sacando Shorts de RL.
+2. **En los Shorts largos (47-49 s) la gente ve ~26-28 s, lo mismo que en uno de 30 s**, así que el % baja. El Porsche aguantó porque la promesa ("el chat me dice que persiga…") se entiende en el segundo 1; el contenedor no, porque arranca con el robo y el gancho (el abogado del contenedor) llega al final → YouTube casi no lo repartió. **Regla: 30 s por defecto; si Albert pide uno largo, el texto de arriba y el primer segundo tienen que prometer el final.**
+3. **~1 suscriptor por cada 1.000 visualizaciones:** conversión muy baja. Ideas: frase final o comentario fijado que invite a suscribirse ("cada día un clip nuevo, pelotuditos"), canal con trailer, listas y descripción clara.
+4. Recomendado cambiar en el canal: handle sin tilde (@albertesonrrei, como en Twitch), descripción nueva, enlaces (Twitch, Instagram, TikTok), trailer para no suscritos (el largo de la fiesta, el que mejor retiene) y listas "GTA 6" y "Rocket League".
+
 ### Albertesonrrei: primer clip editado, "Le está revisando el VAR" (17 nov)
 - Fuente: VOD de Twitch (2 h 47 min). **Cómo se sacó:** solo el audio con yt-dlp → picos de energía (gritos y risas) → transcripción **solo de esos tramos** con ElevenLabs Scribe (para no gastar créditos) → descarga de los trozos .ts del 720p60 con curl (ffmpeg no pasa por el proxy). En el entorno "Reel" se permitieron gql.twitch.tv, usher.ttvnw.net y d3stzm2eumvgb4.cloudfront.net (el servidor de los VOD puede cambiar).
 - Montaje (`albertesonrrei/clip_var.py`): 1080×1920 a **60 fps**; gancho arriba ("EMPATE A 3 Y QUEDAN 24 SEGUNDOS…"), cámara arriba (recorte 268×148 → ancho completo, con enfoque), partida en el centro (recorte sin chat ni turbo), **arranque en frío con el gol**, rebobinado de "20 SEGUNDOS ANTES", karaoke con su voz y censura con puntitos, zoom a la cara en la reacción, golpe en el gol, sticker "VAR REVISANDO" y audio a -14 LUFS.
