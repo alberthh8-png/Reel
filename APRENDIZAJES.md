@@ -11,7 +11,8 @@ Todo lo aprendido para el canal de Albert (directos de Twitch → vídeo largo d
 (30 nov: Albert descarta la miniatura del Porsche y el análisis de Instagram; no insistir.)
 1. Ofrecidos los 4 microclips POV de 15 s con material ya descargado (pelícano, el mejor tiro, el futuro, Tyson): enseñar primero el boceto de textos.
 2. Faltan: métricas de TikTok/Instagram de los clips nuevos, seguidores actuales en cada red, días y horas de directo y objetivos de Albert → con eso, el calendario semanal definitivo.
-3. Vídeo largo de Rocket League del tercer directo: aplazado ("ya haremos otro").
+3. **Windsor.ai (Albert lo quiere configurar el 1 dic):** conector de claude.ai para leer las estadísticas de Instagram (y YouTube/TikTok) sin capturas. Pasos: claude.ai → Ajustes → Conectores → Windsor.ai → Conectar; crear cuenta en Windsor.ai y conectar su Instagram (cuenta profesional/creador) iniciando sesión él con Meta; es de pago con prueba gratis. Después, comprobar en la sesión si el conector aparece y analizar sus reels.
+4. Vídeo largo de Rocket League del tercer directo: aplazado ("ya haremos otro").
 
 ## ⚠️ DECISIÓN (30 nov): GNews queda aparcada. Todo el foco en Albertesonrrei
 Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei (directos de Twitch → vídeos largos de YouTube + clips para Shorts, TikTok e Instagram). Lo de GNews de este archivo se queda como referencia (reglas de gancho, retención, compartidos), pero ya no se producen vídeos de GNews salvo que él lo pida.
