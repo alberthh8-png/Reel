@@ -123,6 +123,8 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 - **Decisión de Albert (30 nov): el CHAT SE QUEDA visible y se mantienen los zooms al chat.** De la referencia solo se toma la cámara pequeña a la izquierda con marco.
 - **Estructura fija del largo (30 nov):** (1) **gancho** de recortes rápidos con los mejores momentos de todo el vídeo; (2) justo después, **el saludo real de Albert al empezar el directo**; (3) el resto del vídeo.
 
+**Marco de la cámara (30 nov, pedido de Albert):** universal para todos los juegos, neón con degradado de azul eléctrico a morado, esquinas redondeadas, brillo y una píldora morada abajo a la izquierda con el logo de Twitch y "albertesonrrei". Script: `albertesonrrei/marco_cam.py ANCHO ALTO salida.png` (hueco de la cámara en el vídeo final; el PNG lleva un margen de 30 px × escala para el brillo).
+**5.º directo (29 nov): Rocket League + Fortnite** → dos vídeos largos, uno por juego. Foto de la cara para la miniatura: la de Albert del 30 nov (3468×4624, mirada de reojo con cara de sospecha; un poco movida, sirve de referencia para la IA). Albert recarga créditos de Higgsfield.
 **Fotos de la cara para las miniaturas:** Albert mandará en cada vídeo una foto suya en alta, con una cara que encaje con la historia. No pedirle una sesión de fotos.
 
 **Miniatura de referencia (estilo "key art" de GTA 6):**
