@@ -1,0 +1,51 @@
+{
+ "titulos": [
+  "EL CHAT ME PROHÍBE LAS PALABROTAS…",
+  "Y BANEAN AL QUE NO ERA"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v6_pa1",
+   "frames": "p_v6_pa1",
+   "s_frames": 2268.17,
+   "wav": "w_v6_pa1.wav",
+   "wav_inicio": 2267.17,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2268.47,
+   "s1": 2274.82,
+   "graves": [
+    [
+     2268.62,
+     2274.62
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v6_pa2",
+   "frames": "p_v6_pa2",
+   "s_frames": 2493.69,
+   "wav": "w_v6_pa2.wav",
+   "wav_inicio": 2492.69,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2493.99,
+   "s1": 2504.8,
+   "graves": [],
+   "stickers": [],
+   "zooms": [
+    2499.6
+   ]
+  }
+ ]
+}

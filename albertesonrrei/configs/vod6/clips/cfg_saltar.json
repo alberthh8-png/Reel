@@ -1,0 +1,37 @@
+{
+ "titulos": [
+  "POV: SALTAS A POR EL BALÓN",
+  "Y A MITAD DE CAMINO TE ARREPIENTES"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v6_sa1",
+   "frames": "p_v6_sa1",
+   "s_frames": 5330.29,
+   "wav": "w_v6_sa1.wav",
+   "wav_inicio": 5329.29,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 5330.59,
+   "s1": 5343.22,
+   "graves": [
+    [
+     5335.86,
+     5339.16
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    5339.3
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "titulos": [
+  "LE PREGUNTO A LA IA CÓMO CONSEGUIR",
+  "EL TOKEN DE FORTNITE"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v6_ia1",
+   "frames": "p_v6_ia1",
+   "s_frames": 9330.5,
+   "wav": "w_v6_ia1.wav",
+   "wav_inicio": 9329.5,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9330.8,
+   "s1": 9339.01,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v6_ia2",
+   "frames": "p_v6_ia2",
+   "s_frames": 9372.8,
+   "wav": "w_v6_ia2.wav",
+   "wav_inicio": 9371.8,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9373.1,
+   "s1": 9385.61,
+   "graves": [
+    [
+     9373.93,
+     9376.47
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    9380.4
+   ]
+  }
+ ]
+}

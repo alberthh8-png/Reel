@@ -1,0 +1,32 @@
+{
+ "titulos": [
+  "MI PERRO APOLO TAMBIÉN JUEGA",
+  "A FORTNITE… Y TIENE MIEDO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v6_ap1",
+   "frames": "p_v6_ap1",
+   "s_frames": 7596.35,
+   "wav": "w_v6_ap1.wav",
+   "wav_inicio": 7595.35,
+   "palabras": "completo/c4.json",
+   "stt": 7200.0,
+   "s0": 7596.65,
+   "s1": 7616.62,
+   "graves": [],
+   "stickers": [],
+   "zooms": [
+    7616.0
+   ]
+  }
+ ]
+}

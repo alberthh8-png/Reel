@@ -1,0 +1,65 @@
+{
+ "titulos": [
+  "EL RITUAL SECRETO PARA QUE TE TOQUE",
+  "EL TOKEN DE FORTNITE"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v6_ri1",
+   "frames": "p_v6_ri1",
+   "s_frames": 8905.78,
+   "wav": "w_v6_ri1.wav",
+   "wav_inicio": 8904.78,
+   "palabras": "completo/c4.json",
+   "stt": 7200.0,
+   "s0": 8906.08,
+   "s1": 8921.45,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v6_ri2",
+   "frames": "p_v6_ri2",
+   "s_frames": 8928.84,
+   "wav": "w_v6_ri2.wav",
+   "wav_inicio": 8927.84,
+   "palabras": "completo/c4.json",
+   "stt": 7200.0,
+   "s0": 8929.14,
+   "s1": 8933.41,
+   "graves": [],
+   "stickers": [],
+   "zooms": [
+    8930.5
+   ]
+  },
+  {
+   "id": "v6_ri3",
+   "frames": "p_v6_ri3",
+   "s_frames": 8992.54,
+   "wav": "w_v6_ri3.wav",
+   "wav_inicio": 8991.54,
+   "palabras": "completo/c4.json",
+   "stt": 7200.0,
+   "s0": 8992.84,
+   "s1": 8995.95,
+   "graves": [
+    [
+     8992.99,
+     8995.61
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

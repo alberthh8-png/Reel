@@ -1,0 +1,32 @@
+{
+ "titulos": [
+  "POV: LLEVAS 2 HORAS EN RANKEDS",
+  "Y SIGUES EN PLATINO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v6_ra1",
+   "frames": "p_v6_ra1",
+   "s_frames": 6059.83,
+   "wav": "w_v6_ra1.wav",
+   "wav_inicio": 6058.83,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 6060.13,
+   "s1": 6074.76,
+   "graves": [],
+   "stickers": [],
+   "zooms": [
+    6066.5
+   ]
+  }
+ ]
+}

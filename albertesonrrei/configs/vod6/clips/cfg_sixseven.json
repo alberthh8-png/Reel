@@ -1,0 +1,37 @@
+{
+ "titulos": [
+  "CUANDO EL CHAT SOLO SABE DECIR",
+  "\"SIX SEVEN\""
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v6_sx1",
+   "frames": "p_v6_sx1",
+   "s_frames": 3277.48,
+   "wav": "w_v6_sx1.wav",
+   "wav_inicio": 3276.48,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 3277.78,
+   "s1": 3301.43,
+   "graves": [
+    [
+     3298.99,
+     3301.23
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    3286.6
+   ]
+  }
+ ]
+}
