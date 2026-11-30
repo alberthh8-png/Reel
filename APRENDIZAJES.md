@@ -16,6 +16,9 @@ Este archivo recoge **todo lo aprendido**: quién es la cuenta, las preferencias
 - **Formato:** vídeos cortos verticales 1080×1920 de 22-27 s, con voz de narrador, subtítulos, animaciones y bucle.
 - **Momento clave:** GTA 6 sale el **19 nov 2026** (PS5 y Xbox Series). Esa semana, contenido diario de GTA.
 
+## ⚠️ DECISIÓN (30 nov): GNews queda aparcada. Todo el foco en Albertesonrrei
+Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei (directos de Twitch → vídeos largos de YouTube + clips para Shorts, TikTok e Instagram). Lo de GNews de este archivo se queda como referencia (reglas de gancho, retención, compartidos), pero ya no se producen vídeos de GNews salvo que él lo pida.
+
 ## Cuenta principal de Albert: "Albertesonrrei" (17 nov)
 - **Formato fijo de los clips de directo (20 nov):** formato "juego" (`"formato": "juego"` en la config de `compilacion.py`): partida 4:5 a todo el ancho, cámara en miniatura arriba a la derecha (crece en las reacciones) y subtítulos en la franja de abajo. A Albert le gusta más que la cámara grande.
 - **Voz grave (20 nov, cambio de Albert): opción E "bass boost"**: cinta lenta al 78 % (asetrate, más lenta y grave a la vez como los virales) + graves +14 dB + algo de saturación. Sustituye a la de rubberband 0,89/0,66. Está en `albertesonrrei/efectos.py`.
