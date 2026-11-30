@@ -20,7 +20,7 @@ im = im.crop(((im.width - W) // 2, 0, (im.width - W) // 2 + W, H)).convert("RGBA
 
 # cara: grande, cálida, con brillo; se funde con el cielo (bordes muy suaves y transparencia que baja hacia abajo)
 cab = Image.open(cabeza).convert("RGBA")
-cw = 760
+cw = 400          # pequeña, en la esquina de arriba a la izquierda, entre las nubes (pedido de Albert)
 cab = cab.resize((cw, int(cab.height * cw / cab.width)), Image.LANCZOS)
 # margen transparente para que el difuminado de los bordes no choque con el borde de la imagen
 P = 120
@@ -33,17 +33,17 @@ r, g, b = rgb.split()
 rgb = Image.merge("RGB", (r.point(lambda v: min(255, int(v * 1.07))), g.point(lambda v: min(255, int(v * 1.0))),
                           b.point(lambda v: int(v * 0.9))))
 a = np.asarray(cab.getchannel("A")).astype(float) / 255
-a = np.asarray(Image.fromarray((a * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(30))).astype(float) / 255
+a = np.asarray(Image.fromarray((a * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(24))).astype(float) / 255
 yy = np.linspace(0, 1, a.shape[0])[:, None]
-a = a * np.clip((0.82 - yy) / 0.30, 0, 1) * 0.82  # se funde a la altura de la boca, sobre los rascacielos
+a = a * np.clip((0.74 - yy) / 0.22, 0, 1) * 0.7   # muy difuminada y se funde antes de la barbilla
 cab = Image.merge("RGBA", (*rgb.split(), Image.fromarray((a * 255).astype(np.uint8))))
-cx, cy = (W - cab.width) // 2, -95
+cx, cy = 40 - P, 30 - P
 # resplandor dorado detrás (rayos de luz de "dios")
 glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 gl = Image.new("L", (W, H), 0)
-ImageDraw.Draw(gl).ellipse((cx + 240, cy + 200, cx + cab.width - 240, cy + 900), fill=150)
+ImageDraw.Draw(gl).ellipse((cx + P - 40, cy + P - 20, cx + P + cw + 40, cy + P + 380), fill=120)
 glow.paste((255, 200, 140, 255), (0, 0, W, H))
-glow.putalpha(gl.filter(ImageFilter.GaussianBlur(120)))
+glow.putalpha(gl.filter(ImageFilter.GaussianBlur(70)))
 im.alpha_composite(glow)
 im.alpha_composite(cab, (cx, cy))
 
