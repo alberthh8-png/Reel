@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comun import preparar
 
 segs = [
-    ("", 249, 268.6),                                            # saludo
+    ("", 255.8, 268.6),                                          # saludo (desde que se ve la cámara)
     ("Me meto DOS en propia… y quiero remontar", 474, 540),
     ("", 900, 945),
     ("Joaquín juega desde una cueva", 1392, 1448),
