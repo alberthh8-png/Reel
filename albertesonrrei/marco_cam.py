@@ -95,13 +95,14 @@ def marco(w, h, escala=4, logo=None):
     if logo:
         # logo del juego arriba a la derecha, montado sobre el borde, con sombra para que se lea
         lg = Image.open(logo).convert("RGBA")
-        lh = int(h * 0.26 * s)
+        lh = int(h * 0.23 * s)
         lw = int(lg.width * lh / lg.height)
         if lw > W * 0.55:
             lw = int(W * 0.55)
             lh = int(lg.height * lw / lg.width)
         lg = lg.resize((lw, lh), Image.LANCZOS)
-        lx, ly = M + W - lw - int(8 * s), M - lh // 2 - int(2 * s)
+        # bajado (30 nov): antes sobresalía por arriba del PNG y se cortaba la parte de arriba de las letras
+        lx, ly = M + W - lw - int(8 * s), max(int(5 * s), M - int(lh * 0.42))
         sh = Image.new("RGBA", (lw + 40 * s, lh + 40 * s), (0, 0, 0, 0))
         sa = Image.new("L", sh.size, 0)
         sa.paste(lg.getchannel("A"), (20 * s, 20 * s))
