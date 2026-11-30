@@ -31,4 +31,5 @@ graves = [(6993, "quiero", "directo"), (7954, "coger", "tiro"), (8491, "peor", "
 chat = []
 preparar(segs, avance, graves, chat, "HAGO UN RITUAL PARA QUE ME TOQUE EL TOKEN",
          "Fortnite con los panas: 1 entre 137.000 y un amigo con 20.000 cofres abiertos",
-         "marco_fortnite.png", "fn")
+         "marco_fortnite.png", "fn",
+         marco_tramos={"s00": "marco_sin_logo.png"})   # el saludo es de la parte de Rocket League

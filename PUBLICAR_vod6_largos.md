@@ -49,4 +49,46 @@ Si te has reído, suscríbete, pelotudito: cada semana un vídeo nuevo de los di
 ---
 
 ## 🏝️ Fortnite
-*(los capítulos se completan cuando acabe el render)*
+**Miniatura:** `albertesonrrei/configs/vod6/miniatura_fn_ritual.jpg`
+
+**Título:**
+```
+Hago un RITUAL para que me toque el TOKEN de Fortnite (1 entre 137.000) 🏝️
+```
+
+**Descripción:**
+```
+Mi pana AloPro lleva más de 20.000 cofres abiertos buscando el token de Fortnite y no le ha tocado. Así que me invento un ritual infalible: agacharse 200 veces al lado de una roca bugueada. También le pregunto a la IA y acabamos cuatro monos abriendo cofres. 🏝️🪙
+
+🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
+📸 Instagram: @albertesonrrei
+🎵 TikTok: @albertesonrrei
+
+Capítulos:
+0:00 Avance
+0:33 Hola, pelotuditos
+1:01 El hombre de los 20.000 cofres
+1:47 Me cargo una squad con una escopeta que huele mal
+2:48 Bailando en el coche… y nos matan
+4:10 Apolo tiene miedo
+5:02 1 entre 67.000
+6:03 Peor que la explotación infantil
+6:58 El abuelo AloPro: ¿dónde está mi token?
+8:43 El ritual de la roca
+10:17 Le pregunto a la IA
+11:33 La bóveda del token
+12:34 Joaquín me roba la fruta
+14:07 La muerte más manca de la historia
+
+#fortnite #albertesonrrei #twitch
+```
+
+**Etiquetas:**
+```
+fortnite, fortnite español, token fortnite, cofres fortnite, fortnite momentos graciosos, fortnite con amigos, ritual fortnite, bug fortnite, fortnite cero construcción, twitch españa, albertesonrrei, streamer español, humor gamer, fortnite funny
+```
+
+**Comentario fijado:**
+```
+¿Cuántos cofres llevas tú sin que te toque el token? 👇 Si te has reído, suscríbete, pelotudito: cada semana un vídeo nuevo de los directos 🤝 En directo en Twitch → twitch.tv/albertesonrrei
+```

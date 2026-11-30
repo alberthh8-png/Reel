@@ -119,6 +119,8 @@ def render_tramo(args):
     fc.append("".join(vs) + f"concat=n={len(trozos)}:v=1:a=1[vc][ac]")
     entradas = ["-ss", f"{off:.3f}", "-i", src]
     marco = extras.get("marco")   # {"png": ruta, "x": .., "y": ..} en 1920x1080: marco de la cámara
+    if marco and nombre in extras.get("marco_tramos", {}):   # otro marco para algún tramo (p. ej. sin logo)
+        marco = dict(marco, png=extras["marco_tramos"][nombre])
     if marco:
         entradas += ["-loop", "1", "-i", marco["png"]]
         fc.append(f"[vc]scale={W}:{H}:flags=lanczos[vc0];[vc0][1:v]"

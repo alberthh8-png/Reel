@@ -22,7 +22,7 @@ def frase(t, p1, p2):
     return [round(P[i][0] - 0.05, 2), round(P[j][1] + 0.15, 2)]
 
 
-def preparar(segs, avance, graves, chat, titulo, sub, marco_png, salida):
+def preparar(segs, avance, graves, chat, titulo, sub, marco_png, salida, marco_tramos=None):
     """segs: [(titulo_capitulo, t0, t1)], avance: [(t0, t1)], graves: [(t, p1, p2)], chat: [(t, dur)]."""
     os.makedirs(os.path.join(salida, "ts"), exist_ok=True)
     S, nombres = [], []
@@ -50,7 +50,8 @@ def preparar(segs, avance, graves, chat, titulo, sub, marco_png, salida):
         G.append([de(g0), g0, g1])
     C = [[de(t), t, d] for t, d in chat]
     ex = {"titulo": titulo, "subtitulo": sub, "avance": av, "graves": G, "chat": C,
-          "marco": {"png": os.path.abspath(marco_png), "x": 37, "y": 300}}
+          "marco": {"png": os.path.abspath(marco_png), "x": 37, "y": 300},
+          "marco_tramos": {n: os.path.abspath(p) for n, p in (marco_tramos or {}).items()}}
     json.dump(S, open(os.path.join(salida, "segmentos.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(ex, open(os.path.join(salida, "extras.json"), "w"), ensure_ascii=False, indent=1)
     dur = sum(b - a for _, _, a, b in S) + sum(b - a for _, a, b in av)
