@@ -77,6 +77,10 @@ def cargar_config(ruta):
     FORMATO = cfg.get("formato", "camara")
 
 
+def _sc(caja, f):
+    return tuple(v * f for v in caja)
+
+
 def limpia(txt):
     return txt.lower().strip(".,;:!?¡¿«»\"'-")
 
@@ -283,6 +287,10 @@ class Editor:
             i -= 1
             ruta = os.path.join(self.dir, m["frames"], f"f_{i:05d}.jpg")
         src = Image.open(ruta).convert("RGB")
+        sf = src.width / 1280  # fotogramas a más resolución (p. ej. 1920x1080): las cajas siguen en 1280x720
+        if sf != 1:
+            src_hd, src = src, src.resize((1280, 720), Image.LANCZOS)
+        srcj = src_hd if sf != 1 else src  # la partida se recorta del fotograma a más resolución
         zoom = 1.0
         for a, b in self.L.lentos:
             if a - 0.05 <= u < b + 0.15:
@@ -320,13 +328,19 @@ class Editor:
                 bx0 = min(max(cx - bw / 2, 0), 1280 - bw)
                 by0 = min(max(cy - bh / 2, 0), 720 - bh)
                 region = (bx0, by0, bx0 + bw, by0 + bh)
-                fondo_j = src.resize((W, H_J2), Image.BILINEAR, box=box).filter(ImageFilter.GaussianBlur(28))
+                if m.get("zoom_zona"):  # zoom suave a una zona fija (p. ej. el diálogo de abajo) y vuelta
+                    za, zb, zr = m["zoom_zona"]
+                    k = min(1.0, max(0.0, (s - za) / 0.5), max(0.0, (zb + 0.6 - s) / 0.6)) if za <= s <= zb + 0.6 else 0.0
+                    k = (1 - math.cos(math.pi * k)) / 2
+                    region = tuple(a + (b - a) * k for a, b in zip(region, zr))
+                    bw, bh = region[2] - region[0], region[3] - region[1]
+                fondo_j = srcj.resize((W, H_J2), Image.BILINEAR, box=_sc(box, sf)).filter(ImageFilter.GaussianBlur(28))
                 fondo_j = Image.eval(fondo_j, lambda v: int(v * 0.55))
                 hh = min(H_J2, int(round(W * bh / bw)))
-                fondo_j.paste(src.resize((W, hh), Image.LANCZOS, box=region), (0, (H_J2 - hh) // 2))
+                fondo_j.paste(srcj.resize((W, hh), Image.LANCZOS, box=_sc(region, sf)), (0, (H_J2 - hh) // 2))
                 juego = fondo_j
             else:
-                juego = src.resize((W, H_J2), Image.LANCZOS, box=box)
+                juego = srcj.resize((W, H_J2), Image.LANCZOS, box=_sc(box, sf))
             if m.get("brillo"):  # escenas muy oscuras: se aclara solo la partida (gamma + algo de color)
                 g = float(m["brillo"])
                 lut = [min(255, int(round(255 * (v / 255) ** (1 / g)))) for v in range(256)]
