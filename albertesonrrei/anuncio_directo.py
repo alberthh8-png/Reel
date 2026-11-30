@@ -45,6 +45,7 @@ def main():
     ap.add_argument("salida")
     ap.add_argument("horas", nargs=4)
     ap.add_argument("--titulo", default="EN DIRECTO")
+    ap.add_argument("--cabeza", help="PNG transparente con su cabeza recortada tal cual (va en el centro)")
     ap.add_argument("--cuadrado", action="store_true",
                     help="la IA dio un cuadrado nítido centrado con relleno borroso: usar solo el cuadrado")
     a = ap.parse_args()
@@ -83,7 +84,25 @@ def main():
         d.line([(0, y), (W, y)], fill=(8, 4, 22, a_))
     im.alpha_composite(sombra)
 
-    # píldora "EN DIRECTO" con punto rojo + título
+    if a.cabeza:
+        # su cara tal cual: solo luz cálida suave para que encaje con el fondo, sombra y halo neón detrás
+        from PIL import ImageEnhance
+        cab = Image.open(a.cabeza).convert("RGBA")
+        cw = 900
+        cab = cab.resize((cw, int(cab.height * cw / cab.width)), Image.LANCZOS)
+        rgb = ImageEnhance.Brightness(cab.convert("RGB")).enhance(1.06)
+        r, g, b = rgb.split()
+        rgb = Image.merge("RGB", (r.point(lambda v: min(255, int(v * 1.04))), g, b.point(lambda v: int(v * 0.94))))
+        cab = Image.merge("RGBA", (*rgb.split(), cab.getchannel("A")))
+        cx, cy = (W - cw) // 2, 1240 - cab.height
+        halo = degradado(cab.width + 200, cab.height + 200)
+        ha = Image.new("L", halo.size, 0)
+        ha.paste(cab.getchannel("A"), (100, 100))
+        halo.putalpha(ha.filter(ImageFilter.GaussianBlur(45)).point(lambda v: int(v * 0.8)))
+        im.alpha_composite(halo, (cx - 100, cy - 100))
+        im.alpha_composite(cab, (cx, cy))
+
+    # título
     t = texto_brillo(a.titulo, 118, relleno=(255, 255, 255))
     if t.width > W - 40:
         t = t.resize((W - 40, int(t.height * (W - 40) / t.width)), Image.LANCZOS)
