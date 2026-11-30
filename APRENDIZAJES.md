@@ -60,6 +60,33 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 6. Vídeo largo: muy pocas visualizaciones (canal pequeño); empujarlo desde los Shorts con "vídeo relacionado" y un comentario fijado con el enlace. Pedir impresiones, CTR y retención a los 3 días.
 7. Pendiente: segundo vídeo largo, los clips de 30 s del 21 nov y estas métricas a los 3 y 7 días.
 
+### Métricas del canal de YouTube (capturas del 30 nov, últimos 28 días)
+- **Canal:** 4.033 visualizaciones, 12,9 h de visualización, pico del 20 al 23 nov y casi plano desde el 25 (no se subieron Shorts nuevos con tirón). Audiencia mensual 1,6 K: **99,2 % usuarios nuevos**, 0,2 % habituales; los suscritos solo hacen el 2,7 % del tiempo de visualización.
+- **Contenido más visto:** Short Porsche ("El CHAT me obligó a robar…", POV) **1,3 K** · Short pavo 1,2 K · Short camión (POV) 1,1 K · Short contenedor 138 (recién subido) · largo 1: 35. **Los Shorts traen ~90 % de las visitas**, pero casi nadie pasa de un Short a un vídeo largo.
+- **Público:** hombres 83 %; 25-34 años 46 %, 35-44 23 %, 18-24 16 %, 45-54 10 %, 13-17 5 % (adulto, no niños: el humor negro encaja). España 18,4 %, México 18,2 %, Argentina 12,4 % (más de la mitad es Latinoamérica). Móvil 65 %, **TV 23 %**, PC 8 %. 97,6 % sin subtítulos de YouTube (los nuestros van quemados en los clips). Horas de actividad: aún sin datos.
+
+| Vídeo largo | Duración | Tiempo medido | Visual. | Impresiones / CTR | Duración media | Tráfico |
+|---|---|---|---|---|---|---|
+| 1. "Mi PRIMER DÍA en GTA 6 fue un CAOS…" | 29:52 | 8 días | 40 | 1,1 K / **0,8 %** | 4:41 (15,7 %) | Exploración 67,5 %, sugeridos 22,5 % |
+| 2. "GTA 6 se me va de las manos – segundo directo" | 21:34 | 8 días | **1** | **0,0 %** | 0:00 | – |
+| 3. "Llevando GTA 6 al LÍMITE 🔥" | 24:17 | 7 días | 10 | 172 / 2,3 % | **0:38** | Exploración 60 %, sugeridos 20 % |
+| 4a. RL "NOOB se vuelve SSL en Rocket League 😂 (no)" (miniatura: "EL MEJOR TIRO… Y ME LO PARAN") | 18:46 | 30 h | **26** | **0,5 %** (subiendo a ~1,4 %) | 2:01 | Sugeridos 50 %, exploración 31 % |
+| 4b. "Me cuelo en una FIESTA en helicóptero en GTA 6 🚁 (y M…" (miniatura: "POR UNA CERVEZA") | 16:12 | 13 h | 3 | **4,9 %** | **9:40 (~60 %)** | – |
+
+- **Retención del largo 1:** cae del 100 % al ~30 % en el primer minuto y medio, aguanta ~25 % hasta el min 11 y luego se queda en ~13 % hasta el final.
+
+**Conclusiones (30 nov):**
+1. **Los Shorts son el motor del canal** y el formato POV + chat ("El CHAT me obligó…", "POV: intentas robar un camión…") es el que más tira. Más Shorts por directo y constancia diaria: cuando no se suben Shorts, el canal se para (gráfica plana desde el 25).
+2. **El paso Short → vídeo largo no funciona todavía** (99 % nuevos, 2,7 % suscritos). Hace falta enlazarlos: "Vídeo relacionado" (cuando YouTube lo active), comentario fijado con el enlace al largo, y que el largo tenga el MISMO gancho que el Short que se hizo viral.
+3. **El CTR de los largos es muy bajo** (0-2,3 %; lo sano es 4-10 %). Lo único que llegó al 4,9 % es el último vídeo de GTA (historia concreta: fiesta en helicóptero). Títulos genéricos o numerados ("segundo directo") = **0 clics**. Regla: título = UNA historia concreta, como un Short ("Me persigue la poli por una cerveza"), nunca "directo N" ni "al límite".
+4. **Título y miniatura deben contar la misma historia.** En los dos vídeos del cuarto directo Albert eligió el título 2 y la miniatura dice otra cosa (RL: título "NOOB se vuelve SSL" / miniatura "el mejor tiro"; GTA: título fiesta / miniatura cerveza). Si cambia el título, hay que cambiar la miniatura (o darle una miniatura para cada título).
+5. **Duración:** el de 16 min retiene ~60 % y los de 24-30 min retienen 3-16 %. Largos de **12-16 min** como objetivo, solo con lo mejor; el avance tiene que ser el mejor momento en los primeros 20-30 s (la gente se va en el primer minuto).
+6. **Público adulto (25-44) y medio latino:** el humor negro encaja; en títulos evitar jerga solo de España, y subir a una hora que pille a España por la noche y a Latinoamérica por la tarde (21:00-22:00 en España = 14:00-15:00 en México y 17:00-18:00 en Argentina).
+7. **23 % ve en TV:** los vídeos largos se ven en la tele; subtítulos y textos grandes, y el formato juego a pantalla completa en los largos está bien.
+8. Rocket League (4a) consigue visitas por sugeridos (50 %) aunque su CTR es bajo: hay hueco, pero la miniatura no convence. GTA 6 sigue siendo el juego principal.
+9. Arreglos propuestos: retitular el largo 2 (tiene "¡UN OSO!" en la miniatura) y el 3 (aprovechar que el Short del Porsche hizo 1,3 K) con historias concretas y miniaturas a juego.
+10. Faltan: TikTok e Instagram de los clips nuevos, retención de los Shorts, seguidores, horario de directos y objetivos de Albert.
+
 ### Albertesonrrei: primer clip editado, "Le está revisando el VAR" (17 nov)
 - Fuente: VOD de Twitch (2 h 47 min). **Cómo se sacó:** solo el audio con yt-dlp → picos de energía (gritos y risas) → transcripción **solo de esos tramos** con ElevenLabs Scribe (para no gastar créditos) → descarga de los trozos .ts del 720p60 con curl (ffmpeg no pasa por el proxy). En el entorno "Reel" se permitieron gql.twitch.tv, usher.ttvnw.net y d3stzm2eumvgb4.cloudfront.net (el servidor de los VOD puede cambiar).
 - Montaje (`albertesonrrei/clip_var.py`): 1080×1920 a **60 fps**; gancho arriba ("EMPATE A 3 Y QUEDAN 24 SEGUNDOS…"), cámara arriba (recorte 268×148 → ancho completo, con enfoque), partida en el centro (recorte sin chat ni turbo), **arranque en frío con el gol**, rebobinado de "20 SEGUNDOS ANTES", karaoke con su voz y censura con puntitos, zoom a la cara en la reacción, golpe en el gol, sticker "VAR REVISANDO" y audio a -14 LUFS.
