@@ -120,8 +120,10 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 **Formato del vídeo largo (GTA y Rocket League):**
 - Partida a **pantalla completa 16:9**, limpia, con el HUD del juego y **sin el chat encima**.
 - Su cámara **pequeña a la izquierda, a media altura**, con un **marco** (en la referencia es neón morado). Albert solo quiere cambiar el marco por uno suyo.
-- Choca con el "zoom al chat" de `largo_directo.py` y con el diseño actual, que es el directo tal cual con el chat. Pendiente de que Albert diga si el chat desaparece del todo.
-- Problema técnico: en el VOD de Twitch el chat tapa la partida y lo que hay debajo no se puede recuperar. Soluciones: (a) que cambie la escena de OBS a este formato para el directo; (b) grabar la partida limpia y la cámara por separado con Source Record de OBS (mejor calidad); (c) con los VOD ya grabados, ampliar un poco la partida o difuminar la zona del chat.
+- **Decisión de Albert (30 nov): el CHAT SE QUEDA visible y se mantienen los zooms al chat.** De la referencia solo se toma la cámara pequeña a la izquierda con marco.
+- **Estructura fija del largo (30 nov):** (1) **gancho** de recortes rápidos con los mejores momentos de todo el vídeo; (2) justo después, **el saludo real de Albert al empezar el directo**; (3) el resto del vídeo.
+
+**Fotos de la cara para las miniaturas:** Albert mandará en cada vídeo una foto suya en alta, con una cara que encaje con la historia. No pedirle una sesión de fotos.
 
 **Miniatura de referencia (estilo "key art" de GTA 6):**
 - **Ilustración generada**, no un fotograma: arte tipo portada oficial (pintado y realista), cielo azul, palmeras, coche de policía, helicóptero y polvo. Una acción concreta (moto con un personaje que dispara).
