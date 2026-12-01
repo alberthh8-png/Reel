@@ -66,19 +66,19 @@ Mi pana AloPro lleva más de 20.000 cofres abiertos buscando el token de Fortnit
 
 Capítulos:
 0:00 Avance
-0:33 Hola, pelotuditos
-1:01 El hombre de los 20.000 cofres
-1:47 Me cargo una squad con una escopeta que huele mal
-2:48 Bailando en el coche… y nos matan
-4:10 Apolo tiene miedo
-5:02 1 entre 67.000
-6:03 Peor que la explotación infantil
-6:58 El abuelo AloPro: ¿dónde está mi token?
-8:43 El ritual de la roca
-10:17 Le pregunto a la IA
-11:33 La bóveda del token
-12:34 Joaquín me roba la fruta
-14:07 La muerte más manca de la historia
+0:34 Hola, pelotuditos
+1:02 El hombre de los 20.000 cofres
+1:49 Me cargo una squad con una escopeta que huele mal
+2:49 Bailando en el coche… y nos matan
+4:12 Apolo tiene miedo
+5:04 1 entre 67.000
+6:04 Peor que la explotación infantil
+7:00 El abuelo AloPro: ¿dónde está mi token?
+8:44 El ritual de la roca
+10:18 Le pregunto a la IA
+11:34 La bóveda del token
+12:35 Joaquín me roba la fruta
+14:08 La muerte más manca de la historia
 
 #fortnite #albertesonrrei #twitch
 ```
