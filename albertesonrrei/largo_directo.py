@@ -96,7 +96,12 @@ def render_tramo(args):
     src = os.path.join(dir_, f"{nombre}.mp4")
     out = os.path.join(salida, "tramos", f"{'av_' if es_avance else ''}{nombre}_{a:.0f}.mp4")
     if os.path.exists(out):
-        return out
+        # un tramo cortado a medias (render parado) existe pero está roto: se comprueba que se pueda leer
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out],
+                           capture_output=True, text=True).stdout.strip()
+        if r and float(r) > 0.5:
+            return out
+        os.remove(out)
     trozos = partes(nombre, a, b, [] if es_avance else extras.get("graves", []))
     # tiempo de salida de cada instante del directo (para colocar los zooms al chat)
     def u_de(t):
