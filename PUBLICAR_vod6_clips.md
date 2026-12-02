@@ -77,7 +77,7 @@ POV: te dicen que el token de Fortnite sale 1 de cada 67.000 cofres 💀 #fortni
 Cuando te enteras de la probabilidad del token de Fortnite 💀 Mándaselo al que sigue abriendo cofres 👇 #fortnite #gaming #humorgamer #streamer #twitch
 ```
 
-## 6. Le pregunto a la IA cómo conseguir el token (Fortnite, ~51 s, con sus dos respuestas)
+## 6. Le pregunto a la IA cómo conseguir el token (Fortnite, ~25 s, con sus dos respuestas)
 **YouTube Shorts:**
 ```
 Le pregunto a la IA cómo conseguir el token de Fortnite 🤖 #fortnite #shorts #ia
