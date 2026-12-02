@@ -41,7 +41,9 @@ clips = {
         M("v6_ri2", 8929.2, 8933.0, zooms=[8930.5]),
         M("v6_ri3", 8992.9, 8995.3, [(8995, "hostia", "ventana")])]),
     "ia": (["LE PREGUNTO A LA IA CÓMO CONSEGUIR", "EL TOKEN DE FORTNITE"], [
-        M("v6_ia1", 9330.9, 9338.4),
+        # 2 dic (Albert): que se oiga la respuesta de la IA a la primera pregunta (aunque se alargue)
+        M("v6_ia1b", 9330.9, 9357.8),
+        M("v6_ia1c", 9361.2, 9371.4),
         M("v6_ia2", 9373.2, 9384.8, [(9376, "y", "homosexuales")], zooms=[9380.4])]),
     "token67000": (["POV: TE DICEN QUE EL TOKEN SALE", "1 DE CADA 67.000 COFRES"], [
         M("v6_to1", 7947.6, 7960.9, [(7954, "coger", "arrancármelo")], zooms=[7956.0])]),

@@ -13,15 +13,29 @@
  "cam_entera": true,
  "momentos": [
   {
-   "id": "v6_ia1",
-   "frames": "p_v6_ia1",
+   "id": "v6_ia1b",
+   "frames": "p_v6_ia1b",
    "s_frames": 9330.5,
-   "wav": "w_v6_ia1.wav",
+   "wav": "w_v6_ia1b.wav",
    "wav_inicio": 9329.5,
    "palabras": "completo/c5.json",
    "stt": 9000.0,
    "s0": 9330.8,
-   "s1": 9339.01,
+   "s1": 9358.09,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v6_ia1c",
+   "frames": "p_v6_ia1c",
+   "s_frames": 9360.84,
+   "wav": "w_v6_ia1c.wav",
+   "wav_inicio": 9359.84,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9361.14,
+   "s1": 9371.77,
    "graves": [],
    "stickers": [],
    "zooms": []
