@@ -37,14 +37,24 @@ En **Ajustes → Salida → pestaña Grabación**:
 | Ruta de grabación | Una carpeta fácil, p. ej. `Vídeos\Directos` |
 | Formato de grabación | **MKV** (si se cuelga el PC, la grabación no se pierde) |
 | Pistas de audio | Marca **1, 2, 3 y 4** |
-| Codificador de vídeo | El de tu gráfica: **NVIDIA NVENC** (NVIDIA), **AMD HW** (AMD) o **QuickSync** (Intel) |
+| Codificador de vídeo | **QuickSync H.264** (tu Intel Iris Xe; en algunas versiones sale como "Intel QSV H.264") |
 | Reescalar salida | **Sin marcar** |
 | Control de frecuencia | **VBR** |
 | Tasa de bits | **12000 Kbps** (máxima: 16000) |
 | Intervalo de fotogramas clave | 2 s |
-| Preajuste | "Calidad" (P5 o similar) |
+| Preajuste / uso objetivo | **Equilibrado** ("Balanced") |
 
 Así ocupa unos **5-6 GB por hora**: 3 horas son unos 16 GB.
+
+### ⚠️ Prueba antes de un directo de verdad (tu gráfica es integrada)
+La Iris Xe puede con esto, pero va justa: hace a la vez el directo, la grabación y la cámara aparte.
+1. **Portátil enchufado** al cargador y Windows en **"Máximo rendimiento"** (Configuración → Sistema → Energía).
+2. Haz una **grabación de prueba de 10 minutos** con la emisión activada (puedes emitir sin anunciarlo o hacer solo la grabación con el juego en marcha).
+3. Mira la barra de abajo de OBS (o **Ver → Estadísticas**): **"Fotogramas perdidos por codificación"** y **"…por renderizado"** deben estar en **0 % o casi**.
+4. Si salen fotogramas perdidos o el directo va a tirones, quita cosas en este orden hasta que vaya fino:
+   - (a) quita el filtro **Source Record** de la cámara (paso 5);
+   - (b) baja la tasa de bits de la grabación a **8000**;
+   - (c) en Ajustes → Vídeo, pon los FPS a **30**.
 
 ## Paso 4 · Audio en pistas separadas
 1. En el panel **Mezclador de audio**, pulsa la rueda ⚙️ → **Propiedades de audio avanzadas**.
@@ -71,7 +81,7 @@ Esto hace que la pantalla partida y las miniaturas salgan con tu cara nítida.
    - **Grabar modo:** Grabación (graba solo cuando grabas en OBS)
    - **Ruta:** la misma carpeta de antes
    - **Formato:** mkv
-   - **Codificador:** el mismo de tu gráfica, **6000 Kbps**
+   - **Codificador:** QuickSync H.264, **6000 Kbps**
    - **Resolución:** la de la cámara, sin reescalar (1080p si tu cámara lo da)
 
    En la propiedad de la cámara (doble clic), pon **Resolución 1920x1080** si la cámara la admite.

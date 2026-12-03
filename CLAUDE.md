@@ -34,7 +34,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 ## Publicación
 - **YouTube Shorts es su red principal**; luego Instagram; TikTok funciona mejor con su vida real (fontanero, Andorra, su perro Apolo).
 - **2 Shorts al día** (cambio del 3 dic: casi cada Short da un suelo de ~1.000 visitas, así que más Shorts = más visitas). En prueba durante 2 semanas: uno a las **19:00** y otro a las **21:30 (España)**; luego se comparan con vidIQ. Público: España 25 %, México 21 %, Argentina 18 %; hombres de 25-44 años.
-- **Horario de su directo en la descripción de los Shorts** ("🔴 En directo en Twitch los … a las …"; pendiente de que Albert diga días y hora).
+- **Horario de su directo en la descripción de los Shorts** (directos sobre todo **viernes, sábado y domingo**, a veces entre semana: "🔴 Directos en Twitch los viernes, sábados y domingos"; falta la hora).
 - **Cada Short enlazado a su vídeo largo** con "vídeo relacionado" (en YouTube Studio).
 - Comentario fijado con **una pregunta que haga comentar** + invitación a suscribirse + enlace a Twitch (se gana ~1-2 subs por 1.000 visitas y 0 compartidos: hay que subirlo).
 - **Análisis con vidIQ** (conectado al canal): antes de cada boceto se mira qué funciona; cada semana o dos, un repaso de los Shorts publicados. Decir siempre los créditos gastados (150 al mes).
