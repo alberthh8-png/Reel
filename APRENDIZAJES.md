@@ -320,4 +320,4 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
   - Grabar automáticamente al emitir; decir "¡CLIP!" en voz alta en los momentos buenos (buscar "clip" en la transcripción).
   - Subir los 2 .mkv a Drive, una carpeta por directo.
   - Si no hay grabación local, se descarga el VOD de Twitch como siempre.
-- **Días de directo (3 dic):** sobre todo viernes, sábado y domingo; a veces entre semana. Hora: pendiente.
+- **Días de directo (3 dic):** sobre todo viernes, sábado y domingo a las 23:00 (España); a veces entre semana. Va en la descripción de cada Short (línea fija en `CLAUDE.md`).

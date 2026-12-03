@@ -15,7 +15,7 @@ Me encuentro a BIGFOOT en GTA 6 😱 #gta6 #shorts #bigfoot
 **Descripción del Short:**
 ```
 Iba tan tranquilo por el bosque de GTA 6… y me sale Bigfoot. Y no le puedo hacer nada 😱 ¿Vosotros lo habéis visto? 👇
-🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 #gta6 #shorts #bigfoot
 ```
 **TikTok:**
@@ -35,7 +35,7 @@ Atraco un BANCO con un LANZAGRANADAS en GTA 6 💥 #gta6 #shorts #gaming
 **Descripción del Short:**
 ```
 Creo que soy la primera persona a la que se le ocurre atracar un banco en GTA 6 con un lanzagranadas 💥 Vídeo completo en mi canal.
-🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 #gta6 #shorts #gaming
 ```
 **TikTok:**
@@ -55,7 +55,7 @@ Cuando vas a remontar… y te equivocas de PORTERÍA 💀 #rocketleague #shorts 
 **Descripción del Short:**
 ```
 "En 10 segundos les meto otro"… y lo meto en la nuestra 💀 ¿A quién le ha pasado? 👇
-🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 #rocketleague #shorts #gaming
 ```
 **TikTok:**
@@ -75,7 +75,7 @@ GTA 6 te deja hacer de TODO… menos ESTO 😤 #gta6 #shorts #gaming
 **Descripción del Short:**
 ```
 GTA 6 me deja cagarme encima de la gente y arrancar cabezas… pero no me deja quedarme un coche militar 😤 ¿Rockstar, por qué? 👇
-🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 #gta6 #shorts #gaming
 ```
 **TikTok:**
@@ -95,7 +95,7 @@ GTA 6 te deja meter una CABRA en el maletero 🐐 #gta6 #shorts #gaming
 **Descripción del Short:**
 ```
 En GTA 6 puedes meter cualquier cosa en el maletero. Cualquier cosa 🐐 Vídeo completo en mi canal.
-🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 #gta6 #shorts #gaming
 ```
 **TikTok:**
@@ -115,7 +115,7 @@ Detalles de GTA 6 que nadie te cuenta: la cabra en el maletero 🐐 #gta6 #gta #
 **Descripción del Short:**
 ```
 Atraco el banco, me viene el ejército y… adiós a los 20.000 dólares 💀 ¿Cuál ha sido tu peor atraco? 👇
-🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 #gta6 #shorts #gaming
 ```
 **TikTok:**
@@ -135,7 +135,7 @@ Mi PRIMER suscriptor del mes 🥹 #twitch #shorts #streamer
 **Descripción del Short:**
 ```
 Lautaro, desde Perú: no suele entrar a Twitch y me deja mi primera sub del mes 🥹 Gracias, crack.
-🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 #twitch #shorts #streamer
 ```
 **TikTok:**
@@ -155,7 +155,7 @@ Mi primera sub del mes y casi lloro 🥹 Gracias, Lautaro #twitch #streamer #roc
 **Descripción del Short:**
 ```
 Fontanero de día, streamer de noche 🔧 Siete años desatascando… de todo 😂
-🔴 Directos en Twitch: https://www.twitch.tv/albertesonrrei
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 #fontanero #shorts #twitch
 ```
 **TikTok:**
