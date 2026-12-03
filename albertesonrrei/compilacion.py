@@ -74,7 +74,7 @@ Y_SUBS_P = Y_PJ + 120
 
 
 DEFORMAR = 0.0          # 0 = sin efecto · 0.45 = medio · 0.7 = fuerte (cara hinchada en los zooms de reacción)
-VORTICE = 0.45          # vueltas del vórtice en las reacciones (0.45 = cara retorcida pero reconocible)
+VORTICE = 0.32          # vueltas del vórtice en las reacciones (Albert lo pidió algo más suave que 0.45, 4 dic)
 CARA = (0.40, 0.42)     # centro de la cara dentro de la cámara (fracción del ancho y alto)
 
 
