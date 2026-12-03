@@ -329,3 +329,8 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
 - **Intensidad:** 0.45 le pareció fuerte y 0.7 deja la cara como una espiral irreconocible. **Aprobado: `VORTICE = 0.32`.**
 - **Código:** `compilacion.py` → `vortice()`, `cara_grande()`; config por momento `"reacciones": [[s, dur]]`; por clip `"cara": [0.48, 0.38]` (vod7). Opcional: `"vortice": 0.32` para cambiar la intensidad.
 - Con la cámara del VOD (216x163 px) la cara a pantalla grande se ve blanda. Con la cámara grabada aparte en 1080p (Source Record) saldrá nítida.
+- **El vórtice también va en los vídeos largos** (Albert, 4 dic, a partir del próximo directo). **Pendiente técnico:** `largo_directo.py` monta con ffmpeg y aún no lo tiene. Plan:
+  1. Añadir `"reacciones": [[segundo, dur]]` en `extras.json` (o en `preparar()` de `configs/vod6/comun.py`).
+  2. Renderizar esos 2-2,5 s aparte con las mismas funciones de `compilacion.py` (`cara_grande` + `vortice`, `VORTICE = 0.32`), en 2560x1440: su cara a pantalla grande encima de la partida.
+  3. Superponerlos en el tramo con `overlay` y `enable='between(t,a,b)'`.
+  - Máximo ~3-4 reacciones por vídeo largo, en los silencios después de morir, del gol en contra o del fallo.

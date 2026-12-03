@@ -29,6 +29,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 ## Vídeo largo de YouTube
 - **UN SOLO vídeo largo por directo** (el del mejor juego; cambio del 3 dic con datos de vidIQ: los largos tienen 2-40 visitas, el esfuerzo va a los Shorts). Si Albert pide el del otro juego, se hace.
 - **Un juego por vídeo, de 12 a 16 min**, solo lo mejor. **Avance de 10-15 s** con los momentos más bestias, **sin saludo delante**: se entra ya en la acción y el saludo de su directo va **después del primer capítulo** (la mitad se iba en el primer minuto). Luego capítulos, zoom al chat (máximo 2 por tramo) y ~8-9 frases con voz grave (`albertesonrrei/largo_directo.py`).
+- **Vórtice también en el largo** (regla de Albert, 4 dic): en sus reacciones en silencio (le matan, gol en contra, cara de tonto), zoom a su cara + vórtice suave, igual que en los clips (ver `APRENDIZAJES.md`). Hay que añadirlo a `largo_directo.py` antes del próximo directo.
 - **Título = UNA historia concreta** (como un Short), nunca "directo N" ni genéricos. Miniatura y título cuentan la misma historia.
 - **Miniaturas SIN TEXTO**: el frame más épico y luminoso, muy revelado (nitidez, luz, color), y **su cara recortada de la cámara e integrada** en un personaje o dentro de un coche, **sin contorno blanco** (`albertesonrrei/recortar_cabeza.py`; ejemplo en `albertesonrrei/configs/vod4/miniatura_porsche_cabeza.py`).
 
