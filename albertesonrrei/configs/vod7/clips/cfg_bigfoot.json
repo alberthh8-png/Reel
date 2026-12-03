@@ -1,0 +1,37 @@
+{
+ "titulos": [
+  "ME ENCUENTRO A BIGFOOT",
+  "EN GTA 6"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v7_bi1",
+   "frames": "p_v7_bi1",
+   "s_frames": 5173.79,
+   "wav": "w_v7_bi1.wav",
+   "wav_inicio": 5172.79,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 5174.09,
+   "s1": 5186.86,
+   "graves": [
+    [
+     5183.8,
+     5184.88
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    5184.0
+   ]
+  }
+ ]
+}

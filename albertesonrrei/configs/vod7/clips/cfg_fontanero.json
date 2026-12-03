@@ -1,0 +1,51 @@
+{
+ "titulos": [
+  "¿DE QUÉ TRABAJAS?",
+  "SOY FONTANERO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v7_fo1",
+   "frames": "p_v7_fo1",
+   "s_frames": 10034.13,
+   "wav": "w_v7_fo1.wav",
+   "wav_inicio": 10033.13,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10034.43,
+   "s1": 10053.48,
+   "graves": [
+    [
+     10040.42,
+     10042.78
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    10043.7
+   ]
+  },
+  {
+   "id": "v7_fo2",
+   "frames": "p_v7_fo2",
+   "s_frames": 10057.37,
+   "wav": "w_v7_fo2.wav",
+   "wav_inicio": 10056.37,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10057.67,
+   "s1": 10060.76,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

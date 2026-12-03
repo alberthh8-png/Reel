@@ -1,0 +1,32 @@
+{
+ "titulos": [
+  "MI PRIMER SUSCRIPTOR",
+  "DEL MES"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v7_su1",
+   "frames": "p_v7_su1",
+   "s_frames": 8100.32,
+   "wav": "w_v7_su1.wav",
+   "wav_inicio": 8099.32,
+   "palabras": "completo/c4.json",
+   "stt": 7200.0,
+   "s0": 8100.62,
+   "s1": 8125.37,
+   "graves": [],
+   "stickers": [],
+   "zooms": [
+    8124.0
+   ]
+  }
+ ]
+}

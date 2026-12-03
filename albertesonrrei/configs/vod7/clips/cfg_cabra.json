@@ -1,0 +1,37 @@
+{
+ "titulos": [
+  "GTA 6 TE DEJA METER",
+  "UNA CABRA EN EL MALETERO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v7_ca1",
+   "frames": "p_v7_ca1",
+   "s_frames": 950.68,
+   "wav": "w_v7_ca1.wav",
+   "wav_inicio": 949.68,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 950.98,
+   "s1": 968.33,
+   "graves": [
+    [
+     953.97,
+     957.15
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    966.0
+   ]
+  }
+ ]
+}

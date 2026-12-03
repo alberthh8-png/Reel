@@ -1,0 +1,37 @@
+{
+ "titulos": [
+  "GTA 6 TE DEJA HACER DE TODO…",
+  "MENOS ESTO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v7_re1",
+   "frames": "p_v7_re1",
+   "s_frames": 5677.06,
+   "wav": "w_v7_re1.wav",
+   "wav_inicio": 5676.06,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 5677.36,
+   "s1": 5699.09,
+   "graves": [
+    [
+     5684.43,
+     5689.45
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    5697.5
+   ]
+  }
+ ]
+}

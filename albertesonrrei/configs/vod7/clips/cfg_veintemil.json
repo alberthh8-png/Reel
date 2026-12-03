@@ -1,0 +1,51 @@
+{
+ "titulos": [
+  "20.000 DÓLARES DE ATRACO…",
+  "Y LA LÍO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v7_ve1",
+   "frames": "p_v7_ve1",
+   "s_frames": 4017.14,
+   "wav": "w_v7_ve1.wav",
+   "wav_inicio": 4016.14,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 4017.44,
+   "s1": 4025.67,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v7_ve2",
+   "frames": "p_v7_ve2",
+   "s_frames": 4030.0,
+   "wav": "w_v7_ve2.wav",
+   "wav_inicio": 4029.0,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 4030.3,
+   "s1": 4041.49,
+   "graves": [
+    [
+     4030.45,
+     4031.63
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    4036.5
+   ]
+  }
+ ]
+}

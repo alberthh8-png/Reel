@@ -1,0 +1,37 @@
+{
+ "titulos": [
+  "CUANDO VAS A REMONTAR",
+  "Y TE EQUIVOCAS DE PORTERÍA"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v7_po1",
+   "frames": "p_v7_po1",
+   "s_frames": 7390.24,
+   "wav": "w_v7_po1.wav",
+   "wav_inicio": 7389.24,
+   "palabras": "completo/c4.json",
+   "stt": 7200.0,
+   "s0": 7390.54,
+   "s1": 7401.75,
+   "graves": [
+    [
+     7396.49,
+     7397.45
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    7397.7
+   ]
+  }
+ ]
+}

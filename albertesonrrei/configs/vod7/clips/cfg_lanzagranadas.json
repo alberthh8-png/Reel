@@ -1,0 +1,51 @@
+{
+ "titulos": [
+  "ATRACO UN BANCO",
+  "CON UN LANZAGRANADAS"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "momentos": [
+  {
+   "id": "v7_la1",
+   "frames": "p_v7_la1",
+   "s_frames": 3011.55,
+   "wav": "w_v7_la1.wav",
+   "wav_inicio": 3010.55,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 3011.85,
+   "s1": 3022.0,
+   "graves": [
+    [
+     3020.46,
+     3021.8
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    3021.7
+   ]
+  },
+  {
+   "id": "v7_la2",
+   "frames": "p_v7_la2",
+   "s_frames": 3036.87,
+   "wav": "w_v7_la2.wav",
+   "wav_inicio": 3035.87,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 3037.17,
+   "s1": 3044.4,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}
