@@ -16,7 +16,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 - **Formato "juego"**: partida 4:5 a todo el ancho, su cámara pequeña arriba a la derecha, subtítulos karaoke en la franja de abajo (`albertesonrrei/compilacion.py`).
 - **Voz grave "E" (bass boost) en UNA frase elegida** por clip (`"graves"`), sobre todo en el insulto o el humor negro.
 - **Clips de MENOS DE 25 s** (regla de Albert, 30 nov; antes 30 s): empiezan YA en la acción y acaban justo después del remate. Si Albert pide uno más largo, se hace, pero el primer segundo y el texto de arriba tienen que prometer el final.
-- **Microclips POV de 10-15 s** (2-3 por directo): su fórmula ganadora (Short de 32 K). Texto meme arriba desde el fotograma 0, tipo "POV: … / Mi pana: / Yo:", situación con la que se identifica cualquier jugador, un solo chiste y el final enganchado con el principio.
+- **Microclips POV de 10-15 s** (2-3 por directo): su fórmula ganadora (Short de 32 K). Texto meme arriba desde el fotograma 0, **sin "POV:"** (regla de Albert, 3 dic), frase directa o tipo "Cuando… / Mi pana: / Yo:", situación con la que se identifica cualquier jugador, un solo chiste y el final enganchado con el principio.
 - Clips de consola sin su voz: sonido original del juego en estéreo, sin efectos. Si el juego quedó muy bajo, sin audio.
 - Escenas de noche: `"brillo": 1.7`. Recopilaciones: un título fijo y `"alejar": 1.25`.
 
