@@ -268,3 +268,14 @@ Fuentes: artículos y blogs de creadores. No hay datos públicos fiables por pla
 - Flujo que funciona: largo GTA → largo RL → clips en bucle secuencial (8 clips ≈ 10 min). Nunca a la vez.
 - Un fotograma negro suelto en el control de calidad puede ser solo un fundido de cámara del juego: mirar varios instantes antes de rehacer nada.
 - Drive: si Albert rechaza el formulario del token, se entregan los clips por el chat y los largos quedan pendientes de subir.
+
+## Análisis con vidIQ (3 dic, canal conectado: @albertesonrrei, 59 subs, 78 vídeos)
+Datos de YouTube Studio vía vidIQ (noviembre vs octubre). Se gastaron 40 de 150 créditos.
+- **Shorts = casi todo el canal:** 6,2 K visitas en nov (vs 42 en oct), 97 % del feed de Shorts. Casi cada Short da un "suelo" de 900-1.400 visitas, así que **más Shorts = más visitas**.
+- **Duración (confirma <25 s):** los de 15-17 s se ven al 80-150 % (se repiten): "Nunca llegaré a Diamante" 15 s = 32 K (112 %); "siempre me la paran" 16 s = 149 %. Los de 30-49 s se quedan en 46-63 %. Porsche (47 s): a los 12 s queda el 66 % y a los 23 s el 45 %.
+- **Lo que mejor funciona:** frustración identificable de Rocket (Diamante 32 K, Gritos y ansiedad 1,7 K); historia de GTA con el chat (Porsche: 2,6 % de likes, el mejor); vida real (fontanero 1,35 K, "quiero ser padre" 1,1 K). El POV del camión tuvo una media normal (1,2 K, 46 %).
+- **Vídeos largos casi sin alcance:** 2-40 visitas cada uno. Con 59 subs YouTube no los empuja. En el de NOOB SSL, el 84 % se va antes del 10 % del vídeo (~1:50); en el de Mi primer día, la mitad se va en el primer minuto.
+- **Conversión baja:** ~1-2 subs por cada 1.000 visitas; 0 compartidos en todos.
+- **Público:** España 25 %, México 21 %, Argentina 18 %, Colombia/Chile/Perú ~7 % cada uno. Edad 25-34 = 44 %, 35-44 = 25 %. Hombres 79 %.
+- **Horas (muestra pequeña, hora de España):** más actividad de suscriptores el jueves 15-21 h y el domingo 9-12 h.
+- **Monetización:** muy lejos (59/1.000 subs, 7 h de 4.000).
