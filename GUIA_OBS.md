@@ -26,7 +26,7 @@ Se configura **una sola vez** (unos 15 minutos). Los nombres de los menús son l
    - **Resolución base (lienzo):** 1920x1080
    - **Resolución de salida (escalada):** 1920x1080
    - **Valores comunes de FPS:** 60
-2. **Ajustes → Salida → pestaña Emisión**: marca **Reescalar salida** y pon **1280x720**.
+2. **Ajustes → Salida → pestaña Emisión** → **Reescalar salida**: en el desplegable del filtro elige **Bicúbico** (no "Deshabilitado") y en la casilla de al lado pon **1280x720**. Bicúbico se ve nítido y no carga mucho tu Iris Xe; Lanczos es algo más nítido pero gasta más.
    El directo de Twitch sigue igual que ahora, y la grabación del PC sale a 1080p.
 
 ## Paso 3 · Grabación en el PC
