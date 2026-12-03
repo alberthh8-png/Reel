@@ -22,6 +22,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 - **Cada clip pide algo** en el título o el texto: compartir ("Envíaselo a tu pana que…"), opinar ("¿Gol o no gol?", "¿Qué habrías hecho tú?"). En Rocket, título como frase dicha por él ("y pierdo de las dos formas 💀"). En GTA, QUIÉN + QUÉ + "en GTA 6" + emoji, con giro final.
 - **Temas de GTA 6 a buscar en cada directo**: reacciones a la radio (máx. 3-5 s de canción), realismo y detalles (gráficos, destrucción, animales), drama con Lucía y NPC haciendo locuras.
 - **Un Short "Top 3 del directo" a la semana** (45-60 s, cuenta atrás 3-2-1 con su número en grande): en prueba; se compara con vidIQ.
+- **Efecto VÓRTICE en sus reacciones en silencio** (regla de Albert, 4 dic): cuando se queda callado con cara de tonto porque le han matado, le han metido gol o pasa algo fatal → zoom a su cara a pantalla grande + vórtice (cara retorcida en espiral, **suave: `VORTICE = 0.32`**, se le reconoce siempre), ~2-2,5 s. En el config: `"reacciones": [[segundo, duración]]` por momento y `"cara": [x, y]` (centro de su cara en la cámara). **Solo en esos silencios**, nunca mientras habla.
 - Clips de consola sin su voz: sonido original del juego en estéreo, sin efectos. Si el juego quedó muy bajo, sin audio.
 - Escenas de noche: `"brillo": 1.7`. Recopilaciones: un título fijo y `"alejar": 1.25`.
 

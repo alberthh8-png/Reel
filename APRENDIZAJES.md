@@ -321,3 +321,11 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
   - Subir los 2 .mkv a Drive, una carpeta por directo.
   - Si no hay grabación local, se descarga el VOD de Twitch como siempre.
 - **Días de directo (3 dic):** sobre todo viernes, sábado y domingo a las 23:00 (España); a veces entre semana. Va en la descripción de cada Short (línea fija en `CLAUDE.md`).
+
+## Efecto vórtice en las reacciones (4 dic, regla de Albert)
+- Pidió "el efecto que deforma la cara como hacen muchos streamers". La primera prueba fue una cara hinchada (bulto); **eligió el VÓRTICE** (espiral).
+- **Cuándo:** solo en sus **reacciones en silencio**, cuando se queda callado con cara de tonto: le matan, le meten gol, falla algo, oye algo absurdo. Para encontrarlas, buscar en la transcripción huecos de 2-4 s justo después del fallo o de la muerte.
+- **Cómo:** zoom a su cara a pantalla grande (en "juego" aparece encima de la partida; en "partida" dentro de la cámara grande), el vórtice crece, aguanta y vuelve, en ~2-2,5 s.
+- **Intensidad:** 0.45 le pareció fuerte y 0.7 deja la cara como una espiral irreconocible. **Aprobado: `VORTICE = 0.32`.**
+- **Código:** `compilacion.py` → `vortice()`, `cara_grande()`; config por momento `"reacciones": [[s, dur]]`; por clip `"cara": [0.48, 0.38]` (vod7). Opcional: `"vortice": 0.32` para cambiar la intensidad.
+- Con la cámara del VOD (216x163 px) la cara a pantalla grande se ve blanda. Con la cámara grabada aparte en 1080p (Source Record) saldrá nítida.
