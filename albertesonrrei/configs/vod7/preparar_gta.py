@@ -5,8 +5,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from comun import preparar
 
 segs = [
-    ("", 259, 289.5),                                               # saludo
     ("Un cadáver en el maletero y 12 cervezas", 369, 454.8),
+    ("", 259, 289.5),                                               # saludo (después del 1.er capítulo, regla del 3 dic)
     ("El lanzamiento de cerveza más épico", 640, 700),
     ("Me llevo una cabra muerta", 940, 990),
     ("Secuestro a un pana", 1150, 1215),
@@ -24,7 +24,7 @@ segs = [
     ("El coche militar que Rockstar no me deja tener", 5655, 5700),
     ("", 6027, 6050),
 ]
-avance = [(3039.5, 3043.1), (5183.8, 5186.5), (4035.2, 4041), (5685.4, 5695.2), (954, 957)]
+avance = [(3039.5, 3043.1), (5183.8, 5186.5), (4035.2, 4041)]   # ~12 s (regla del 3 dic)
 graves = [(376, "cállate", "casa"), (451, "tengo", "mal"), (956, "me", "noche"), (1166, "ahora", "puta"),
           (1897, "me", "arma"), (2836, "pero", "atropellarlo"), (3022, "al", "puta"), (6045, "putos", "asquerosos")]
 chat = []

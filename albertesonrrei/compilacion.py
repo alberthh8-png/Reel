@@ -73,10 +73,72 @@ JUEGO_P = (345, 0, 1135, 720)         # 790x720 del centro de la partida (propor
 Y_SUBS_P = Y_PJ + 120
 
 
+DEFORMAR = 0.0          # 0 = sin efecto · 0.45 = medio · 0.7 = fuerte (cara hinchada en los zooms de reacción)
+VORTICE = 0.45          # vueltas del vórtice en las reacciones (0.45 = cara retorcida pero reconocible)
+CARA = (0.40, 0.42)     # centro de la cara dentro de la cámara (fracción del ancho y alto)
+
+
+def deformar(img, k, cara=None):
+    """Efecto meme de cara hinchada (bulto) en el centro de la cara; k entre 0 y ~0.8."""
+    if k <= 0.01:
+        return img
+    import cv2
+    a = np.asarray(img)
+    h, w = a.shape[:2]
+    fx, fy = cara or CARA
+    cx, cy, R = w * fx, h * fy, w * 0.30
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    dx, dy = xx - cx, yy - cy
+    r = np.sqrt(dx * dx + dy * dy) / R
+    f = np.where(r < 1, 1 - k * (1 - r ** 2) ** 2, 1).astype(np.float32)
+    out = cv2.remap(a, (cx + dx * f).astype(np.float32), (cy + dy * f).astype(np.float32), cv2.INTER_CUBIC,
+                    borderMode=cv2.BORDER_REFLECT)
+    return Image.fromarray(out)
+
+
+def vortice(img, k, cara=None, radio=0.42):
+    """Efecto vórtice (la cara se retuerce en espiral), el de los streamers; k = vueltas aprox. (0-1.5)."""
+    if k <= 0.01:
+        return img
+    import cv2
+    a = np.asarray(img)
+    h, w = a.shape[:2]
+    fx, fy = cara or (0.5, 0.5)
+    cx, cy, R = w * fx, h * fy, min(w, h) * radio
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    dx, dy = xx - cx, yy - cy
+    r = np.sqrt(dx * dx + dy * dy)
+    ang = np.where(r < R, k * 2 * math.pi * (1 - r / R) ** 2, 0).astype(np.float32)
+    ca, sa = np.cos(ang), np.sin(ang)
+    mx, my = cx + dx * ca - dy * sa, cy + dx * sa + dy * ca
+    return Image.fromarray(cv2.remap(a, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_CUBIC,
+                                     borderMode=cv2.BORDER_REFLECT))
+
+
+def cara_grande(src, p, cara=None, lado=None, zoom_base=0.85):
+    """Recorte cuadrado de su cara (zoom) para las reacciones; p = progreso 0-1 del momento."""
+    x0, y0, x1, y1 = CAM
+    fx, fy = cara or CARA
+    cx, cy = x0 + (x1 - x0) * fx, y0 + (y1 - y0) * fy
+    zin = zoom_base - 0.15 * ease_out_cubic(min(1, p / 0.5))      # se va acercando
+    l = (y1 - y0) * zin
+    cx = min(max(cx, x0 + l / 2), x1 - l / 2)
+    cy = min(max(cy, y0 + l / 2), y1 - l / 2)
+    n = lado or W
+    im = src.resize((n, n), Image.LANCZOS, box=(cx - l / 2, cy - l / 2, cx + l / 2, cy + l / 2))
+    im = im.filter(ImageFilter.GaussianBlur(1.2)).filter(ImageFilter.UnsharpMask(radius=3, percent=90, threshold=2))
+    return im
+
+
 def cargar_config(ruta):
     """Lee momentos y títulos de un JSON (si no, se usan los de "El directo más pobre")."""
-    global MOMENTOS, TITULOS, FORMATO, CAM, CAM_ENTERA
+    global MOMENTOS, TITULOS, FORMATO, CAM, CAM_ENTERA, DEFORMAR, CARA
     cfg = json.load(open(ruta))
+    DEFORMAR = float(cfg.get("deformar", 0.0))
+    global VORTICE
+    VORTICE = float(cfg.get("vortice", VORTICE))
+    if cfg.get("cara"):
+        CARA = tuple(cfg["cara"])
     if cfg.get("cam"):  # posición de la cámara en el 1280x720 (cambia según la escena del directo)
         CAM = tuple(cfg["cam"])
     CAM_ENTERA = bool(cfg.get("cam_entera"))  # cámara con su forma real, sin recortar ni ampliar de más
@@ -298,11 +360,16 @@ class Editor:
         for a, b in self.L.lentos:
             if a - 0.05 <= u < b + 0.15:
                 zoom = max(zoom, 1 + 0.3 * ease_out_cubic((u - a + 0.05) / 0.12))
+        kdef = 0.0
         for sz in m.get("zooms", []):
             uz = self.L.u_de(m["id"], sz)
             if uz is not None and uz <= u < uz + 2.5:
                 k = (u - uz) / 2.5
-                zoom = max(zoom, 1 + 0.22 * math.sin(min(k * 4, 1) * math.pi / 2) * (1 - max(0, (k - 0.75) / 0.25)))
+                env = math.sin(min(k * 4, 1) * math.pi / 2) * (1 - max(0, (k - 0.75) / 0.25))
+                zoom = max(zoom, 1 + 0.22 * env)
+                kdef = max(kdef, env)
+        kdef *= float(m.get("deformar", DEFORMAR))
+        cara_m = tuple(m["cara"]) if m.get("cara") else None
         x0, y0, x1, y1 = CAM
         cw, ch = (x1 - x0) / zoom, (y1 - y0) / zoom
         cx, cy = (x0 + x1) / 2 + 10 * (zoom - 1) / 0.22, (y0 + y1) / 2 - 8 * (zoom - 1) / 0.22
@@ -360,6 +427,7 @@ class Editor:
                 pw, ph = int(PIP_W * esc), int(PIP_H * esc)
                 pip = src.resize((pw, ph), Image.LANCZOS, box=(x0, y0 + (y1 - y0 - (x1 - x0) * PIP_H / PIP_W) / 2,
                                                              x1, y0 + (y1 - y0 + (x1 - x0) * PIP_H / PIP_W) / 2))
+            pip = deformar(pip, kdef, cara_m)
             borde = Image.new("RGB", (pw + 12, ph + 12), ROSA)
             mk = self.pip_mask.resize((pw + 12, ph + 12))
             px, py = W - pw - 28 - 6, Y_J2 + 20
@@ -379,7 +447,7 @@ class Editor:
             bx0, by0 = max(0.0, cx - cw / 2 - int(x0)), max(0.0, cy - ch / 2 - int(y0))
             bx1, by1 = min(camp.width, bx0 + cw), min(camp.height, by0 + ch)
             camp = camp.resize((W, H_PC), Image.LANCZOS, box=(bx0 + 1, by0 + 1, bx1 - 1, by1 - 1))
-            camp = ImageEnhance.Contrast(camp).enhance(1.05)
+            camp = deformar(ImageEnhance.Contrast(camp).enhance(1.05), kdef, cara_m)
             frame.paste(camp.filter(ImageFilter.UnsharpMask(radius=2.4, percent=70, threshold=3)), (0, Y_PC))
             box = tuple(m["box_partida"]) if "box_partida" in m else JUEGO_P
             juego = src.resize((W, H_PJ), Image.LANCZOS, box=box)
@@ -392,6 +460,24 @@ class Editor:
             frame.paste(cam.filter(ImageFilter.UnsharpMask(radius=2.2, percent=90, threshold=2)), (0, Y_CAM))
             juego = src.resize((W, H_JUEGO), Image.LANCZOS, box=JUEGO)
             frame.paste(juego.filter(ImageFilter.UnsharpMask(radius=1.4, percent=50, threshold=2)), (0, Y_JUEGO))
+        for sr, dur in m.get("reacciones", []):  # reacción en silencio: zoom a su cara + vórtice
+            ur = self.L.u_de(m["id"], sr)
+            if ur is None or not (ur <= u < ur + dur):
+                continue
+            p = (u - ur) / dur
+            kv = VORTICE * (ease_out_cubic(min(1, p / 0.7)) if p < 0.85 else (1 - p) / 0.15)
+            if FORMATO == "partida":
+                lado = W
+                cg = cara_grande(src, p, cara_m, lado, zoom_base=0.95).crop((0, (W - H_PC) // 2, W, (W - H_PC) // 2 + H_PC))
+                frame.paste(vortice(cg, kv, (0.5, 0.5), 0.75), (0, Y_PC))
+            else:
+                y_ini, alto = (Y_J2, H_J2) if FORMATO == "juego" else (Y_JUEGO, H_JUEGO)
+                lado = min(W, alto)
+                cg = vortice(cara_grande(src, p, cara_m, lado), kv, (0.5, 0.45), 0.5)
+                pop = ease_out_back(min(1, p / 0.12), 1.6)
+                if pop < 0.999:
+                    cg = cg.resize((max(2, int(lado * pop)), max(2, int(lado * pop))), Image.LANCZOS)
+                frame.paste(cg, ((W - cg.width) // 2, y_ini + (alto - cg.height) // 2))
         frame = frame.convert("RGBA")
         pegar_centrado(frame, self.titulo1, W / 2, 125, escala=1 + 0.03 * max(0, math.sin(u * 5)), angulo=-2)
         pegar_centrado(frame, self.titulo2, W / 2, 222)
