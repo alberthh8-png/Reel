@@ -6,6 +6,17 @@ Se configura **una sola vez** (unos 15 minutos). Los nombres de los menús son l
 
 ---
 
+## Paso 0 · Consola y capturadora (tu caso)
+1. **En la PS5/Xbox:** Ajustes → Pantalla y vídeo:
+   - **HDR: desactivado.** Con HDR, la imagen llega a OBS lavada y gris.
+   - **Salida de vídeo: 1080p**, o 4K si tu capturadora lo admite (tiene "passthrough" a la tele).
+   - **Rango RGB: Limitado**, el mismo que pongas en OBS.
+2. **En OBS**, doble clic en la fuente de la **capturadora** (Dispositivo de captura de vídeo):
+   - **Resolución/FPS:** Personalizado → **1920x1080**, **60 FPS**
+   - **Modo de salida de audio:** "Capturar solo audio". Así el sonido de la consola entra en OBS como una fuente separada y se puede poner en su propia pista.
+   - Si los colores salen raros: **Espacio de color 709**, **Rango Limitado**.
+3. **Chat de grupo de la consola:** si hablas con amigos por el chat de PlayStation, su voz llega mezclada con el juego por la capturadora y no se puede separar. Si queréis que se os oiga claros, hablad por **Discord en el PC** (va a su propia pista).
+
 ## Paso 1 · Modo avanzado
 1. Abre OBS → **Archivo → Ajustes → Salida**.
 2. Arriba, en **Modo de salida**, elige **Avanzado**.
@@ -42,7 +53,8 @@ Así ocupa unos **5-6 GB por hora**: 3 horas son unos 16 GB.
 | Fuente | Pistas |
 |---|---|
 | Tu micrófono | **1 y 2** |
-| Audio del juego / escritorio / capturadora | **1 y 3** |
+| **Capturadora** (sonido de la consola) | **1 y 3** |
+| Audio del escritorio (si lo usas) | **1 y 3** |
 | Música (Spotify, navegador…) | **1 y 4** |
 | Discord o llamada con amigos | **1 y 3** |
 
