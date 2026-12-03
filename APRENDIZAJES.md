@@ -289,3 +289,15 @@ Sale del análisis con vidIQ de arriba. Ya está en `CLAUDE.md`.
 5. **Más suscriptores:** cada Short enlazado a su vídeo largo con "vídeo relacionado"; comentario fijado con una pregunta que haga comentar.
 - **Clips: ideal 15-20 s** (máximo 25).
 - **Revisar con vidIQ cada 1-2 semanas** y apuntar aquí qué cambia. 110 créditos restantes hasta el 3 ene (cada consulta ~5; la auditoría completa, 10).
+
+## Análisis de la competencia con vidIQ (3 dic)
+Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en español que más superan la media de su canal (GTA 6 y Rocket League), Reels y TikToks de streamers de GTA 6 en español, y canales parecidos.
+- **Canales parecidos que crecen:** serraddor (Rocket League + Fortnite, 2,75 K subs, +48 % de subs en 30 días) y Rikiimaru12 (clips de streamers, 9,2 K, +440 % de visitas). Casi todos los del nicho son de Shorts.
+- **Duración:** los Shorts de Rocket que despegan duran **8-21 s** (Alsuro 8 s = 1,9 M; serraddor casi todos 8-15 s). En GTA 6 hay más variedad (7-50 s).
+- **Pantalla partida en Instagram y TikTok:** casi todos los Reels y TikToks de GTA 6 que despegan llevan **cara del streamer grande arriba y juego abajo** (Rubius en flotador 274 K; IlloJuan con la radio 4,1 M; Willyrex con el Ferrari 227 K). La reacción de la cara vende.
+- **Títulos de Rocket que funcionan:** frases cortas y naturales, como dichas por él, con 💀🫩🗣️: "Es como que dices tía🤦", "y pierdo de las dos formas", "soy malísimo", "estuvo cerca dice...". Y **títulos que piden acción**: "Envíaselo a tu bro que hace lo mismo" (117 K), "¿Cuál prefieres?" (63 K), "¿Aura o no?", "¿Qué opináis, chat?". Esto ataca justo su problema de 0 compartidos.
+- **Títulos de GTA que funcionan:** QUIÉN + QUÉ HACE + "en GTA 6" + emoji ("Caí en moto ENCIMA de un NPC en GTA 6 💀", "Auron ATRACA una JOYERÍA… y era una CAFETERÍA ☕"), con giro final.
+- **Temas de GTA 6 que petan:** la **radio del juego** (reacciones a canciones: 4,1 M, 138 K, 71 K), el **realismo y los detalles** (gráficos, destrucción, animales), el **drama con Lucía** ("se le raya 💔" = 1,2 M) y los **NPC haciendo locuras**.
+- **Recopilaciones "Top 3 momentos" (50-90 s):** funcionan en canales de clips de GTA 6 (562 K, 225 K, 41 K).
+- **El "POV:" lo siguen usando clips que funcionan** (276 K, 295 K). La regla de no ponerlo es de Albert: se mantiene.
+- **serraddor anuncia su directo en los Shorts:** "TODOS los días a las 17:30 🇪🇸 en directo", "ÚNETE AL DIRECTO".
