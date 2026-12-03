@@ -1,0 +1,55 @@
+{
+ "titulos": [
+  "ROCKSTAR NO ME DEJA EL COCHE…",
+  "Y LO PAGAN LOS NPC"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v7_np1",
+   "frames": "p_v7_np1",
+   "s_frames": 5841.01,
+   "wav": "w_v7_np1.wav",
+   "wav_inicio": 5840.01,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 5841.31,
+   "s1": 5851.44,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v7_np2",
+   "frames": "p_v7_np2",
+   "s_frames": 5868.79,
+   "wav": "w_v7_np2.wav",
+   "wav_inicio": 5867.79,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 5869.09,
+   "s1": 5880.8,
+   "graves": [
+    [
+     5877.38,
+     5880.02
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    5879.0
+   ]
+  }
+ ]
+}

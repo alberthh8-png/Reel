@@ -1,0 +1,55 @@
+{
+ "titulos": [
+  "CUANDO LUCÍA NO CORRE",
+  "EN EL ATRACO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v7_ma1",
+   "frames": "p_v7_ma1",
+   "s_frames": 2660.17,
+   "wav": "w_v7_ma1.wav",
+   "wav_inicio": 2659.17,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2660.47,
+   "s1": 2666.74,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v7_ma2",
+   "frames": "p_v7_ma2",
+   "s_frames": 2669.81,
+   "wav": "w_v7_ma2.wav",
+   "wav_inicio": 2668.81,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2670.11,
+   "s1": 2675.48,
+   "graves": [
+    [
+     2672.66,
+     2675.18
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    2674.7
+   ]
+  }
+ ]
+}

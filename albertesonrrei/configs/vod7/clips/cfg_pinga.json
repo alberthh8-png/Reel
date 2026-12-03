@@ -1,0 +1,41 @@
+{
+ "titulos": [
+  "EL GOL MÁS PENETRANTE",
+  "DE MI VIDA"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v7_pg1",
+   "frames": "p_v7_pg1",
+   "s_frames": 7068.4,
+   "wav": "w_v7_pg1.wav",
+   "wav_inicio": 7067.4,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 7068.7,
+   "s1": 7082.71,
+   "graves": [
+    [
+     7079.05,
+     7081.11
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    7080.2
+   ]
+  }
+ ]
+}

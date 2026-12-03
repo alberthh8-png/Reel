@@ -1,0 +1,47 @@
+{
+ "titulos": [
+  "LA RADIO DE GTA 6",
+  "NO TIENE FILTRO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v7_ba1",
+   "frames": "p_v7_ba1",
+   "s_frames": 1063.62,
+   "wav": "w_v7_ba1.wav",
+   "wav_inicio": 1062.62,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1063.92,
+   "s1": 1076.89,
+   "graves": [
+    [
+     1068.07,
+     1070.07
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    1072.4
+   ],
+   "reacciones": [
+    [
+     1064.6,
+     3.2
+    ]
+   ]
+  }
+ ]
+}

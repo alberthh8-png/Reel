@@ -1,0 +1,110 @@
+{
+ "titulos": [
+  "TOP 3 LOCURAS",
+  "DE MI DIRECTO DE GTA 6"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v7_t3",
+   "frames": "p_v7_t3",
+   "s_frames": 954.46,
+   "wav": "w_v7_t3.wav",
+   "wav_inicio": 953.46,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 954.76,
+   "s1": 968.33,
+   "graves": [],
+   "stickers": [
+    {
+     "tipo": "texto",
+     "s": 954.76,
+     "hasta": 956.56,
+     "lineas": [
+      "#3"
+     ]
+    }
+   ],
+   "zooms": []
+  },
+  {
+   "id": "v7_t2",
+   "frames": "p_v7_t2",
+   "s_frames": 5173.79,
+   "wav": "w_v7_t2.wav",
+   "wav_inicio": 5172.79,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 5174.09,
+   "s1": 5186.86,
+   "graves": [],
+   "stickers": [
+    {
+     "tipo": "texto",
+     "s": 5174.09,
+     "hasta": 5175.89,
+     "lineas": [
+      "#2"
+     ]
+    }
+   ],
+   "zooms": []
+  },
+  {
+   "id": "v7_t1a",
+   "frames": "p_v7_t1a",
+   "s_frames": 3011.55,
+   "wav": "w_v7_t1a.wav",
+   "wav_inicio": 3010.55,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 3011.85,
+   "s1": 3022.0,
+   "graves": [
+    [
+     3020.46,
+     3021.8
+    ]
+   ],
+   "stickers": [
+    {
+     "tipo": "texto",
+     "s": 3011.85,
+     "hasta": 3013.65,
+     "lineas": [
+      "#1"
+     ]
+    }
+   ],
+   "zooms": [
+    3021.7
+   ]
+  },
+  {
+   "id": "v7_t1b",
+   "frames": "p_v7_t1b",
+   "s_frames": 3036.87,
+   "wav": "w_v7_t1b.wav",
+   "wav_inicio": 3035.87,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 3037.17,
+   "s1": 3044.4,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

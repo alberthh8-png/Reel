@@ -1,0 +1,41 @@
+{
+ "titulos": [
+  "MI NOVIA vs LUCÍA",
+  "DE GTA 6"
+ ],
+ "formato": "partida",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v7_ka1",
+   "frames": "p_v7_ka1",
+   "s_frames": 4263.42,
+   "wav": "w_v7_ka1.wav",
+   "wav_inicio": 4262.42,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 4263.72,
+   "s1": 4277.81,
+   "graves": [
+    [
+     4271.81,
+     4275.25
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    4274.8
+   ]
+  }
+ ]
+}

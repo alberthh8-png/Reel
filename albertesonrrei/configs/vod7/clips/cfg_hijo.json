@@ -1,0 +1,47 @@
+{
+ "titulos": [
+  "CUANDO DEMUELEN",
+  "A TU COMPAÑERO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v7_hi1",
+   "frames": "p_v7_hi1",
+   "s_frames": 7184.16,
+   "wav": "w_v7_hi1.wav",
+   "wav_inicio": 7183.16,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 7184.46,
+   "s1": 7197.15,
+   "graves": [
+    [
+     7190.85,
+     7192.87
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    7191.5
+   ],
+   "reacciones": [
+    [
+     7194.1,
+     2.2
+    ]
+   ]
+  }
+ ]
+}
