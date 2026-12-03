@@ -260,3 +260,11 @@ Fuentes: artículos y blogs de creadores. No hay datos públicos fiables por pla
 - Subida de archivos grandes a Drive: con `curl -T` (en streaming). Con `--data-binary @archivo` falla por memoria en vídeos de más de 1 GB.
 - **Vídeo largo de un directo (21 nov):** `albertesonrrei/largo_directo.py` (16:9, 60 fps): avance de ~40 s, capítulos con rótulo, voz grave E solo en ~8 frases, **zoom al chat** cuando dicen algo gracioso (OCR con tesseract para encontrarlos; zoom con `zoompan`, no con scale+crop, que recorta mal). Si se para un render con SIGTERM, ffmpeg cierra los tramos a medias como si estuvieran completos: comprobar duraciones antes de unir.
 - **Para que Albert me pase vídeos grandes (permanente, 20 nov):** enlace de Drive con "Cualquier persona con el enlace". En el entorno "Reel" están permitidos `drive.google.com` y `drive.usercontent.google.com`. Descarga: `https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t` con curl. Para directos, mejor el enlace de Twitch.
+
+## Entrega del 7.º directo (30 nov · GTA 6 + Rocket League) — 3 dic
+- Largos: GTA 6 "Atraco un banco con un lanzagranadas" (14:30) y Rocket League "Paso de perder 0-5 a ganar 4-0" (12:21), ambos 1440p a -14 LUFS. Avance → saludo (cuando ya se ve la cámara) → capítulos. Textos en `PUBLICAR_vod7_largos.md`.
+- El saludo del RL salió del principio del directo (pantalla de GTA): en ese tramo, marco sin logo (`marco_tramos`).
+- 8 clips de 11-25 s, sin "POV:", textos en `PUBLICAR_vod7_clips.md`. Configs en `albertesonrrei/configs/vod7/clips/`.
+- Flujo que funciona: largo GTA → largo RL → clips en bucle secuencial (8 clips ≈ 10 min). Nunca a la vez.
+- Un fotograma negro suelto en el control de calidad puede ser solo un fundido de cámara del juego: mirar varios instantes antes de rehacer nada.
+- Drive: si Albert rechaza el formulario del token, se entregan los clips por el chat y los largos quedan pendientes de subir.
