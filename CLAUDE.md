@@ -17,6 +17,11 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 - **Voz grave "E" (bass boost) en UNA frase elegida** por clip (`"graves"`), sobre todo en el insulto o el humor negro.
 - **Clips de MENOS DE 25 s, ideal 15-20 s** (regla de Albert, 30 nov; confirmado con vidIQ el 3 dic: los de 15-17 s se ven al 80-150 %, en los de 30-49 s se va la mitad antes del segundo 23): empiezan YA en la acción y acaban justo después del remate. Si Albert pide uno más largo, se hace, pero el primer segundo y el texto de arriba tienen que prometer el final.
 - **Microclips de 10-15 s** (3-4 por directo): su fórmula ganadora (Short de 32 K). Texto meme arriba desde el fotograma 0, **sin "POV:"** (regla de Albert, 3 dic), frase directa o tipo "Cuando… / Mi pana: / Yo:", situación con la que se identifica cualquier jugador, un solo chiste y el final enganchado con el principio.
+- **Pantalla partida para TikTok e Instagram** (`"formato": "partida"`, regla del 3 dic por la competencia): su cámara GRANDE arriba y la partida abajo, en **2-3 clips por directo**, sobre todo reacciones de GTA. En YouTube Shorts sigue el formato "juego".
+- **Microclips de Rocket de 8-15 s** (los de Rocket que despegan en su nicho duran 8-21 s).
+- **Cada clip pide algo** en el título o el texto: compartir ("Envíaselo a tu pana que…"), opinar ("¿Gol o no gol?", "¿Qué habrías hecho tú?"). En Rocket, título como frase dicha por él ("y pierdo de las dos formas 💀"). En GTA, QUIÉN + QUÉ + "en GTA 6" + emoji, con giro final.
+- **Temas de GTA 6 a buscar en cada directo**: reacciones a la radio (máx. 3-5 s de canción), realismo y detalles (gráficos, destrucción, animales), drama con Lucía y NPC haciendo locuras.
+- **Un Short "Top 3 del directo" a la semana** (45-60 s, cuenta atrás 3-2-1 con su número en grande): en prueba; se compara con vidIQ.
 - Clips de consola sin su voz: sonido original del juego en estéreo, sin efectos. Si el juego quedó muy bajo, sin audio.
 - Escenas de noche: `"brillo": 1.7`. Recopilaciones: un título fijo y `"alejar": 1.25`.
 
@@ -29,6 +34,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 ## Publicación
 - **YouTube Shorts es su red principal**; luego Instagram; TikTok funciona mejor con su vida real (fontanero, Andorra, su perro Apolo).
 - **2 Shorts al día** (cambio del 3 dic: casi cada Short da un suelo de ~1.000 visitas, así que más Shorts = más visitas). En prueba durante 2 semanas: uno a las **19:00** y otro a las **21:30 (España)**; luego se comparan con vidIQ. Público: España 25 %, México 21 %, Argentina 18 %; hombres de 25-44 años.
+- **Horario de su directo en la descripción de los Shorts** ("🔴 En directo en Twitch los … a las …"; pendiente de que Albert diga días y hora).
 - **Cada Short enlazado a su vídeo largo** con "vídeo relacionado" (en YouTube Studio).
 - Comentario fijado con **una pregunta que haga comentar** + invitación a suscribirse + enlace a Twitch (se gana ~1-2 subs por 1.000 visitas y 0 compartidos: hay que subirlo).
 - **Análisis con vidIQ** (conectado al canal): antes de cada boceto se mira qué funciona; cada semana o dos, un repaso de los Shorts publicados. Decir siempre los créditos gastados (150 al mes).

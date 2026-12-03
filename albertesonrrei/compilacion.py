@@ -65,6 +65,12 @@ Y_J2, H_J2 = 290, 1350
 JUEGO2 = (352, 0, 928, 720)          # 576x720 del centro de la partida (sin el chat de la izquierda)
 PIP_W, PIP_H, PIP_X, PIP_Y = 330, 186, 1080 - 330 - 28, 290 + 26
 Y_SUBS2 = 1785
+# formato "partida" (pantalla partida para TikTok/Instagram, 3 dic): su cámara GRANDE arriba y la partida debajo
+Y_PC, H_PC = 290, 640                 # bloque de la cámara (1080x640)
+Y_PJ = Y_PC + H_PC + 6                # la partida ocupa el resto (1080x984)
+H_PJ = H - Y_PJ
+JUEGO_P = (345, 0, 1135, 720)         # 790x720 del centro de la partida (proporción del bloque de abajo)
+Y_SUBS_P = Y_PJ + 120
 
 
 def cargar_config(ruta):
@@ -147,7 +153,10 @@ class Editor:
         self.titulo2 = texto_con_estilo(TITULOS[1], ajustar_fuente(TITULOS[1], 940, 64, tam_min=40, borde=8), BLANCO + (255,), borde=8, color_borde=OSCURO)
         self.fondo = Image.new("RGB", (W, H), (13, 9, 24))
         d = ImageDraw.Draw(self.fondo)
-        if FORMATO == "juego":
+        if FORMATO == "partida":
+            d.rectangle((0, Y_PC - 6, W, Y_PC - 1), fill=ROSA)
+            d.rectangle((0, Y_PJ - 6, W, Y_PJ - 1), fill=ROSA)
+        elif FORMATO == "juego":
             d.rectangle((0, Y_J2 - 6, W, Y_J2 - 1), fill=ROSA)
             d.rectangle((0, Y_J2 + H_J2, W, Y_J2 + H_J2 + 5), fill=ROSA)
         else:
@@ -271,7 +280,7 @@ class Editor:
         for (p, a, b), txt, w in zip(bloque, palabras, anchos):
             ac = a <= u < b + 0.05
             capa = texto_con_estilo(txt, f, (AMARILLO if ac else BLANCO) + (255,), borde=9, color_borde=(0, 0, 0))
-            ys = Y_SUBS2 if FORMATO == "juego" else 1400
+            ys = Y_SUBS2 if FORMATO == "juego" else Y_SUBS_P if FORMATO == "partida" else 1400
             pegar_centrado(frame, capa, x + w * esc / 2, ys - (6 if ac else 0), escala=esc * (1.1 if ac else 1.0))
             x += (w + esp) * esc
 
@@ -359,6 +368,26 @@ class Editor:
                 ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2)
             frame.paste(pip.filter(nit), (px + 6, py + 6),
                         self.pip_mask.resize((pw, ph)))
+        elif FORMATO == "partida":
+            # cámara grande arriba, con su proporción (se recorta un poco arriba y abajo) y zoom en las reacciones
+            x0, y0, x1, y1 = CAM
+            cw = (x1 - x0) / zoom
+            ch = cw * H_PC / W
+            cx = (x0 + x1) / 2
+            cy = min(max(y0 + (y1 - y0) * 0.45, y0 + ch / 2), y1 - ch / 2)
+            camp = src.crop((int(x0), int(y0), int(x1), int(y1))).filter(ImageFilter.GaussianBlur(0.5))
+            bx0, by0 = max(0.0, cx - cw / 2 - int(x0)), max(0.0, cy - ch / 2 - int(y0))
+            bx1, by1 = min(camp.width, bx0 + cw), min(camp.height, by0 + ch)
+            camp = camp.resize((W, H_PC), Image.LANCZOS, box=(bx0 + 1, by0 + 1, bx1 - 1, by1 - 1))
+            camp = ImageEnhance.Contrast(camp).enhance(1.05)
+            frame.paste(camp.filter(ImageFilter.UnsharpMask(radius=2.4, percent=70, threshold=3)), (0, Y_PC))
+            box = tuple(m["box_partida"]) if "box_partida" in m else JUEGO_P
+            juego = src.resize((W, H_PJ), Image.LANCZOS, box=box)
+            if m.get("brillo"):
+                g = float(m["brillo"])
+                lut = [min(255, int(round(255 * (v / 255) ** (1 / g)))) for v in range(256)]
+                juego = ImageEnhance.Color(juego.point(lut * 3)).enhance(1.15)
+            frame.paste(juego.filter(ImageFilter.UnsharpMask(radius=1.6, percent=60, threshold=2)), (0, Y_PJ))
         elif FORMATO != "juego":
             frame.paste(cam.filter(ImageFilter.UnsharpMask(radius=2.2, percent=90, threshold=2)), (0, Y_CAM))
             juego = src.resize((W, H_JUEGO), Image.LANCZOS, box=JUEGO)

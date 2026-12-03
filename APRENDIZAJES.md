@@ -301,3 +301,15 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
 - **Recopilaciones "Top 3 momentos" (50-90 s):** funcionan en canales de clips de GTA 6 (562 K, 225 K, 41 K).
 - **El "POV:" lo siguen usando clips que funcionan** (276 K, 295 K). La regla de no ponerlo es de Albert: se mantiene.
 - **serraddor anuncia su directo en los Shorts:** "TODOS los días a las 17:30 🇪🇸 en directo", "ÚNETE AL DIRECTO".
+
+## Reglas nuevas por la competencia (3 dic, Albert: "aplícalo todo")
+- Pantalla partida (`"formato": "partida"` en `compilacion.py`: títulos arriba, cámara 1080x640, partida 1080x984 debajo, subtítulos justo bajo la costura; recorte de la partida en `JUEGO_P` o `"box_partida"` por momento) en 2-3 clips por directo para TikTok/Instagram. Prueba: `configs/vod7/clips/cfg_lanzagranadas_partida.json`. Con la cámara del VOD (216x163 px en 720p) se ve algo blanda: mejorará si graba en local.
+- Microclips de Rocket de 8-15 s; cada clip pide compartir u opinar; títulos de Rocket como frase suya; temas GTA (radio, realismo, Lucía, NPC); un "Top 3 del directo" a la semana (prueba); horario del directo en las descripciones (falta que Albert lo diga).
+- **Twitch solo guarda el VOD a 720p60** (6,4 Mbps): su cámara queda en 216x163 px. Recomendado: grabar también en local con OBS (ver abajo).
+
+## Cómo debería grabar (recomendaciones del 3 dic)
+1. **Grabación local en OBS además del directo** (Ajustes → Salida → Grabación): 1080p 60 fps, MKV (luego "Remux" a MP4), calidad alta (CQP/CRF ~18-20). Mucha más calidad que el VOD de Twitch.
+2. **Pistas de audio separadas** (Grabación → Pistas 1-4): 1 = todo mezclado, 2 = su micro, 3 = juego, 4 = música/Spotify. Permite quitar la música por el copyright, subir su voz y oír bien a la IA o a los amigos.
+3. **Cámara grabada aparte a 1080p** con el plugin "Source Record" de OBS: la pantalla partida y las miniaturas salen nítidas.
+4. **Marcadores en los momentos buenos**: un atajo de "marcador" en Twitch o crear clips en directo. Así se encuentran los momentos antes.
+5. Mandar los archivos por Google Drive (una carpeta por directo).
