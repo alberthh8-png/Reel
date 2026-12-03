@@ -15,20 +15,23 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 ## Formato de los clips
 - **Formato "juego"**: partida 4:5 a todo el ancho, su cámara pequeña arriba a la derecha, subtítulos karaoke en la franja de abajo (`albertesonrrei/compilacion.py`).
 - **Voz grave "E" (bass boost) en UNA frase elegida** por clip (`"graves"`), sobre todo en el insulto o el humor negro.
-- **Clips de MENOS DE 25 s** (regla de Albert, 30 nov; antes 30 s): empiezan YA en la acción y acaban justo después del remate. Si Albert pide uno más largo, se hace, pero el primer segundo y el texto de arriba tienen que prometer el final.
-- **Microclips POV de 10-15 s** (2-3 por directo): su fórmula ganadora (Short de 32 K). Texto meme arriba desde el fotograma 0, **sin "POV:"** (regla de Albert, 3 dic), frase directa o tipo "Cuando… / Mi pana: / Yo:", situación con la que se identifica cualquier jugador, un solo chiste y el final enganchado con el principio.
+- **Clips de MENOS DE 25 s, ideal 15-20 s** (regla de Albert, 30 nov; confirmado con vidIQ el 3 dic: los de 15-17 s se ven al 80-150 %, en los de 30-49 s se va la mitad antes del segundo 23): empiezan YA en la acción y acaban justo después del remate. Si Albert pide uno más largo, se hace, pero el primer segundo y el texto de arriba tienen que prometer el final.
+- **Microclips de 10-15 s** (3-4 por directo): su fórmula ganadora (Short de 32 K). Texto meme arriba desde el fotograma 0, **sin "POV:"** (regla de Albert, 3 dic), frase directa o tipo "Cuando… / Mi pana: / Yo:", situación con la que se identifica cualquier jugador, un solo chiste y el final enganchado con el principio.
 - Clips de consola sin su voz: sonido original del juego en estéreo, sin efectos. Si el juego quedó muy bajo, sin audio.
 - Escenas de noche: `"brillo": 1.7`. Recopilaciones: un título fijo y `"alejar": 1.25`.
 
 ## Vídeo largo de YouTube
-- **Un juego por vídeo, de 12 a 16 min**, solo lo mejor. Avance con el momento más bestia en los primeros 20 s, capítulos, zoom al chat (máximo 2 por tramo) y ~8-9 frases con voz grave (`albertesonrrei/largo_directo.py`).
+- **UN SOLO vídeo largo por directo** (el del mejor juego; cambio del 3 dic con datos de vidIQ: los largos tienen 2-40 visitas, el esfuerzo va a los Shorts). Si Albert pide el del otro juego, se hace.
+- **Un juego por vídeo, de 12 a 16 min**, solo lo mejor. **Avance de 10-15 s** con los momentos más bestias, **sin saludo delante**: se entra ya en la acción y el saludo de su directo va **después del primer capítulo** (la mitad se iba en el primer minuto). Luego capítulos, zoom al chat (máximo 2 por tramo) y ~8-9 frases con voz grave (`albertesonrrei/largo_directo.py`).
 - **Título = UNA historia concreta** (como un Short), nunca "directo N" ni genéricos. Miniatura y título cuentan la misma historia.
 - **Miniaturas SIN TEXTO**: el frame más épico y luminoso, muy revelado (nitidez, luz, color), y **su cara recortada de la cámara e integrada** en un personaje o dentro de un coche, **sin contorno blanco** (`albertesonrrei/recortar_cabeza.py`; ejemplo en `albertesonrrei/configs/vod4/miniatura_porsche_cabeza.py`).
 
 ## Publicación
 - **YouTube Shorts es su red principal**; luego Instagram; TikTok funciona mejor con su vida real (fontanero, Andorra, su perro Apolo).
-- Subir entre las **21:00 y las 22:00 (España)**: su público es medio latino. 1 Short al día.
-- Comentario fijado invitando a suscribirse y enlace a Twitch.
+- **2 Shorts al día** (cambio del 3 dic: casi cada Short da un suelo de ~1.000 visitas, así que más Shorts = más visitas). En prueba durante 2 semanas: uno a las **19:00** y otro a las **21:30 (España)**; luego se comparan con vidIQ. Público: España 25 %, México 21 %, Argentina 18 %; hombres de 25-44 años.
+- **Cada Short enlazado a su vídeo largo** con "vídeo relacionado" (en YouTube Studio).
+- Comentario fijado con **una pregunta que haga comentar** + invitación a suscribirse + enlace a Twitch (se gana ~1-2 subs por 1.000 visitas y 0 compartidos: hay que subirlo).
+- **Análisis con vidIQ** (conectado al canal): antes de cada boceto se mira qué funciona; cada semana o dos, un repaso de los Shorts publicados. Decir siempre los créditos gastados (150 al mes).
 
 ## Técnica y archivos
 - **Los vídeos NO se suben a GitHub** (ver `.gitignore`): el repositorio ya pesa más de 5 GB. En git solo van scripts, configs, textos `PUBLICAR*.md` y miniaturas `.jpg`. Los vídeos se entregan por el chat (≤400 MB) o por **Google Drive** (originales, sin comprimir).

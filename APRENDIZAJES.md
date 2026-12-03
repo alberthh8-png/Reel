@@ -84,7 +84,7 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 3. **El CTR de los largos es muy bajo** (0-2,3 %; lo sano es 4-10 %). Lo único que llegó al 4,9 % es el último vídeo de GTA (historia concreta: fiesta en helicóptero). Títulos genéricos o numerados ("segundo directo") = **0 clics**. Regla: título = UNA historia concreta, como un Short ("Me persigue la poli por una cerveza"), nunca "directo N" ni "al límite".
 4. **Título y miniatura deben contar la misma historia.** En los dos vídeos del cuarto directo Albert eligió el título 2 y la miniatura dice otra cosa (RL: título "NOOB se vuelve SSL" / miniatura "el mejor tiro"; GTA: título fiesta / miniatura cerveza). Si cambia el título, hay que cambiar la miniatura (o darle una miniatura para cada título).
 5. **Duración:** el de 16 min retiene ~60 % y los de 24-30 min retienen 3-16 %. Largos de **12-16 min** como objetivo, solo con lo mejor; el avance tiene que ser el mejor momento en los primeros 20-30 s (la gente se va en el primer minuto).
-6. **Público adulto (25-44) y medio latino:** el humor negro encaja; en títulos evitar jerga solo de España, y subir a una hora que pille a España por la noche y a Latinoamérica por la tarde (21:00-22:00 en España = 14:00-15:00 en México y 17:00-18:00 en Argentina).
+6. **Público adulto (25-44) y medio latino:** el humor negro encaja; en títulos evitar jerga solo de España, y subir a una hora que pille a España por la noche y a Latinoamérica por la tarde (21:00-22:00 en España = 14:00-15:00 en México y 17:00-18:00 en Argentina). **Desde el 3 dic, en prueba: 19:00 y 21:30** (ver "Nueva estrategia").
 7. **23 % ve en TV:** los vídeos largos se ven en la tele; subtítulos y textos grandes, y el formato juego a pantalla completa en los largos está bien.
 8. Rocket League (4a) consigue visitas por sugeridos (50 %) aunque su CTR es bajo: hay hueco, pero la miniatura no convence. GTA 6 sigue siendo el juego principal.
 9. Arreglos propuestos: retitular el largo 2 (tiene "¡UN OSO!" en la miniatura) y el 3 (aprovechar que el Short del Porsche hizo 1,3 K) con historias concretas y miniaturas a juego.
@@ -121,7 +121,7 @@ Albert deja la cuenta de GNews y quiere ir "a full" con su canal Albertesonrrei 
 - Partida a **pantalla completa 16:9**, limpia, con el HUD del juego y **sin el chat encima**.
 - Su cámara **pequeña a la izquierda, a media altura**, con un **marco** (en la referencia es neón morado). Albert solo quiere cambiar el marco por uno suyo.
 - **Decisión de Albert (30 nov): el CHAT SE QUEDA visible y se mantienen los zooms al chat.** De la referencia solo se toma la cámara pequeña a la izquierda con marco.
-- **Estructura fija del largo (30 nov):** (1) **gancho** de recortes rápidos con los mejores momentos de todo el vídeo; (2) justo después, **el saludo real de Albert al empezar el directo**; (3) el resto del vídeo.
+- ~~**Estructura fija del largo (30 nov):** gancho → saludo → resto.~~ **Cambiada el 3 dic** (ver "Nueva estrategia" al final): avance de 10-15 s → primer capítulo → saludo → resto.
 
 **Marco de la cámara (30 nov, pedido de Albert):** universal para todos los juegos, neón con degradado de azul eléctrico a morado, esquinas redondeadas, brillo y una píldora morada abajo a la izquierda con el logo de Twitch y "albertesonrrei". Script: `albertesonrrei/marco_cam.py ANCHO ALTO salida.png` (hueco de la cámara en el vídeo final; el PNG lleva un margen de 30 px × escala para el brillo).
 **5.º directo (29 nov): Rocket League + Fortnite** → dos vídeos largos, uno por juego. Foto de la cara para la miniatura: la de Albert del 30 nov (3468×4624, mirada de reojo con cara de sospecha; un poco movida, sirve de referencia para la IA). Albert recarga créditos de Higgsfield.
@@ -279,3 +279,13 @@ Datos de YouTube Studio vía vidIQ (noviembre vs octubre). Se gastaron 40 de 150
 - **Público:** España 25 %, México 21 %, Argentina 18 %, Colombia/Chile/Perú ~7 % cada uno. Edad 25-34 = 44 %, 35-44 = 25 %. Hombres 79 %.
 - **Horas (muestra pequeña, hora de España):** más actividad de suscriptores el jueves 15-21 h y el domingo 9-12 h.
 - **Monetización:** muy lejos (59/1.000 subs, 7 h de 4.000).
+
+## Nueva estrategia (3 dic, aprobada por Albert: "me gustan todos los cambios")
+Sale del análisis con vidIQ de arriba. Ya está en `CLAUDE.md`.
+1. **2 Shorts al día** en vez de 1. Cada Short tiene un suelo de ~1.000 visitas, así que doblar Shorts dobla visitas. De cada directo salen 8-10 clips: hay material.
+2. **Un solo vídeo largo por directo**, el del mejor juego. El tiempo que se ahorra va a más clips (3-4 microclips de 10-15 s por directo).
+3. **Avance del largo de 10-15 s, sin saludo delante:** avance → primer capítulo → saludo de su directo → resto. Motivo: la mitad se iba en el primer minuto.
+4. **Prueba de horario durante 2 semanas (hasta ~17 dic):** un Short a las 19:00 y otro a las 21:30 (España). Después, comparar con vidIQ (`channel_analytics` por vídeo y por día) y quedarse con la mejor hora.
+5. **Más suscriptores:** cada Short enlazado a su vídeo largo con "vídeo relacionado"; comentario fijado con una pregunta que haga comentar.
+- **Clips: ideal 15-20 s** (máximo 25).
+- **Revisar con vidIQ cada 1-2 semanas** y apuntar aquí qué cambia. 110 créditos restantes hasta el 3 ene (cada consulta ~5; la auditoría completa, 10).
