@@ -313,3 +313,10 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
 3. **Cámara grabada aparte a 1080p** con el plugin "Source Record" de OBS: la pantalla partida y las miniaturas salen nítidas.
 4. **Marcadores en los momentos buenos**: un atajo de "marcador" en Twitch o crear clips en directo. Así se encuentran los momentos antes.
 5. Mandar los archivos por Google Drive (una carpeta por directo).
+- **Guía de OBS para Albert:** `GUIA_OBS.md` (3 dic). Resumen:
+  - Lienzo a 1080p y Twitch reescalado a 720p.
+  - Grabación MKV con VBR 12000 y pistas 1-4 (1 = todo, 2 = micro, 3 = juego/Discord, 4 = música).
+  - Cámara aparte con Source Record a 6000 Kbps.
+  - Grabar automáticamente al emitir; decir "¡CLIP!" en voz alta en los momentos buenos (buscar "clip" en la transcripción).
+  - Subir los 2 .mkv a Drive, una carpeta por directo.
+  - Si no hay grabación local, se descarga el VOD de Twitch como siempre.

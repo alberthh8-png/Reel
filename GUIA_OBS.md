@@ -1,0 +1,83 @@
+# Guía de OBS: grabar los directos con más calidad
+
+Sirve para que, además del directo en Twitch, se te guarde en el PC una grabación mucho mejor.
+Así los clips y los vídeos salen nítidos, tu cara se ve bien en la pantalla partida y puedo separar tu voz, el juego y la música.
+Se configura **una sola vez** (unos 15 minutos). Los nombres de los menús son los de OBS en español.
+
+---
+
+## Paso 1 · Modo avanzado
+1. Abre OBS → **Archivo → Ajustes → Salida**.
+2. Arriba, en **Modo de salida**, elige **Avanzado**.
+
+## Paso 2 · Lienzo a 1080p y Twitch a 720p
+1. **Ajustes → Vídeo**:
+   - **Resolución base (lienzo):** 1920x1080
+   - **Resolución de salida (escalada):** 1920x1080
+   - **Valores comunes de FPS:** 60
+2. **Ajustes → Salida → pestaña Emisión**: marca **Reescalar salida** y pon **1280x720**.
+   El directo de Twitch sigue igual que ahora, y la grabación del PC sale a 1080p.
+
+## Paso 3 · Grabación en el PC
+En **Ajustes → Salida → pestaña Grabación**:
+
+| Opción | Qué poner |
+|---|---|
+| Ruta de grabación | Una carpeta fácil, p. ej. `Vídeos\Directos` |
+| Formato de grabación | **MKV** (si se cuelga el PC, la grabación no se pierde) |
+| Pistas de audio | Marca **1, 2, 3 y 4** |
+| Codificador de vídeo | El de tu gráfica: **NVIDIA NVENC** (NVIDIA), **AMD HW** (AMD) o **QuickSync** (Intel) |
+| Reescalar salida | **Sin marcar** |
+| Control de frecuencia | **VBR** |
+| Tasa de bits | **12000 Kbps** (máxima: 16000) |
+| Intervalo de fotogramas clave | 2 s |
+| Preajuste | "Calidad" (P5 o similar) |
+
+Así ocupa unos **5-6 GB por hora**: 3 horas son unos 16 GB.
+
+## Paso 4 · Audio en pistas separadas
+1. En el panel **Mezclador de audio**, pulsa la rueda ⚙️ → **Propiedades de audio avanzadas**.
+2. En la columna **Pistas**, marca solo esto:
+
+| Fuente | Pistas |
+|---|---|
+| Tu micrófono | **1 y 2** |
+| Audio del juego / escritorio / capturadora | **1 y 3** |
+| Música (Spotify, navegador…) | **1 y 4** |
+| Discord o llamada con amigos | **1 y 3** |
+
+La pista 1 lleva todo mezclado (la que va a Twitch). Las demás me sirven a mí para:
+- **quitar la música** si da problemas de derechos de autor;
+- **subir tu voz** cuando el juego la tapa;
+- **oír bien a la IA o a tus amigos**.
+
+## Paso 5 · Tu cámara grabada aparte (plugin "Source Record")
+Esto hace que la pantalla partida y las miniaturas salgan con tu cara nítida.
+1. Busca en Google **"Source Record OBS plugin"**: es gratis, en la web oficial de OBS (obsproject.com → Plugins). Descarga el instalador de Windows e instálalo con OBS cerrado.
+2. Abre OBS → clic derecho en la fuente de tu **cámara** → **Filtros** → **+** → **Source Record**.
+3. Configúralo así:
+   - **Grabar modo:** Grabación (graba solo cuando grabas en OBS)
+   - **Ruta:** la misma carpeta de antes
+   - **Formato:** mkv
+   - **Codificador:** el mismo de tu gráfica, **6000 Kbps**
+   - **Resolución:** la de la cámara, sin reescalar (1080p si tu cámara lo da)
+
+   En la propiedad de la cámara (doble clic), pon **Resolución 1920x1080** si la cámara la admite.
+
+## Paso 6 · Cada directo
+1. Antes de empezar, pulsa **Iniciar grabación** además de **Iniciar transmisión**. Hay una opción para que se haga solo: **Ajustes → General → "Grabar automáticamente al emitir"** ✅.
+2. **Cuando pase algo gracioso, di en voz alta "¡CLIP!"**. Lo busco en la transcripción y no se me escapa ningún momento.
+3. Al terminar, OBS deja en la carpeta 1 archivo grande (pantalla + audio) y 1 de la cámara.
+
+## Paso 7 · Enviármelo
+1. Sube **los dos archivos .mkv**, tal cual (no hace falta convertirlos), a Google Drive en una carpeta por directo, por ejemplo `Directo 05-12 GTA`.
+2. Dime en el chat que ya está y pásame el enlace de Twitch del directo, como siempre.
+3. Cuando yo lo tenga descargado, ya puedes borrarlos de Drive para que no se llene.
+
+> **Espacio en Drive:** la cuenta gratis tiene 15 GB y un directo de 3 h ocupa unos 16-20 GB. Tienes dos opciones:
+> - **Google One de 100 GB** (unos 2 €/mes).
+> - **Bajar la tasa de bits del paso 3 a 8000 Kbps** (unos 3,6 GB por hora). Sigue siendo mejor que el VOD de Twitch.
+
+---
+
+**Si algún día no grabas en local, no pasa nada:** me pasas el enlace del directo de Twitch y lo descargo yo como hasta ahora.
