@@ -75,18 +75,52 @@ def partes(nombre, a, b, graves):
     return out
 
 
-def zoom_expr(zonas):
-    """Expresión de zoom (sobre el tiempo de salida del tramo) para acercarse al chat en cada zona."""
+def zoom_k(u0, u1):
+    """Curva 0-1 de una zona de zoom: sube en 0,45 s, se mantiene y baja en 0,45 s (suave)."""
+    k = f"if(between(it,{u0:.3f},{u1:.3f}),min(1,min((it-{u0:.3f})/0.45,({u1:.3f}-it)/0.45)),0)"
+    return f"(0.5-0.5*cos(PI*min(1,{k})))"
+
+
+def zoom_exprs(zonas):
+    """Expresiones de zoompan (z, centro x, centro y en 1280x720) para varias zonas (chat o gameplay)."""
     if not zonas:
         return None
-    partes_ = []
-    for u0, u1 in zonas:
-        # sube en 0,45 s, se mantiene y baja en 0,45 s (curva suave)
-        partes_.append(f"if(between(t,{u0:.3f},{u1:.3f}),"
-                       f"min(1,min((t-{u0:.3f})/0.45,({u1:.3f}-t)/0.45)),0)")
-    k = "max(" + ",".join(partes_) + ")" if len(partes_) > 1 else partes_[0]
-    k = f"(0.5-0.5*cos(PI*min(1,{k})))"
-    return k
+    ks = [(zoom_k(u0, u1), cx, cy, zz) for u0, u1, cx, cy, zz in zonas]
+    z = "1+" + "+".join(f"({zz}-1)*{k}" for k, cx, cy, zz in ks)
+    sk = "(" + "+".join(k for k, *_ in ks) + ")"
+    cx = "(" + "+".join(f"{cx}*{k}" for k, cx, cy, zz in ks) + f"+640*(1-{sk}))"
+    cy = "(" + "+".join(f"{cy}*{k}" for k, cx, cy, zz in ks) + f"+360*(1-{sk}))"
+    return z, cx, cy
+
+
+def frames_vortice(src, ini, t, d, carpeta, extras):
+    """Fotogramas (PNG con transparencia) de su cara en grande + vórtice suave, como en los clips."""
+    if os.path.isdir(carpeta) and len(os.listdir(carpeta)) >= int(d * FPS) - 2:
+        return
+    from albertesonrrei import compilacion as C
+    import math, tempfile
+    C.CAM = tuple(extras.get("cam", (45, 221, 261, 384)))
+    cara = tuple(extras.get("cara", (0.48, 0.38)))
+    os.makedirs(carpeta, exist_ok=True)
+    tmp = tempfile.mkdtemp(dir=carpeta)
+    subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t - ini:.3f}", "-i", src, "-t", f"{d:.3f}", "-vf", "scale=1280:720",
+                    "-q:v", "2", os.path.join(tmp, "f_%05d.jpg")], check=True)
+    fs = sorted(os.listdir(tmp))
+    lado = 820
+    for i, f in enumerate(fs):
+        p = i / max(1, len(fs) - 1)
+        im = Image.open(os.path.join(tmp, f)).convert("RGB")
+        kv = C.VORTICE * (C.ease_out_cubic(min(1, p / 0.7)) if p < 0.85 else (1 - p) / 0.15)
+        cg = C.vortice(C.cara_grande(im, p, cara, lado), kv, (0.5, 0.45), 0.5).convert("RGBA")
+        esc = C.ease_out_back(min(1, p / 0.12), 1.6) if p < 0.9 else max(0.01, (1 - p) / 0.1)
+        n = max(2, int(lado * esc))
+        capa = Image.new("RGBA", (lado + 16, lado + 16), (0, 0, 0, 0))
+        marco = Image.new("RGBA", (n + 16, n + 16), ROSA + (255,))
+        marco.alpha_composite(cg.resize((n, n), Image.LANCZOS), (8, 8))
+        capa.alpha_composite(marco, ((lado - n) // 2, (lado - n) // 2))
+        capa.save(os.path.join(carpeta, f"r_{i + 1:05d}.png"))
+        os.remove(os.path.join(tmp, f))
+    os.rmdir(tmp)
 
 
 def render_tramo(args):
@@ -102,7 +136,10 @@ def render_tramo(args):
         if r and float(r) > 0.5:
             return out
         os.remove(out)
-    trozos = partes(nombre, a, b, [] if es_avance else extras.get("graves", []))
+    G = extras.get("graves", [])
+    if es_avance:   # en el avance solo las frases graves que caben enteras (p. ej. "tengo un cadáver…")
+        G = [[nombre, g0, g1] for _, g0, g1 in G if a <= g0 and g1 <= b]
+    trozos = partes(nombre, a, b, G)
     # tiempo de salida de cada instante del directo (para colocar los zooms al chat)
     def u_de(t):
         u = 0.0
@@ -111,7 +148,12 @@ def render_tramo(args):
                 return u + (t - s0) / (VEL_GRAVE if lento else 1)
             u += (s1 - s0) / (VEL_GRAVE if lento else 1)
         return u
-    zonas = [(u_de(t), u_de(t) + d) for n, t, d in extras.get("chat", []) if n == nombre and a <= t < b and not es_avance]
+    zonas = [(u_de(t), u_de(t) + d, CHAT_CX, CHAT_CY, ZOOM_CHAT)
+             for n, t, d in extras.get("chat", []) if n == nombre and a <= t < b and not es_avance]
+    # zoom al gameplay (lanzamientos, tiros lejanos, algo que señala): [nombre, t, dur, cx, cy, zoom] en 1280x720
+    zonas += [(u_de(t), u_de(t) + d, cx, cy, z) for n, t, d, cx, cy, z in extras.get("zoom_juego", [])
+              if n == nombre and a <= t < b]
+    zonas.sort()
     fc, vs = [], []
     # salto rápido al tramo (con un VOD entero de horas no se decodifica desde el principio)
     off = max(0.0, a - ini - 2.0)
@@ -136,14 +178,12 @@ def render_tramo(args):
         vbase = "[vcm]"
     else:
         vbase = "[vc]"
-    k = zoom_expr(zonas)
-    if k:
-        kt = k.replace("t,", "it,").replace("-t)", "-it)").replace("(t-", "(it-")
-        # zoompan (tamaño de salida fijo): se escala a 4K para que el movimiento sea suave y se acerca al chat
-        cx = f"(({CHAT_CX})*{kt}+640*(1-{kt}))"
-        cy = f"(({CHAT_CY})*{kt}+360*(1-{kt}))"
+    ze = zoom_exprs(zonas)
+    if ze:
+        zz, cx, cy = ze
+        # zoompan (tamaño de salida fijo): se escala a 4K para que el movimiento sea suave
         fc.append(f"{vbase}scale=3840:2160:flags=bicubic,"
-                  f"zoompan=z='1+({ZOOM_CHAT}-1)*{kt}':d=1:fps={FPS}:s={W}x{H}:"
+                  f"zoompan=z='{zz}':d=1:fps={FPS}:s={W}x{H}:"
                   f"x='max(0,min(iw-iw/zoom,{cx}*iw/1280-iw/zoom/2))':y='max(0,min(ih-ih/zoom,{cy}*ih/720-ih/zoom/2))'[vz]")
         vlast = "[vz]"
     elif marco:
@@ -152,6 +192,15 @@ def render_tramo(args):
     else:
         fc.append(f"[vc]scale={W}:{H}:flags=lanczos[vz]")
         vlast = "[vz]"
+    for j, (n, t, d) in enumerate(r for r in extras.get("reacciones", []) if r[0] == nombre and a <= r[1] < b):
+        carpeta = os.path.join(salida, "tramos", f"reac_{nombre}_{j}")
+        frames_vortice(src, ini, t, d, carpeta, extras)
+        n_in = len([e for e in entradas if e == "-i"])
+        entradas += ["-framerate", str(FPS), "-i", os.path.join(carpeta, "r_%05d.png")]
+        u0 = u_de(t)
+        fc.append(f"[{n_in}:v]setpts=PTS-STARTPTS+{u0:.3f}/TB[rv{j}];{vlast}[rv{j}]overlay="
+                  f"(W-w)/2+120:(H-h)/2:eof_action=pass[vr{j}]")
+        vlast = f"[vr{j}]"
     if nombre in extras.get("tapar_chat", []):
         # chat difuminado (p. ej. si se queda fijo un mensaje ofensivo de un espectador)
         fc.append(f"{vlast}split[tc0][tc1];[tc1]crop=500:500:15:572,boxblur=18:3[tcb];[tc0][tcb]overlay=15:572[vtc]")

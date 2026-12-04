@@ -30,7 +30,12 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 ## Vídeo largo de YouTube
 - **UN SOLO vídeo largo por directo** (el del mejor juego; cambio del 3 dic con datos de vidIQ: los largos tienen 2-40 visitas, el esfuerzo va a los Shorts). Si Albert pide el del otro juego, se hace.
 - **Un juego por vídeo, de 12 a 16 min**, solo lo mejor. **Avance de 10-15 s** con los momentos más bestias, **sin saludo delante**: se entra ya en la acción y el saludo de su directo va **después del primer capítulo** (la mitad se iba en el primer minuto). Luego capítulos, zoom al chat (máximo 2 por tramo) y ~8-9 frases con voz grave (`albertesonrrei/largo_directo.py`).
-- **Vórtice también en el largo** (regla de Albert, 4 dic): en sus reacciones en silencio (le matan, gol en contra, cara de tonto), zoom a su cara + vórtice suave, igual que en los clips (ver `APRENDIZAJES.md`). Hay que añadirlo a `largo_directo.py` antes del próximo directo.
+- **Vórtice también en el largo** (regla de Albert, 4 dic): en sus reacciones (le matan, explota, gol en contra, acerca la cara a la cámara) → su cara en grande + vórtice suave. En `preparar(..., reacciones=[(t, dur)])`.
+- **Cada capítulo empieza con el PLANTEAMIENTO y acaba con el DESENLACE** (queja de Albert, 4 dic): se tiene que ver qué pasa antes ("esta señora está llorando" antes de pegarle, entrar al banco antes de atracarlo, el ruido antes de Bigfoot, cómo atropella antes de comentarlo) y lo que dice o pasa después. Si el contexto está lejos: un trozo del contexto + corte + el momento. **Ningún tramo suelto sin contexto.**
+- **Zoom al gameplay** cuando pasa algo lejos o pequeño (lanzamiento, tiro lejano) o cuando él señala algo ("mira eso", "qué culo…"): `preparar(..., zoom_juego=[(t, dur, cx, cy, zoom)])` (centro en 1280x720, zoom ~1.8-1.9, ~3 s).
+- **Gancho:** empieza con su frase más potente del directo (con voz grave si la lleva) y luego lo más bestia. Recortes de 3-5 s.
+- **Voz grave en más insultos:** ~12-13 frases por largo (Albert pidió más el 4 dic).
+- **Logos oficiales** de los juegos en el marco (`albertesonrrei/logos/gta6_oficial.png`; para logos cuadrados, `marco_cam.py --logo_alto 0.42`).
 - **Título = UNA historia concreta** (como un Short), nunca "directo N" ni genéricos. Miniatura y título cuentan la misma historia.
 - **Miniaturas SIN TEXTO**: el frame más épico y luminoso, muy revelado (nitidez, luz, color), y **su cara recortada de la cámara e integrada** en un personaje o dentro de un coche, **sin contorno blanco** (`albertesonrrei/recortar_cabeza.py`; ejemplo en `albertesonrrei/configs/vod4/miniatura_porsche_cabeza.py`).
 

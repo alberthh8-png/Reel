@@ -349,3 +349,20 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
 - Con los márgenes nuevos, los clips de varios momentos crecen ~2-3 s por momento: ajustar los puntos de inicio para seguir por debajo de 25 s.
 - **Re-entrega de los 20 clips del 7.º directo con los cortes nuevos (4 dic):** comprobados con `freezedetect` (`crop=1080:690:0:950,freezedetect=n=0.002:d=1.2`). Solo saltó "20.000 dólares": el juego estaba ~7 s en negro tras morir. Arreglo: mientras está en negro, **su cara en grande sin vórtice** (`"reacciones": [[s, dur, 0]]`; el 3.er valor es la intensidad, 0 = solo zoom a la cara) y corte al acabar "Tenía 20.000 dólares".
 - Para cumplir < 25 s con los márgenes nuevos: en "suscriptor" se quitó la frase de relleno del principio; en "fontanero", `despues=0.8` en la 1.ª parte (`M(..., antes=, despues=)`).
+
+## Correcciones de Albert al largo de GTA (4 dic) → reglas
+- **Gancho:** quería que empezara con "Tengo un cadáver en el maletero y doce cervezas. Nada puede salir mal" con voz grave. `largo_directo.py` ahora aplica la voz grave en el avance si la frase cabe entera. El avance se corta con márgenes pequeños: `corte(t0, t1, 0.15, 0.4)`; un 3.er valor `False` lo deja tal cual para trozos sin palabras.
+- **Falta de contexto en capítulos** (su queja principal): empezar donde se plantea la situación y acabar con el desenlace. Ejemplos de este directo:
+  - la señora que llora (357);
+  - "nos tapamos la carita, entramos aquí" antes de la joyería;
+  - ver el atropello;
+  - entrar al banco con el lanzagranadas;
+  - alargar hasta "puedo entrar en un banco y llevarme pasta";
+  - el escape a pie antes del trozo del coche;
+  - "¿escuchan un pedazo de rugido?" antes de Bigfoot.
+- **Zoom al chat** cuando un mensaje le hace reír ("Antes de que se enfríe" de omar_fdez). Buscar en el VOD el mensaje que provoca la risa.
+- **Zoom al gameplay:** nuevo en `largo_directo.py` (`zoom_juego`), usando el mismo zoompan que el chat pero con centro y zoom propios.
+- **Vórtice en el largo:** nuevo en `largo_directo.py` (`reacciones`). Saca los fotogramas del VOD, hace la cara en grande + vórtice (820 px con borde rosa) con las funciones de `compilacion.py` y lo superpone.
+- **Títulos de capítulo:** si Albert pide uno, se pone tal cual ("Raúl se vuelve comunista por culpa del chat"; Raúl es un personaje del juego).
+- **Logo:** el wordmark "GTA 6" hecho a mano le pareció horrible; quiere el **original**. Descargado de raw.githubusercontent.com (homarr-labs/dashboard-icons); jsdelivr está bloqueado.
+- Con todo el contexto añadido el vídeo pasa de 14 a 16,5 min. Se quitó "Secuestro a un pana", el capítulo más flojo.
