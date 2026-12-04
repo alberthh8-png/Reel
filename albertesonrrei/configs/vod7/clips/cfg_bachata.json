@@ -19,12 +19,12 @@
   {
    "id": "v7_ba1",
    "frames": "p_v7_ba1",
-   "s_frames": 1062.82,
+   "s_frames": 1060.92,
    "wav": "w_v7_ba1.wav",
-   "wav_inicio": 1061.82,
+   "wav_inicio": 1059.92,
    "palabras": "completo/c0.json",
    "stt": 0.0,
-   "s0": 1063.12,
+   "s0": 1061.22,
    "s1": 1077.13,
    "graves": [
     [
@@ -35,12 +35,6 @@
    "stickers": [],
    "zooms": [
     1072.4
-   ],
-   "reacciones": [
-    [
-     1064.6,
-     3.2
-    ]
    ],
    "brillo": 1.7
   }

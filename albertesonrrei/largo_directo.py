@@ -192,11 +192,14 @@ def render_tramo(args):
     else:
         fc.append(f"[vc]scale={W}:{H}:flags=lanczos[vz]")
         vlast = "[vz]"
-    for j, (n, t, d) in enumerate(r for r in extras.get("reacciones", []) if r[0] == nombre and a <= r[1] < b):
+    # reacción: [nombre, t, dur(, velocidad)]; con velocidad < 1 va sobre una frase con voz grave (ralentizada)
+    for j, r in enumerate(r for r in extras.get("reacciones", []) if r[0] == nombre and a <= r[1] < b):
+        n, t, d = r[:3]
+        vel = r[3] if len(r) > 3 else 1.0
         carpeta = os.path.join(salida, "tramos", f"reac_{nombre}_{j}")
         frames_vortice(src, ini, t, d, carpeta, extras)
         n_in = len([e for e in entradas if e == "-i"])
-        entradas += ["-framerate", str(FPS), "-i", os.path.join(carpeta, "r_%05d.png")]
+        entradas += ["-framerate", f"{FPS * vel:.4f}", "-i", os.path.join(carpeta, "r_%05d.png")]
         u0 = u_de(t)
         fc.append(f"[{n_in}:v]setpts=PTS-STARTPTS+{u0:.3f}/TB[rv{j}];{vlast}[rv{j}]overlay="
                   f"(W-w)/2+120:(H-h)/2:eof_action=pass[vr{j}]")

@@ -366,3 +366,8 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
 - **Títulos de capítulo:** si Albert pide uno, se pone tal cual ("Raúl se vuelve comunista por culpa del chat"; Raúl es un personaje del juego).
 - **Logo:** el wordmark "GTA 6" hecho a mano le pareció horrible; quiere el **original**. Descargado de raw.githubusercontent.com (homarr-labs/dashboard-icons); jsdelivr está bloqueado.
 - Con todo el contexto añadido el vídeo pasa de 14 a 16,5 min. Se quitó "Secuestro a un pana", el capítulo más flojo.
+
+## Reedición de los clips del 7.º directo (4 dic, Albert)
+- **El vórtice va A LA VEZ que la voz grave** (no en un silencio aparte): automático en `compilacion.py` (`cargar_config`) y en `preparar()` del largo. Se desactiva con `"vortice_en_grave": false` en el config.
+- **Mejor ~20 s que 15 s**: los clips de 14-15 s se quedaban sin contexto. Alargados bigfoot (empieza en "¿Qué es eso?"), portería, hijo, pinga, ping; la bachata empieza 2 s antes con la radio sonando (antes de eso había 2 s de pantalla gris de cambio de cámara: **revisar siempre el primer segundo**).
+- **Nunca acabar a mitad de frase**: lanzagranadas ("¿Quién…"), fontanero ("Desatasco…"), veintemil y cabra cortaban en seco. `M(..., fin=...)` fija el final a mano justo tras la última frase completa.

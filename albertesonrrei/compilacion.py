@@ -143,6 +143,14 @@ def cargar_config(ruta):
         CAM = tuple(cfg["cam"])
     CAM_ENTERA = bool(cfg.get("cam_entera"))  # cámara con su forma real, sin recortar ni ampliar de más
     MOMENTOS = cfg["momentos"]
+    if cfg.get("vortice_en_grave", True):
+        # regla de Albert (4 dic): el vórtice va A LA VEZ que la frase con voz grave (su cara en grande + vórtice);
+        # las reacciones en silencio sueltas se quitan, salvo las de "solo cara" (intensidad 0, juego en negro)
+        for m in MOMENTOS:
+            gr = [(a, b) for a, b in m.get("graves", []) if m["s0"] <= a < m["s1"]]
+            if gr:
+                m["reacciones"] = [r for r in m.get("reacciones", []) if len(r) > 2 and r[2] == 0] + \
+                    [[a, (min(b, m["s1"]) - a) / LENTO + 0.25] for a, b in gr]
     TITULOS = tuple(cfg["titulos"])
     FORMATO = cfg.get("formato", "camara")
 

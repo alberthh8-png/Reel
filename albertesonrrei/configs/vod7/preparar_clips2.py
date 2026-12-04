@@ -31,20 +31,20 @@ clips = {
         M("v7_ma1", 2660.7, 2666.3),
         M("v7_ma2", 2670.2, 2675.3, [(2673, "mando", "mandy")], zooms=[2674.7])], ["juego"]),
     "bachata": (["LA RADIO DE GTA 6", "NO TIENE FILTRO"], [
-        dict(R(M("v7_ba1", 1064.0, 1076.2, [(1069, "dicho", "días")], zooms=[1072.4]), (1064.6, 3.2)), brillo=1.7)], ["juego"]),
+        dict(M("v7_ba1", 1064.0, 1076.2, [(1069, "dicho", "días")], zooms=[1072.4], antes=2.9), brillo=1.7)], ["juego"]),
     "npc": (["ROCKSTAR NO ME DEJA EL COCHE…", "Y LO PAGAN LOS NPC"], [
         M("v7_np1", 5843.3, 5850.5),
         M("v7_np2", 5869.3, 5879.9, [(5878, "servir", "mapa")], zooms=[5879.0])], ["juego", "partida"]),
     # --- Rocket League: microclips de 8-15 s ---
     "hijo": (["CUANDO DEMUELEN", "A TU COMPAÑERO"], [
-        R(M("v7_hi1", 7184.7, 7196.5, [(7191, "han", "puta")], zooms=[7191.5]), (7194.1, 2.2))], ["juego"]),
+        R(M("v7_hi1", 7184.7, 7196.5, [(7191, "han", "puta")], zooms=[7191.5], fin=7204.4), (7194.1, 2.2))], ["juego"]),
     "ping": (["CUANDO JUEGAS", "CON 200 DE PING"], [
-        R(M("v7_pi1", 7915.9, 7930.0, [(7929, "400", "pinga")], zooms=[7929.3]), (7923.8, 2.0))], ["juego"]),
+        R(M("v7_pi1", 7915.9, 7930.0, [(7929, "400", "pinga")], zooms=[7929.3], fin=7936.6), (7923.8, 2.0))], ["juego"]),
     "electro": (["MI TÉCNICA FINAL", "EN ROCKET LEAGUE"], [
         M("v7_el1", 10424.3, 10425.4),
         R(M("v7_el2", 10429.2, 10440.4, [(10438, "no", "nada")], zooms=[10438.6]), (10434.7, 2.6))], ["juego"]),
     "pinga": (["EL GOL MÁS PENETRANTE", "DE MI VIDA"], [
-        M("v7_pg1", 7068.9, 7081.8, [(7079, "y", "pinga")], zooms=[7080.2])], ["juego"]),
+        M("v7_pg1", 7068.9, 7081.8, [(7079, "y", "pinga")], zooms=[7080.2], fin=7086.9)], ["juego"]),
     # --- Top 3 semanal (prueba) ---
     "top3": (["TOP 3 LOCURAS", "DE MI DIRECTO DE GTA 6"], [
         dict(T(M("v7_t3", 955.0, 967.6), 3), brillo=1.7),

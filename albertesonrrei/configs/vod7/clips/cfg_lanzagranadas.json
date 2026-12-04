@@ -36,13 +36,13 @@
   {
    "id": "v7_la2",
    "frames": "p_v7_la2",
-   "s_frames": 3036.07,
+   "s_frames": 3036.77,
    "wav": "w_v7_la2.wav",
-   "wav_inicio": 3035.07,
+   "wav_inicio": 3035.77,
    "palabras": "completo/c1.json",
    "stt": 1800.0,
-   "s0": 3036.37,
-   "s1": 3046.05,
+   "s0": 3037.07,
+   "s1": 3049.4,
    "graves": [],
    "stickers": [],
    "zooms": []

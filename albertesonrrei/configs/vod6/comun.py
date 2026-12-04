@@ -45,7 +45,8 @@ def frase(t, p1, p2):
 
 
 def preparar(segs, avance, graves, chat, titulo, sub, marco_png, salida, marco_tramos=None, zoom_juego=(),
-             reacciones=(), cam=(45, 221, 261, 384), cara=(0.48, 0.38)):
+             reacciones=(), cam=(45, 221, 261, 384), cara=(0.48, 0.38),
+             vortice_en_grave=True):
     """segs: [(titulo_capitulo, t0, t1)], avance: [(t0, t1)], graves: [(t, p1, p2)], chat: [(t, dur)],
     zoom_juego: [(t, dur, cx, cy, zoom)] en 1280x720, reacciones (vórtice): [(t, dur)]."""
     os.makedirs(os.path.join(salida, "ts"), exist_ok=True)
@@ -75,11 +76,13 @@ def preparar(segs, avance, graves, chat, titulo, sub, marco_png, salida, marco_t
         g0, g1 = frase(t, p1, p2)
         G.append([de(g0), g0, g1])
     C = [[de(t), t, d] for t, d in chat]
+    # regla de Albert (4 dic): el vórtice va A LA VEZ que cada frase con voz grave (ralentizada a 0.78)
+    reac_g = [[n, g0, round(g1 - g0, 2), 0.78] for n, g0, g1 in G] if vortice_en_grave else []
     ex = {"titulo": titulo, "subtitulo": sub, "avance": av, "graves": G, "chat": C,
           "marco": {"png": os.path.abspath(marco_png), "x": 37, "y": 300},
           "marco_tramos": {n: os.path.abspath(p) for n, p in (marco_tramos or {}).items()},
           "zoom_juego": [[de(t), t, d, cx, cy, z] for t, d, cx, cy, z in zoom_juego],
-          "reacciones": [[de(t), t, d] for t, d in reacciones], "cam": list(cam), "cara": list(cara)}
+          "reacciones": [[de(t), t, d] for t, d in reacciones] + reac_g, "cam": list(cam), "cara": list(cara)}
     json.dump(S, open(os.path.join(salida, "segmentos.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(ex, open(os.path.join(salida, "extras.json"), "w"), ensure_ascii=False, indent=1)
     dur = sum(b - a for _, _, a, b in S) + sum(b - a for _, a, b in av)
