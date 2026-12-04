@@ -9,8 +9,8 @@ CFG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "clips")
 os.makedirs(CFG, exist_ok=True)
 
 
-def M(id_, t0, t1, graves=(), zooms=()):
-    s0, s1 = corte(t0, t1)
+def M(id_, t0, t1, graves=(), zooms=(), antes=None, despues=None):
+    s0, s1 = corte(t0, t1, antes, despues)
     c = int(s0 // 1800)
     sf = round(s0 - 0.3, 2)
     m = dict(id=id_, frames=f"p_{id_}", s_frames=sf, wav=f"w_{id_}.wav", wav_inicio=round(sf - 1, 2),
@@ -53,9 +53,9 @@ clips = {
     "porteria": (["CUANDO VAS A REMONTAR", "Y TE EQUIVOCAS DE PORTERÍA"], [
         M("v7_po1", 7390.7, 7401.1, [(7397, "me", "portería")], zooms=[7397.7])]),
     "suscriptor": (["MI PRIMER SUSCRIPTOR", "DEL MES"], [
-        M("v7_su1", 8101.0, 8124.6, zooms=[8124.0])]),
+        M("v7_su1", 8103.1, 8124.6, zooms=[8124.0])]),
     "fontanero": (["¿DE QUÉ TRABAJAS?", "SOY FONTANERO"], [
-        M("v7_fo1", 10034.8, 10053.0, [(10041, "reparo", "culos")], zooms=[10043.7]),
+        M("v7_fo1", 10034.8, 10053.0, [(10041, "reparo", "culos")], zooms=[10043.7], despues=0.8),
         M("v7_fo2", 10057.9, 10060.0)]),
 }
 for n, (tit, moms) in clips.items():
