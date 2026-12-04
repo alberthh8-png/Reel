@@ -49,7 +49,8 @@ clips = {
         M("v7_re1", 5677.6, 5698.6, [(5686, "por", "gente")], zooms=[5697.5])]),
     "veintemil": (["20.000 DÓLARES DE ATRACO…", "Y LA LÍO"], [
         M("v7_ve1", 4017.6, 4024.9),
-        M("v7_ve2", 4030.4, 4040.6, [(4031, "quiero", "suicidarme")], zooms=[4036.5])]),
+        dict(M("v7_ve2", 4030.4, 4036.7, [(4031, "quiero", "suicidarme")], despues=0.6),
+             reacciones=[[4031.7, 5.6, 0]], cara=[0.48, 0.38])]),   # el juego se queda en negro: su cara en grande
     "porteria": (["CUANDO VAS A REMONTAR", "Y TE EQUIVOCAS DE PORTERÍA"], [
         M("v7_po1", 7390.7, 7401.1, [(7397, "me", "portería")], zooms=[7397.7])]),
     "suscriptor": (["MI PRIMER SUSCRIPTOR", "DEL MES"], [

@@ -194,7 +194,7 @@ Fontanero de día, streamer de noche 🔧 Siete años desatascando… de todo �
 **Instagram:** `Me preguntan de qué trabajo y… 🔧😂 Fontanero de día, streamer de noche. Etiqueta a tu fontanero de confianza 👇 #fontanero #andorra #streamer #humor #twitch`
 **Pregunta:** ¿Y vosotros de qué trabajáis?
 
-## 15. 20.000 dólares de atraco… y la lío (~20 s)
+## 15. 20.000 dólares de atraco… y la lío (~19 s)
 **YouTube Shorts:** `20.000 dólares de ATRACO en GTA 6… y la lío 💀 #gta6 #shorts #gaming`
 **Descripción:**
 ```

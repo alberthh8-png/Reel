@@ -467,12 +467,14 @@ class Editor:
             frame.paste(cam.filter(ImageFilter.UnsharpMask(radius=2.2, percent=90, threshold=2)), (0, Y_CAM))
             juego = src.resize((W, H_JUEGO), Image.LANCZOS, box=JUEGO)
             frame.paste(juego.filter(ImageFilter.UnsharpMask(radius=1.4, percent=50, threshold=2)), (0, Y_JUEGO))
-        for sr, dur in m.get("reacciones", []):  # reacción en silencio: zoom a su cara + vórtice
+        for reac in m.get("reacciones", []):  # reacción en silencio: zoom a su cara + vórtice
+            sr, dur = reac[0], reac[1]
+            kmax = reac[2] if len(reac) > 2 else VORTICE   # 0 = solo su cara en grande (p. ej. si el juego se queda en negro)
             ur = self.L.u_de(m["id"], sr)
             if ur is None or not (ur <= u < ur + dur):
                 continue
             p = (u - ur) / dur
-            kv = VORTICE * (ease_out_cubic(min(1, p / 0.7)) if p < 0.85 else (1 - p) / 0.15)
+            kv = kmax * (ease_out_cubic(min(1, p / 0.7)) if p < 0.85 else (1 - p) / 0.15)
             if FORMATO == "partida":
                 lado = W
                 cg = cara_grande(src, p, cara_m, lado, zoom_base=0.95).crop((0, (W - H_PC) // 2, W, (W - H_PC) // 2 + H_PC))
