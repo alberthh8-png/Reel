@@ -277,6 +277,13 @@ class Editor:
             self.chat[k] = img
         return self.chat[k]
 
+    def _numero(self, txt):
+        """Número grande de la cuenta atrás del Top 3 (amarillo con brillo rosa)."""
+        k = ("num", txt)
+        if k not in self.chat:
+            self.chat[k] = texto_con_estilo(txt, fuente(330), AMARILLO + (255,), borde=18, color_borde=OSCURO, brillo=ROSA)
+        return self.chat[k]
+
     def _chat(self, texto):
         if texto not in self.chat:
             f = fuente(44)
@@ -497,6 +504,10 @@ class Editor:
             elif st["tipo"] == "texto":
                 pegar_centrado(frame, self._texto(st["lineas"]), W / 2, 1060,
                                escala=ease_out_back(b / 0.35, 2.2) * (1 + 0.04 * math.sin(b * 8)), angulo=-3)
+            elif st["tipo"] == "numero":
+                sale = 1 - max(0.0, (b - (st.get("hasta", st["s"] + 1.8) - st["s"] - 0.25)) / 0.25)
+                pegar_centrado(frame, self._numero(st["texto"]), W / 2, 1000,
+                               escala=ease_out_back(b / 0.3, 2.4) * max(0.01, sale), angulo=-4)
             elif st["tipo"] == "var":
                 pegar_centrado(frame, self.st["var"], W / 2, 1060,
                                escala=ease_out_back(b / 0.35, 2.2) * (1 + 0.05 * math.sin(b * 9)), angulo=-4)

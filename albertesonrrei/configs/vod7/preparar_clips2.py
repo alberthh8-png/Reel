@@ -19,7 +19,7 @@ def R(m, *reac):
 def T(m, n, s=None):
     """Número grande de la cuenta atrás del Top 3 al empezar el momento."""
     a = m["s0"] if s is None else s
-    m["stickers"] = [dict(tipo="texto", s=a, hasta=a + 1.8, lineas=[f"#{n}"])]
+    m["stickers"] = [dict(tipo="numero", s=a, hasta=a + 1.8, texto=f"#{n}")]
     return m
 
 
@@ -31,7 +31,7 @@ clips = {
         M("v7_ma1", 2660.7, 2666.3),
         M("v7_ma2", 2670.2, 2675.3, [(2673, "mando", "mandy")], zooms=[2674.7])], ["juego"]),
     "bachata": (["LA RADIO DE GTA 6", "NO TIENE FILTRO"], [
-        R(M("v7_ba1", 1064.0, 1076.2, [(1069, "dicho", "días")], zooms=[1072.4]), (1064.6, 3.2))], ["juego"]),
+        dict(R(M("v7_ba1", 1064.0, 1076.2, [(1069, "dicho", "días")], zooms=[1072.4]), (1064.6, 3.2)), brillo=1.7)], ["juego"]),
     "npc": (["ROCKSTAR NO ME DEJA EL COCHE…", "Y LO PAGAN LOS NPC"], [
         M("v7_np1", 5841.5, 5850.5),
         M("v7_np2", 5869.3, 5879.9, [(5878, "servir", "mapa")], zooms=[5879.0])], ["juego", "partida"]),
@@ -47,7 +47,7 @@ clips = {
         M("v7_pg1", 7068.9, 7081.8, [(7079, "y", "pinga")], zooms=[7080.2])], ["juego"]),
     # --- Top 3 semanal (prueba) ---
     "top3": (["TOP 3 LOCURAS", "DE MI DIRECTO DE GTA 6"], [
-        T(M("v7_t3", 955.0, 967.6), 3),
+        dict(T(M("v7_t3", 955.0, 967.6), 3), brillo=1.7),
         T(M("v7_t2", 5174.3, 5186.3), 2),
         T(M("v7_t1a", 3012.1, 3021.6, [(3022, "al", "puta")], zooms=[3021.7]), 1),
         M("v7_t1b", 3037.4, 3043.6)], ["juego"]),

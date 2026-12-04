@@ -29,15 +29,14 @@
    "graves": [],
    "stickers": [
     {
-     "tipo": "texto",
+     "tipo": "numero",
      "s": 954.76,
      "hasta": 956.56,
-     "lineas": [
-      "#3"
-     ]
+     "texto": "#3"
     }
    ],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.7
   },
   {
    "id": "v7_t2",
@@ -52,12 +51,10 @@
    "graves": [],
    "stickers": [
     {
-     "tipo": "texto",
+     "tipo": "numero",
      "s": 5174.09,
      "hasta": 5175.89,
-     "lineas": [
-      "#2"
-     ]
+     "texto": "#2"
     }
    ],
    "zooms": []
@@ -80,12 +77,10 @@
    ],
    "stickers": [
     {
-     "tipo": "texto",
+     "tipo": "numero",
      "s": 3011.85,
      "hasta": 3013.65,
-     "lineas": [
-      "#1"
-     ]
+     "texto": "#1"
     }
    ],
    "zooms": [
