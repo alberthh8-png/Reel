@@ -19,13 +19,13 @@
   {
    "id": "v7_ka1",
    "frames": "p_v7_ka1",
-   "s_frames": 4263.42,
+   "s_frames": 4262.62,
    "wav": "w_v7_ka1.wav",
-   "wav_inicio": 4262.42,
+   "wav_inicio": 4261.62,
    "palabras": "completo/c2.json",
    "stt": 3600.0,
-   "s0": 4263.72,
-   "s1": 4277.81,
+   "s0": 4262.92,
+   "s1": 4280.14,
    "graves": [
     [
      4271.81,

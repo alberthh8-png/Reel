@@ -15,13 +15,13 @@
   {
    "id": "v7_ca1",
    "frames": "p_v7_ca1",
-   "s_frames": 950.68,
+   "s_frames": 949.88,
    "wav": "w_v7_ca1.wav",
-   "wav_inicio": 949.68,
+   "wav_inicio": 948.88,
    "palabras": "completo/c0.json",
    "stt": 0.0,
-   "s0": 950.98,
-   "s1": 968.33,
+   "s0": 950.18,
+   "s1": 969.98,
    "graves": [
     [
      953.97,

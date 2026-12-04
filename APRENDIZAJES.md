@@ -342,3 +342,8 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
 - **Top 3:** sticker `"tipo": "numero"` (número gigante amarillo con brillo rosa). La caja blanca de `"texto"` se veía pequeña.
 - **Escenas de noche** (bachata, la cabra): `"brillo": 1.7`. Revisar con el mosaico de control antes de entregar.
 - **Reinicio del entorno a mitad de render:** el archivo queda corrupto ("moov atom not found"). Comprobar con ffprobe y volver a renderizar.
+
+## Quejas del 4 dic: clip congelado y cortes demasiado rápidos
+- **Bachata congelada:** sus fotogramas se sacaron a medias (254 de 796) cuando Albert paró la preparación, y `M()` reutilizó la carpeta porque solo miraba si existía. Ahora `M()` (`configs/vod7/preparar_clips.py`) guarda `inicio.txt` y comprueba cuántos fotogramas hay: si faltan o ha cambiado el corte, los vuelve a sacar. **Revisar los clips con varios fotogramas seguidos**: un mosaico de una sola imagen no detecta que esté congelado.
+- **Cortes muy rápidos:** antes el corte acababa 0,35 s después de la última palabra y se perdía el desenlace. Ahora `corte()` deja ~1 s antes y ~2 s después, y si sigue hablando solo añade frases completas (que acaben en . ? ! o una risa). Una primera versión acababa a mitad de frase ("coche es lo…") y se corrigió.
+- Con los márgenes nuevos, los clips de varios momentos crecen ~2-3 s por momento: ajustar los puntos de inicio para seguir por debajo de 25 s.

@@ -16,10 +16,21 @@ def M(id_, t0, t1, graves=(), zooms=()):
     m = dict(id=id_, frames=f"p_{id_}", s_frames=sf, wav=f"w_{id_}.wav", wav_inicio=round(sf - 1, 2),
              palabras=f"completo/c{c}.json", stt=float(c * 1800), s0=s0, s1=s1,
              graves=[frase(*g) for g in graves], stickers=[], zooms=list(zooms))
-    if not os.path.isdir(m["frames"]):
-        os.makedirs(m["frames"])
+    # se vuelven a sacar si faltan, están incompletos (render cortado a medias) o el corte ha cambiado
+    marca = os.path.join(m["frames"], "inicio.txt")
+    clave = f"{sf:.3f} {s1:.3f}"
+    hay = len([f for f in os.listdir(m["frames"]) if f.endswith(".jpg")]) if os.path.isdir(m["frames"]) else 0
+    ok = os.path.exists(marca) and open(marca).read() == clave and hay >= int((s1 - sf) * 60)
+    if not ok:
+        if os.path.isdir(m["frames"]):
+            for f in os.listdir(m["frames"]):
+                os.remove(os.path.join(m["frames"], f))
+        os.makedirs(m["frames"], exist_ok=True)
         subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{sf:.3f}", "-i", "video.mp4", "-t", f"{s1 - sf + 0.6:.2f}",
                         "-q:v", "3", m["frames"] + "/f_%05d.jpg"], check=True)
+        open(marca, "w").write(clave)
+        if os.path.exists(m["wav"]):
+            os.remove(m["wav"])
     if not os.path.exists(m["wav"]):
         subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{sf - 1:.3f}", "-i", "video.mp4", "-t", f"{s1 - sf + 3:.2f}",
                         "-vn", "-ac", "1", "-ar", "48000", m["wav"]], check=True)

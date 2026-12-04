@@ -7,12 +7,34 @@ P = [w for w in W if not w[2].startswith("[")]
 L = lambda x: re.sub(r"[^\wáéíóúñü]", "", x.lower())
 
 
-def corte(t0, t1):
-    """Ajusta [t0, t1] a palabras: empieza justo antes de la primera palabra y acaba tras la última."""
-    a = min((w for w in P if w[0] >= t0 - 0.25), key=lambda w: w[0])
-    dentro = [w for w in P if w[1] <= t1 + 0.6 and w[0] >= a[0]]
+ANTES, DESPUES = 1.0, 2.0   # margen de contexto antes y de desenlace después (Albert, 4 dic: los cortes iban muy rápidos)
+
+
+def corte(t0, t1, antes=None, despues=None):
+    """Ajusta [t0, t1] a palabras y deja aire: ~1 s de contexto antes de la primera palabra y ~2 s después de la
+    última para que se vea el desenlace (el gol, la muerte, la risa). Nunca corta una palabra a medias."""
+    antes = ANTES if antes is None else antes
+    despues = DESPUES if despues is None else despues
+    hablado = [w for w in P if w[3] != "spacing"] if len(P[0]) > 3 else P
+    a = min((w for w in hablado if w[0] >= t0 - 0.25), key=lambda w: w[0])
+    dentro = [w for w in hablado if w[1] <= t1 + 0.6 and w[0] >= a[0]]
     b = max(dentro, key=lambda w: w[1])
-    return round(a[0] - 0.2, 2), round(b[1] + 0.35, 2)
+    prev = [w for w in hablado if w[1] <= a[0] - 0.01]
+    ini = a[0] - antes
+    if prev and prev[-1][1] > ini:            # no empezar con media palabra de antes
+        ini = max(prev[-1][1] + 0.05, a[0] - 0.2)
+    lim = b[1] + despues + 0.8
+    tras = [w for w in hablado if b[1] < w[0] <= lim]
+    if not tras:
+        fin = b[1] + despues
+    else:
+        # si sigue hablando: solo se añaden frases COMPLETAS (que acaban en . ? ! o una risa) dentro del margen
+        cierre = [w for w in tras if w[1] <= lim and (w[2].rstrip().endswith((".", "?", "!", "]")) or w[3] == "audio_event")]
+        if cierre:
+            fin = cierre[-1][1] + 0.3
+        else:
+            fin = max(min(b[1] + despues, tras[0][0] - 0.05), b[1] + 0.35)
+    return round(ini, 2), round(fin, 2)
 
 
 def frase(t, p1, p2):

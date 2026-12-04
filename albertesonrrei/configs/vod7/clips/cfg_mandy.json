@@ -19,13 +19,13 @@
   {
    "id": "v7_ma1",
    "frames": "p_v7_ma1",
-   "s_frames": 2660.17,
+   "s_frames": 2660.34,
    "wav": "w_v7_ma1.wav",
-   "wav_inicio": 2659.17,
+   "wav_inicio": 2659.34,
    "palabras": "completo/c1.json",
    "stt": 1800.0,
-   "s0": 2660.47,
-   "s1": 2666.74,
+   "s0": 2660.64,
+   "s1": 2668.39,
    "graves": [],
    "stickers": [],
    "zooms": []
@@ -33,13 +33,13 @@
   {
    "id": "v7_ma2",
    "frames": "p_v7_ma2",
-   "s_frames": 2669.81,
+   "s_frames": 2669.01,
    "wav": "w_v7_ma2.wav",
-   "wav_inicio": 2668.81,
+   "wav_inicio": 2668.01,
    "palabras": "completo/c1.json",
    "stt": 1800.0,
-   "s0": 2670.11,
-   "s1": 2675.48,
+   "s0": 2669.31,
+   "s1": 2678.09,
    "graves": [
     [
      2672.66,

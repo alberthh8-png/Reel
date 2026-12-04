@@ -19,13 +19,13 @@
   {
    "id": "v7_el1",
    "frames": "p_v7_el1",
-   "s_frames": 10423.8,
+   "s_frames": 10423.0,
    "wav": "w_v7_el1.wav",
-   "wav_inicio": 10422.8,
+   "wav_inicio": 10422.0,
    "palabras": "completo/c5.json",
    "stt": 9000.0,
-   "s0": 10424.1,
-   "s1": 10425.97,
+   "s0": 10423.3,
+   "s1": 10427.62,
    "graves": [],
    "stickers": [],
    "zooms": []
@@ -33,13 +33,13 @@
   {
    "id": "v7_el2",
    "frames": "p_v7_el2",
-   "s_frames": 10428.66,
+   "s_frames": 10427.86,
    "wav": "w_v7_el2.wav",
-   "wav_inicio": 10427.66,
+   "wav_inicio": 10426.86,
    "palabras": "completo/c5.json",
    "stt": 9000.0,
-   "s0": 10428.96,
-   "s1": 10440.65,
+   "s0": 10428.16,
+   "s1": 10442.42,
    "graves": [
     [
      10438.09,

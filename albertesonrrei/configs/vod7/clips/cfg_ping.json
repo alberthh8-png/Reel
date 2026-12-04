@@ -19,13 +19,13 @@
   {
    "id": "v7_pi1",
    "frames": "p_v7_pi1",
-   "s_frames": 7915.38,
+   "s_frames": 7915.59,
    "wav": "w_v7_pi1.wav",
-   "wav_inicio": 7914.38,
+   "wav_inicio": 7914.59,
    "palabras": "completo/c4.json",
    "stt": 7200.0,
-   "s0": 7915.68,
-   "s1": 7930.25,
+   "s0": 7915.89,
+   "s1": 7931.9,
    "graves": [
     [
      7928.41,

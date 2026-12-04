@@ -33,7 +33,7 @@ clips = {
     "bachata": (["LA RADIO DE GTA 6", "NO TIENE FILTRO"], [
         dict(R(M("v7_ba1", 1064.0, 1076.2, [(1069, "dicho", "días")], zooms=[1072.4]), (1064.6, 3.2)), brillo=1.7)], ["juego"]),
     "npc": (["ROCKSTAR NO ME DEJA EL COCHE…", "Y LO PAGAN LOS NPC"], [
-        M("v7_np1", 5841.5, 5850.5),
+        M("v7_np1", 5843.3, 5850.5),
         M("v7_np2", 5869.3, 5879.9, [(5878, "servir", "mapa")], zooms=[5879.0])], ["juego", "partida"]),
     # --- Rocket League: microclips de 8-15 s ---
     "hijo": (["CUANDO DEMUELEN", "A TU COMPAÑERO"], [

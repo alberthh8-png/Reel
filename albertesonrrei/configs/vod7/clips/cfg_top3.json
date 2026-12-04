@@ -19,19 +19,19 @@
   {
    "id": "v7_t3",
    "frames": "p_v7_t3",
-   "s_frames": 954.46,
+   "s_frames": 954.61,
    "wav": "w_v7_t3.wav",
-   "wav_inicio": 953.46,
+   "wav_inicio": 953.61,
    "palabras": "completo/c0.json",
    "stt": 0.0,
-   "s0": 954.76,
-   "s1": 968.33,
+   "s0": 954.91,
+   "s1": 969.98,
    "graves": [],
    "stickers": [
     {
      "tipo": "numero",
-     "s": 954.76,
-     "hasta": 956.56,
+     "s": 954.91,
+     "hasta": 956.7099999999999,
      "texto": "#3"
     }
    ],
@@ -47,7 +47,7 @@
    "palabras": "completo/c2.json",
    "stt": 3600.0,
    "s0": 5174.09,
-   "s1": 5186.86,
+   "s1": 5188.43,
    "graves": [],
    "stickers": [
     {
@@ -68,7 +68,7 @@
    "palabras": "completo/c1.json",
    "stt": 1800.0,
    "s0": 3011.85,
-   "s1": 3022.0,
+   "s1": 3023.65,
    "graves": [
     [
      3020.46,
@@ -90,13 +90,13 @@
   {
    "id": "v7_t1b",
    "frames": "p_v7_t1b",
-   "s_frames": 3036.87,
+   "s_frames": 3036.07,
    "wav": "w_v7_t1b.wav",
-   "wav_inicio": 3035.87,
+   "wav_inicio": 3035.07,
    "palabras": "completo/c1.json",
    "stt": 1800.0,
-   "s0": 3037.17,
-   "s1": 3044.4,
+   "s0": 3036.37,
+   "s1": 3046.05,
    "graves": [],
    "stickers": [],
    "zooms": []

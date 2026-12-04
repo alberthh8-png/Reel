@@ -19,12 +19,12 @@
   {
    "id": "v7_pg1",
    "frames": "p_v7_pg1",
-   "s_frames": 7068.4,
+   "s_frames": 7067.6,
    "wav": "w_v7_pg1.wav",
-   "wav_inicio": 7067.4,
+   "wav_inicio": 7066.6,
    "palabras": "completo/c3.json",
    "stt": 5400.0,
-   "s0": 7068.7,
+   "s0": 7067.9,
    "s1": 7082.71,
    "graves": [
     [

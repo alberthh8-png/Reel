@@ -21,7 +21,7 @@
    "palabras": "completo/c2.json",
    "stt": 3600.0,
    "s0": 4017.44,
-   "s1": 4025.67,
+   "s1": 4027.32,
    "graves": [],
    "stickers": [],
    "zooms": []
@@ -29,13 +29,13 @@
   {
    "id": "v7_ve2",
    "frames": "p_v7_ve2",
-   "s_frames": 4030.0,
+   "s_frames": 4029.2,
    "wav": "w_v7_ve2.wav",
-   "wav_inicio": 4029.0,
+   "wav_inicio": 4028.2,
    "palabras": "completo/c2.json",
    "stt": 3600.0,
-   "s0": 4030.3,
-   "s1": 4041.49,
+   "s0": 4029.5,
+   "s1": 4042.91,
    "graves": [
     [
      4030.45,
