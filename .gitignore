@@ -26,3 +26,6 @@ salida/**/*.mp3
 salida/**/*.m4a
 salida/**/*.raw
 albertesonrrei/modelos/
+
+# entregas de vídeo (no van a GitHub)
+entrega_clips_*/
