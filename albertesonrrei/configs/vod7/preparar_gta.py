@@ -24,7 +24,7 @@ segs = [
     ("El coche militar que Rockstar no me deja tener", 5655, 5700),
     ("", 6027, 6050),
 ]
-avance = [(3039.5, 3043.1), (5183.8, 5186.5), (4035.2, 4041)]   # ~12 s (regla del 3 dic)
+avance = [(3039.5, 3043.1), (5183.8, 5186.5), (4024.0, 4030.6)]   # ~12 s (regla del 3 dic); el ejército hasta "ELIMINADO", sin la pantalla negra
 graves = [(376, "cállate", "casa"), (451, "tengo", "mal"), (956, "me", "noche"), (1166, "ahora", "puta"),
           (1897, "me", "arma"), (2836, "pero", "atropellarlo"), (3022, "al", "puta"), (6045, "putos", "asquerosos")]
 chat = []
