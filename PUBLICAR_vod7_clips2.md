@@ -50,7 +50,7 @@ Cuando te demuelen al compañero justo delante de ti 💀 Envíaselo a tu dúo d
 **Instagram:** `Cuando demuelen a tu compañero 💀 Etiqueta a tu dúo de Rocket 👇 #rocketleague #rl #gaming #humorgamer #twitch`
 **Pregunta:** ¿Venganza o lo dejas pasar?
 
-## 3. Atraco un banco con un lanzagranadas (~18 s) · 📱 pantalla partida en TikTok/IG
+## 3. Atraco un banco con un lanzagranadas (~24 s) · 📱 pantalla partida en TikTok/IG
 **YouTube Shorts:** `Atraco un BANCO en GTA 6… con un LANZAGRANADAS 💥 #gta6 #shorts #gaming`
 **Descripción:**
 ```
@@ -98,7 +98,7 @@ No hay punto de comparación: mi Katy es inigualable y la Lucía seguro que le p
 **Instagram:** `Lo prometí… y me equivoqué de portería 💀 Etiqueta a tu dúo de Rocket 👇 #rocketleague #gaming #humorgamer #streamer #twitch`
 **Pregunta:** ¿A quién le ha pasado?
 
-## 7. La bachata de la radio de GTA 6 (~14 s) · con vórtice
+## 7. La bachata de la radio de GTA 6 (~16 s) · con vórtice
 **YouTube Shorts:** `La RADIO de GTA 6 no tiene filtro 📻💀 #gta6 #shorts #radio`
 **Descripción:**
 ```
@@ -110,7 +110,7 @@ Voy conduciendo tranquilo en GTA 6 y la radio me suelta esto 📻💀 ¿Cuál es
 **Instagram:** `¿Qué acaba de decir la radio de GTA 6? 📻💀 ¿Cuál es vuestra emisora favorita? 👇 #gta6 #gta #gaming #humorgamer #twitch`
 **Pregunta:** ¿Cuál es vuestra emisora favorita de GTA 6?
 
-## 8. 200 de ping y 400 de pinga (~15 s) · Rocket · con vórtice
+## 8. 200 de ping y 400 de pinga (~21 s) · Rocket · con vórtice
 **YouTube Shorts:** `200 de ping y 400 de pinga 🫩 #rocketleague #shorts #rl`
 **Descripción:**
 ```
@@ -134,7 +134,7 @@ Se me olvida cambiar de servidor y mi equipo juega con 200 de ping 🫩 Envíase
 **Instagram:** `TOP 3 locuras de mi directo de GTA 6 💀 Comenta 1, 2 o 3 👇 #gta6 #gta #gaming #humorgamer #twitch`
 **Pregunta:** ¿1, 2 o 3?
 
-## 10. El gol más penetrante de mi vida (~15 s) · Rocket
+## 10. El gol más penetrante de mi vida (~20 s) · Rocket
 **YouTube Shorts:** `el gol más penetrante de mi vida 🗣️ #rocketleague #shorts #rl`
 **Descripción:**
 ```
