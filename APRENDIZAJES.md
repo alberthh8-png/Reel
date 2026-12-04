@@ -334,3 +334,11 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
   2. Renderizar esos 2-2,5 s aparte con las mismas funciones de `compilacion.py` (`cara_grande` + `vortice`, `VORTICE = 0.32`), en 2560x1440: su cara a pantalla grande encima de la partida.
   3. Superponerlos en el tramo con `overlay` y `enable='between(t,a,b)'`.
   - Máximo ~3-4 reacciones por vídeo largo, en los silencios después de morir, del gol en contra o del fallo.
+
+## Entrega del 7.º directo rehecho con las reglas nuevas (4 dic)
+- **Largo de GTA rehecho** (14:17, 1440p, -14,4 LUFS): avance de 14 s, después el 1.er capítulo, luego el saludo y el resto. Drive: archivo `1gX8ugvizryxDSZRxIR_X35tFq5L_FwgH`, carpeta de siempre.
+- **Error del avance:** el tramo del ejército (4035-4041) era la pantalla de "ELIMINADO" en negro y luego todo negro. **Revisar siempre los fotogramas del avance**: tiene que haber acción hasta el final, no fundidos a negro.
+- **11 clips nuevos** (9 + 2 en pantalla partida), con vórtice en bachata, hijo, ping y técnica final. Textos y orden de publicación de los 17 Shorts en `PUBLICAR_vod7_clips2.md`.
+- **Top 3:** sticker `"tipo": "numero"` (número gigante amarillo con brillo rosa). La caja blanca de `"texto"` se veía pequeña.
+- **Escenas de noche** (bachata, la cabra): `"brillo": 1.7`. Revisar con el mosaico de control antes de entregar.
+- **Reinicio del entorno a mitad de render:** el archivo queda corrupto ("moov atom not found"). Comprobar con ffprobe y volver a renderizar.
