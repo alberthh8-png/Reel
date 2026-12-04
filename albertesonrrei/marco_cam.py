@@ -40,7 +40,7 @@ def glitch(t):
     return im
 
 
-def marco(w, h, escala=4, logo=None):
+def marco(w, h, escala=4, logo=None, logo_alto=0.23):
     s = escala
     M, W, H = MARGEN * s, w * s, h * s
     TW, TH = W + 2 * M, H + 2 * M
@@ -95,7 +95,7 @@ def marco(w, h, escala=4, logo=None):
     if logo:
         # logo del juego arriba a la derecha, montado sobre el borde, con sombra para que se lea
         lg = Image.open(logo).convert("RGBA")
-        lh = int(h * 0.23 * s)
+        lh = int(h * logo_alto * s)   # 0.23 para logos alargados; ~0.40 para logos cuadrados como el de GTA VI
         lw = int(lg.width * lh / lg.height)
         if lw > W * 0.55:
             lw = int(W * 0.55)
@@ -119,6 +119,7 @@ if __name__ == "__main__":
     ap.add_argument("salida")
     ap.add_argument("--escala", type=int, default=4)
     ap.add_argument("--logo", help="PNG transparente del logo del juego (va arriba a la derecha)")
+    ap.add_argument("--logo_alto", type=float, default=0.23, help="alto del logo respecto al marco")
     a = ap.parse_args()
-    marco(a.ancho, a.alto, a.escala, a.logo).save(a.salida)
+    marco(a.ancho, a.alto, a.escala, a.logo, a.logo_alto).save(a.salida)
     print(a.salida)
