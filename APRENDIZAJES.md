@@ -371,6 +371,3 @@ Se gastaron 30 créditos (quedan ~80 hasta el 3 ene). Fuentes: Shorts en españo
 - **El vórtice va A LA VEZ que la voz grave** (no en un silencio aparte): automático en `compilacion.py` (`cargar_config`) y en `preparar()` del largo. Se desactiva con `"vortice_en_grave": false` en el config.
 - **Mejor ~20 s que 15 s**: los clips de 14-15 s se quedaban sin contexto. Alargados bigfoot (empieza en "¿Qué es eso?"), portería, hijo, pinga, ping; la bachata empieza 2 s antes con la radio sonando (antes de eso había 2 s de pantalla gris de cambio de cámara: **revisar siempre el primer segundo**).
 - **Nunca acabar a mitad de frase**: lanzagranadas ("¿Quién…"), fontanero ("Desatasco…"), veintemil y cabra cortaban en seco. `M(..., fin=...)` fija el final a mano justo tras la última frase completa.
-
-## Primer directo con la guía de OBS (5 dic)
-- No se grabó: al darle a emitir OBS no graba solo; hay que pulsar también "Iniciar grabación" o marcar Ajustes → General → "Grabar automáticamente al emitir". Ese directo se hace con el VOD de Twitch. Recordárselo antes de los próximos directos.
