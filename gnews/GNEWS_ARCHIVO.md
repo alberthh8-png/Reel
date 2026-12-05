@@ -406,3 +406,17 @@ python3 drift2.py --guion guion_X.json --salida salida/X      # vídeos con foto
 4. Albert cambia la foto de perfil, el banner y las biografías en las 3 redes; falta la **bio de Instagram** (≤150 caracteres).
 5. Ofrecido y aún sin respuesta: calendario de contenido de 2 semanas, firma o animación del logo en los reels y plantilla de miniatura de YouTube.
 
+
+---
+
+## Restos de GNews que estaban en APRENDIZAJES.md (movidos el 5 dic)
+- **Plan del 17 nov (ya no vale):** seguir con los reels de GNews y además editar los clips de Albertesonrrei. Eran dos marcas: GNews = noticias con la voz de Dan y animaciones; Albertesonrrei = Albert jugando. Desde el 30 nov GNews está aparcada.
+- **Control de calidad de GNews:** `"grano": false` siempre (Albert lo nota como "filtro"); nada de imágenes pequeñas estiradas; **voz de Dan nunca acelerada más de 1,05×** (al 1,15× suena robótica); Albert escucha las voces antes de montar.
+- **Gameplay propio de GTA 6 para GNews (19 nov):** la política de Rockstar permite subir gameplay propio (no tráileres oficiales, filtraciones ni datamining; uso "no comercial": revisar al monetizar). Reglas que se dieron entonces para GNews: radio apagada (Content ID), sin spoilers las primeras semanas, sin masacres de NPC al principio. **En Albertesonrrei NO aplican: Albert decidió dejar la radio y los spoilers.**
+- **Qué funcionaba sobre GTA 6 en TikTok/IG (18 nov):** rapidez en la semana de lanzamiento, formato reconocible, polémica y pique, nostalgia (GTA 5 → GTA 6), comparaciones, cuentas atrás, clips de directos, el mismo vídeo en las 3 redes; no usar clips de IA haciéndose pasar por gameplay ni música del tráiler. El programa de recompensas de TikTok solo paga vídeos de más de 1 minuto.
+- **Drive de entonces:** carpeta "GNews – Vídeo largo GTA 6" (id `1rIxPOCGfe_pgiRMw1X_Qazvt8lcgzyD6`); el token se sacaba de OAuth Playground (`drive.file`, empieza por `ya29.`).
+- **Primer clip de Albert con efecto de voz (17 nov, `clip_var.py`):** velocidad al 89 % y tono 0,66 con rubberband. Sustituido el 20 nov por la voz grave "E" (ver APRENDIZAJES).
+- **Primeros pendientes de Albertesonrrei (17 nov):** análisis de sus 3 clips antiguos (arranque flojo, 50 s sin pico, overlays, marca de agua de TikTok, audio bajo) y "dividir en partes de ~70 s con el sello PARTE 2 EN MI PERFIL" si hay mucho material.
+
+## Archivos de GNews (movidos a esta carpeta el 5 dic)
+Guiones (`guion*.json`), scripts (`doce.py`, `drift.py`, `drift2.py`, `logo.py`), `imagenes/`, `videos/`, `voz/`, `marca/`, `largo/`, `salida/` y el `README.md`/`PUBLICAR.md` del reel de teorías. Los scripts esperaban estar en la raíz del repo: para volver a usarlos, ejecutarlos desde aquí ajustando rutas. `reel.py` y `fonts/` siguen en la raíz porque los usan los scripts de Albertesonrrei.

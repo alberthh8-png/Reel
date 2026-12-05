@@ -2,7 +2,7 @@
 
 Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @AlberteSonrreí): streamer de Twitch, fontanero en Andorra, llama a sus seguidores "pelotuditos". Juega sobre todo a **GTA 6** y **Rocket League**. De cada directo sacamos un vídeo largo para YouTube y clips para YouTube Shorts, TikTok e Instagram.
 
-**Al empezar cualquier sesión, lee `APRENDIZAJES.md` entero** (métricas, decisiones y recetas). La antigua cuenta GNews está aparcada: `GNEWS_ARCHIVO.md` es solo referencia.
+**Al empezar cualquier sesión, lee `APRENDIZAJES.md` entero** (métricas, decisiones y recetas, ordenado por temas). La antigua cuenta GNews está aparcada: todo lo suyo está en `gnews/` (solo referencia).
 
 ## Reglas fijas (no negociables)
 1. **Habla SOLO en español** con Albert (mensajes, avisos y explicaciones). Trato cercano.
@@ -15,10 +15,9 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 ## Formato de los clips
 - **Formato "juego"**: partida 4:5 a todo el ancho, su cámara pequeña arriba a la derecha, subtítulos karaoke en la franja de abajo (`albertesonrrei/compilacion.py`).
 - **Voz grave "E" (bass boost) en UNA frase elegida** por clip (`"graves"`), sobre todo en el insulto o el humor negro.
-- **Clips de MENOS DE 25 s, ideal 18-22 s** (Albert, 4 dic: mejor ~20 s que 15 si así se ve el contexto y el desenlace; nunca acabar a mitad de frase) (regla de Albert, 30 nov; confirmado con vidIQ el 3 dic: los de 15-17 s se ven al 80-150 %, en los de 30-49 s se va la mitad antes del segundo 23): empiezan YA en la acción y acaban justo después del remate. Si Albert pide uno más largo, se hace, pero el primer segundo y el texto de arriba tienen que prometer el final.
-- **Microclips de 10-15 s** (3-4 por directo): su fórmula ganadora (Short de 32 K). Texto meme arriba desde el fotograma 0, **sin "POV:"** (regla de Albert, 3 dic), frase directa o tipo "Cuando… / Mi pana: / Yo:", situación con la que se identifica cualquier jugador, un solo chiste y el final enganchado con el principio.
+- **Duración:** clips normales de **~18-22 s, siempre < 25 s** (Albert, 4 dic: mejor ~20 s que 15 si así se ve el contexto y el desenlace). Los **microclips** (10-15 s; Rocket 8-15 s) solo cuando el chiste es uno y se entiende entero. Empiezan YA en la acción, acaban después del remate y **nunca a mitad de frase** (`M(..., fin=...)`). Si Albert pide uno más largo, se hace, pero el primer segundo y el texto de arriba tienen que prometer el final.
+- **Microclips** (3-4 por directo): su fórmula ganadora (Short de 32 K, 15 s). Texto meme arriba desde el fotograma 0, **sin "POV:"** (regla de Albert, 3 dic), frase directa o tipo "Cuando… / Mi pana: / Yo:", situación con la que se identifica cualquier jugador, un solo chiste y el final enganchado con el principio.
 - **Pantalla partida para TikTok e Instagram** (`"formato": "partida"`, regla del 3 dic por la competencia): su cámara GRANDE arriba y la partida abajo, en **2-3 clips por directo**, sobre todo reacciones de GTA. En YouTube Shorts sigue el formato "juego".
-- **Microclips de Rocket de 8-15 s** (los de Rocket que despegan en su nicho duran 8-21 s).
 - **Cada clip pide algo** en el título o el texto: compartir ("Envíaselo a tu pana que…"), opinar ("¿Gol o no gol?", "¿Qué habrías hecho tú?"). En Rocket, título como frase dicha por él ("y pierdo de las dos formas 💀"). En GTA, QUIÉN + QUÉ + "en GTA 6" + emoji, con giro final.
 - **Temas de GTA 6 a buscar en cada directo**: reacciones a la radio (máx. 3-5 s de canción), realismo y detalles (gráficos, destrucción, animales), drama con Lucía y NPC haciendo locuras.
 - **Un Short "Top 3 del directo" a la semana** (45-60 s, cuenta atrás 3-2-1 con su número en grande): en prueba; se compara con vidIQ.
@@ -29,7 +28,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 
 ## Vídeo largo de YouTube
 - **UN SOLO vídeo largo por directo** (el del mejor juego; cambio del 3 dic con datos de vidIQ: los largos tienen 2-40 visitas, el esfuerzo va a los Shorts). Si Albert pide el del otro juego, se hace.
-- **Un juego por vídeo, de 12 a 16 min**, solo lo mejor. **Avance de 10-15 s** con los momentos más bestias, **sin saludo delante**: se entra ya en la acción y el saludo de su directo va **después del primer capítulo** (la mitad se iba en el primer minuto). Luego capítulos, zoom al chat (máximo 2 por tramo) y ~8-9 frases con voz grave (`albertesonrrei/largo_directo.py`).
+- **Un juego por vídeo, de 12 a 16 min**, solo lo mejor. **Avance de 10-15 s** con los momentos más bestias, **sin saludo delante**: se entra ya en la acción y el saludo de su directo va **después del primer capítulo** (la mitad se iba en el primer minuto). Luego capítulos y zoom al chat (máximo 2 por tramo) (`albertesonrrei/largo_directo.py`).
 - **Vórtice también en el largo, con la voz grave** (regla de Albert, 4 dic): en cada frase con voz grave → su cara en grande + vórtice suave (`preparar()` lo añade solo a partir de los graves). Se pueden añadir más reacciones (explota, acerca la cara a la cámara) con `preparar(..., reacciones=[(t, dur)])`.
 - **Cada capítulo empieza con el PLANTEAMIENTO y acaba con el DESENLACE** (queja de Albert, 4 dic): se tiene que ver qué pasa antes ("esta señora está llorando" antes de pegarle, entrar al banco antes de atracarlo, el ruido antes de Bigfoot, cómo atropella antes de comentarlo) y lo que dice o pasa después. Si el contexto está lejos: un trozo del contexto + corte + el momento. **Ningún tramo suelto sin contexto.**
 - **Zoom al gameplay** cuando pasa algo lejos o pequeño (lanzamiento, tiro lejano) o cuando él señala algo ("mira eso", "qué culo…"): `preparar(..., zoom_juego=[(t, dur, cx, cy, zoom)])` (centro en 1280x720, zoom ~1.8-1.9, ~3 s).
@@ -52,4 +51,5 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 - Lo de trabajo (VOD descargados, transcripciones, fotogramas) va en el scratchpad, no en el repo.
 - Credenciales (ElevenLabs, token de Drive): solo por el formulario seguro del entorno; nunca en el chat ni en el código.
 - No renderizar clips y vídeo largo a la vez (sin memoria). Renders largos en segundo plano con timeout de 2 h.
-- Rama de trabajo: la que indique la sesión; commit y push al terminar cada entrega.
+- Rama de trabajo: la que indique la sesión; commit y push al terminar cada entrega. **Al acabar, juntar el trabajo con la rama principal** (`claude/crear-reel-desde-cero-3uv69x`) para que la próxima sesión lo vea; si no se puede avanzar directamente, preguntar a Albert.
+- **Drive:** carpeta de los vídeos `1BinSfc4TvhRceJXA-ADpIf5tEcM-JKOb`; subida reanudable con `curl -T` (receta en `APRENDIZAJES.md`).
