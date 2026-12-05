@@ -51,7 +51,13 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 ### TikTok e Instagram
 - **TikTok:** el gaming se queda en 100-650; lo que funciona es **su vida real** (boda 7,8 K, "La rutina del mejor fontanero de Andorra" 3,8 K, "trabajando en Andorra" 3,4 K). En TikTok se van en el segundo 2: el primer fotograma tiene que ser ya el clímax.
 - **Repaso de TikTok del 5 dic (vidIQ, datos públicos):** 379 seguidores, 1,8 K likes, 104 vídeos. Los 7 de gaming del 21 nov al 4 dic: **98-435 visitas**, 0-1 compartidos. El mejor, **el contenedor (49 s, 435 visitas, 5 comentarios)** con "Etiqueta al que te escondería así": el que fracasó en YouTube (144) funciona en TikTok, donde se aguanta mejor una historia larga y la llamada a etiquetar trae comentarios. Del 7.º directo solo hay 1 subido en TikTok. **Bio sin enlace a Twitch** y foto de perfil con un logo genérico (en TikTok, donde funciona su vida real, mejor su cara).
-- **vidIQ solo tiene YouTube conectado** (5 dic). Para ver estadísticas privadas de Instagram (retención, omisión) y TikTok hay que conectarlas en vidIQ (`vidiq_social_account_connect`, gratis). Su Instagram es **alberte.sonrrey** (lo dijo él el 5 dic: "alberte.sonrey con 2 R"); ni así ni con una R aparece en la búsqueda pública de vidIQ (cuenta privada o no indexada): hay que conectarla por OAuth (cuenta profesional). Las búsquedas fallidas no gastan créditos; las de TikTok, 5 cada una (quedan 55).
+- **vidIQ solo tiene YouTube conectado** (5 dic). Para ver estadísticas privadas de Instagram (retención, omisión) y TikTok hay que conectarlas en vidIQ (`vidiq_social_account_connect`, gratis). Su Instagram es **@alberte.sonrrei** (con punto; distinto de TikTok/Twitch). Con datos públicos se lee con `vidiq_ig_profile_reels`; para las privadas (retención, omisión), conectarlo por OAuth en vidIQ. Las búsquedas fallidas no gastan créditos; las que salen bien, 5 cada una.
+- **Repaso de Instagram del 5 dic (@alberte.sonrrei, datos públicos):** **2,1 K seguidores** (su red con más seguidores: YouTube 59, TikTok 379), 103 publicaciones, enlace a Twitch en la bio (con la errata "sonrria") y logo genérico como foto.
+  - Reels del 21 nov al 4 dic: **282-1.900 reproducciones**. Los mejores, **el contenedor (49 s) y el Porsche (48 s): 1.900 cada uno**, y con más likes (1,7 % y 1,1 %). Luego helicóptero, ping y lanzagranadas (~1.500), pelícano (1.300). Flojos: IA de Fortnite (282), "siempre me la paran" (288, sin pregunta en el texto) y camión (367).
+  - **Lección por plataforma (2 veces en IG + 1 en TikTok):** las historias de GTA de ~45-50 s con planteamiento y desenlace funcionan mejor en **Instagram y TikTok**; en **YouTube Shorts** ganan los de 15-20 s (el contenedor tuvo 144 en YouTube). Ojo: los de 48-49 s llevan más días publicados, aunque el camión, más antiguo, se quedó en 367. Probar: versión larga de la mejor historia de GTA para IG/TikTok y la corta para YouTube.
+  - Likes muy bajos (0,2-1,7 %): hay reels con 1.500 reproducciones y 3 likes.
+  - **Fijados desactualizados:** arriba hay dos reels de 2025 (uno con el "sorteo de 40 € al llegar a 50 seguidores"). Recomendado fijar los 3 mejores de ahora (contenedor, Porsche y el mejor del 7.º directo).
+  - El reel con más reproducciones de los recientes sigue siendo el de 2025 con colaboración (@losterlegend_official, 2.900): las colaboraciones dan alcance.
 - **Instagram:** segundo después de YouTube (pavo: 1.634 reproducciones, omisión 33 %). El gancho decide si sale en la pestaña Reels o solo a seguidores. No se puede leer sin login: pedir capturas de Estadísticas.
 
 ### La competencia (vidIQ, 3 dic)
@@ -64,7 +70,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 ### Cómo medir
 - Mirar a las **24 h** y a los **3 días**. Por orden: % que se queda / omisión (gancho), retención (>60 %), compartidos y guardados (>1 %), seguidores nuevos.
 - Cambiar 1-2 cosas por vídeo. Lo que funciona dos veces seguidas pasa a regla; lo que falla dos veces, se descarta.
-- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. El 5 dic quedaban 55 (renueva el 3 ene).
+- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. El 5 dic quedaban 45 (renueva el 3 ene).
 
 ## 3. Estrategia vigente (3 dic, aprobada por Albert)
 1. **2 Shorts al día**, en prueba 2 semanas (hasta ~17 dic): **19:00 y 21:30 (España)**. Después comparar con vidIQ (`channel_analytics` por vídeo y por día) y quedarse con la mejor hora.
