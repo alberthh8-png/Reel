@@ -8,7 +8,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 
 ## 1. Quién es Albert y cómo trabajamos
 - Streamer de Twitch (~1 año y medio de directos en Twitch y TikTok), **fontanero en Andorra**, perro **Apolo**. Llama a sus seguidores "pelotuditos". Juega sobre todo a **GTA 6** y **Rocket League** (antes también GTA 5, Overwatch, Minecraft, Fortnite).
-- Canal: **@AlberteSonrreí** en YouTube (con tilde); Twitch, Instagram y TikTok: **albertesonrrei** (sin tilde).
+- Canal: **@AlberteSonrreí** en YouTube (con tilde); Twitch y TikTok: **albertesonrrei** (sin tilde); Instagram: **@alberte.sonrrei** (con punto).
 - **Directos:** sobre todo viernes, sábado y domingo a las 23:00 (España); a veces entre semana.
 - **Juega en consola con capturadora**; portátil con Intel Iris Xe. Graba en local con OBS según `GUIA_OBS.md` (desde el 5 dic, con "Grabar automáticamente al emitir"). Si no hay grabación local, se baja el VOD de Twitch.
 - **Una sesión nueva de Claude Code por directo o tarea**, con el repositorio Reel y el entorno "Reel". La rama por defecto es `claude/crear-reel-desde-cero-3uv69x`. **Al acabar cada entrega, juntar la rama de la sesión con la principal** (si la principal es antecesora, basta `git push origin HEAD:claude/crear-reel-desde-cero-3uv69x`); si no, la sesión siguiente no ve las reglas nuevas.
