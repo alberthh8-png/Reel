@@ -36,6 +36,18 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Público:** hombres ~80 %; 25-34 años 44 %, 35-44 25 %. España 25 %, México 21 %, Argentina 18 %, Colombia/Chile/Perú ~7 % cada uno. Móvil 65 %, **TV 23 %** (textos grandes en los largos).
 - **Datos del canal (3 dic):** 59 subs, 78 vídeos, monetización muy lejos (1.000 subs y 4.000 h).
 
+### Repaso de YouTube del 5 dic (vidIQ, datos hasta el 2 dic; YouTube Analytics va 2-3 días por detrás)
+- **Ojo con "visitas":** desde el 27 ago 2026 YouTube cuenta la visita desde el primer fotograma. La cifra buena es **"visitas con interacción" (engagedViews)**: en sus Shorts es solo el **27-51 %** de las visitas, o sea, **la mitad desliza en el primer segundo**. El gancho del fotograma 0 es lo que más hay que mejorar.
+- **Suelo confirmado y también techo:** los 7 Shorts desde el 20 nov dan **850-1.450 visitas** cada uno; ninguno ha despegado desde Diamante (32 K). El de los 49 s (contenedor) se quedó en 144.
+- **El canal vive de los días con Short nuevo:** días con Short, 900-1.600 visitas; del 24 al 28 nov sin Shorts, 0-38 al día. **De los 17 + 3 Shorts del 7.º directo solo se han subido 2** (4 dic): hay reserva para la prueba de 2 al día.
+- **La prueba de horarios aún no ha empezado:** se publicaron a las 21:02 (2 dic) y a las 23:09 y 23:22 (4 dic), no a las 19:00 y 21:30. La comparación de horas cuenta desde que se respeten.
+- **Los de 16 s se repiten:** "Da igual lo que haga que siempre me la paran" (16 s) se vio al **132 %**; los de 25-34 s, al 46-69 % (17-26 s de media).
+- **Likes:** las historias de GTA gustan más (Porsche 2,5 %, pavo 1,9 %, IA de Fortnite 1,7 %) que los de Rocket (0,3-0,6 %).
+- **Conversión muy baja:** 12 subs y 4 compartidos en 30 días con ~7.500 visitas. Sigue en 59 subs.
+- **Largos:** 3-83 visitas en total; el de RL "DESESPERADO" retuvo de media 17 s (2 %), el de lanzagranadas 14 visitas el primer día. Confirma: el esfuerzo, a los Shorts.
+- **Mejor Short nuevo:** "Atraco un BANCO en GTA 6… con un LANZAGRANADAS 💥" (25 s): 1.048 en ~1 día.
+- Gasto: 15 créditos (quedan 65 hasta el 3 ene).
+
 ### TikTok e Instagram
 - **TikTok:** el gaming se queda en 100-650; lo que funciona es **su vida real** (boda 7,8 K, "La rutina del mejor fontanero de Andorra" 3,8 K, "trabajando en Andorra" 3,4 K). En TikTok se van en el segundo 2: el primer fotograma tiene que ser ya el clímax.
 - **Instagram:** segundo después de YouTube (pavo: 1.634 reproducciones, omisión 33 %). El gancho decide si sale en la pestaña Reels o solo a seguidores. No se puede leer sin login: pedir capturas de Estadísticas.
@@ -50,7 +62,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 ### Cómo medir
 - Mirar a las **24 h** y a los **3 días**. Por orden: % que se queda / omisión (gancho), retención (>60 %), compartidos y guardados (>1 %), seguidores nuevos.
 - Cambiar 1-2 cosas por vídeo. Lo que funciona dos veces seguidas pasa a regla; lo que falla dos veces, se descarta.
-- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. El 3 dic quedaban ~80.
+- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. El 5 dic quedaban 65 (renueva el 3 ene).
 
 ## 3. Estrategia vigente (3 dic, aprobada por Albert)
 1. **2 Shorts al día**, en prueba 2 semanas (hasta ~17 dic): **19:00 y 21:30 (España)**. Después comparar con vidIQ (`channel_analytics` por vídeo y por día) y quedarse con la mejor hora.
@@ -175,4 +187,4 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - Métricas de los Shorts del 7.º directo y de la prueba de horarios (19:00 y 21:30) con vidIQ hacia el 17 dic.
 - Vídeo largo de Rocket League del 3.er directo: aplazado ("ya haremos otro").
 - Mejoras del canal del punto 3.6, si Albert quiere.
-- Windsor.ai (estadísticas de Instagram sin capturas): Albert lo quería mirar; no insistir.
+- **Windsor.ai for Social Media** (conector de Claude; estadísticas de Instagram/TikTok sin capturas; prueba gratis y luego de pago): el 5 dic se le explicó cómo conectarlo (claude.ai → Ajustes → Conectores; Instagram tiene que ser cuenta profesional). Antes probar las de vidIQ (`vidiq_instagram_my_account_analytics`, `vidiq_tiktok_my_account_analytics`), que ya están conectadas.
