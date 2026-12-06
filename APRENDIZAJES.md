@@ -210,6 +210,8 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **8.º directo (5-6 dic, 23:00, "SE ME HA RANDOMIZADO EL GTA 6", 4 h 25 min, VOD `v2950413591`):** la grabación local de OBS falló: los dos archivos del Drive (`2026-12-05 23-00-57.mp4` y `.mkv`, ~10 GB cada uno) son **solo la cámara, grabada boca abajo** (girar 180°), y el audio de sus 4 pistas está casi vacío (la pista 1 solo suena los primeros 10 min; las otras, ~22 min sueltos). El mkv además está dañado. Se usó el **VOD de Twitch** para la partida y el audio, y la cámara local (girada y sincronizada) para la cara nítida. Pendiente revisar con Albert en OBS: que la grabación sea de la escena completa y que las pistas suenen (abrirlo en VLC).
 - **Directo del 5 dic:** no se grabó en local (OBS no graba solo al emitir; ya lo ha configurado). Se hace con el VOD de Twitch en una sesión nueva.
 
+- **8.º directo (5-6 dic):** 12 clips de acción + 4 microclips y DOS largos (prueba): "Robo 3 BANCOS y me escapo en BARCO" (14:44, Drive `1GOiAvPKJMfleOQsHRfu1aiWbZ4NNF8Ct`) y "Arranco una CAJA FUERTE con el COCHE" (~12 min). Todo en la carpeta de Drive "8.º directo (5 dic) - clips" (`17fnLuu_ZtqMGe9NJ24z67lKTbERPr1GP`). Textos en `PUBLICAR_vod8_clips.md` y `PUBLICAR_vod8_largos.md`; miniaturas en `configs/vod8/`.
+
 ## 11. Pendiente
 - Métricas de los Shorts del 7.º directo y de la prueba de horarios (19:00 y 21:30) con vidIQ hacia el 17 dic.
 - Vídeo largo de Rocket League del 3.er directo: aplazado ("ya haremos otro").
