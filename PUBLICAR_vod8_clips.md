@@ -12,7 +12,7 @@ En YouTube Studio, pon a cada Short de GTA como "vídeo relacionado" el largo de
 ## 📅 Orden de publicación
 | Día | 19:00 | 21:30 |
 |---|---|---|
-| 1 | Alarma 📱 | Microclip 400 horas |
+| 1 | Ñoche | Microclip 400 horas |
 | 2 | Gato 📱 | Microclip atraco limpio |
 | 3 | Jason inmortal | Microclip fakes (RL) |
 | 4 | Gallina | NPC graba el coche |
@@ -22,12 +22,12 @@ En YouTube Studio, pon a cada Short de GTA como "vídeo relacionado" el largo de
 
 ---
 
-## 1. Alarma (~24 s) · 📱 pantalla partida en TikTok/IG
-**YouTube Shorts:** `Atraco un banco y una señora toca la alarma en GTA 6 🚨💀 #gta6 #shorts #gaming`
-**Descripción:** `"Como alguien toque la alarma se me va la cabeza"… y alguien la toca 🚨 ¿Qué habrías hecho tú? 👇` + línea del directo + `#gta6 #shorts #gaming`
-**TikTok:** `Nunca toques la alarma en mi atraco 🚨💀 ¿Qué habrías hecho tú? #gta6 #gta #gaming #humor #parati`
-**Instagram:** `Atraco un banco en GTA 6 y una señora toca la alarma 🚨 Envíaselo al que siempre la lía 👇 #gta6 #gta #gaming #humorgamer #twitch`
-**Pregunta:** ¿Tú habrías tocado la alarma?
+## 1. Ñoche (~25 s)
+**YouTube Shorts:** `Tenía el coche más bonito de GTA 6… ahora tengo un ñoche 💀🚗 #gta6 #shorts #gaming`
+**Descripción:** `Mi Honda tuneado duró 5 minutos 💀 ¿Cuánto os dura a vosotros un coche en GTA 6? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `ya no tengo un coche, tengo un ñoche 💀 #gta6 #gta #coches #humor #parati`
+**Instagram:** `Tenía el coche más bonito de GTA 6… ahora tengo un ñoche 💀 Etiqueta al que conduce así 👇 #gta6 #gta #gaming #humorgamer #twitch`
+**Pregunta:** ¿Cuánto os dura un coche en GTA 6?
 
 ## 2. Gato (~22 s) · 📱 pantalla partida en TikTok/IG
 **YouTube Shorts:** `Me pongo a acariciar un gato en mitad de un atraco en GTA 6 🐈 #gta6 #shorts #gaming`
@@ -36,7 +36,7 @@ En YouTube Studio, pon a cada Short de GTA como "vídeo relacionado" el largo de
 **Instagram:** `En mitad del atraco aparece un gato y… prioridades 🐈 Etiqueta al que haría lo mismo 👇 #gta6 #gta #gatos #gaming #twitch`
 **Pregunta:** ¿Dinero o gato?
 
-## 3. Jason inmortal (~24 s)
+## 3. Jason inmortal (~42 s, alargado a petición de Albert)
 **YouTube Shorts:** `Jason se tira del helicóptero… y se levanta como si nada en GTA 6 😳 #gta6 #shorts #gaming`
 **Descripción:** `Ya le estaba buscando novio a Lucía… y Jason se levanta rascándose la barba 😳 ¿Bug o Jason es Terminator? 👇` + línea del directo + `#gta6 #shorts #gaming`
 **TikTok:** `Jason es Terminator y nadie me lo dijo 😳 #gta6 #gta #jason #humor #parati`
@@ -78,8 +78,8 @@ En YouTube Studio, pon a cada Short de GTA como "vídeo relacionado" el largo de
 **Instagram:** `Dejo tirada a Lucía para salvar el dinero en GTA 6 💰💔 Etiqueta a tu pareja 👇 #gta6 #lucia #gta #gaming #twitch`
 **Pregunta:** ¿Lucía o el dinero?
 
-## 9. Muertos abrazados (~18 s)
-**YouTube Shorts:** `Estos dos murieron abrazados en mi atraco en GTA 6 💔📸 #gta6 #shorts #gaming`
+## 9. Lanzagranadas y muertos abrazados (~31 s)
+**YouTube Shorts:** `Entro al banco con un lanzagranadas… y estos dos mueren abrazados en GTA 6 💔📸 #gta6 #shorts #gaming`
 **Descripción:** `Después del lanzagranadas… estos dos se amaban en secreto 💔 ¿Os ha pasado algo así? 👇` + línea del directo + `#gta6 #shorts #gaming`
 **TikTok:** `se amaban en secreto 💔📸 #gta6 #gta #humor #gaming #parati`
 **Instagram:** `Estos dos murieron abrazados en mi atraco en GTA 6 💔 Envíaselo a tu pana del alma 👇 #gta6 #gta #gaming #humorgamer #twitch`

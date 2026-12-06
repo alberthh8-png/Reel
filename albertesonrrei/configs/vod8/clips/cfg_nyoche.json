@@ -1,0 +1,54 @@
+{
+ "efecto": "vortice",
+ "titulos": [
+  "TENÍA EL COCHE MÁS BONITO",
+  "DE GTA 6…"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_ny1",
+   "frames": "p_v8_ny1",
+   "s_frames": 3904.2,
+   "wav": "w_v8_ny1.wav",
+   "wav_inicio": 3903.2,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 3904.5,
+   "s1": 3916.68,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_ny2",
+   "frames": "p_v8_ny2",
+   "s_frames": 3937.08,
+   "wav": "w_v8_ny2.wav",
+   "wav_inicio": 3936.08,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 3937.38,
+   "s1": 3948.6,
+   "graves": [
+    [
+     3942.33,
+     3946.23
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

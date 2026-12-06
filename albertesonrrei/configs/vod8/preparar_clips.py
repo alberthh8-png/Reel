@@ -41,8 +41,9 @@ def M(id_, t0, t1, graves=(), zooms=(), antes=None, despues=None, fin=None):
 
 
 clips = {
-    "alarma": (["COMO ALGUIEN TOQUE LA ALARMA…", "EN GTA 6"], [
-        M("v8_al", 2058.0, 2078.6, [(2075, "toma", "culona")], zooms=[2073.4])], True),
+    "nyoche": (["TENÍA EL COCHE MÁS BONITO", "DE GTA 6…"], [
+        M("v8_ny1", 3905.1, 3915.6, antes=0.6, despues=0.8),
+        M("v8_ny2", 3937.8, 3947.3, [(3942, "joder", "ñoche")], antes=0.4, fin=3948.6)], False),
     "gato": (["ME PONGO A ACARICIAR UN GATO", "EN MITAD DE UN ATRACO"], [
         M("v8_ga1", 1017.6, 1021.0, antes=0.3, fin=1022.4),
         M("v8_ga2", 1035.3, 1045.2, antes=0.3, fin=1045.7),
@@ -52,8 +53,8 @@ clips = {
     "caja_fuerte": (["ARRANCO UNA CAJA FUERTE", "CON EL COCHE EN GTA 6"], [
         M("v8_cf1", 6490.6, 6501.5, [(6499, "eso", "bici")], antes=0.3),
         M("v8_cf2", 6587.5, 6591.9, zooms=[6591.5], fin=6593.2)], False),
-    "abrazados": (["ESTOS DOS MURIERON ABRAZADOS", "EN MI ATRACO"], [
-        M("v8_ab1", 7861.4, 7864.2, fin=7865.0),
+    "abrazados": (["ENTRO AL BANCO CON UN LANZAGRANADAS…", "Y ESTOS DOS MUEREN ABRAZADOS"], [
+        M("v8_ab0", 7641.9, 7657.1, antes=0.4, fin=7658.2),
         M("v8_ab2", 7877.4, 7880.9, antes=0.3, despues=0.6),
         M("v8_ab3", 7886.8, 7893.1, [(7889, "estos", "secreto")], zooms=[7893.0], antes=0.3, fin=7895.5)], False),
     "perrito": (["LE PEGO SIN QUERER A UN PERRO", "EN GTA 6"], [
@@ -66,10 +67,9 @@ clips = {
     "gallina": (["LE REGALO UNA GALLINA A LUCÍA", "Y ME PONEN ESTRELLAS"], [
         M("v8_gl1", 10473.5, 10479.7, despues=0.8),
         M("v8_gl2", 10489.6, 10502.6, [(10500, "mcdonalds", "fbi")], fin=10503.2)], False),
-    "jason": (["JASON SE TIRA DEL HELICÓPTERO…", "Y SE LEVANTA COMO SI NADA"], [
+    "jason": (["JASON SE TIRA DEL HELICÓPTERO…", "Y SE LEVANTA COMO SI NADA"], [   # Albert: más largo, que se vea cómo aparece
         M("v8_ja1", 10570.0, 10574.0, antes=0.8, fin=10576.6),
-        M("v8_ja2", 10595.1, 10601.9, [(10595, "bueno", "chavales")], antes=0.4, fin=10602.6),
-        M("v8_ja3", 10612.2, 10619.8, antes=0.4, fin=10620.2)], False),
+        M("v8_ja2", 10595.1, 10628.4, [(10595, "bueno", "chavales")], antes=0.4, fin=10629.3)], False),
     # microclips (texto meme arriba, sin "POV:")
     "m_400h": (["CUANDO LLEVAS 400 HORAS", "EN GTA 6:"], [
         M("v8_m1", 4285.4, 4295.3, [(4290, "llevo", "tres")], antes=0.4, fin=4296.6)], False),
@@ -82,7 +82,7 @@ clips = {
         M("v8_m4", 12267.0, 12282.2, antes=0.3, fin=12283.0)], False),
 }
 # efecto de la cara en la voz grave: va cambiando de un clip a otro (Albert, 6 dic)
-EFECTO = {"alarma": "vortice", "gato": "aplastar", "npc_graba": "vortice_lado", "caja_fuerte": "bulto",
+EFECTO = {"nyoche": "vortice", "gato": "aplastar", "npc_graba": "vortice_lado", "caja_fuerte": "bulto",
           "abrazados": "ondas", "lucia": "chupar", "gallina": "aplastar", "jason": "vortice_lado", "m_400h": "bulto",
           "m_limpio": "ondas", "m_nunca": "aplastar"}
 NOCHE = {"caja_fuerte": 1.7, "npc_graba": 1.7, "perrito": 1.45}   # escenas de noche (gamma solo a la partida)

@@ -40,27 +40,13 @@
    "palabras": "completo/c5.json",
    "stt": 9000.0,
    "s0": 10594.7,
-   "s1": 10602.6,
+   "s1": 10629.3,
    "graves": [
     [
      10595.05,
      10597.33
     ]
    ],
-   "stickers": [],
-   "zooms": []
-  },
-  {
-   "id": "v8_ja3",
-   "frames": "p_v8_ja3",
-   "s_frames": 10611.48,
-   "wav": "w_v8_ja3.wav",
-   "wav_inicio": 10610.48,
-   "palabras": "completo/c5.json",
-   "stt": 9000.0,
-   "s0": 10611.78,
-   "s1": 10620.2,
-   "graves": [],
    "stickers": [],
    "zooms": []
   }

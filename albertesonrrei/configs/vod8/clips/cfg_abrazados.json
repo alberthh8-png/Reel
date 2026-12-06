@@ -1,8 +1,8 @@
 {
  "efecto": "ondas",
  "titulos": [
-  "ESTOS DOS MURIERON ABRAZADOS",
-  "EN MI ATRACO"
+  "ENTRO AL BANCO CON UN LANZAGRANADAS…",
+  "Y ESTOS DOS MUEREN ABRAZADOS"
  ],
  "formato": "juego",
  "cam": [
@@ -18,15 +18,15 @@
  ],
  "momentos": [
   {
-   "id": "v8_ab1",
-   "frames": "p_v8_ab1",
-   "s_frames": 7860.95,
-   "wav": "w_v8_ab1.wav",
-   "wav_inicio": 7859.95,
+   "id": "v8_ab0",
+   "frames": "p_v8_ab0",
+   "s_frames": 7641.39,
+   "wav": "w_v8_ab0.wav",
+   "wav_inicio": 7640.39,
    "palabras": "completo/c4.json",
    "stt": 7200.0,
-   "s0": 7861.25,
-   "s1": 7865.0,
+   "s0": 7641.69,
+   "s1": 7658.2,
    "graves": [],
    "stickers": [],
    "zooms": []
