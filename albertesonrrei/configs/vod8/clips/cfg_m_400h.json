@@ -1,0 +1,39 @@
+{
+ "titulos": [
+  "CUANDO LLEVAS 400 HORAS",
+  "EN GTA 6:"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_m1",
+   "frames": "p_v8_m1",
+   "s_frames": 4284.71,
+   "wav": "w_v8_m1.wav",
+   "wav_inicio": 4283.71,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 4285.01,
+   "s1": 4296.6,
+   "graves": [
+    [
+     4288.64,
+     4295.72
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

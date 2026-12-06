@@ -1,0 +1,62 @@
+{
+ "titulos": [
+  "LE PEGO SIN QUERER A UN PERRO",
+  "EN GTA 6"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_pe1",
+   "frames": "p_v8_pe1",
+   "s_frames": 9212.46,
+   "wav": "w_v8_pe1.wav",
+   "wav_inicio": 9211.46,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9212.76,
+   "s1": 9218.98,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_pe2",
+   "frames": "p_v8_pe2",
+   "s_frames": 9222.5,
+   "wav": "w_v8_pe2.wav",
+   "wav_inicio": 9221.5,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9222.8,
+   "s1": 9230.65,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_pe3",
+   "frames": "p_v8_pe3",
+   "s_frames": 9246.17,
+   "wav": "w_v8_pe3.wav",
+   "wav_inicio": 9245.17,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9246.47,
+   "s1": 9253.2,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

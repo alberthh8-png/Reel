@@ -1,0 +1,55 @@
+{
+ "titulos": [
+  "ARRANCO UNA CAJA FUERTE",
+  "CON EL COCHE EN GTA 6"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_cf1",
+   "frames": "p_v8_cf1",
+   "s_frames": 6489.97,
+   "wav": "w_v8_cf1.wav",
+   "wav_inicio": 6488.97,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 6490.27,
+   "s1": 6503.85,
+   "graves": [
+    [
+     6499.54,
+     6502.0
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_cf2",
+   "frames": "p_v8_cf2",
+   "s_frames": 6586.2,
+   "wav": "w_v8_cf2.wav",
+   "wav_inicio": 6585.2,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 6586.5,
+   "s1": 6593.2,
+   "graves": [],
+   "stickers": [],
+   "zooms": [
+    6591.5
+   ]
+  }
+ ]
+}

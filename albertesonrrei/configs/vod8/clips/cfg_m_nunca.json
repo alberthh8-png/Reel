@@ -1,0 +1,39 @@
+{
+ "titulos": [
+  "YO DESPUÉS DE MI DÉCIMO",
+  "ATRACO FALLIDO EN GTA 6:"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_m3",
+   "frames": "p_v8_m3",
+   "s_frames": 9163.52,
+   "wav": "w_v8_m3.wav",
+   "wav_inicio": 9162.52,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9163.82,
+   "s1": 9175.4,
+   "graves": [
+    [
+     9164.27,
+     9166.39
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

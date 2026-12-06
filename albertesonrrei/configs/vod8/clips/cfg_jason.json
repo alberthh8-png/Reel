@@ -1,0 +1,67 @@
+{
+ "titulos": [
+  "JASON SE TIRA DEL HELICÓPTERO…",
+  "Y SE LEVANTA COMO SI NADA"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_ja1",
+   "frames": "p_v8_ja1",
+   "s_frames": 10569.46,
+   "wav": "w_v8_ja1.wav",
+   "wav_inicio": 10568.46,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10569.76,
+   "s1": 10576.6,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_ja2",
+   "frames": "p_v8_ja2",
+   "s_frames": 10594.4,
+   "wav": "w_v8_ja2.wav",
+   "wav_inicio": 10593.4,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10594.7,
+   "s1": 10602.6,
+   "graves": [
+    [
+     10595.05,
+     10597.33
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_ja3",
+   "frames": "p_v8_ja3",
+   "s_frames": 10611.48,
+   "wav": "w_v8_ja3.wav",
+   "wav_inicio": 10610.48,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10611.78,
+   "s1": 10620.2,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

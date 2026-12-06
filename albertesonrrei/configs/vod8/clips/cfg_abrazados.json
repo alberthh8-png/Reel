@@ -1,0 +1,69 @@
+{
+ "titulos": [
+  "ESTOS DOS MURIERON ABRAZADOS",
+  "EN MI ATRACO"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_ab1",
+   "frames": "p_v8_ab1",
+   "s_frames": 7860.95,
+   "wav": "w_v8_ab1.wav",
+   "wav_inicio": 7859.95,
+   "palabras": "completo/c4.json",
+   "stt": 7200.0,
+   "s0": 7861.25,
+   "s1": 7865.0,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_ab2",
+   "frames": "p_v8_ab2",
+   "s_frames": 7876.75,
+   "wav": "w_v8_ab2.wav",
+   "wav_inicio": 7875.75,
+   "palabras": "completo/c4.json",
+   "stt": 7200.0,
+   "s0": 7877.05,
+   "s1": 7881.51,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_ab3",
+   "frames": "p_v8_ab3",
+   "s_frames": 7886.21,
+   "wav": "w_v8_ab3.wav",
+   "wav_inicio": 7885.21,
+   "palabras": "completo/c4.json",
+   "stt": 7200.0,
+   "s0": 7886.51,
+   "s1": 7895.5,
+   "graves": [
+    [
+     7887.58,
+     7890.44
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    7893.0
+   ]
+  }
+ ]
+}

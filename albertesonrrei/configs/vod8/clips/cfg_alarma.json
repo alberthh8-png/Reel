@@ -1,0 +1,41 @@
+{
+ "titulos": [
+  "COMO ALGUIEN TOQUE LA ALARMA…",
+  "EN GTA 6"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_al",
+   "frames": "p_v8_al",
+   "s_frames": 2057.53,
+   "wav": "w_v8_al.wav",
+   "wav_inicio": 2056.53,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2057.83,
+   "s1": 2080.88,
+   "graves": [
+    [
+     2075.73,
+     2077.79
+    ]
+   ],
+   "stickers": [],
+   "zooms": [
+    2073.4
+   ]
+  }
+ ]
+}

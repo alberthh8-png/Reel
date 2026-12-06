@@ -1,0 +1,34 @@
+{
+ "titulos": [
+  "EL ÚNICO CONSEJO DE ROCKET",
+  "QUE TE PUEDO DAR:"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_m4",
+   "frames": "p_v8_m4",
+   "s_frames": 12266.38,
+   "wav": "w_v8_m4.wav",
+   "wav_inicio": 12265.38,
+   "palabras": "completo/c6.json",
+   "stt": 10800.0,
+   "s0": 12266.68,
+   "s1": 12283.0,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

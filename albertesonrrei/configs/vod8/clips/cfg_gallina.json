@@ -1,0 +1,53 @@
+{
+ "titulos": [
+  "LE REGALO UNA GALLINA A LUCÍA",
+  "Y ME PONEN ESTRELLAS"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_gl1",
+   "frames": "p_v8_gl1",
+   "s_frames": 10472.16,
+   "wav": "w_v8_gl1.wav",
+   "wav_inicio": 10471.16,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10472.46,
+   "s1": 10480.96,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_gl2",
+   "frames": "p_v8_gl2",
+   "s_frames": 10489.33,
+   "wav": "w_v8_gl2.wav",
+   "wav_inicio": 10488.33,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10489.63,
+   "s1": 10503.2,
+   "graves": [
+    [
+     10497.41,
+     10503.19
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

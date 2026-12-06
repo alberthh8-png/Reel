@@ -1,0 +1,39 @@
+{
+ "titulos": [
+  "CUANDO POR FIN TE SALE",
+  "UN ATRACO LIMPIO EN GTA 6:"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_m2",
+   "frames": "p_v8_m2",
+   "s_frames": 9849.81,
+   "wav": "w_v8_m2.wav",
+   "wav_inicio": 9848.81,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9850.11,
+   "s1": 9861.0,
+   "graves": [
+    [
+     9850.21,
+     9859.13
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}
