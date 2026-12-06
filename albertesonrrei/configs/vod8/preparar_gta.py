@@ -1,0 +1,41 @@
+"""Vídeo largo de GTA 6 del 8.º directo (5-6 dic). Ejecutar dentro del directorio del VOD:
+   python3 RUTA/preparar_gta.py && python3 albertesonrrei/largo_directo.py gta/ salida_gta/"""
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "vod6"))
+from comun import preparar
+
+segs = [
+    # cada capítulo empieza con el planteamiento y acaba con el desenlace (regla del 4 dic)
+    ("Un NPC me graba el coche sin permiso", 790.4, 822.0),
+    ("", 263.4, 298.3),                                             # saludo (después del 1.er capítulo)
+    ("El atraco con purito y lanzagranadas", 860.3, 947.1),
+    ("Un gato en mitad del atraco", 1017.6, 1065.0),
+    ("¿Quién ha tocado la alarma?", 2035.7, 2082.3),
+    ("", 2173.3, 2189.1),                                           # "mira qué escapista… y nos vamos en barco"
+    ("Albert, el escapista", 3344.0, 3366.3),
+    ("", 3720.1, 3743.9),                                           # le roban todas las bolsas
+    ("Ya no tengo un coche, tengo un ñoche", 3905.1, 3950.1),
+    ("La avioneta que huele a pedo", 4793.8, 4838.8),
+    ("", 5044.4, 5053.8),                                           # "aquí hay skills y lo demás es tontería"
+    ("Arranco una caja fuerte con el coche", 6399.1, 6419.9),
+    ("", 6484.6, 6501.5),                                           # los ciclistas
+    ("", 6587.5, 6607.9),                                           # "¿por qué llevo un ciclista muerto?"
+    ("Tres toneladas de caja fuerte… para esto", 6907.5, 6954.1),
+    ("El atraco limpio", 7622.7, 7660.0),
+    ("", 7861.4, 7893.1),                                           # muertos abrazados, selfie
+    ("Una hora huyendo de la policía", 8973.3, 8998.2),
+    ("", 9164.3, 9175.0),                                           # "nunca me sale un atraco bien"
+    ("Le pego sin querer a un perrito", 9211.0, 9258.0),
+    ("Dejo tirada a Lucía", 9938.2, 9986.7),
+    ("Le regalo una gallina a Lucía", 10473.5, 10502.6),
+    ("Jason es inmortal", 10568.3, 10636.8),
+]
+# gancho: "¿Quién ha tocado la alarma? Toma un tiro en el culo, por culona" (voz grave), luego lo más bestia
+avance = [(2073.0, 2077.6), (10595.0, 10597.0), (3942.3, 3946.2), (6492.0, 6495.5, False)]
+graves = [(818, "aparta", "mierda"), (937, "todo", "suelo"), (1060, "gilipollas", "atracando"),
+          (2075, "toma", "culona"), (3727, "quiero", "mismo"), (3942, "joder", "coche"), (4817, "huele", "dentro"),
+          (6416, "me", "entera"), (6499, "eso", "bici"), (6947, "en", "toneladas"), (7889, "estos", "secreto"),
+          (9979, "bueno", "robado"), (10497, "mcdonalds", "fbi"), (10595, "bueno", "chavales")]
+preparar(segs, avance, graves, [], "ROBO 3 BANCOS Y ME ESCAPO EN BARCO",
+         "GTA 6: un gato, una alarma, una caja fuerte de 2 toneladas y Jason inmortal",
+         "marco_gta6_oficial.png", "gta")
