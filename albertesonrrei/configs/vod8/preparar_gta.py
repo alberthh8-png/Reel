@@ -44,18 +44,36 @@ segs1 = [   # 1) "Robo 3 bancos y me escapo en barco" (~21 min): cada atraco con
     ("El atraco limpio", 7622.7, 7672.0),                          # movido del largo 2 (Albert)
     ("", 7861.4, 7895.5),                                           # muertos abrazados, selfie
 ]
-segs2 = [   # 2) "Arranco una caja fuerte con el coche"
-    ("Arranco una caja fuerte con el coche", 6399.1, 6419.9),
-    ("", 6484.6, 6501.5),                                           # los ciclistas
-    ("", 6587.5, 6607.9),                                           # "¿por qué llevo un ciclista muerto?"
-    ("Tres toneladas de caja fuerte… para esto", 6907.5, 6954.1),
+segs2 = [   # 2) "Arranco una caja fuerte y atraco un banco en helicóptero" (Albert, 6 dic: misión entera, sin el peluche,
+            #    y el atraco del helicóptero más largo, con lo más épico)
+    ("La misión de la caja fuerte", 5250.0, 5272.6),               # Raúl/Nicole: "por eso no podía entrar en la caja gorda"
+    ("", 5470.4, 5480.0),                                           # la reunión
+    ("", 5792.6, 5800.6),                                           # "ve a la mansión del gilipollas"
+    ("", 5806.1, 5820.0),                                           # denunciado, "en Vice City no pasaba"
+    ("", 5843.7, 5863.0),                                           # "si se dejan la puta puerta abierta", el seto
+    ("", 5938.5, 5963.0),                                           # el hacha / "coméntaselo a la Lucía"
+    ("", 6329.5, 6361.0),                                           # el dos contra uno, el cuadro del culo
+    ("Arranco la caja fuerte de la pared", 6399.1, 6426.4),
+    ("", 6436.0, 6501.5),                                           # huida con 2 toneladas, los ciclistas
+    ("", 6587.5, 6619.0),                                           # "¿por qué llevo un ciclista muerto?", los caballos
+    ("", 6637.9, 6667.0),                                           # "esta misión no tiene puto sentido"
+    ("Le meto el DeWalt", 6762.2, 6778.0),                          # el taladro de las obras
+    ("", 6787.9, 6811.0),
+    ("", 6893.0, 6902.0),                                           # "se me acaban las fuerzas" (sin el peluche)
+    ("", 7061.2, 7098.0),                                           # Lucía resentida por el dos pa uno
     ("Una hora huyendo de la policía", 8973.3, 8998.2),
     ("", 9164.3, 9175.0),                                           # "nunca me sale un atraco bien"
     ("Le pego sin querer a un perrito", 9211.0, 9258.0),
     ("Jason te hace replantearte tu sexualidad", 9506.4, 9559.6),
-    ("El atraco del helicóptero", 9752.0, 9834.2),                  # el atraco entero antes de huir
-    ("", 9861.0, 9904.8),                                           # "hay que volar bajo… ojo al giro"
-    ("Dejo tirada a Lucía", 9938.2, 9986.7),
+    ("El atraco del helicóptero", 9571.4, 9590.0),                  # "luego te lo devuelvo, es para cometer crímenes indecentes"
+    ("", 9592.0, 9616.0),                                           # buscar banco donde aparcarlo, "atacar los dos a la vez"
+    ("", 9628.7, 9670.0),                                           # helicópteros reales + su anécdota de fontanero
+    ("", 9714.0, 9741.7),                                           # "el helicóptero encima de mí… a menos cuatro"
+    ("", 9748.0, 9834.2),                                           # aterriza y el atraco entero
+    ("", 9850.3, 9869.3),                                           # "limpio como cuando vas a cagar… la policía"
+    ("", 9870.6, 9948.0),                                           # persecución entre edificios, revienta helicópteros
+    ("", 9950.1, 9989.0),                                           # deja tirada a Lucía
+    ("", 9991.8, 10016.5),                                          # escapa por la playa
     ("Le paso el porro a Lucía", 10357.4, 10425.5),
     ("Le regalo una gallina a Lucía", 10473.5, 10502.6),
     ("Jason es inmortal", 10568.3, 10636.8),
@@ -66,7 +84,7 @@ graves = [(937, "todo", "suelo"), (1060, "gilipollas", "atracando"), (1361, "que
           (3198, "buah", "culero"), (3220, "ay", "erecto"), (3553, "jason", "abierto"), (3667, "oh", "pobrecitos"),
           (3727, "quiero", "mismo"), (4575, "yo", "muerte"), (4902, "dispara", "culo"), (5052, "aquí", "tontería"),
           (7646, "al", "puta"), (7889, "estos", "secreto"),
-          (6416, "me", "entera"), (6499, "eso", "bici"), (6947, "en", "toneladas"), (9543, "te", "sexualidad"),
+          (6416, "me", "entera"), (6499, "eso", "bici"), (5799, "ve", "gilipollas"), (9600, "olía", "hombre"), (9857, "este", "manchurrón"), (9543, "te", "sexualidad"),
           (9979, "bueno", "robado"), (10388, "quítate", "asco"), (10497, "mcdonalds", "fbi"),
           (10595, "bueno", "chavales"), (11385, "y", "tanto")]
 
@@ -92,6 +110,6 @@ def con_narrador(dir_, intro):
 
 
 con_narrador("gta", "intro1")
-preparar(segs2, [], de(segs2), [], "ARRANCO UNA CAJA FUERTE CON EL COCHE",
+preparar(segs2, [], de(segs2), [], "ARRANCO UNA CAJA FUERTE Y ATRACO UN BANCO EN HELICÓPTERO",
          "GTA 6: un ciclista muerto, un perrito, un porro con Lucía y Jason inmortal",
          "marco_gta6_oficial.png", "gta2")
