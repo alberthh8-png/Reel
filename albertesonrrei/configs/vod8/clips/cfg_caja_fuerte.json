@@ -34,7 +34,8 @@
     ]
    ],
    "stickers": [],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.7
   },
   {
    "id": "v8_cf2",
@@ -50,7 +51,8 @@
    "stickers": [],
    "zooms": [
     6591.5
-   ]
+   ],
+   "brillo": 1.7
   }
  ]
 }

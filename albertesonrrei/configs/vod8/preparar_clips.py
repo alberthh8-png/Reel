@@ -74,9 +74,10 @@ clips = {
     "m_400h": (["CUANDO LLEVAS 400 HORAS", "EN GTA 6:"], [
         M("v8_m1", 4285.4, 4295.3, [(4290, "llevo", "tres")], antes=0.4, fin=4296.6)], False),
     "m_limpio": (["CUANDO POR FIN TE SALE", "UN ATRACO LIMPIO EN GTA 6:"], [
-        M("v8_m2", 9850.3, 9860.6, [(9853, "este", "manchurrón")], antes=0.3, fin=9861.0)], False),
+        M("v8_m2", 9850.3, 9860.6, [(9857, "no", "manchurrón")], antes=0.3, fin=9861.0)], False),
     "m_nunca": (["YO DESPUÉS DE MI DÉCIMO", "ATRACO FALLIDO EN GTA 6:"], [
-        M("v8_m3", 9164.3, 9175.0, [(9164, "nunca", "tío")], antes=0.5, fin=9175.4)], False),
+        dict(M("v8_m3", 9164.3, 9175.0, [(9164, "nunca", "tío")], antes=0.5, fin=9175.4),
+             reacciones=[[9167.4, 3.4, 0]])], False),
     "m_fakes": (["EL ÚNICO CONSEJO DE ROCKET", "QUE TE PUEDO DAR:"], [
         M("v8_m4", 12267.0, 12282.2, antes=0.3, fin=12283.0)], False),
 }
@@ -84,7 +85,11 @@ clips = {
 EFECTO = {"alarma": "vortice", "gato": "aplastar", "npc_graba": "vortice_lado", "caja_fuerte": "bulto",
           "abrazados": "ondas", "lucia": "chupar", "gallina": "aplastar", "jason": "vortice_lado", "m_400h": "bulto",
           "m_limpio": "ondas", "m_nunca": "aplastar"}
+NOCHE = {"caja_fuerte": 1.7, "npc_graba": 1.7, "perrito": 1.45}   # escenas de noche (gamma solo a la partida)
 for n, (tit, moms, partida) in clips.items():
+    for m in moms:
+        if n in NOCHE:
+            m["brillo"] = NOCHE[n]
     cfg = {"efecto": EFECTO.get(n, "vortice"), "titulos": tit, "formato": "juego", "cam": [45, 221, 261, 384], "cam_entera": True, "cara": [0.48, 0.38],
            "momentos": moms}
     json.dump(cfg, open(os.path.join(CFG, f"cfg_{n}.json"), "w"), ensure_ascii=False, indent=1)

@@ -29,7 +29,8 @@
    "s1": 9218.98,
    "graves": [],
    "stickers": [],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.45
   },
   {
    "id": "v8_pe2",
@@ -43,7 +44,8 @@
    "s1": 9230.65,
    "graves": [],
    "stickers": [],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.45
   },
   {
    "id": "v8_pe3",
@@ -57,7 +59,8 @@
    "s1": 9253.2,
    "graves": [],
    "stickers": [],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.45
   }
  ]
 }
