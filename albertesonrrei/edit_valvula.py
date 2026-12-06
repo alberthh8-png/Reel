@@ -260,11 +260,12 @@ def main(d):
                                 brillo=ROJO)
 
     salida = os.path.join(d, "video_sin_audio.mp4")
-    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
+    solo_audio = "--audio" in sys.argv and os.path.exists(salida)
+    ff = None if solo_audio else subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "17",
                            "-pix_fmt", "yuv420p", salida], stdin=subprocess.PIPE)
     idx_leido, actual = -1, None
-    for n in range(nf):
+    for n in (range(0) if solo_audio else range(nf)):
         t = n / FPS
         if t < T_VID:
             s = src_de(m, t)
@@ -317,8 +318,9 @@ def main(d):
                            angulo=-6)
         subs(pil, grupos, t)
         ff.stdin.write(cv2.cvtColor(np.asarray(pil.convert("RGB")), cv2.COLOR_RGB2BGR).tobytes())
-    ff.stdin.close()
-    ff.wait()
+    if ff:
+        ff.stdin.close()
+        ff.wait()
 
     # ---------- audio ----------
     sr = 44100
@@ -336,16 +338,7 @@ def main(d):
         x = x[:max(0, N - i)]
         mezcla[i:i + len(x)] += x * vol
 
-    # sonido original (herramientas, suspiros) siguiendo el mapa de tiempos
-    orig = leer(os.path.join(d, "valvula.mp4"))
-    tt = np.arange(int(T_VID * sr)) / sr
-    src = np.array([src_de(m, x) if src_de(m, x) is not None else -1 for x in tt[::441]])
-    src = np.repeat(src, 441)[:len(tt)]
-    ok = src >= 0
-    ii = np.clip((src * sr).astype(int), 0, len(orig) - 1)
-    o = np.zeros((len(tt), 2), np.float32)
-    o[ok] = orig[ii[ok]]
-    poner(o, 0, 0.55)
+    # sin el sonido original: acelerado/ralentizado metía chasquidos (queja de Albert, 6 dic)
     # música hasta el BOOM (se corta en seco) y vuelve triunfal con los aplausos
     mus = leer(os.path.join(d, "musica.mp3"))
     a = mus[:int(T_BOOM * sr)]
@@ -360,14 +353,25 @@ def main(d):
     ap = np.concatenate([ap, ap[int(1 * sr):]])   # alcanza hasta el final
     ap = ap[:int((T_TOTAL - T_BOOM - 0.3) * sr)]
     ap[-int(0.8 * sr):] *= np.linspace(1, 0, int(0.8 * sr))[:, None]
-    poner(ap, T_BOOM + 0.3, 0.6)
+    # los aplausos bajan cuando habla el narrador (a -14 dB), y suben solo en los huecos
+    hab = np.zeros(N, np.float32)
+    for nom, t0 in VOZ:
+        dur = json.load(open(os.path.join(d, "voz", f"{nom}.json")))["character_end_times_seconds"][-1]
+        hab[int((t0 - 0.15) * sr):int((t0 + dur + 0.2) * sr)] = 1
+    k = int(0.12 * sr)
+    hab = np.convolve(hab, np.ones(k) / k, mode="same")
+    i0 = int((T_BOOM + 0.3) * sr)
+    g = 1 - 0.8 * hab[i0:i0 + len(ap)]
+    ap = ap * g[:len(ap), None]
+    poner(ap, T_BOOM + 0.3, 0.38)
     wh = leer(os.path.join(d, "whoosh.mp3"))
     for tz, _, _, corte in zs:
         if corte and 0.5 < tz < T_BOOM - 0.1:
             poner(wh, tz - 0.15, 0.25)
     for nom, t0 in VOZ:
-        poner(leer(os.path.join(d, "voz", f"{nom}.mp3")), t0, 1.0)
+        poner(leer(os.path.join(d, "voz", f"{nom}.mp3")), t0, 1.25)
     wav = os.path.join(d, "mezcla.f32")
+    mezcla *= 0.7 / max(0.7, float(np.abs(mezcla).max()))   # margen para que no sature
     mezcla.astype(np.float32).tofile(wav)
     final = os.path.join(d, "valvula_edit.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", salida, "-f", "f32le", "-ar", str(sr), "-ac", "2", "-i", wav,
