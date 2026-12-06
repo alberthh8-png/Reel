@@ -4,7 +4,8 @@ import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "vod6"))
 from comun import preparar
 
-segs = [   # ~25 min (Albert, 6 dic): persecuciones enteras, con planteamiento y desenlace
+# Albert (6 dic): la parte de GTA da para DOS largos de ~13 min, cada uno con UNA historia (título y miniatura claros)
+segs1 = [   # 1) "Robo 3 bancos y me escapo en barco": atracos, persecuciones, barcos y la avioneta
     ("Un NPC me graba el coche sin permiso", 790.4, 822.0),
     ("", 263.4, 298.3),                                             # saludo (después del 1.er capítulo)
     ("El atraco con purito y lanzagranadas", 860.3, 975.5),        # hasta la tía campeando la puerta
@@ -28,7 +29,10 @@ segs = [   # ~25 min (Albert, 6 dic): persecuciones enteras, con planteamiento y
     ("", 4957.8, 4968.4),                                           # revienta la gasolinera
     ("Aterrizaje forzoso", 5020.1, 5065.0),
     ("", 5094.3, 5096.7),                                           # "el camión me ha salvado la puta vida"
+]
+segs2 = [   # 2) "Arranco una caja fuerte con el coche": la caja, el helicóptero, el porro y Jason inmortal
     ("Arranco una caja fuerte con el coche", 6399.1, 6419.9),
+    ("", 263.4, 298.3),                                             # saludo (después del 1.er capítulo)
     ("", 6484.6, 6501.5),                                           # los ciclistas
     ("", 6587.5, 6607.9),                                           # "¿por qué llevo un ciclista muerto?"
     ("Tres toneladas de caja fuerte… para esto", 6907.5, 6954.1),
@@ -46,8 +50,6 @@ segs = [   # ~25 min (Albert, 6 dic): persecuciones enteras, con planteamiento y
     ("Jason es inmortal", 10568.3, 10636.8),
     ("Así se paran las obras", 11351.8, 11388.0),
 ]
-# gancho: "Me voy a llevar tu puta casa entera" (voz grave), luego lo más bestia
-avance = [(6416.4, 6418.6), (10595.0, 10597.0), (3942.3, 3946.2), (6492.0, 6495.5, False)]
 graves = [(818, "aparta", "mierda"), (937, "todo", "suelo"), (1060, "gilipollas", "atracando"),
           (1361, "que", "mujer"), (2075, "toma", "culona"), (3198, "buah", "culero"), (3667, "oh", "pobrecitos"),
           (3727, "quiero", "mismo"), (3942, "joder", "coche"), (4575, "yo", "muerte"), (4817, "huele", "dentro"),
@@ -55,6 +57,18 @@ graves = [(818, "aparta", "mierda"), (937, "todo", "suelo"), (1060, "gilipollas"
           (6947, "en", "toneladas"), (7889, "estos", "secreto"), (9543, "te", "sexualidad"), (9979, "bueno", "robado"),
           (10388, "quítate", "asco"), (10497, "mcdonalds", "fbi"), (10595, "bueno", "chavales"),
           (11385, "y", "tanto")]
-preparar(segs, avance, graves, [], "ROBO 3 BANCOS Y ME ESCAPO EN BARCO",
-         "GTA 6: un gato, un barco hundido, una caja fuerte de 2 toneladas y Jason inmortal",
+
+
+def de(segs):
+    return [g for g in graves if any(a - 1 <= g[0] <= b for _, a, b in segs)]
+
+
+# gancho de cada uno: su frase más potente con voz grave y luego lo más bestia
+avance1 = [(3198.0, 3200.8), (3667.2, 3670.0), (5050.3, 5053.8), (1319.2, 1321.9)]
+avance2 = [(6416.4, 6418.6), (6590.1, 6592.0), (10595.0, 10597.0), (10616.2, 10619.0)]
+preparar(segs1, avance1, de(segs1), [], "ROBO 3 BANCOS Y ME ESCAPO EN BARCO",
+         "GTA 6: un puro, un gato, toda la policía de Leonida y una avioneta de mierda",
          "marco_gta6_oficial.png", "gta")
+preparar(segs2, avance2, de(segs2), [], "ARRANCO UNA CAJA FUERTE CON EL COCHE",
+         "GTA 6: un ciclista muerto, un perrito, un porro con Lucía y Jason inmortal",
+         "marco_gta6_oficial.png", "gta2")

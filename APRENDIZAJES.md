@@ -144,6 +144,9 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Título = UNA historia concreta** (como un Short), nunca "directo N". **Título y miniatura cuentan la misma historia** (en el 4.º directo no coincidían).
 - **Capítulos en la descripción:** calcularlos con la duración real de cada tramo (avance primero, luego s00, s01…).
 
+- **Prueba (6 dic, 8.º directo): DOS largos de ~13 min en vez de uno de 25** cuando el directo da para mucho (3 h de GTA con mucha acción), cada uno con UNA historia para el título y la miniatura: "Robo 3 bancos y me escapo en barco" (14,7 min) y "Arranco una caja fuerte con el coche" (12 min). Motivo: los de 24-30 min retienen 3-16 % y el de 16 min con una historia, ~60 %. Comparar con vidIQ; si funciona, pasa a regla.
+- **Clips = solo locuras con acción** (Albert, 6 dic): persecuciones, tiroteos con la policía, barcos, helicópteros… con planteamiento y desenlace aunque duren 40-70 s. Lo de "charla" o más simple (la alarma, el NPC que graba, el perrito) va como fragmento rápido en el largo, no como clip. "Muchos clips se quedan flojos y no los acabo subiendo porque me parecen muy simples."
+
 ## 6. Miniaturas e historias
 - **Regla de Albert (30 nov): miniaturas SIN TEXTO.** El frame más épico y luminoso, muy revelado (nitidez, luz, sombras levantadas, saturación ×1,45, tono cálido, bloom, viñeta; borrar avisos del HUD con cv2.inpaint), y **su cara recortada e integrada** en un personaje o un coche, **sin contorno blanco**, algo más grande que la cabeza real.
   - Recorte: `recortar_cabeza.py FOTOGRAMA_CAM salida.png x0,y0,x1,y1` (recorte ajustado a la cabeza; MediaPipe selfie_multiclass con ai-edge-litert). Ejemplo: `configs/vod4/miniatura_porsche_cabeza.py`.
