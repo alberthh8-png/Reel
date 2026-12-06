@@ -26,6 +26,16 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 - Clips de consola sin su voz: sonido original del juego en estéreo, sin efectos. Si el juego quedó muy bajo, sin audio.
 - Escenas de noche: `"brillo": 1.7`. Recopilaciones: un título fijo y `"alejar": 1.25`.
 
+## Vídeos de la obra (su trabajo de fontanero) · fórmula aprobada el 6 dic
+Plantilla: `albertesonrrei/edit_valvula.py` (✅ "El mejor fontanero de Andorra vs una válvula", 64 s). Los próximos vídeos de la obra se hacen **igual**:
+- **Narrador con mala leche** (ElevenLabs, voz "Leónidas" `YKrm0N1EAM9Bw27j8kuD`, castellano ronco, `speed 1.15`) que habla de él en tercera persona y lo insulta ("el Alberte", "este puto inútil", "este mono con pocas capacidades", "mira la cara de gilipollas…"), con humor de documental. Él suele proponer frases: se usan tal cual.
+- **Que se vea la situación:** plano entero casi todo el rato (vídeo a lo alto, lados desenfocados), los intentos y fallos a velocidad real o ×1,5-2, y **zooms suaves (×1,4-1,8) solo en momentos clave**: cada intento fallido, cuando algo cede poco a poco, su cara con el insulto, alternando objeto ↔ su cara.
+- **Clímax:** cámara lenta, congelado con golpe de zoom, destello, la **música épica se corta en seco**, ¡BOOM! y texto ("¡ABIERTA!").
+- **Final:** su cara de reacción → aplausos + **montaje de público aplaudiendo** (IA, Higgsfield) con su cara en un círculo, y cierre del narrador **"Y dale like, para que este puto inútil no pierda su trabajo"** con el título "DALE LIKE 👍".
+- **Audio:** sin el audio original si se cambia la velocidad (mete chasquidos); música épica (ElevenLabs), aplausos bajos que se apartan cuando habla el narrador, narrador claro por encima de todo.
+- Título fijo arriba en su propia franja (no tapar lo importante), subtítulos karaoke del narrador con puntitos. ~45-65 s; sobre todo para TikTok e Instagram.
+- **El narrador también se usará en los clips normales** (deseo de Albert, 6 dic): proponerlo en los bocetos de los clips del directo.
+
 ## Vídeo largo de YouTube
 - **UN SOLO vídeo largo por directo** (el del mejor juego; cambio del 3 dic con datos de vidIQ: los largos tienen 2-40 visitas, el esfuerzo va a los Shorts). Si Albert pide el del otro juego, se hace.
 - **Un juego por vídeo, de 12 a 16 min**, solo lo mejor. **Avance de 10-15 s** con los momentos más bestias, **sin saludo delante**: se entra ya en la acción y el saludo de su directo va **después del primer capítulo** (la mitad se iba en el primer minuto). Luego capítulos y zoom al chat (máximo 2 por tramo) (`albertesonrrei/largo_directo.py`).
