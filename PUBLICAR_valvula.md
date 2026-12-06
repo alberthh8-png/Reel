@@ -1,4 +1,4 @@
-# El mejor fontanero de Andorra vs una válvula (~60 s) · vida real · ⭐ sobre todo TikTok e Instagram
+# El mejor fontanero de Andorra vs una válvula (~64 s) · vida real · ⭐ sobre todo TikTok e Instagram
 
 Vídeo de su trabajo (3 dic) con narrador con mala leche, zooms válvula ↔ cara, música épica, ¡BOOM! y aplausos.
 Archivo: `valvula_edit.mp4` (1080x1920). En TikTok funciona mejor su vida real: subirlo allí primero.

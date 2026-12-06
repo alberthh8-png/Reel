@@ -24,7 +24,7 @@ W, H, FPS = 1080, 1920, 30
 SW, SH = 720, 1280
 AMARILLO, BLANCO, ROJO = (255, 210, 63), (255, 255, 255), (235, 40, 60)
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
-CENSURA = {"puta": "p•ta", "mierda": "m•••da", "culo": "c•lo", "gilipollas": "g•lipollas"}
+CENSURA = {"puta": "p•ta", "puto": "p•to", "mierda": "m•••da", "culo": "c•lo", "gilipollas": "g•lipollas"}
 
 # (src0, src1, velocidad) en orden; congelado = velocidad 0 con duración en src1
 TRAMOS = [   # v2 (6 dic): más largo y casi todo a velocidad real para que se vean los intentos
@@ -48,8 +48,8 @@ I_ABRE = 12          # índice del tramo a cámara lenta: al acabar, BOOM
 ENT = None           # plano entero (sin zoom)
 ROJA, AZUL, CARA, CARA_FIN = (530, 70), (232, 70), (400, 1110), (390, 830)
 # (archivo de voz, inicio)
-VOZ = [("n0", 0.1), ("n8", 6.45), ("n1", 10.25), ("n2", 15.5), ("n3", 21.0), ("n9", 25.8), ("n4", 34.0),
-       ("n5", 44.2), ("n6", 49.2), ("n7", 53.7)]
+VOZ = [("n0", 0.1), ("n10", 6.5), ("n2", 15.5), ("n3", 21.0), ("n11", 25.5), ("n4", 34.8),
+       ("n5", 44.2), ("n6", 49.2), ("n7", 53.7), ("n12", 58.9)]
 
 
 def mapa_tiempos():
@@ -78,10 +78,12 @@ def zooms(T_BOOM):
     """(t, (cx, cy), z, corte); z=0 → plano entero. corte=True: salto seco; si no, transición suave."""
     return [
         (0.0, ENT, 0, True),
-        (6.0, CARA, 1.5, True), (7.2, ENT, 0, True),
+        (4.0, ROJA, 1.4, True), (5.2, CARA, 1.5, True), (6.5, ROJA, 1.4, True), (7.6, ENT, 0, True),
         (13.0, ROJA, 1.4, True), (18.2, ROJA, 1.8, False), (18.7, CARA, 1.5, True), (19.7, ENT, 0, True),
+        (20.3, ROJA, 1.4, True), (21.8, ENT, 0, True),
         (29.6, AZUL, 1.5, True), (31.6, AZUL, 1.8, False), (32.0, ENT, 0, True),
-        (34.0, CARA, 1.6, True), (38.7, CARA, 2.0, False), (38.9, ENT, 0, True),
+        (32.4, AZUL, 1.4, True), (33.8, ENT, 0, True),
+        (34.8, CARA, 1.6, True), (39.5, CARA, 2.0, False), (39.7, ENT, 0, True),
         (44.0, AZUL, 1.5, True), (45.2, CARA, 1.6, True), (46.0, AZUL, 1.6, True), (47.0, AZUL, 1.8, True),
         (T_BOOM, AZUL, 2.2, False), (T_BOOM + 0.001, AZUL, 2.5, True),
         (T_BOOM + 0.6, CARA_FIN, 1.2, True),
@@ -253,6 +255,7 @@ def main(d):
 
     t_sup = titulo(["EL MEJOR FONTANERO", "DE ANDORRA", "VS UNA VÁLVULA"], "🔧", 78)
     t_fin = titulo(["ETIQUETA A TU", "FONTANERO", "DE CONFIANZA"], "👇", 78)
+    t_like = titulo(["DALE LIKE", "PARA QUE NO PIERDA", "SU TRABAJO"], "👍", 78)
     boom_txt = texto_con_estilo("¡ABIERTA!", fuente(170), AMARILLO + (255,), borde=14, color_borde=(0, 0, 0),
                                 brillo=ROJO)
 
@@ -286,7 +289,7 @@ def main(d):
                 img = cv2.addWeighted(img, 0.35, np.full_like(img, 255), 0.65, 0)
         else:
             # montaje de público + su cara en un círculo
-            pf = pub_frames[min(len(pub_frames) - 1, int((t - T_PUB) * 24))] if pub_frames else np.zeros((H, W, 3), np.uint8)
+            pf = pub_frames[min(len(pub_frames) - 1, int((t - T_PUB) / (T_TOTAL - T_PUB) * len(pub_frames)))] if pub_frames else np.zeros((H, W, 3), np.uint8)
             ph, pw = pf.shape[:2]
             esc = max(W / pw, H / ph)
             pf = cv2.resize(pf, (int(pw * esc) + 1, int(ph * esc) + 1))
@@ -303,7 +306,7 @@ def main(d):
 
         pil = Image.fromarray(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)).convert("RGBA")
         # texto de arriba (siempre) y el final
-        capas = t_fin if t >= T_TOTAL - 4.5 else t_sup
+        capas = t_like if t >= VOZ[-1][1] - 0.2 else t_fin if t >= T_PUB + 1.5 else t_sup
         y = 78
         for cp in capas:
             pegar_centrado(pil, cp, W / 2, y)
@@ -348,12 +351,13 @@ def main(d):
     a = mus[:int(T_BOOM * sr)]
     a[-int(0.03 * sr):] *= np.linspace(1, 0, int(0.03 * sr))[:, None]
     poner(a, 0, 0.32)
-    vuelta = mus[int(49 * sr):int((49 + T_TOTAL - T_BOOM - 1.2) * sr)].copy()
+    vuelta = mus[int(46 * sr):int((46 + T_TOTAL - T_BOOM - 1.2) * sr)].copy()
     vuelta *= np.minimum(1, np.arange(len(vuelta)) / (1.0 * sr))[:, None]
     vuelta[-int(1.0 * sr):] *= np.linspace(1, 0, int(1.0 * sr))[:, None]
     poner(vuelta, T_BOOM + 1.2, 0.22)
     poner(leer(os.path.join(d, "boom.mp3")), T_BOOM - 0.05, 1.0)
     ap = leer(os.path.join(d, "aplausos.mp3"))
+    ap = np.concatenate([ap, ap[int(1 * sr):]])   # alcanza hasta el final
     ap = ap[:int((T_TOTAL - T_BOOM - 0.3) * sr)]
     ap[-int(0.8 * sr):] *= np.linspace(1, 0, int(0.8 * sr))[:, None]
     poner(ap, T_BOOM + 0.3, 0.6)
