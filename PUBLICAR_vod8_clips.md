@@ -1,89 +1,113 @@
-# Shorts del 8.º directo (5-6 dic, "SE ME HA RANDOMIZADO EL GTA 6")
+# Shorts del 8.º directo (5-6 dic, "SE ME HA RANDOMIZADO EL GTA 6") · clips de ACCIÓN
 
-**2 Shorts al día: 19:00 y 21:30 (España).** En YouTube Shorts, el archivo normal. En **TikTok e Instagram**, los que tienen versión **📱 pantalla partida**, en esa versión.
-En YouTube Studio, pon a cada Short de GTA como "vídeo relacionado" el largo de este directo cuando esté subido.
+**2 Shorts al día: 19:00 y 21:30 (España).** En YouTube Shorts, el archivo normal. En **TikTok e Instagram**, el porro en su versión **📱 pantalla partida**.
+**Vídeo relacionado** en YouTube Studio: los de bancos, barcos, avioneta y huida → largo 1 *"Robo 3 BANCOS y me escapo en BARCO"*; los de la caja fuerte, el helicóptero, el porro, la gallina y Jason → largo 2 *"Arranco una CAJA FUERTE con el COCHE"*.
 
 **Comentario fijado** (en todos, cambiando la pregunta):
 `👇 [PREGUNTA] · Cada día clips nuevos, pelotuditos: suscríbete 🤝 · Directos en Twitch → twitch.tv/albertesonrrei`
 
-**Línea del directo** (va en todas las descripciones de YouTube):
+**Línea del directo** (en todas las descripciones de YouTube):
 `🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei`
 
 ## 📅 Orden de publicación
 | Día | 19:00 | 21:30 |
 |---|---|---|
-| 1 | Escondido bajo el agua | Microclip 400 horas |
-| 2 | Gato 📱 | Microclip atraco limpio |
-| 3 | Jason inmortal | Microclip fakes (RL) |
-| 4 | Gallina | NPC graba el coche |
-| 5 | Perrito 📱 | Microclip atraco fallido |
-| 6 | Caja fuerte | Lucía abandonada |
-| 7 | Muertos abrazados | Top 3 (cuando esté) |
+| 1 | Puro y lanzagranadas | Microclip 400 horas |
+| 2 | Rápidos y Furiosos | Microclip atraco limpio |
+| 3 | Jason inmortal | Persecución en barco |
+| 4 | Helicóptero | Microclip fakes (RL) |
+| 5 | Porro con Lucía 📱 | Titanic |
+| 6 | Avioneta con tiroteo | Gallina |
+| 7 | Aterrizaje forzoso | Caja fuerte |
+| 8 | Lanzagranadas y abrazados | Microclip atraco fallido |
 
 ---
 
-## 1. Escondido bajo el agua (~25 s)
-**YouTube Shorts:** `Me escondo de la policía debajo del agua en GTA 6 🌊👮 #gta6 #shorts #gaming`
-**Descripción:** `Hundo el barco y me quedo buceando hasta que la policía se canse 🌊 ¿Funciona o no? 👇` + línea del directo + `#gta6 #shorts #gaming`
-**TikTok:** `el mejor escondite de GTA 6 🌊👮 #gta6 #gta #humor #gaming #parati`
-**Instagram:** `Me escondo de la policía debajo del agua en GTA 6 🌊 Envíaselo al que siempre se escapa 👇 #gta6 #gta #gaming #humorgamer #twitch`
-**Pregunta:** ¿Cuál es vuestro mejor escondite en GTA 6?
+## Puro y lanzagranadas (~68 s)
+**YouTube Shorts:** `Atraco un banco fumando un puro… y con un LANZAGRANADAS en GTA 6 💥🚬 #gta6 #shorts #gaming`
+**Descripción:** `Primero el purito, luego la mascarita y luego el lanzagranadas 🚬💥 Y detrás de la puerta, una campera del Call of Duty 💀 ¿Cómo atracáis vosotros? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `cómo se atraca un banco en GTA 6 (paso a paso) 🚬💥 #gta6 #gta #humor #gaming #parati`
+**Instagram:** `Atraco un banco en GTA 6 fumando un puro y con un lanzagranadas 🚬💥 Envíaselo al que siempre entra a lo loco 👇 #gta6 #gta #gaming #humorgamer #twitch`
+**Pregunta:** ¿Sigilo o puro y lanzagranadas?
 
-## 2. Gato (~22 s) · 📱 pantalla partida en TikTok/IG
-**YouTube Shorts:** `Me pongo a acariciar un gato en mitad de un atraco en GTA 6 🐈 #gta6 #shorts #gaming`
-**Descripción:** `Prioridades: primero el gato, luego el dinero 🐈💰 ¿Tú también lo habrías acariciado? 👇` + línea del directo + `#gta6 #shorts #gaming`
-**TikTok:** `prioridades en un atraco: el gato 🐈 #gta6 #gta #gatos #humor #parati`
-**Instagram:** `En mitad del atraco aparece un gato y… prioridades 🐈 Etiqueta al que haría lo mismo 👇 #gta6 #gta #gatos #gaming #twitch`
-**Pregunta:** ¿Dinero o gato?
+## Rápidos y Furiosos (~66 s)
+**YouTube Shorts:** `Me escapo del banco en GTA 6 como en Rápidos y Furiosos 🚗🔥 #gta6 #shorts #gaming`
+**Descripción:** `Acaricio al gato del banco, salgo tan tranquilo… y 5 estrellas con los frenos ardiendo 🔥 ¿Os ha salido alguna huida así? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `solo quería invitar a comer a mi mujer 🚗🔥 #gta6 #gta #humor #gaming #parati`
+**Instagram:** `Me escapo del banco en GTA 6 como en Rápidos y Furiosos 🚗🔥 Etiqueta a tu Toretto 👇 #gta6 #gta #gaming #humorgamer #twitch`
+**Pregunta:** ¿Toretto o Albert?
 
-## 3. Jason inmortal (~42 s, alargado a petición de Albert)
+## Persecución en barco (~55 s)
+**YouTube Shorts:** `Huyo de la policía en barco y los arrollo a todos en GTA 6 🚤💥 #gta6 #shorts #gaming`
+**Descripción:** `Salgo del banco corriendo al barco y las patrulleras detrás… los arrollo, chaval 🚤💥 ¿Mar o tierra para huir? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `los arrollo, chaval 🚤💥 #gta6 #gta #humor #gaming #parati`
+**Instagram:** `Huyo de la policía en barco en GTA 6 y los arrollo a todos 🚤💥 Etiqueta a tu copiloto 👇 #gta6 #gta #gaming #humorgamer #twitch`
+**Pregunta:** ¿Huida por mar o por tierra?
+
+## Helicóptero (~63 s)
+**YouTube Shorts:** `Huyo en helicóptero de toda la policía de GTA 6… y dejo tirada a Lucía 🚁💰 #gta6 #shorts #gaming`
+**Descripción:** `Hay que volar bajo… y al aterrizar, Lucía seguía dentro 💀 ¿Lucía o el dinero? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `Lucía o el dinero 🚁💰 #gta6 #lucia #gta #humor #parati`
+**Instagram:** `Huyo en helicóptero de toda la policía de Leonida 🚁 y elijo el dinero antes que a Lucía 💰 Etiqueta a tu pareja 👇 #gta6 #lucia #gta #gaming #twitch`
+**Pregunta:** ¿Lucía o el dinero?
+
+## Porro con Lucía (~39 s) · 📱 pantalla partida en TikTok/IG
+**YouTube Shorts:** `Le paso el porro a Lucía en GTA 6 🌿😂 #gta6 #shorts #lucia`
+**Descripción:** `Parecemos dos colegas en el parque con 17 años 🌿 ¿Sabíais que se podía hacer esto? 👇` + línea del directo + `#gta6 #shorts #lucia`
+**TikTok:** `GTA 6 te deja pasarle el porro a Lucía 🌿😂 #gta6 #lucia #gta #humor #parati`
+**Instagram:** `Le paso el porro a Lucía en GTA 6 🌿 Envíaselo a tu colega del parque 👇 #gta6 #lucia #gta #gaming #twitch`
+**Pregunta:** ¿Sabíais que se podía hacer esto?
+
+## Titanic (~52 s)
+**YouTube Shorts:** `Les hundo todos los barcos a la policía en GTA 6 🚢💀 #gta6 #shorts #gaming`
+**Descripción:** `Sin balas pero con granadas… se hunden como el Titanic, pobrecitos 🚢 ¿Cuántas estrellas aguantáis vosotros? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `se hunden como el Titanic, pobrecitos 🚢💀 #gta6 #gta #humor #gaming #parati`
+**Instagram:** `Les hundo todos los barcos a la policía en GTA 6 🚢💀 Envíaselo al que siempre se queda sin balas 👇 #gta6 #gta #gaming #humorgamer #twitch`
+**Pregunta:** ¿Cuántas estrellas aguantáis?
+
+## Avioneta con tiroteo (~56 s)
+**YouTube Shorts:** `Me escapo en una avioneta mientras nos disparan en GTA 6 ✈️💥 #gta6 #shorts #gaming`
+**Descripción:** `La avioneta huele a pedo, nos disparan y revienta la gasolinera ✈️💥 ¿Avión o helicóptero para huir? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `dispara, culona ✈️💥 #gta6 #gta #humor #gaming #parati`
+**Instagram:** `Me escapo en una avioneta mientras nos disparan en GTA 6 ✈️💥 Etiqueta a tu copiloto 👇 #gta6 #gta #gaming #humorgamer #twitch`
+**Pregunta:** ¿Avión o helicóptero?
+
+## Aterrizaje forzoso (~39 s)
+**YouTube Shorts:** `Aterrizaje forzoso en GTA 6… y me salva un camión ✈️🚛 #gta6 #shorts #gaming`
+**Descripción:** `Aquí hay skills y lo demás es tontería ✈️🚛 ¿Lo habríais aterrizado mejor? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `aquí hay skills y lo demás es tontería ✈️🚛 #gta6 #gta #humor #gaming #parati`
+**Instagram:** `Aterrizaje forzoso en GTA 6 y me salva un camión ✈️🚛 Envíaselo al peor piloto que conozcas 👇 #gta6 #gta #gaming #humorgamer #twitch`
+**Pregunta:** ¿Lo habríais aterrizado mejor?
+
+## Jason inmortal (~42 s, alargado a petición de Albert)
 **YouTube Shorts:** `Jason se tira del helicóptero… y se levanta como si nada en GTA 6 😳 #gta6 #shorts #gaming`
 **Descripción:** `Ya le estaba buscando novio a Lucía… y Jason se levanta rascándose la barba 😳 ¿Bug o Jason es Terminator? 👇` + línea del directo + `#gta6 #shorts #gaming`
 **TikTok:** `Jason es Terminator y nadie me lo dijo 😳 #gta6 #gta #jason #humor #parati`
 **Instagram:** `Jason se cae del helicóptero y… ¿Terminator? 😳 ¿Bug o realismo? 👇 #gta6 #gta #gaming #humorgamer #twitch`
 **Pregunta:** ¿Bug o Jason es inmortal?
 
-## 4. Gallina (~24 s)
+## Gallina (~24 s)
 **YouTube Shorts:** `Le regalo una gallina a Lucía y me ponen estrellas en GTA 6 🐔🚔 #gta6 #shorts #gaming`
 **Descripción:** `Por matar una gallina me buscan… entonces McDonald's debería estar en busca y captura 🐔 ¿Tiene sentido? 👇` + línea del directo + `#gta6 #shorts #gaming`
 **TikTok:** `GTA 6 es más estricto con las gallinas que con los atracos 🐔🚔 #gta6 #gta #humor #gaming #parati`
 **Instagram:** `Le regalo una gallina a Lucía y la policía viene a por mí 🐔🚔 Envíaselo a quien no se lo cree 👇 #gta6 #gta #gaming #humorgamer #twitch`
 **Pregunta:** ¿Estrellas por una gallina? ¿En serio, Rockstar?
 
-## 5. NPC graba el coche (~21 s)
-**YouTube Shorts:** `Un NPC me graba el coche sin permiso en GTA 6 📱😤 #gta6 #shorts #gaming`
-**Descripción:** `Los NPC de GTA 6 ya graban tu coche para TikTok 📱 ¿Qué le habrías hecho tú? 👇` + línea del directo + `#gta6 #shorts #gaming`
-**TikTok:** `los NPC de GTA 6 ya son tiktokers 📱💀 #gta6 #gta #npc #humor #parati`
-**Instagram:** `Un NPC me graba el coche sin permiso en GTA 6 📱 Etiqueta al que haría lo mismo 👇 #gta6 #gta #gaming #humorgamer #twitch`
-**Pregunta:** ¿Le habrías dejado grabar?
-
-## 6. Perrito (~21 s) · 📱 pantalla partida en TikTok/IG
-**YouTube Shorts:** `Le pego sin querer a un perro en GTA 6 y me siento fatal 🐶💔 #gta6 #shorts #gaming`
-**Descripción:** `Este juego juega con mis sentimientos 🐶💔 ¿A vosotros también os ha pasado? 👇` + línea del directo + `#gta6 #shorts #gaming`
-**TikTok:** `GTA 6 juega con mis sentimientos 🐶💔 #gta6 #gta #perros #humor #parati`
-**Instagram:** `Le pego sin querer a un perrito en GTA 6 y me siento fatal 🐶💔 Envíaselo al que quiere a los perros 👇 #gta6 #gta #perros #gaming #twitch`
-**Pregunta:** ¿Os ha pasado algo así en GTA 6?
-
-## 7. Caja fuerte (~21 s)
+## Caja fuerte (~21 s)
 **YouTube Shorts:** `Arranco una caja fuerte con el coche… y me llevo un ciclista en GTA 6 🚲💀 #gta6 #shorts #gaming`
 **Descripción:** `Robo una caja fuerte de dos toneladas arrastrándola con el coche… y acabo con un ciclista encima 🚲 ¿Qué habrías hecho tú? 👇` + línea del directo + `#gta6 #shorts #gaming`
 **TikTok:** `eso por no ir por el carril bici 🚲💀 #gta6 #gta #humor #gaming #parati`
 **Instagram:** `Arranco una caja fuerte con el coche en GTA 6… y me llevo un ciclista 🚲💀 Etiqueta al que conduce así 👇 #gta6 #gta #gaming #humorgamer #twitch`
 **Pregunta:** ¿Cómo la habrías robado tú?
 
-## 8. Lucía abandonada (~19 s)
-**YouTube Shorts:** `Dejo tirada a Lucía para salvar el dinero en GTA 6 💰💔 #gta6 #shorts #lucia`
-**Descripción:** `Lucía o el dinero… y elegí el dinero 💰 ¿Tú qué habrías hecho? 👇` + línea del directo + `#gta6 #shorts #lucia`
-**TikTok:** `Lucía o el dinero 💰💔 #gta6 #lucia #gta #humor #parati`
-**Instagram:** `Dejo tirada a Lucía para salvar el dinero en GTA 6 💰💔 Etiqueta a tu pareja 👇 #gta6 #lucia #gta #gaming #twitch`
-**Pregunta:** ¿Lucía o el dinero?
-
-## 9. Lanzagranadas y muertos abrazados (~31 s)
+## Lanzagranadas y abrazados (~31 s)
 **YouTube Shorts:** `Entro al banco con un lanzagranadas… y estos dos mueren abrazados en GTA 6 💔📸 #gta6 #shorts #gaming`
 **Descripción:** `Después del lanzagranadas… estos dos se amaban en secreto 💔 ¿Os ha pasado algo así? 👇` + línea del directo + `#gta6 #shorts #gaming`
 **TikTok:** `se amaban en secreto 💔📸 #gta6 #gta #humor #gaming #parati`
 **Instagram:** `Estos dos murieron abrazados en mi atraco en GTA 6 💔 Envíaselo a tu pana del alma 👇 #gta6 #gta #gaming #humorgamer #twitch`
 **Pregunta:** ¿Selfie o respeto?
+
+---
 
 ---
 ## ⚡ Microclips
