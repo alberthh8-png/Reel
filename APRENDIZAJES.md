@@ -201,6 +201,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Largo de GTA "Atraco un BANCO con un LANZAGRANADAS" v3 (16:31, 4 dic) con todas sus correcciones; en Drive (`1EKidu_DoV0X10Zk2Ij4VWfgbO6zgovWq`). Largo de RL opcional.
   - 17 Shorts + 3 en pantalla partida, rehechos el 4 dic (vórtice con la voz grave, ~20 s). Textos y orden de publicación en `PUBLICAR_vod7_clips2.md`; largos en `PUBLICAR_vod7_largos.md`.
   - Historia de anuncio: `configs/vod7/historia_gta_lanzagranadas.jpg`.
+- **8.º directo (5-6 dic, 23:00, "SE ME HA RANDOMIZADO EL GTA 6", 4 h 25 min, VOD `v2950413591`):** la grabación local de OBS falló: los dos archivos del Drive (`2026-12-05 23-00-57.mp4` y `.mkv`, ~10 GB cada uno) son **solo la cámara, grabada boca abajo** (girar 180°), y el audio de sus 4 pistas está casi vacío (la pista 1 solo suena los primeros 10 min; las otras, ~22 min sueltos). El mkv además está dañado. Se usó el **VOD de Twitch** para la partida y el audio, y la cámara local (girada y sincronizada) para la cara nítida. Pendiente revisar con Albert en OBS: que la grabación sea de la escena completa y que las pistas suenen (abrirlo en VLC).
 - **Directo del 5 dic:** no se grabó en local (OBS no graba solo al emitir; ya lo ha configurado). Se hace con el VOD de Twitch en una sesión nueva.
 
 ## 11. Pendiente
