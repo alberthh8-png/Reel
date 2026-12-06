@@ -115,6 +115,45 @@ def vortice(img, k, cara=None, radio=0.42):
                                      borderMode=cv2.BORDER_REFLECT))
 
 
+EFECTO = "vortice"      # efecto de la cara en la voz grave; Albert (6 dic) quiere que vaya cambiando de un clip a otro
+EFECTOS = ("vortice", "aplastar", "vortice_lado", "bulto", "chupar", "ondas")
+
+
+def efecto_cara(img, t, efecto=None, centro=(0.5, 0.45), radio=0.5):
+    """Deforma su cara; t = intensidad 0-1 (sube y baja con la frase grave). Efectos:
+    vortice (espiral en el centro) · vortice_lado (espiral descentrada: se retuerce media cara) ·
+    aplastar (cara aplastada de arriba abajo y ensanchada) · bulto (cara hinchada, ojo de pez) ·
+    chupar (cara chupada hacia dentro) · ondas (cara ondulando como en un espejo de feria)."""
+    efecto = efecto or EFECTO
+    if t <= 0.01:
+        return img
+    if efecto == "vortice":
+        return vortice(img, VORTICE * t, centro, radio)
+    if efecto == "vortice_lado":
+        return vortice(img, 0.36 * t, (centro[0] - 0.15, centro[1] + 0.05), radio * 0.75)
+    if efecto == "bulto":
+        return deformar(img, 0.6 * t, centro)
+    import cv2
+    a = np.asarray(img)
+    h, w = a.shape[:2]
+    cx, cy, R = w * centro[0], h * centro[1], min(w, h) * radio
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    dx, dy = xx - cx, yy - cy
+    r = np.sqrt(dx * dx + dy * dy) / R
+    g = np.where(r < 1, (1 - r ** 2) ** 2, 0).astype(np.float32)
+    if efecto == "aplastar":
+        mx, my = cx + dx * (1 - 0.4 * t * g), cy + dy * (1 + 1.1 * t * g)
+    elif efecto == "chupar":
+        f = 1 + 0.5 * t * g
+        mx, my = cx + dx * f, cy + dy * f
+    else:   # ondas
+        fase = t * 6.0
+        mx = xx + 0.05 * w * t * np.sin(yy / h * 2 * math.pi * 3 + fase) * (0.3 + g)
+        my = yy + 0.02 * h * t * np.sin(xx / w * 2 * math.pi * 2 + fase) * (0.3 + g)
+    return Image.fromarray(cv2.remap(a, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_CUBIC,
+                                     borderMode=cv2.BORDER_REFLECT))
+
+
 def cara_grande(src, p, cara=None, lado=None, zoom_base=0.85):
     """Recorte cuadrado de su cara (zoom) para las reacciones; p = progreso 0-1 del momento."""
     x0, y0, x1, y1 = CAM
@@ -135,8 +174,9 @@ def cargar_config(ruta):
     global MOMENTOS, TITULOS, FORMATO, CAM, CAM_ENTERA, DEFORMAR, CARA
     cfg = json.load(open(ruta))
     DEFORMAR = float(cfg.get("deformar", 0.0))
-    global VORTICE
+    global VORTICE, EFECTO
     VORTICE = float(cfg.get("vortice", VORTICE))
+    EFECTO = cfg.get("efecto", "vortice")
     if cfg.get("cara"):
         CARA = tuple(cfg["cara"])
     if cfg.get("cam"):  # posición de la cámara en el 1280x720 (cambia según la escena del directo)
@@ -486,11 +526,11 @@ class Editor:
             if FORMATO == "partida":
                 lado = W
                 cg = cara_grande(src, p, cara_m, lado, zoom_base=0.95).crop((0, (W - H_PC) // 2, W, (W - H_PC) // 2 + H_PC))
-                frame.paste(vortice(cg, kv, (0.5, 0.5), 0.75), (0, Y_PC))
+                frame.paste(efecto_cara(cg, kv / VORTICE if VORTICE else 0, centro=(0.5, 0.5), radio=0.75), (0, Y_PC))
             else:
                 y_ini, alto = (Y_J2, H_J2) if FORMATO == "juego" else (Y_JUEGO, H_JUEGO)
                 lado = min(W, alto)
-                cg = vortice(cara_grande(src, p, cara_m, lado), kv, (0.5, 0.45), 0.5)
+                cg = efecto_cara(cara_grande(src, p, cara_m, lado), kv / VORTICE if VORTICE else 0, centro=(0.5, 0.45), radio=0.5)
                 pop = ease_out_back(min(1, p / 0.12), 1.6)
                 if pop < 0.999:
                     cg = cg.resize((max(2, int(lado * pop)), max(2, int(lado * pop))), Image.LANCZOS)

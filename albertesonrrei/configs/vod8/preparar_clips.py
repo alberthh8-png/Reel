@@ -80,8 +80,12 @@ clips = {
     "m_fakes": (["EL ÚNICO CONSEJO DE ROCKET", "QUE TE PUEDO DAR:"], [
         M("v8_m4", 12267.0, 12282.2, antes=0.3, fin=12283.0)], False),
 }
+# efecto de la cara en la voz grave: va cambiando de un clip a otro (Albert, 6 dic)
+EFECTO = {"alarma": "vortice", "gato": "aplastar", "npc_graba": "vortice_lado", "caja_fuerte": "bulto",
+          "abrazados": "ondas", "lucia": "chupar", "gallina": "aplastar", "jason": "vortice_lado", "m_400h": "bulto",
+          "m_limpio": "ondas", "m_nunca": "aplastar"}
 for n, (tit, moms, partida) in clips.items():
-    cfg = {"titulos": tit, "formato": "juego", "cam": [45, 221, 261, 384], "cam_entera": True, "cara": [0.48, 0.38],
+    cfg = {"efecto": EFECTO.get(n, "vortice"), "titulos": tit, "formato": "juego", "cam": [45, 221, 261, 384], "cam_entera": True, "cara": [0.48, 0.38],
            "momentos": moms}
     json.dump(cfg, open(os.path.join(CFG, f"cfg_{n}.json"), "w"), ensure_ascii=False, indent=1)
     if partida:

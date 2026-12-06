@@ -107,11 +107,14 @@ def frames_vortice(src, ini, t, d, carpeta, extras):
                     "-q:v", "2", os.path.join(tmp, "f_%05d.jpg")], check=True)
     fs = sorted(os.listdir(tmp))
     lado = 820
+    # cada reacción con un efecto distinto, en rueda (Albert, 6 dic: que no sea siempre el vórtice)
+    ts = sorted(r[1] for r in extras.get("reacciones", []))
+    efecto = C.EFECTOS[(ts.index(t) if t in ts else int(t)) % len(C.EFECTOS)]
     for i, f in enumerate(fs):
         p = i / max(1, len(fs) - 1)
         im = Image.open(os.path.join(tmp, f)).convert("RGB")
-        kv = C.VORTICE * (C.ease_out_cubic(min(1, p / 0.7)) if p < 0.85 else (1 - p) / 0.15)
-        cg = C.vortice(C.cara_grande(im, p, cara, lado), kv, (0.5, 0.45), 0.5).convert("RGBA")
+        kt = C.ease_out_cubic(min(1, p / 0.7)) if p < 0.85 else (1 - p) / 0.15
+        cg = C.efecto_cara(C.cara_grande(im, p, cara, lado), kt, efecto, (0.5, 0.45), 0.5).convert("RGBA")
         esc = C.ease_out_back(min(1, p / 0.12), 1.6) if p < 0.9 else max(0.01, (1 - p) / 0.1)
         n = max(2, int(lado * esc))
         capa = Image.new("RGBA", (lado + 16, lado + 16), (0, 0, 0, 0))
