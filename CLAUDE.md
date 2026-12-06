@@ -60,6 +60,7 @@ Plantilla: `albertesonrrei/edit_valvula.py` (✅ "El mejor fontanero de Andorra 
 
 ## Técnica y archivos
 - **Los vídeos NO se suben a GitHub** (ver `.gitignore`): el repositorio ya pesa más de 5 GB. En git solo van scripts, configs, textos `PUBLICAR*.md` y miniaturas `.jpg`. Los vídeos se entregan por el chat (≤400 MB) o por **Google Drive** (originales, sin comprimir).
+- **Notas de tareas pendientes** en `APRENDIZAJES.md`: al terminar la tarea se borran (como mucho, una línea en el historial).
 - Lo de trabajo (VOD descargados, transcripciones, fotogramas) va en el scratchpad, no en el repo.
 - Credenciales (ElevenLabs, token de Drive): solo por el formulario seguro del entorno; nunca en el chat ni en el código.
 - No renderizar clips y vídeo largo a la vez (sin memoria). Renders largos en segundo plano con timeout de 2 h.
