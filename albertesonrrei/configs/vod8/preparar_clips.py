@@ -80,7 +80,7 @@ clips = {
     "caja_fuerte": (["ARRANCO UNA CAJA FUERTE", "CON EL COCHE EN GTA 6"], [
         M("v8_cf1", 6490.6, 6501.5, [(6499, "eso", "bici")], antes=0.3),
         M("v8_cf2", 6587.5, 6591.9, zooms=[6591.5], fin=6593.2)], False),
-    "abrazados": (["ENTRO AL BANCO CON UN LANZAGRANADAS…", "Y ESTOS DOS MUEREN ABRAZADOS"], [
+    "abrazados": (["ATRACO CON LANZAGRANADAS…", "Y ESTOS MUEREN ABRAZADOS"], [
         M("v8_ab0", 7641.9, 7657.1, antes=0.4, fin=7658.2),
         M("v8_ab2", 7877.4, 7880.9, antes=0.3, despues=0.6),
         M("v8_ab3", 7886.8, 7893.1, [(7889, "estos", "secreto")], zooms=[7893.0], antes=0.3, fin=7895.5)], False),
