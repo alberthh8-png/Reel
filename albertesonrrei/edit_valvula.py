@@ -27,22 +27,29 @@ EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 CENSURA = {"puta": "p•ta", "mierda": "m•••da", "culo": "c•lo", "gilipollas": "g•lipollas"}
 
 # (src0, src1, velocidad) en orden; congelado = velocidad 0 con duración en src1
-TRAMOS = [
+TRAMOS = [   # v2 (6 dic): más largo y casi todo a velocidad real para que se vean los intentos
     (0.0, 3.0, 1.0),     # su cara de funeral
-    (3.0, 5.5, 1.0),     # primer intento con la roja
-    (9.8, 11.0, 1.0),
-    (11.0, 20.5, 1.76),  # sigue con la roja
-    (20.5, 24.5, 0.78),  # la roja va cediendo
-    (33.0, 37.5, 0.94),  # la azul se mueve un poco
-    (41.0, 57.0, 3.08),  # llave grande
-    (57.0, 66.0, 3.0),
+    (3.0, 6.0, 1.0),     # agarra la roja... y se le escapa
+    (9.5, 12.0, 1.0),    # otra vez
+    (12.0, 17.0, 2.0),
+    (17.0, 24.5, 0.9),   # la roja va cediendo
+    (24.5, 33.0, 2.0),   # a por la azul, se le resbala
+    (33.0, 37.5, 1.0),   # la azul se mueve un poco
+    (37.5, 43.0, 1.5),
+    (43.0, 50.0, 1.5),   # llave grande
+    (50.0, 60.0, 2.0),
+    (60.0, 66.0, 1.5),
     (66.0, 67.6, 1.0),   # último intento
     (67.6, 68.5, 0.5),   # ¡se abre! a cámara lenta
     (68.5, 0.6, 0.0),    # congelado + BOOM
     (70.3, 72.3, 0.6),   # su cara al conseguirlo
 ]
+I_ABRE = 12          # índice del tramo a cámara lenta: al acabar, BOOM
+ENT = None           # plano entero (sin zoom)
 ROJA, AZUL, CARA, CARA_FIN = (530, 70), (232, 70), (400, 1110), (390, 830)
-VOZ = [0.2, 6.7, 13.1, 18.4, 22.9, 27.8, 34.0, 38.4]   # inicio de cada frase del narrador
+# (archivo de voz, inicio)
+VOZ = [("n0", 0.1), ("n8", 6.45), ("n1", 10.25), ("n2", 15.5), ("n3", 21.0), ("n9", 25.8), ("n4", 34.0),
+       ("n5", 44.2), ("n6", 49.2), ("n7", 53.7)]
 
 
 def mapa_tiempos():
@@ -68,18 +75,16 @@ def ease(x):
 
 
 def zooms(T_BOOM):
-    """(t, (cx, cy), z, corte) — corte=True: salto seco con whoosh; si no, transición suave."""
+    """(t, (cx, cy), z, corte); z=0 → plano entero. corte=True: salto seco; si no, transición suave."""
     return [
-        (0.0, CARA, 1.0, True), (3.0, CARA, 1.7, False),
-        (3.0, ROJA, 2.0, True), (5.5, CARA, 2.3, True),
-        (6.7, ROJA, 1.8, True), (8.5, CARA, 2.3, True), (9.5, ROJA, 2.2, True),
-        (12.1, ROJA, 2.6, False), (14.0, CARA, 2.4, True), (15.0, ROJA, 2.9, True),
-        (17.2, CARA, 2.2, True), (18.6, AZUL, 2.6, True),
-        (22.0, AZUL, 2.0, True), (23.2, CARA, 2.5, True), (27.2, CARA, 3.0, False),
-        (27.2, AZUL, 2.4, True), (27.95, CARA, 2.6, True), (28.7, AZUL, 2.5, True), (29.45, CARA, 2.8, True),
-        (30.2, AZUL, 2.4, True), (31.0, CARA, 2.8, True), (31.4, AZUL, 2.3, True),
-        (T_BOOM - 0.6, AZUL, 2.9, False), (T_BOOM, AZUL, 3.3, True),
-        (T_BOOM + 0.6, CARA_FIN, 1.45, True),
+        (0.0, ENT, 0, True),
+        (6.0, CARA, 1.5, True), (7.2, ENT, 0, True),
+        (13.0, ROJA, 1.4, True), (18.2, ROJA, 1.8, False), (18.7, CARA, 1.5, True), (19.7, ENT, 0, True),
+        (29.6, AZUL, 1.5, True), (31.6, AZUL, 1.8, False), (32.0, ENT, 0, True),
+        (34.0, CARA, 1.6, True), (38.7, CARA, 2.0, False), (38.9, ENT, 0, True),
+        (44.0, AZUL, 1.5, True), (45.2, CARA, 1.6, True), (46.0, AZUL, 1.6, True), (47.0, AZUL, 1.8, True),
+        (T_BOOM, AZUL, 2.2, False), (T_BOOM + 0.001, AZUL, 2.5, True),
+        (T_BOOM + 0.6, CARA_FIN, 1.2, True),
     ]
 
 
@@ -92,6 +97,8 @@ def zoom_en(zs, t):
     if act is None:
         return zs[0][1], zs[0][2]
     tz, c, z, _ = zs[act]
+    if z == 0:
+        return None, 0
     if act + 1 < len(zs) and not zs[act + 1][3]:
         tn, cn, zn, _ = zs[act + 1]
         k = ease((t - tz) / max(1e-3, tn - tz))
@@ -115,6 +122,18 @@ def recorte(img, c, z, alto=HV):
     y0 = min(max(c[1] - ch / 2, 0), SH - ch)
     M = np.array([[W / cw, 0, -x0 * W / cw], [0, alto / ch, -y0 * alto / ch]], np.float32)
     return cv2.warpAffine(img, M, (W, alto), flags=cv2.INTER_LINEAR)
+
+
+def entero(img):
+    """Todo el plano a lo alto, con los lados rellenos del propio vídeo desenfocado."""
+    h = HV
+    w = int(SW * h / SH)
+    fondo = cv2.GaussianBlur(cv2.resize(img, (W, int(SH * W / SW)))[:h], (0, 0), 25)
+    fondo = cv2.resize(fondo, (W, h))
+    fondo = (fondo * 0.55).astype(np.uint8)
+    x0 = (W - w) // 2
+    fondo[:, x0:x0 + w] = cv2.resize(img, (w, h), interpolation=cv2.INTER_AREA)
+    return fondo
 
 
 def con_franja(video):
@@ -150,8 +169,8 @@ def titulo(lineas, emo=None, tam=78):
 def cargar_palabras(d):
     """Palabras del narrador con tiempos de salida (a partir de la alineación de ElevenLabs)."""
     out = []
-    for i, t0 in enumerate(VOZ):
-        al = json.load(open(os.path.join(d, "voz", f"n{i}.json")))
+    for nom, t0 in VOZ:
+        al = json.load(open(os.path.join(d, "voz", f"{nom}.json")))
         chars, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
         pal, a = "", None
         bloque = []
@@ -204,8 +223,9 @@ def subs(frame, grupos, t):
 
 def main(d):
     m, T_VID = mapa_tiempos()
-    T_BOOM = m[9][1]
-    t_fin_voz = VOZ[-1] + json.load(open(os.path.join(d, "voz", "n7.json")))["character_end_times_seconds"][-1]
+    T_BOOM = m[I_ABRE][1]
+    nom, t0 = VOZ[-1]
+    t_fin_voz = t0 + json.load(open(os.path.join(d, "voz", f"{nom}.json")))["character_end_times_seconds"][-1]
     T_TOTAL = max(T_VID + 4.0, t_fin_voz + 1.2)
     T_PUB = T_VID   # empieza el montaje de público
     print("boom", round(T_BOOM, 2), "fin vídeo", round(T_VID, 2), "total", round(T_TOTAL, 2))
@@ -254,11 +274,14 @@ def main(d):
                     break
                 actual, idx_leido = f, idx_leido + 1
             c, z = zoom_en(zs, t)
-            # sacudida en el BOOM
-            if T_BOOM <= t < T_BOOM + 0.6:
-                k = 1 - (t - T_BOOM) / 0.6
-                c = (c[0] + 14 * k * np.sin(t * 90), c[1] + 14 * k * np.cos(t * 77))
-            img = con_franja(recorte(actual, c, z))
+            if z == 0:
+                img = con_franja(entero(actual))
+            else:
+                # sacudida en el BOOM
+                if T_BOOM <= t < T_BOOM + 0.6:
+                    k = 1 - (t - T_BOOM) / 0.6
+                    c = (c[0] + 14 * k * np.sin(t * 90), c[1] + 14 * k * np.cos(t * 77))
+                img = con_franja(recorte(actual, c, z))
             if T_BOOM <= t < T_BOOM + 0.12:   # destello
                 img = cv2.addWeighted(img, 0.35, np.full_like(img, 255), 0.65, 0)
         else:
@@ -325,7 +348,7 @@ def main(d):
     a = mus[:int(T_BOOM * sr)]
     a[-int(0.03 * sr):] *= np.linspace(1, 0, int(0.03 * sr))[:, None]
     poner(a, 0, 0.32)
-    vuelta = mus[int(36 * sr):int((36 + T_TOTAL - T_BOOM - 1.2) * sr)].copy()
+    vuelta = mus[int(49 * sr):int((49 + T_TOTAL - T_BOOM - 1.2) * sr)].copy()
     vuelta *= np.minimum(1, np.arange(len(vuelta)) / (1.0 * sr))[:, None]
     vuelta[-int(1.0 * sr):] *= np.linspace(1, 0, int(1.0 * sr))[:, None]
     poner(vuelta, T_BOOM + 1.2, 0.22)
@@ -338,8 +361,8 @@ def main(d):
     for tz, _, _, corte in zs:
         if corte and 0.5 < tz < T_BOOM - 0.1:
             poner(wh, tz - 0.15, 0.25)
-    for i, t0 in enumerate(VOZ):
-        poner(leer(os.path.join(d, "voz", f"n{i}.mp3")), t0, 1.0)
+    for nom, t0 in VOZ:
+        poner(leer(os.path.join(d, "voz", f"{nom}.mp3")), t0, 1.0)
     wav = os.path.join(d, "mezcla.f32")
     mezcla.astype(np.float32).tofile(wav)
     final = os.path.join(d, "valvula_edit.mp4")
