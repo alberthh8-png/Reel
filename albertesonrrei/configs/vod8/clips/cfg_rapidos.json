@@ -18,6 +18,34 @@
  ],
  "momentos": [
   {
+   "id": "v8_rg1",
+   "frames": "p_v8_rg1",
+   "s_frames": 1017.04,
+   "wav": "w_v8_rg1.wav",
+   "wav_inicio": 1016.04,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1017.34,
+   "s1": 1022.4,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_rg2",
+   "frames": "p_v8_rg2",
+   "s_frames": 1059.26,
+   "wav": "w_v8_rg2.wav",
+   "wav_inicio": 1058.26,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1059.56,
+   "s1": 1064.2,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
    "id": "v8_rf1",
    "frames": "p_v8_rf1",
    "s_frames": 1283.77,

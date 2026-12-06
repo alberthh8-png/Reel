@@ -105,7 +105,7 @@ clips = {
 EFECTO = {"puro": "vortice", "rapidos": "aplastar", "barco": "bulto", "titanic": "ondas", "avioneta_tiros": "chupar",
           "helicoptero": "vortice_lado", "avioneta": "vortice", "porro": "vortice", "caja_fuerte": "bulto", "abrazados": "ondas",
           "gallina": "aplastar", "jason": "vortice_lado", "m_400h": "bulto", "m_limpio": "ondas", "m_nunca": "aplastar"}
-NOCHE = {"caja_fuerte": 1.7}   # escenas de noche (gamma solo a la partida)
+NOCHE = {"caja_fuerte": 1.7, "puro": 1.7}   # escenas de noche (gamma solo a la partida)
 for n, (tit, moms, partida) in clips.items():
     for m in moms:
         if n in NOCHE:
