@@ -12,7 +12,7 @@ En YouTube Studio, pon a cada Short de GTA como "vídeo relacionado" el largo de
 ## 📅 Orden de publicación
 | Día | 19:00 | 21:30 |
 |---|---|---|
-| 1 | Ñoche | Microclip 400 horas |
+| 1 | Escondido bajo el agua | Microclip 400 horas |
 | 2 | Gato 📱 | Microclip atraco limpio |
 | 3 | Jason inmortal | Microclip fakes (RL) |
 | 4 | Gallina | NPC graba el coche |
@@ -22,12 +22,12 @@ En YouTube Studio, pon a cada Short de GTA como "vídeo relacionado" el largo de
 
 ---
 
-## 1. Ñoche (~25 s)
-**YouTube Shorts:** `Tenía el coche más bonito de GTA 6… ahora tengo un ñoche 💀🚗 #gta6 #shorts #gaming`
-**Descripción:** `Mi Honda tuneado duró 5 minutos 💀 ¿Cuánto os dura a vosotros un coche en GTA 6? 👇` + línea del directo + `#gta6 #shorts #gaming`
-**TikTok:** `ya no tengo un coche, tengo un ñoche 💀 #gta6 #gta #coches #humor #parati`
-**Instagram:** `Tenía el coche más bonito de GTA 6… ahora tengo un ñoche 💀 Etiqueta al que conduce así 👇 #gta6 #gta #gaming #humorgamer #twitch`
-**Pregunta:** ¿Cuánto os dura un coche en GTA 6?
+## 1. Escondido bajo el agua (~25 s)
+**YouTube Shorts:** `Me escondo de la policía debajo del agua en GTA 6 🌊👮 #gta6 #shorts #gaming`
+**Descripción:** `Hundo el barco y me quedo buceando hasta que la policía se canse 🌊 ¿Funciona o no? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `el mejor escondite de GTA 6 🌊👮 #gta6 #gta #humor #gaming #parati`
+**Instagram:** `Me escondo de la policía debajo del agua en GTA 6 🌊 Envíaselo al que siempre se escapa 👇 #gta6 #gta #gaming #humorgamer #twitch`
+**Pregunta:** ¿Cuál es vuestro mejor escondite en GTA 6?
 
 ## 2. Gato (~22 s) · 📱 pantalla partida en TikTok/IG
 **YouTube Shorts:** `Me pongo a acariciar un gato en mitad de un atraco en GTA 6 🐈 #gta6 #shorts #gaming`

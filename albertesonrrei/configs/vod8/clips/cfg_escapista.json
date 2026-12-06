@@ -1,0 +1,40 @@
+{
+ "efecto": "vortice",
+ "titulos": [
+  "ME ESCONDO DE LA POLICÍA",
+  "DEBAJO DEL AGUA EN GTA 6"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_es",
+   "frames": "p_v8_es",
+   "s_frames": 3343.08,
+   "wav": "w_v8_es.wav",
+   "wav_inicio": 3342.08,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 3343.38,
+   "s1": 3367.0,
+   "graves": [
+    [
+     3347.11,
+     3350.57
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

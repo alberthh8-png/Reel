@@ -10,8 +10,7 @@ segs = [
     ("", 263.4, 298.3),                                             # saludo (después del 1.er capítulo)
     ("El atraco con purito y lanzagranadas", 860.3, 947.1),
     ("Un gato en mitad del atraco", 1017.6, 1065.0),
-    ("¿Quién ha tocado la alarma?", 2035.7, 2082.3),
-    ("", 2173.3, 2189.1),                                           # "mira qué escapista… y nos vamos en barco"
+    ("Me escapo en barco", 2168.0, 2189.1),                         # sin la alarma ni la señora (Albert, 6 dic)
     ("Albert, el escapista", 3344.0, 3366.3),
     ("", 3720.1, 3743.9),                                           # le roban todas las bolsas
     ("Ya no tengo un coche, tengo un ñoche", 3905.1, 3950.1),
@@ -30,12 +29,12 @@ segs = [
     ("Le regalo una gallina a Lucía", 10473.5, 10502.6),
     ("Jason es inmortal", 10568.3, 10636.8),
 ]
-# gancho: "¿Quién ha tocado la alarma? Toma un tiro en el culo, por culona" (voz grave), luego lo más bestia
-avance = [(2073.0, 2077.6), (10595.0, 10597.0), (3942.3, 3946.2), (6492.0, 6495.5, False)]
+# gancho: "Me voy a llevar tu puta casa entera" (voz grave), luego lo más bestia
+avance = [(6416.4, 6418.6), (10595.0, 10597.0), (3942.3, 3946.2), (6492.0, 6495.5, False)]
 graves = [(818, "aparta", "mierda"), (937, "todo", "suelo"), (1060, "gilipollas", "atracando"),
-          (2075, "toma", "culona"), (3727, "quiero", "mismo"), (3942, "joder", "coche"), (4817, "huele", "dentro"),
+          (3727, "quiero", "mismo"), (3942, "joder", "coche"), (4817, "huele", "dentro"),
           (6416, "me", "entera"), (6499, "eso", "bici"), (6947, "en", "toneladas"), (7889, "estos", "secreto"),
           (9979, "bueno", "robado"), (10497, "mcdonalds", "fbi"), (10595, "bueno", "chavales")]
 preparar(segs, avance, graves, [], "ROBO 3 BANCOS Y ME ESCAPO EN BARCO",
-         "GTA 6: un gato, una alarma, una caja fuerte de 2 toneladas y Jason inmortal",
+         "GTA 6: un gato, un barco hundido, una caja fuerte de 2 toneladas y Jason inmortal",
          "marco_gta6_oficial.png", "gta")

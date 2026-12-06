@@ -94,7 +94,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Nunca acabar a mitad de frase** ("¿Quién…", "Desatasco…"): `M(..., fin=...)` en `configs/vod7/preparar_clips.py` fija el final justo tras la última frase completa.
 - **Revisar siempre el primer segundo** (en la bachata había 2 s de pantalla gris del cambio de cámara) y que el desenlace se vea.
 
-- **Correcciones del 8.º directo (6 dic):** el clip de la alarma no le gustó nada (se sustituyó por el del "ñoche"); el de Jason inmortal, **más largo** para que se vea cómo aparece Jason de la nada (42 s); el de los muertos abrazados, **empezar en el planteamiento** (entra al banco y reparte granadazos) y luego el desenlace. Lección: también en los clips, si el chiste depende de algo que pasa antes (la explosión) o después (Jason reaparece), se incluye aunque pase de 25 s.
+- **Correcciones del 8.º directo (6 dic):** el clip de la alarma no le gustó nada, **y quiere fuera también del largo** (la alarma y "la señora del culo"); el del "ñoche" tampoco le convenció; se quedó "me escondo de la policía debajo del agua"; el de Jason inmortal, **más largo** para que se vea cómo aparece Jason de la nada (42 s); el de los muertos abrazados, **empezar en el planteamiento** (entra al banco y reparte granadazos) y luego el desenlace. Lección: también en los clips, si el chiste depende de algo que pasa antes (la explosión) o después (Jason reaparece), se incluye aunque pase de 25 s.
 
 ### Texto de arriba y títulos
 - Texto meme arriba desde el fotograma 0, en 2 líneas, **sin "POV:"**: frase directa o "Cuando… / Mi pana: / Yo:".

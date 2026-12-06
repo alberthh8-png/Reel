@@ -41,9 +41,8 @@ def M(id_, t0, t1, graves=(), zooms=(), antes=None, despues=None, fin=None):
 
 
 clips = {
-    "nyoche": (["TENÍA EL COCHE MÁS BONITO", "DE GTA 6…"], [
-        M("v8_ny1", 3905.1, 3915.6, antes=0.6, despues=0.8),
-        M("v8_ny2", 3937.8, 3947.3, [(3942, "joder", "ñoche")], antes=0.4, fin=3948.6)], False),
+    "escapista": (["ME ESCONDO DE LA POLICÍA", "DEBAJO DEL AGUA EN GTA 6"], [
+        M("v8_es", 3344.0, 3366.3, [(3347, "húndete", "hacer")], antes=0.6, fin=3367.0)], False),
     "gato": (["ME PONGO A ACARICIAR UN GATO", "EN MITAD DE UN ATRACO"], [
         M("v8_ga1", 1017.6, 1021.0, antes=0.3, fin=1022.4),
         M("v8_ga2", 1035.3, 1045.2, antes=0.3, fin=1045.7),
@@ -82,7 +81,7 @@ clips = {
         M("v8_m4", 12267.0, 12282.2, antes=0.3, fin=12283.0)], False),
 }
 # efecto de la cara en la voz grave: va cambiando de un clip a otro (Albert, 6 dic)
-EFECTO = {"nyoche": "vortice", "gato": "aplastar", "npc_graba": "vortice_lado", "caja_fuerte": "bulto",
+EFECTO = {"escapista": "vortice", "gato": "aplastar", "npc_graba": "vortice_lado", "caja_fuerte": "bulto",
           "abrazados": "ondas", "lucia": "chupar", "gallina": "aplastar", "jason": "vortice_lado", "m_400h": "bulto",
           "m_limpio": "ondas", "m_nunca": "aplastar"}
 NOCHE = {"caja_fuerte": 1.7, "npc_graba": 1.7, "perrito": 1.45}   # escenas de noche (gamma solo a la partida)
