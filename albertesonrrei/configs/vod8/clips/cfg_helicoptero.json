@@ -1,0 +1,82 @@
+{
+ "efecto": "vortice_lado",
+ "titulos": [
+  "HUYO EN HELICÓPTERO DE TODA",
+  "LA POLICÍA DE LEONIDA"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_he1",
+   "frames": "p_v8_he1",
+   "s_frames": 9824.54,
+   "wav": "w_v8_he1.wav",
+   "wav_inicio": 9823.54,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9824.84,
+   "s1": 9835.15,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_he2",
+   "frames": "p_v8_he2",
+   "s_frames": 9860.36,
+   "wav": "w_v8_he2.wav",
+   "wav_inicio": 9859.36,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9860.66,
+   "s1": 9894.74,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_he3",
+   "frames": "p_v8_he3",
+   "s_frames": 9949.24,
+   "wav": "w_v8_he3.wav",
+   "wav_inicio": 9948.24,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9949.54,
+   "s1": 9957.4,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_he4",
+   "frames": "p_v8_he4",
+   "s_frames": 9977.94,
+   "wav": "w_v8_he4.wav",
+   "wav_inicio": 9976.94,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9978.24,
+   "s1": 9988.4,
+   "graves": [
+    [
+     9979.19,
+     9982.45
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

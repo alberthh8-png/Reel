@@ -1,0 +1,68 @@
+{
+ "efecto": "ondas",
+ "titulos": [
+  "LES HUNDO TODOS LOS BARCOS",
+  "A LA POLICÍA EN GTA 6"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_ti1",
+   "frames": "p_v8_ti1",
+   "s_frames": 3586.84,
+   "wav": "w_v8_ti1.wav",
+   "wav_inicio": 3585.84,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 3587.14,
+   "s1": 3604.0,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_ti2",
+   "frames": "p_v8_ti2",
+   "s_frames": 3610.12,
+   "wav": "w_v8_ti2.wav",
+   "wav_inicio": 3609.12,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 3610.42,
+   "s1": 3623.2,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_ti3",
+   "frames": "p_v8_ti3",
+   "s_frames": 3650.08,
+   "wav": "w_v8_ti3.wav",
+   "wav_inicio": 3649.08,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 3650.38,
+   "s1": 3671.4,
+   "graves": [
+    [
+     3667.23,
+     3671.03
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

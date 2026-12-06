@@ -1,0 +1,68 @@
+{
+ "efecto": "vortice",
+ "titulos": [
+  "LE PASO EL PORRO A LUCÍA",
+  "EN GTA 6"
+ ],
+ "formato": "partida",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_po1",
+   "frames": "p_v8_po1",
+   "s_frames": 10356.47,
+   "wav": "w_v8_po1.wav",
+   "wav_inicio": 10355.47,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10356.77,
+   "s1": 10376.01,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_po2",
+   "frames": "p_v8_po2",
+   "s_frames": 10387.0,
+   "wav": "w_v8_po2.wav",
+   "wav_inicio": 10386.0,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10387.3,
+   "s1": 10390.81,
+   "graves": [
+    [
+     10388.5,
+     10390.36
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_po3",
+   "frames": "p_v8_po3",
+   "s_frames": 10411.27,
+   "wav": "w_v8_po3.wav",
+   "wav_inicio": 10410.27,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 10411.57,
+   "s1": 10427.0,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "efecto": "chupar",
+ "titulos": [
+  "ME ESCAPO EN UNA AVIONETA",
+  "MIENTRAS NOS DISPARAN"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_at1",
+   "frames": "p_v8_at1",
+   "s_frames": 4778.13,
+   "wav": "w_v8_at1.wav",
+   "wav_inicio": 4777.13,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 4778.43,
+   "s1": 4785.82,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_at2",
+   "frames": "p_v8_at2",
+   "s_frames": 4871.86,
+   "wav": "w_v8_at2.wav",
+   "wav_inicio": 4870.86,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 4872.16,
+   "s1": 4907.12,
+   "graves": [
+    [
+     4902.37,
+     4906.27
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_at3",
+   "frames": "p_v8_at3",
+   "s_frames": 4957.0,
+   "wav": "w_v8_at3.wav",
+   "wav_inicio": 4956.0,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 4957.3,
+   "s1": 4969.4,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

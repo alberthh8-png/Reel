@@ -1,0 +1,68 @@
+{
+ "efecto": "aplastar",
+ "titulos": [
+  "ME ESCAPO DEL BANCO",
+  "COMO EN RÁPIDOS Y FURIOSOS"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_rf1",
+   "frames": "p_v8_rf1",
+   "s_frames": 1283.77,
+   "wav": "w_v8_rf1.wav",
+   "wav_inicio": 1282.77,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1284.07,
+   "s1": 1307.21,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_rf2",
+   "frames": "p_v8_rf2",
+   "s_frames": 1314.33,
+   "wav": "w_v8_rf2.wav",
+   "wav_inicio": 1313.33,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1314.63,
+   "s1": 1334.41,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_rf3",
+   "frames": "p_v8_rf3",
+   "s_frames": 1353.36,
+   "wav": "w_v8_rf3.wav",
+   "wav_inicio": 1352.36,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1353.66,
+   "s1": 1365.6,
+   "graves": [
+    [
+     1359.28,
+     1365.1
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

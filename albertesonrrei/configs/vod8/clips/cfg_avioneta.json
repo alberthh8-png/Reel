@@ -1,0 +1,54 @@
+{
+ "efecto": "vortice",
+ "titulos": [
+  "ATERRIZAJE FORZOSO EN GTA 6…",
+  "Y ME SALVA UN CAMIÓN"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_av1",
+   "frames": "p_v8_av1",
+   "s_frames": 5019.57,
+   "wav": "w_v8_av1.wav",
+   "wav_inicio": 5018.57,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 5019.87,
+   "s1": 5054.6,
+   "graves": [
+    [
+     5050.33,
+     5053.97
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_av2",
+   "frames": "p_v8_av2",
+   "s_frames": 5093.7,
+   "wav": "w_v8_av2.wav",
+   "wav_inicio": 5092.7,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 5094.0,
+   "s1": 5097.6,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}
