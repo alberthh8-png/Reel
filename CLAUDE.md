@@ -47,6 +47,7 @@ Plantilla: `albertesonrrei/edit_valvula.py` (✅ "El mejor fontanero de Andorra 
 - **Voz grave en más insultos:** ~12-13 frases por largo (Albert pidió más el 4 dic).
 - **Logos oficiales** de los juegos en el marco (`albertesonrrei/logos/gta6_oficial.png`; para logos cuadrados, `marco_cam.py --logo_alto 0.42`).
 - **Título = UNA historia concreta** (como un Short), nunca "directo N" ni genéricos. Miniatura y título cuentan la misma historia.
+- **Logo del juego arriba a la izquierda en la miniatura** (Albert, 6 dic; `logos/gta6_oficial.png`, ~190 px de alto en 1280x720, con sombra suave; guardar también `_sin_logo.jpg`).
 - **Miniaturas SIN TEXTO**: el frame más épico y luminoso, muy revelado (nitidez, luz, color), y **su cara recortada de la cámara e integrada** en un personaje o dentro de un coche, **sin contorno blanco** (`albertesonrrei/recortar_cabeza.py`; ejemplo en `albertesonrrei/configs/vod4/miniatura_porsche_cabeza.py`).
 
 ## Publicación
