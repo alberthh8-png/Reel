@@ -1,0 +1,96 @@
+{
+ "efecto": "vortice",
+ "titulos": [
+  "ATRACO UN BANCO FUMANDO UN PURO…",
+  "Y CON UN LANZAGRANADAS"
+ ],
+ "formato": "juego",
+ "cam": [
+  45,
+  221,
+  261,
+  384
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.38
+ ],
+ "momentos": [
+  {
+   "id": "v8_pu1",
+   "frames": "p_v8_pu1",
+   "s_frames": 890.19,
+   "wav": "w_v8_pu1.wav",
+   "wav_inicio": 889.19,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 890.49,
+   "s1": 905.8,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_pu2",
+   "frames": "p_v8_pu2",
+   "s_frames": 906.14,
+   "wav": "w_v8_pu2.wav",
+   "wav_inicio": 905.14,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 906.44,
+   "s1": 923.24,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_pu3",
+   "frames": "p_v8_pu3",
+   "s_frames": 922.92,
+   "wav": "w_v8_pu3.wav",
+   "wav_inicio": 921.92,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 923.22,
+   "s1": 939.65,
+   "graves": [
+    [
+     937.87,
+     939.45
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_pu4",
+   "frames": "p_v8_pu4",
+   "s_frames": 948.21,
+   "wav": "w_v8_pu4.wav",
+   "wav_inicio": 947.21,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 948.51,
+   "s1": 956.48,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  },
+  {
+   "id": "v8_pu5",
+   "frames": "p_v8_pu5",
+   "s_frames": 964.92,
+   "wav": "w_v8_pu5.wav",
+   "wav_inicio": 963.92,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 965.22,
+   "s1": 976.6,
+   "graves": [],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}
