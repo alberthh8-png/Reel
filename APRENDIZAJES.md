@@ -178,7 +178,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 
 ### Vídeo largo (`largo_directo.py`)
 - Preparación en `configs/vodN/preparar_*.py` con `preparar()` de `configs/vod6/comun.py`: `corte()` ajusta a palabras; `frase(t, p1, p2)` localiza la frase grave por su primera y última palabra; el avance usa `corte(t0, t1, 0.15, 0.4)` y un 3.er valor `False` deja el trozo tal cual (sin palabras).
-- Acepta el VOD entero (salta con `-ss` al tramo). Marco en (37, 300) con hueco de 324x245 para la cámara de vod4-vod7.
+- Acepta el VOD entero (salta con `-ss` al tramo). Marco en (37, 300) con hueco de 324x245 para la cámara de vod4-vod8: **`marco_cam.py 324 245 marco.png --escala 1 --logo logos/gta6_oficial.png --logo_alto 0.42`** (con la escala por defecto, 4, sale 4 veces más grande y tapa media pantalla: pasó en el 8.º directo y hubo que rehacer los tramos).
 - **Final a 1440p** (YouTube da VP9 y más bitrate), tramos a crf 15, unión `fast` crf 17, -14 LUFS. Pesa ~2,4 GB para 16 min.
 - **Renders largos en segundo plano con timeout de 2 h** (el límite por defecto es 30 min). Si se corta la unión, los tramos suelen estar bien: `--unir`. `largo_directo.py` comprueba con ffprobe los tramos y rehace los rotos. **Comprobar siempre la duración final.**
 - Si el entorno se reinicia a mitad de render, el archivo queda corrupto ("moov atom not found"): comprobar con ffprobe y volver a renderizar.

@@ -64,7 +64,7 @@ def de(segs):
 
 
 # gancho de cada uno: su frase más potente con voz grave y luego lo más bestia
-avance1 = [(3198.0, 3200.8), (3667.2, 3670.0), (5050.3, 5053.8), (1319.2, 1321.9)]
+avance1 = [(3198.0, 3200.8), (1329.3, 1333.0), (5043.8, 5048.0, False), (1319.2, 1321.9)]   # sin el Titanic bajo el agua ni el fundido a negro
 avance2 = [(6416.4, 6418.6), (6590.1, 6592.0), (10595.0, 10597.0), (10616.2, 10619.0)]
 preparar(segs1, avance1, de(segs1), [], "ROBO 3 BANCOS Y ME ESCAPO EN BARCO",
          "GTA 6: un puro, un gato, toda la policía de Leonida y una avioneta de mierda",
