@@ -207,6 +207,20 @@ def render_tramo(args):
         fc.append(f"[{n_in}:v]setpts=PTS-STARTPTS+{u0:.3f}/TB[rv{j}];{vlast}[rv{j}]overlay="
                   f"(W-w)/2+120:(H-h)/2:eof_action=pass[vr{j}]")
         vlast = f"[vr{j}]"
+    # carteles tipo videojuego: [nombre, t, dur, texto] (p. ej. "CAJA FUERTE: 3.000 KG")
+    for j, (n, t, d, txt) in enumerate(c for c in extras.get("carteles", []) if c[0] == nombre and a <= c[1] < b):
+        png = os.path.join(salida, "tramos", f"cartel_{nombre}_{j}.png")
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        capa = texto_con_estilo(txt, ajustar_fuente(txt, 1300, 78, tam_min=40, borde=9), AMARILLO + (255,),
+                                borde=9, color_borde=(0, 0, 0), brillo=ROSA)
+        im.alpha_composite(capa, ((W - capa.width) // 2 + 150, 40))
+        im.save(png)
+        n_in = len([e for e in entradas if e == "-i"])
+        entradas += ["-loop", "1", "-i", png]
+        u0, u1 = u_de(t), u_de(t) + d
+        fc.append(f"[{n_in}:v]format=rgba[cp{j}];{vlast}[cp{j}]overlay=0:0:shortest=1:"
+                  f"enable='between(t,{u0:.2f},{u1:.2f})'[vcp{j}]")
+        vlast = f"[vcp{j}]"
     if nombre in extras.get("tapar_chat", []):
         # chat difuminado (p. ej. si se queda fijo un mensaje ofensivo de un espectador)
         fc.append(f"{vlast}split[tc0][tc1];[tc1]crop=500:500:15:572,boxblur=18:3[tcb];[tc0][tcb]overlay=15:572[vtc]")
@@ -258,6 +272,11 @@ def main():
         # comienzo con el narrador y final de suscripción (intro_narrador.py), en vez de avance + saludo
         if extras.get("intro"):
             av = [extras["intro"]]
+        # frases del narrador entre capítulos: {nombre_tramo: mp4} va justo antes de ese tramo
+        ins = extras.get("insertos", {})
+        if ins:
+            nombres_r = [t[2][0] for t in trabajos if not t[4]]
+            resto = [x for o, n in zip(resto, nombres_r) for x in ([ins[n]] if n in ins else []) + [o]]
         if extras.get("final"):
             resto = resto + [extras["final"]]
         portada_png = os.path.join(a.salida, "tramos", "portada.png")

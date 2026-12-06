@@ -70,10 +70,8 @@ segs2 = [   # 2) "Arranco una caja fuerte y atraco un banco en helicóptero" (Al
     ("", 9628.7, 9670.0),                                           # helicópteros reales + su anécdota de fontanero
     ("", 9714.0, 9741.7),                                           # "el helicóptero encima de mí… a menos cuatro"
     ("", 9748.0, 9834.2),                                           # aterriza y el atraco entero
-    ("", 9850.3, 9869.3),                                           # "limpio como cuando vas a cagar… la policía"
-    ("", 9870.6, 9948.0),                                           # persecución entre edificios, revienta helicópteros
-    ("", 9950.1, 9989.0),                                           # deja tirada a Lucía
-    ("", 9991.8, 10016.5),                                          # escapa por la playa
+    ("", 9850.3, 10016.5),                                          # "limpio como cuando vas a cagar", persecución entre edificios,
+                                                                    # revienta helicópteros, deja tirada a Lucía y escapa por la playa
     ("Le paso el porro a Lucía", 10357.4, 10425.5),
     ("Le regalo una gallina a Lucía", 10473.5, 10502.6),
     ("Jason es inmortal", 10568.3, 10636.8),
@@ -84,7 +82,7 @@ graves = [(937, "todo", "suelo"), (1060, "gilipollas", "atracando"), (1361, "que
           (3198, "buah", "culero"), (3220, "ay", "erecto"), (3553, "jason", "abierto"), (3667, "oh", "pobrecitos"),
           (3727, "quiero", "mismo"), (4575, "yo", "muerte"), (4902, "dispara", "culo"), (5052, "aquí", "tontería"),
           (7646, "al", "puta"), (7889, "estos", "secreto"),
-          (6416, "me", "entera"), (6499, "eso", "bici"), (5799, "ve", "gilipollas"), (9600, "olía", "hombre"), (9857, "este", "manchurrón"), (9543, "te", "sexualidad"),
+          (6416, "me", "entera"), (6499, "eso", "bici"), (5799, "ve", "gilipollas"), (9600, "olía", "hombre"), (9852, "este", "manchurrón"), (9543, "te", "sexualidad"),
           (9979, "bueno", "robado"), (10388, "quítate", "asco"), (10497, "mcdonalds", "fbi"),
           (10595, "bueno", "chavales"), (11385, "y", "tanto")]
 
@@ -113,3 +111,31 @@ con_narrador("gta", "intro1")
 preparar(segs2, [], de(segs2), [], "ARRANCO UNA CAJA FUERTE Y ATRACO UN BANCO EN HELICÓPTERO",
          "GTA 6: un ciclista muerto, un perrito, un porro con Lucía y Jason inmortal",
          "marco_gta6_oficial.png", "gta2")
+
+
+# largo 2: narrador al principio y al final, frases del narrador entre capítulos y carteles (Albert, 6 dic)
+con_narrador("gta2", "intro2")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
+from albertesonrrei.narrador_capitulos import insertos  # noqa: E402
+insertos("gta2", "video.mp4", "marco_gta6_oficial.png", {
+    "Arranco la caja fuerte de la pared": "Y como el Alberte no sabe abrir ni una lata de atún, decide arrancar la caja fuerte con un coche.",
+    "Le meto el DeWalt": "Y ahora, lo único que este inútil sabe usar en la vida: un taladro.",
+    "Una hora huyendo de la policía": "Una hora. Una puta hora huyendo de la policía, como un gilipollas.",
+    "Le pego sin querer a un perrito": "Y aquí el Alberte demuestra que no tiene corazón.",
+    "El atraco del helicóptero": "Y ahora, el plan más ambicioso de este mono: atracar un banco… en helicóptero.",
+    "Jason es inmortal": "Y Jason… que no hay manera de matar a este cabrón.",
+    "Así se paran las obras": "Y para terminar, el fontanero nos enseña cómo se trabaja de verdad en una obra.",
+}, "narr2")
+
+
+def carteles(dir_, lista):
+    import json
+    S = json.load(open(os.path.join(dir_, "segmentos.json")))
+    ex = json.load(open(os.path.join(dir_, "extras.json")))
+    ex["carteles"] = [[next(n for n, _, a, b in S if a <= t < b), t, d, txt] for t, d, txt in lista]
+    json.dump(ex, open(os.path.join(dir_, "extras.json"), "w"), ensure_ascii=False, indent=1)
+
+
+carteles("gta2", [(6436.5, 12, "CAJA FUERTE: 3.000 KG"), (6449.0, 6, "+ UN ARIETE EN EL OJETE"),
+                  (6494.0, 8, "CICLISTAS ATROPELLADOS: TODOS"), (6588.0, 6, "CICLISTAS MUERTOS A BORDO: 1")])
+
