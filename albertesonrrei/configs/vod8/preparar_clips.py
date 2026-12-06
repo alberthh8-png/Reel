@@ -41,15 +41,34 @@ def M(id_, t0, t1, graves=(), zooms=(), antes=None, despues=None, fin=None):
 
 
 clips = {
+    # clips de ACCIÓN (Albert, 6 dic): persecuciones y tiroteos, con planteamiento y desenlace aunque duren más
+    "rapidos": (["ME ESCAPO DEL BANCO", "COMO EN RÁPIDOS Y FURIOSOS"], [
+        M("v8_rf1", 1284.7, 1306.3, antes=0.6, despues=1.5),
+        M("v8_rf2", 1315.0, 1333.0, antes=0.4, despues=1.2),
+        M("v8_rf3", 1353.8, 1364.6, [(1361, "que", "mujer")], antes=0.3, fin=1365.6)], False),
+    "barco": (["HUYO DE LA POLICÍA EN BARCO", "Y LOS ARROLLO A TODOS"], [
+        M("v8_ba1", 3107.8, 3121.8, antes=0.6, despues=0.8),
+        M("v8_ba2", 3177.5, 3214.0, [(3198, "buah", "culero")], antes=0.6, despues=1.2)], False),
+    "titanic": (["LES HUNDO TODOS LOS BARCOS", "A LA POLICÍA EN GTA 6"], [
+        M("v8_ti1", 3587.7, 3602.6, antes=0.6, despues=1.0),
+        M("v8_ti2", 3610.7, 3621.4, antes=0.3, despues=1.5),
+        M("v8_ti3", 3651.2, 3669.9, [(3667, "oh", "pobrecitos")], antes=0.8, fin=3671.4)], False),
+    "avioneta_tiros": (["ME ESCAPO EN UNA AVIONETA", "MIENTRAS NOS DISPARAN"], [
+        M("v8_at1", 4778.6, 4783.7, antes=0.5, despues=0.8),
+        M("v8_at2", 4873.0, 4905.9, [(4902, "dispara", "culo")], antes=0.8, despues=1.0),
+        M("v8_at3", 4957.8, 4968.4, antes=0.5, fin=4969.4)], False),
+    "helicoptero": (["HUYO EN HELICÓPTERO DE TODA", "LA POLICÍA DE LEONIDA"], [
+        M("v8_he1", 9825.4, 9834.2, antes=0.6, despues=0.8),
+        M("v8_he2", 9861.0, 9893.4, antes=0.3, despues=1.0),
+        M("v8_he3", 9950.1, 9956.7, antes=0.6, fin=9957.4),
+        M("v8_he4", 9979.2, 9986.7, [(9979, "bueno", "robado")], fin=9988.4)], False),
     "avioneta": (["ATERRIZAJE FORZOSO EN GTA 6…", "Y ME SALVA UN CAMIÓN"], [   # el que eligió Albert (6 dic)
-        M("v8_av1", 5034.0, 5053.4, [(5052, "aquí", "tontería")], antes=0.8, fin=5054.6),
+        M("v8_av1", 5020.1, 5053.4, [(5052, "aquí", "tontería")], antes=0.6, fin=5054.6),
         M("v8_av2", 5094.3, 5096.7, antes=0.3, fin=5097.6)], False),
-    "gato": (["ME PONGO A ACARICIAR UN GATO", "EN MITAD DE UN ATRACO"], [
-        M("v8_ga1", 1017.6, 1021.0, antes=0.3, fin=1022.4),
-        M("v8_ga2", 1035.3, 1045.2, antes=0.3, fin=1045.7),
-        M("v8_ga3", 1060.0, 1063.4, [(1060, "gilipollas", "atracando")], antes=0.5, fin=1065.2)], True),
-    "npc_graba": (["UN NPC ME GRABA EL COCHE", "SIN PERMISO EN GTA 6"], [
-        M("v8_np", 805.2, 821.7, [(818, "aparta", "mierda")], zooms=[817.0])], False),
+    "porro": (["LE PASO EL PORRO A LUCÍA", "EN GTA 6"], [   # lo pidió Albert (6 dic)
+        M("v8_po1", 10357.4, 10375.1, antes=0.6, despues=0.8),
+        M("v8_po2", 10387.6, 10390.0, [(10388, "quítate", "asco")], antes=0.3, despues=0.6),
+        M("v8_po3", 10412.1, 10425.5, antes=0.5, fin=10427.0)], True),
     "caja_fuerte": (["ARRANCO UNA CAJA FUERTE", "CON EL COCHE EN GTA 6"], [
         M("v8_cf1", 6490.6, 6501.5, [(6499, "eso", "bici")], antes=0.3),
         M("v8_cf2", 6587.5, 6591.9, zooms=[6591.5], fin=6593.2)], False),
@@ -57,13 +76,6 @@ clips = {
         M("v8_ab0", 7641.9, 7657.1, antes=0.4, fin=7658.2),
         M("v8_ab2", 7877.4, 7880.9, antes=0.3, despues=0.6),
         M("v8_ab3", 7886.8, 7893.1, [(7889, "estos", "secreto")], zooms=[7893.0], antes=0.3, fin=7895.5)], False),
-    "perrito": (["LE PEGO SIN QUERER A UN PERRO", "EN GTA 6"], [
-        M("v8_pe1", 9213.3, 9217.9, antes=0.5, despues=0.8),
-        M("v8_pe2", 9223.1, 9229.7, antes=0.3, despues=0.6),
-        M("v8_pe3", 9246.5, 9252.6, antes=0.3, fin=9253.2)], True),
-    "lucia": (["DEJO TIRADA A LUCÍA", "PARA SALVAR EL DINERO"], [
-        M("v8_lu1", 9950.1, 9956.7, antes=0.6, fin=9957.4),
-        M("v8_lu2", 9979.2, 9986.7, [(9979, "bueno", "robado")], fin=9988.4)], False),
     "gallina": (["LE REGALO UNA GALLINA A LUCÍA", "Y ME PONEN ESTRELLAS"], [
         M("v8_gl1", 10473.5, 10479.7, despues=0.8),
         M("v8_gl2", 10489.6, 10502.6, [(10500, "mcdonalds", "fbi")], fin=10503.2)], False),
@@ -82,10 +94,10 @@ clips = {
         M("v8_m4", 12267.0, 12282.2, antes=0.3, fin=12283.0)], False),
 }
 # efecto de la cara en la voz grave: va cambiando de un clip a otro (Albert, 6 dic)
-EFECTO = {"avioneta": "vortice", "gato": "aplastar", "npc_graba": "vortice_lado", "caja_fuerte": "bulto",
-          "abrazados": "ondas", "lucia": "chupar", "gallina": "aplastar", "jason": "vortice_lado", "m_400h": "bulto",
-          "m_limpio": "ondas", "m_nunca": "aplastar"}
-NOCHE = {"caja_fuerte": 1.7, "npc_graba": 1.7, "perrito": 1.45}   # escenas de noche (gamma solo a la partida)
+EFECTO = {"rapidos": "aplastar", "barco": "bulto", "titanic": "ondas", "avioneta_tiros": "chupar",
+          "helicoptero": "vortice_lado", "avioneta": "vortice", "porro": "vortice", "caja_fuerte": "bulto", "abrazados": "ondas",
+          "gallina": "aplastar", "jason": "vortice_lado", "m_400h": "bulto", "m_limpio": "ondas", "m_nunca": "aplastar"}
+NOCHE = {"caja_fuerte": 1.7}   # escenas de noche (gamma solo a la partida)
 for n, (tit, moms, partida) in clips.items():
     for m in moms:
         if n in NOCHE:
