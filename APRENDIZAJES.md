@@ -218,3 +218,8 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - Vídeo largo de Rocket League del 3.er directo: aplazado ("ya haremos otro").
 - Mejoras del canal del punto 3.6, si Albert quiere.
 - **Windsor.ai for Social Media** (conector de Claude; estadísticas de Instagram/TikTok sin capturas; prueba gratis y luego de pago): el 5 dic se le explicó cómo conectarlo (claude.ai → Ajustes → Conectores; Instagram tiene que ser cuenta profesional). Antes probar las de vidIQ (`vidiq_instagram_my_account_analytics`, `vidiq_tiktok_my_account_analytics`), que ya están conectadas.
+
+## Largos con narrador (6 dic, 8.º directo)
+- Nueva regla: el largo empieza con el narrador (Leónidas) contando los planes/capítulos sobre cortes rápidos; nada del audio del directo, solo el juego sin su voz. Al final, tarjeta de suscripción con música y narrador. Script: `albertesonrrei/intro_narrador.py CONFIG.json VOD MARCO SALIDA` (config ejemplo `configs/vod8/intro1.json`).
+- Quitar su voz del audio del juego: subir mp3 a Higgsfield → `separate_stems` (htdemucs, gratis/barato) → en el sandbox pasar `no_vocals.flac` a mp3 y PUT a un `media_upload` → bajar de cloudfront. Comprobado con Scribe: solo queda "[sonido de videojuego]".
+- Albert acepta largos de 20-25 min si cada atraco tiene planteamiento, nudo y desenlace. Largo 2 = más partes de la misión de la caja fuerte (plan enviado, pendiente de su sí).

@@ -255,6 +255,11 @@ def main():
         orden = [render_tramo(t) for t in trabajos]
         av = [o for o, t in zip(orden, trabajos) if t[4]]
         resto = [o for o, t in zip(orden, trabajos) if not t[4]]
+        # comienzo con el narrador y final de suscripción (intro_narrador.py), en vez de avance + saludo
+        if extras.get("intro"):
+            av = [extras["intro"]]
+        if extras.get("final"):
+            resto = resto + [extras["final"]]
         portada_png = os.path.join(a.salida, "tramos", "portada.png")
         portada(extras.get("titulo", ""), extras.get("subtitulo", ""), portada_png)
         lista = os.path.join(a.salida, "tramos", "lista.txt")
@@ -265,6 +270,14 @@ def main():
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lista, "-c", "copy", crudo],
                        check=True)
         dur_av = sum(t1 - t0 for _, t0, t1 in extras.get("avance", []))
+        if extras.get("intro") or dur_av < 3.5:   # la intro ya trae su portada
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", crudo, "-vf",
+                            f"scale={SALIDA_W}:{SALIDA_H}:flags=lanczos,format=yuv420p", "-af",
+                            "loudnorm=I=-14:TP=-1.5:LRA=11"] + ENC_FINAL +
+                           ["-movflags", "+faststart", os.path.join(a.salida, "video.mp4")], check=True)
+            os.remove(crudo)
+            print("listo", os.path.join(a.salida, "video.mp4"))
+            return
         # portada al final del avance (2,8 s) + sonido normalizado a -14 LUFS
         fc = (f"[1:v]format=rgba,fade=t=in:st={dur_av - 3.2:.2f}:d=0.3:alpha=1,fade=t=out:st={dur_av - 0.3:.2f}:d=0.3:alpha=1[p];"
               f"[0:v][p]overlay=0:0:enable='between(t,{dur_av - 3.2:.2f},{dur_av:.2f})',"
