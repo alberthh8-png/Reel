@@ -135,6 +135,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Un juego por vídeo, 12-16 min**, solo lo mejor. Estructura: **avance de 10-15 s** (recortes de 3-5 s, sin saludo) → primer capítulo → **saludo** ("¿Qué pasó, pelotuditos?", cuando ya se ve su cámara) → resto de capítulos.
 - **El avance empieza con su frase más potente** (con voz grave si la lleva; se aplica si la frase cabe entera). **Revisar sus fotogramas:** acción hasta el final, nada de pantallas negras ("ELIMINADO").
 - **Cada capítulo: planteamiento → momento → desenlace** (queja principal del 4 dic). Si el contexto está lejos: trozo de contexto + corte + momento. Ejemplos: la señora que llora antes de pegarle, "nos tapamos la carita, entramos aquí" antes de la joyería, ver el atropello, entrar al banco con el lanzagranadas, "¿escuchan un pedazo de rugido?" antes de Bigfoot.
+- **Un capítulo por contexto (Albert, 6 dic):** si algo pasa dentro del mismo atraco o la misma huida (el gato dentro del banco del puro), va en el MISMO capítulo con un corte, sin rótulo nuevo.
 - **Zoom al chat** cuando un mensaje le hace reír (OCR con tesseract), máximo 2 por tramo (con 3, `zoompan` falla).
 - **Zoom al gameplay** cuando pasa algo lejos o pequeño o cuando él señala algo: `zoom_juego=[(t, dur, cx, cy, zoom)]` (centro en 1280x720, zoom ~1.8-1.9, ~3 s).
 - **Voz grave en ~12-13 frases** (Albert pidió más el 4 dic), con **vórtice a la vez** (`preparar()` lo añade solo; `reacciones=[(t, dur)]` para reacciones extra: explota, acerca la cara a la cámara).

@@ -9,7 +9,7 @@ segs1 = [   # 1) "Robo 3 bancos y me escapo en barco": atracos, persecuciones, b
     ("Un NPC me graba el coche sin permiso", 790.4, 822.0),
     ("", 263.4, 298.3),                                             # saludo (después del 1.er capítulo)
     ("El atraco con purito y lanzagranadas", 860.3, 975.5),        # hasta la tía campeando la puerta
-    ("Un gato en mitad del atraco", 1017.6, 1065.0),
+    ("", 1017.6, 1065.0),                                           # el gato: MISMO capítulo que el atraco (Albert, 6 dic)
     ("Me escapo como en Rápidos y Furiosos", 1281.6, 1306.3),
     ("", 1309.8, 1343.7),
     ("", 1353.8, 1367.0),                                           # "solo quería dinero para invitar a comer a mi mujer"
