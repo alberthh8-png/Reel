@@ -142,9 +142,9 @@ def main(cfg_ruta, vod, marco, sal):
             y += tam + 45
         tarjeta = os.path.join(sal, "tarjeta_final.png")
         im.convert("RGB").save(tarjeta)
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", f"{dfin:.2f}", "-i", tarjeta,
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-loop", "1", "-t", f"{dfin:.2f}", "-i", tarjeta,
                         "-i", os.path.join(sal, "musica_final.mp3"), "-i", mp3, "-filter_complex",
-                        f"[0:v]zoompan=z='1+0.0006*on':d=1:s={W}x{H}:fps={FPS},fade=t=in:d=0.4,"
+                        f"[0:v]zoompan=z='1+0.00007*on':d=1:x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':s={W}x{H}:fps={FPS},fade=t=in:d=0.4,"
                         f"fade=t=out:st={dfin - 0.6:.2f}:d=0.6,format=yuv420p[v];"
                         f"[1:a]volume=0.45,afade=t=in:d=0.5,afade=t=out:st={dfin - 1.2:.2f}:d=1.2[m];"
                         f"[2:a]volume=1.6,adelay=500|500[n];[m][n]amix=inputs=2:normalize=0,atrim=0:{dfin:.2f}[a]",
