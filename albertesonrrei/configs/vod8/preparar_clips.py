@@ -45,7 +45,9 @@ clips = {
     "puro": (["ATRACO UN BANCO FUMANDO UN PURO…", "Y CON UN LANZAGRANADAS"], [   # lo pidió Albert (6 dic)
         M("v8_pu1", 890.6, 904.2, antes=0.6, despues=1.0),
         M("v8_pu2", 906.7, 922.5, antes=0.3, despues=0.6),
-        M("v8_pu3", 923.5, 939.0, [(937, "todo", "suelo")], antes=0.3, fin=940.6)], False),
+        M("v8_pu3", 923.5, 939.0, [(937, "todo", "suelo")], antes=0.3, despues=0.8),
+        M("v8_pu4", 948.8, 955.6, antes=0.3, despues=0.6),
+        M("v8_pu5", 965.5, 975.5, antes=0.3, fin=976.6)], False),   # hasta la tía campeando la puerta (Albert)
     "rapidos": (["ME ESCAPO DEL BANCO", "COMO EN RÁPIDOS Y FURIOSOS"], [
         M("v8_rf1", 1284.7, 1306.3, antes=0.6, despues=1.5),
         M("v8_rf2", 1315.0, 1333.0, antes=0.4, despues=1.2),
