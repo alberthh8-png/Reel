@@ -29,7 +29,8 @@
    "s1": 905.8,
    "graves": [],
    "stickers": [],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.7
   },
   {
    "id": "v8_pu2",
@@ -43,7 +44,8 @@
    "s1": 923.24,
    "graves": [],
    "stickers": [],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.7
   },
   {
    "id": "v8_pu3",
@@ -62,7 +64,8 @@
     ]
    ],
    "stickers": [],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.7
   },
   {
    "id": "v8_pu4",
@@ -76,7 +79,8 @@
    "s1": 956.48,
    "graves": [],
    "stickers": [],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.7
   },
   {
    "id": "v8_pu5",
@@ -90,7 +94,8 @@
    "s1": 976.6,
    "graves": [],
    "stickers": [],
-   "zooms": []
+   "zooms": [],
+   "brillo": 1.7
   }
  ]
 }
