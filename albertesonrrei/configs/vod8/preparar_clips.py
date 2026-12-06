@@ -42,6 +42,10 @@ def M(id_, t0, t1, graves=(), zooms=(), antes=None, despues=None, fin=None):
 
 clips = {
     # clips de ACCIÓN (Albert, 6 dic): persecuciones y tiroteos, con planteamiento y desenlace aunque duren más
+    "puro": (["ATRACO UN BANCO FUMANDO UN PURO…", "Y CON UN LANZAGRANADAS"], [   # lo pidió Albert (6 dic)
+        M("v8_pu1", 890.6, 904.2, antes=0.6, despues=1.0),
+        M("v8_pu2", 906.7, 922.5, antes=0.3, despues=0.6),
+        M("v8_pu3", 923.5, 939.0, [(937, "todo", "suelo")], antes=0.3, fin=940.6)], False),
     "rapidos": (["ME ESCAPO DEL BANCO", "COMO EN RÁPIDOS Y FURIOSOS"], [
         M("v8_rf1", 1284.7, 1306.3, antes=0.6, despues=1.5),
         M("v8_rf2", 1315.0, 1333.0, antes=0.4, despues=1.2),
@@ -94,7 +98,7 @@ clips = {
         M("v8_m4", 12267.0, 12282.2, antes=0.3, fin=12283.0)], False),
 }
 # efecto de la cara en la voz grave: va cambiando de un clip a otro (Albert, 6 dic)
-EFECTO = {"rapidos": "aplastar", "barco": "bulto", "titanic": "ondas", "avioneta_tiros": "chupar",
+EFECTO = {"puro": "vortice", "rapidos": "aplastar", "barco": "bulto", "titanic": "ondas", "avioneta_tiros": "chupar",
           "helicoptero": "vortice_lado", "avioneta": "vortice", "porro": "vortice", "caja_fuerte": "bulto", "abrazados": "ondas",
           "gallina": "aplastar", "jason": "vortice_lado", "m_400h": "bulto", "m_limpio": "ondas", "m_nunca": "aplastar"}
 NOCHE = {"caja_fuerte": 1.7}   # escenas de noche (gamma solo a la partida)
