@@ -50,6 +50,16 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Mejor Short nuevo:** "Atraco un BANCO en GTA 6… con un LANZAGRANADAS 💥" (25 s): 1.048 en ~1 día.
 - Gasto: 15 créditos.
 
+### Repaso del 7 dic (vidIQ, YouTube del 20 nov al 7 dic + IG y TikTok públicos)
+- **YouTube, suelo intacto y techo sin romper:** 10 Shorts entre **700 y 1.470** visitas (la mitad o menos con interacción: 30-50 %). Arriba: "siempre me la paran" (16 s, 1.464, visto al 132 %), Porsche (47 s, 1.374, 35 likes, el que más gusta), ping/pinga (22 s, 1.288), lanzagranadas (25 s, 1.268, visto al 104 % y el mejor *breakout* de vidIQ, 5,1), pavo (1.240). Abajo: "el gol más penetrante" (695) y el contenedor (144). **~1 sub por Short.**
+- **La válvula (fontanero, 65 s) hizo 1.186 en 1 día** con 22 likes y 4 comentarios (el que más comenta): su vida real funciona también en YouTube aunque dure 1 min.
+- **El reel de la obra con título VS empezó fuerte:** 369 visitas en ~2 h (184 por hora, el mejor arranque de todos).
+- **Todos sus Shorts grandes duran 14-17 s** con título corto, emocional y en primera persona + emoji: Diamante 32 K (15 s), "Battlefield 6 es cine" 9,8 K (17 s), Apolo "No quiero ir a trabajar" 3,6 K (14 s), "Esto es Rocket League" 2,7 K (16 s), "Hoy no se duerme soldado" 2,6 K (14 s).
+- **Largos:** 40-106 visitas; el mejor (106) retuvo 61 s (6,8 %). Sigue sin alcance.
+- **Instagram (@alberte.sonrrei):** la **válvula es el mejor reel reciente (2,5 K, 46 likes, 13 comentarios)**; luego contenedor 2 K, Porsche 1,9 K, ping 1,6 K, helicóptero 1,5 K, radio y banco 1,4 K, pelícano 1,3 K. La obra, 423 el primer día. Flojos: IA de Fortnite (300) y "siempre me la paran" (298).
+- **TikTok:** el gaming sigue en **12-184 visitas** (obra 12, Rápidos 28 el primer día); lo que funciona es su vida real (boda fijada 7,8 K).
+- Gasto: 35 créditos (quedan 5 hasta el 3 ene).
+
 ### TikTok e Instagram
 - **TikTok:** el gaming se queda en 100-650; lo que funciona es **su vida real** (boda 7,8 K, "La rutina del mejor fontanero de Andorra" 3,8 K, "trabajando en Andorra" 3,4 K). En TikTok se van en el segundo 2: el primer fotograma tiene que ser ya el clímax.
 - **Repaso de TikTok del 5 dic (vidIQ, datos públicos):** 379 seguidores, 1,8 K likes, 104 vídeos. Los 7 de gaming del 21 nov al 4 dic: **98-435 visitas**, 0-1 compartidos. El mejor, **el contenedor (49 s, 435 visitas, 5 comentarios)** con "Etiqueta al que te escondería así": el que fracasó en YouTube (144) funciona en TikTok, donde se aguanta mejor una historia larga y la llamada a etiquetar trae comentarios. Del 7.º directo solo hay 1 subido en TikTok. **Bio sin enlace a Twitch** y foto de perfil con un logo genérico (en TikTok, donde funciona su vida real, mejor su cara).
@@ -69,10 +79,15 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Instagram y TikTok de GTA 6:** casi todos los que despegan llevan **la cara del streamer grande arriba y el juego abajo** (pantalla partida).
 - El "POV:" lo siguen usando clips que funcionan, pero **Albert no lo quiere (3 dic)**: se mantiene su regla.
 
+### Nicho en español, Shorts que despegan (vidIQ outliers, 7 dic)
+- **GTA 6:** dominan **realismo y listas de detalles** (Vandal "detalles alucinantes" 542 K; 3DJuegos 275 K). Canales pequeños que multiplican ×7-19 su media: "El gameplay MÁS REALISTA" (428 K, ×10), "GTA 5 frente a GTA 6" (30 K, ×8, canal de 216 subs), "Los 3 mejores TRUCOS" (×12), "7 cosas que debes saber", "Los 6 finales" (×19). **Idea:** Shorts "3 detalles de GTA 6 que me dejaron loco" con sus reacciones del directo, o GTA 5 vs GTA 6 con sus clips.
+- **Rocket League:** ganan **clips de streamer de 13-20 s con título emocional de una frase + emoji**: "Porque tú eres el 6 de mi 7🫩" (936 K, ×24, 18 s), "El último WTF 😂" (762 K), "Que se vayan todos!" (336 K, 13 s), "Este juego va a acabar conmigo 😔" (148 K, 15 s), "🎶Como canta" (51 K, ×23, canal de 713 subs). Es su misma fórmula de Diamante: **en RL, cortos y título-lamento.**
+- **Fortnite:** manda la **actualidad** (resumen del evento de la nueva temporada 459 K ×24, noticias 285 K y 105 K), memes del lore y clips de 10-11 s ("Increíble jajsjs" 349 K). Su clip de la IA y el token encaja con "buscando el token" de otros (×5,7). **Si juega a Fortnite en una temporada nueva o un evento, subir el clip ese mismo día.**
+
 ### Cómo medir
 - Mirar a las **24 h** y a los **3 días**. Por orden: % que se queda / omisión (gancho), retención (>60 %), compartidos y guardados (>1 %), seguidores nuevos.
 - Cambiar 1-2 cosas por vídeo. Lo que funciona dos veces seguidas pasa a regla; lo que falla dos veces, se descarta.
-- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. El 5 dic quedaban 45 (renueva el 3 ene).
+- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. El 7 dic quedan 5 (renueva el 3 ene).
 
 ## 3. Estrategia vigente (3 dic, aprobada por Albert)
 1. **2 Shorts al día**, en prueba 2 semanas (hasta ~17 dic): **19:00 y 21:30 (España)**. Después comparar con vidIQ (`channel_analytics` por vídeo y por día) y quedarse con la mejor hora.
