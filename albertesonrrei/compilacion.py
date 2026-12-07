@@ -270,13 +270,19 @@ class Editor:
                                         color_borde=OSCURO, brillo=ROSA)
         self.titulo2 = texto_con_estilo(TITULOS[1], ajustar_fuente(TITULOS[1], 940, 64, tam_min=40, borde=8), BLANCO + (255,), borde=8, color_borde=OSCURO)
         self.vs = None
+        self.memes = {}
         if TITULO_VS:   # amarillo arriba (1-2 líneas), "VS" rosa en medio y la línea blanca debajo, separada
             arriba, vs, abajo = TITULO_VS
-            self.vs = [texto_con_estilo(l, ajustar_fuente(l, 960, 62, tam_min=40, borde=9), AMARILLO + (255,), borde=9,
-                                        color_borde=OSCURO, brillo=ROSA) for l in arriba]
-            self.vs.append(texto_con_estilo(vs, fuente(54), ROSA + (255,), borde=8, color_borde=OSCURO))
-            self.vs.append(texto_con_estilo(abajo, ajustar_fuente(abajo, 960, 58, tam_min=38, borde=8), BLANCO + (255,),
-                                            borde=8, color_borde=OSCURO))
+            tope = 62 if len(arriba) + (1 if isinstance(abajo, str) else len(abajo)) <= 3 else 54
+            fa = min((ajustar_fuente(l, 960, tope, tam_min=40, borde=9) for l in arriba), key=lambda f: f.size)  # mismo tamaño
+            self.vs = [texto_con_estilo(l, fa, AMARILLO + (255,), borde=9, color_borde=OSCURO, brillo=ROSA) for l in arriba]
+            if vs:   # sin "VS": título de varias líneas, amarillo arriba y blanco debajo
+                self.vs.append(texto_con_estilo(vs, fuente(54), ROSA + (255,), borde=8, color_borde=OSCURO))
+            abajo = [abajo] if isinstance(abajo, str) else abajo
+            self.vs_n_amarillas = len(arriba)
+            for l in abajo:   # la parte blanca puede ir en una o dos líneas
+                self.vs.append(texto_con_estilo(l, ajustar_fuente(l, 960, 58 if len(abajo) == 1 else 46, tam_min=34,
+                                                                  borde=8), BLANCO + (255,), borde=8, color_borde=OSCURO))
         self.fondo = Image.new("RGB", (W, H), (13, 9, 24))
         d = ImageDraw.Draw(self.fondo)
         if FORMATO == "partida":
@@ -559,13 +565,29 @@ class Editor:
                 if pop < 0.999:
                     cg = cg.resize((max(2, int(lado * pop)), max(2, int(lado * pop))), Image.LANCZOS)
                 frame.paste(cg, ((W - cg.width) // 2, y_ini + (alto - cg.height) // 2))
+        for mm in m.get("memes", []):   # imagen de meme (p. ej. Mr. Increíble traumado) tapando su cámara (Albert, 7 dic)
+            um = self.L.u_de(m["id"], mm["s"])
+            if um is None or not (um <= u < um + mm["dur"]):
+                continue
+            if mm["png"] not in self.memes:
+                self.memes[mm["png"]] = Image.open(os.path.join(self.dir, mm["png"])).convert("RGB")
+            img = self.memes[mm["png"]]
+            y0, alto = (Y_PC, H_PC) if FORMATO == "partida" else (Y_J2, H_J2) if FORMATO == "juego" else (Y_JUEGO, H_JUEGO)
+            zoom = 1 + 0.10 * (u - um) / mm["dur"]          # se va acercando poco a poco
+            esc = max(W / img.width, alto / img.height) * zoom if mm.get("llenar", True) else alto / img.height * zoom
+            im = img.resize((int(img.width * esc), int(img.height * esc)), Image.LANCZOS)
+            caja = Image.new("RGB", (W, alto), (0, 0, 0))
+            caja.paste(im, ((W - im.width) // 2, int((alto - im.height) * mm.get("y", 0.4))))
+            frame.paste(caja, (0, y0))
         frame = frame.convert("RGBA")
         if self.vs:
             n = len(self.vs)
-            ys = [56 + k * (244 - 56) / (n - 1) for k in range(n)] if FORMATO == "partida" else \
+            y_a, y_b = (52, 250) if n > 4 else (56, 244) if n == 4 else (64, 228)
+            ys = [y_a + k * (y_b - y_a) / (n - 1) for k in range(n)] \
+                if FORMATO == "partida" else \
                 [70 + k * (300 - 70) / (n - 1) for k in range(n)]
             for k, (img, y) in enumerate(zip(self.vs, ys)):
-                if k < n - 2:   # las líneas amarillas laten un poco, como el título normal
+                if k < self.vs_n_amarillas:   # las líneas amarillas laten un poco, como el título normal
                     pegar_centrado(frame, img, W / 2, y, escala=1 + 0.02 * max(0, math.sin(u * 5)), angulo=-1.5)
                 else:
                     pegar_centrado(frame, img, W / 2, y)
@@ -663,6 +685,13 @@ def audio(ed, salida):
             boom = np.sin(2 * np.pi * (45 * tb + 30 * (1 - np.exp(-tb * 8)))) * np.exp(-tb * 6) * 0.5
             i = int(ug * sr)
             out[i:i + Lb] += boom[:max(0, N - i)]
+        for mm in m.get("memes", []):   # sonido del meme (pitido / tensión)
+            if mm.get("wav"):
+                xs = leer_wav(os.path.join(ed.dir, mm["wav"]))[0] * float(mm.get("volumen", 0.6))
+                i = int(L.u_de(m["id"], mm["s"]) * sr)
+                k = min(len(xs), N - i)
+                if k > 0:
+                    out[i:i + k] += xs[:k]
         for st in m["stickers"]:  # "ding" al aparecer cada sticker
             us = L.u_de(m["id"], st["s"])
             Ld = int(0.5 * sr)
