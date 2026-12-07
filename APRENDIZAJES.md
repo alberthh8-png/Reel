@@ -88,6 +88,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - Si le pregunta algo a alguien (la IA, un colega): **dejar siempre la respuesta**, pero solo las partes que se oyen bien (medir el volumen; Albert prefiere cortarla antes que oírla mal).
 
 ### Duración y cortes (4 dic)
+- **Clip de una pelea o acción (7 dic):** "cuando acabe la pelea, ahí se acaba el clip": no alargar con el comentario de después; su primer comentario + la acción entera.
 - **Clips normales: ~18-22 s, siempre < 25 s.** Los de 14-15 s se quedaban sin contexto (Albert: "es mejor que sean de 20").
 - **Microclips de 10-15 s y de Rocket de 8-15 s:** solo cuando el chiste es uno y se entiende entero.
 - **Cortes con aire:** `corte()` deja ~1 s antes y ~2 s después; si sigue hablando, solo añade frases completas (acaban en . ? ! o risa).
@@ -97,6 +98,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Correcciones del 8.º directo (6 dic):** el clip de la alarma no le gustó nada, **y quiere fuera también del largo** (la alarma y "la señora del culo"); el del "ñoche" tampoco le convenció; se quedó "me escondo de la policía debajo del agua"; el de Jason inmortal, **más largo** para que se vea cómo aparece Jason de la nada (42 s); el de los muertos abrazados, **empezar en el planteamiento** (entra al banco y reparte granadazos) y luego el desenlace. Lección: también en los clips, si el chiste depende de algo que pasa antes (la explosión) o después (Jason reaparece), se incluye aunque pase de 25 s.
 
 ### Texto de arriba y títulos
+- **Título que puso él (7 dic): "TU COLEGA CUANDO SE PONE A / CHAMBEAR POR PRIMERA VEZ:"** (formato "Tu colega cuando…", sin "POV:").
 - Texto meme arriba desde el fotograma 0, en 2 líneas, **sin "POV:"**: frase directa o "Cuando… / Mi pana: / Yo:".
 - Cada clip **pide algo**: compartir ("Envíaselo a tu pana que…") u opinar ("¿Gol o no gol?").
 
@@ -106,6 +108,8 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Vórtice = voz grave (4 dic):** su cara en grande + vórtice suave (`VORTICE = 0.32`; 0.45 era fuerte, 0.7 irreconocible) durante toda la frase grave. `compilacion.py` lo hace solo a partir de `"graves"` (`cargar_config`); `"vortice_en_grave": false` lo desactiva. Las reacciones sueltas se quitan salvo las de intensidad 0 (`"reacciones": [[s, dur, 0]]`: solo su cara en grande, p. ej. cuando el juego se queda en negro). `"cara": [x, y]` = centro de su cara en la cámara (`[0.48, 0.38]` en vod7).
 - **Efectos de cara que van cambiando (Albert, 6 dic): "que en un vídeo sea el vórtice, en otro se me aplaste la cara, en otro el vórtice a un lateral…".** `compilacion.py` tiene `efecto_cara()` con 6 efectos: `vortice`, `aplastar`, `vortice_lado` (espiral descentrada, suave 0.36), `bulto` (hinchada), `chupar` (suave 0.5) y `ondas`. En los clips se elige con `"efecto"` en el cfg (rotar de un clip a otro); en el largo, `largo_directo.py` los pone en rueda en cada frase grave. Siempre que se le reconozca.
 - Albert eligió el vórtice (espiral) frente al "bulto" (`deformar()`, sin usar).
+- **Vórtice FIJO todo el clip (Albert, 7 dic, clip de la obra en pantalla partida):** "que tenga el efecto constante, el mismo efecto todo el rato en mi cámara" → `"efecto_fijo": 1.0` en el cfg: el vórtice suave va en su cámara desde el primer fotograma hasta el último, con la misma intensidad (en las frases graves solo se acerca su cara). Por ahora en formato "partida". También existen `"efectos": [...]` por momento (un efecto por frase grave) y `"congelar": s` (imagen quieta desde ese segundo, si el juego abre un menú mientras habla).
+- **Varias voces graves si él las pide** ("con sus voces graves"): en el clip de la obra, dos frases ("Y me peleo con todos los obreros, chaval" y "No hay casco que te salve de esta pala").
 
 ### Formatos
 - **"juego"** (YouTube Shorts): partida 4:5 a todo el ancho, cámara pequeña arriba a la derecha, subtítulos karaoke abajo. Le gusta más que la cámara grande.
@@ -212,6 +216,8 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Directo del 5 dic:** no se grabó en local (OBS no graba solo al emitir; ya lo ha configurado). Se hace con el VOD de Twitch en una sesión nueva.
 
 - **8.º directo (5-6 dic):** 12 clips de acción + 4 microclips. Los dos largos de prueba (bancos/barco y caja fuerte/helicóptero) se descartaron el 7 dic: Albert pidió **UN solo vídeo con lo mejor de todo el directo (20-25 min)** y un narrador con más gracia (`configs/vod8/preparar_todo.py` + `intro_todo.json`): ✅ "Intento ser el MEJOR LADRÓN de GTA 6" (26:00, 7 dic, Drive `18W7d0fVOJ7RFrPBzqKHN1U5KmRk7iMjw`). Todo en la carpeta de Drive "8.º directo (5 dic) - clips" (`17fnLuu_ZtqMGe9NJ24z67lKTbERPr1GP`). Textos en `PUBLICAR_vod8_clips.md` y `PUBLICAR_vod8_largos.md`; miniaturas en `configs/vod8/`.
+
+- **Clip de la obra (7 dic):** del capítulo final del largo del 8.º directo ("Así se paran las obras"), ~30 s en pantalla partida, vórtice fijo, 2 voces graves y sin narrador (Albert: "aquí no quiero ningún narrador"). `configs/vod8/preparar_obra.py` (trozo del VOD 11250-11450 s) y `PUBLICAR_vod8_obra.md`.
 
 ## 11. Pendiente
 - Métricas de los Shorts del 7.º directo y de la prueba de horarios (19:00 y 21:30) con vidIQ hacia el 17 dic.

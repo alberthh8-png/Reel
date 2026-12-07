@@ -116,6 +116,7 @@ def vortice(img, k, cara=None, radio=0.42):
 
 
 EFECTO = "vortice"      # efecto de la cara en la voz grave; Albert (6 dic) quiere que vaya cambiando de un clip a otro
+EFECTO_FIJO = 0.0       # >0: el efecto de la cara va TODO el clip en su cámara, con esta intensidad (Albert, 7 dic)
 EFECTOS = ("vortice", "aplastar", "vortice_lado", "bulto", "chupar", "ondas")
 
 
@@ -174,7 +175,8 @@ def cargar_config(ruta):
     global MOMENTOS, TITULOS, FORMATO, CAM, CAM_ENTERA, DEFORMAR, CARA
     cfg = json.load(open(ruta))
     DEFORMAR = float(cfg.get("deformar", 0.0))
-    global VORTICE, EFECTO
+    global VORTICE, EFECTO, EFECTO_FIJO
+    EFECTO_FIJO = float(cfg.get("efecto_fijo", 0.0))
     VORTICE = float(cfg.get("vortice", VORTICE))
     EFECTO = cfg.get("efecto", "vortice")
     if cfg.get("cara"):
@@ -189,8 +191,11 @@ def cargar_config(ruta):
         for m in MOMENTOS:
             gr = [(a, b) for a, b in m.get("graves", []) if m["s0"] <= a < m["s1"]]
             if gr:
+                # "efectos" (opcional): un efecto de cara por frase grave, en el mismo orden (Albert, 7 dic: que cambien)
+                ef = dict(zip(map(tuple, m.get("graves", [])), m.get("efectos", [])))
                 m["reacciones"] = [r for r in m.get("reacciones", []) if len(r) > 2 and r[2] == 0] + \
-                    [[a, (min(b, m["s1"]) - a) / LENTO + 0.25] for a, b in gr]
+                    [[a, (min(b, m["s1"]) - a) / LENTO + 0.25] + ([VORTICE, ef[(a, b)]] if (a, b) in ef else [])
+                     for a, b in gr]
     TITULOS = tuple(cfg["titulos"])
     FORMATO = cfg.get("formato", "camara")
 
@@ -405,7 +410,8 @@ class Editor:
     def render(self, n):
         u = n / FPS
         m, s = self.L.en(u)
-        i = max(1, int(round((s - m["s_frames"]) * FPS)) + 1)
+        # "congelar": desde ese segundo se queda la imagen quieta (p. ej. si el juego abre un menú mientras habla)
+        i = max(1, int(round((min(s, m.get("congelar", s)) - m["s_frames"]) * FPS)) + 1)
         ruta = os.path.join(self.dir, m["frames"], f"f_{i:05d}.jpg")
         while not os.path.exists(ruta) and i > 1:
             i -= 1
@@ -503,6 +509,10 @@ class Editor:
             bx1, by1 = min(camp.width, bx0 + cw), min(camp.height, by0 + ch)
             camp = camp.resize((W, H_PC), Image.LANCZOS, box=(bx0 + 1, by0 + 1, bx1 - 1, by1 - 1))
             camp = deformar(ImageEnhance.Contrast(camp).enhance(1.05), kdef, cara_m)
+            if EFECTO_FIJO:   # el mismo efecto todo el rato en su cámara, centrado en su cara
+                fx, fy = cara_m or CARA
+                cen = ((x0 + (x1 - x0) * fx - int(x0) - bx0) / (bx1 - bx0), (y0 + (y1 - y0) * fy - int(y0) - by0) / (by1 - by0))
+                camp = efecto_cara(camp, EFECTO_FIJO, centro=cen, radio=0.55)
             frame.paste(camp.filter(ImageFilter.UnsharpMask(radius=2.4, percent=70, threshold=3)), (0, Y_PC))
             box = tuple(m["box_partida"]) if "box_partida" in m else JUEGO_P
             juego = src.resize((W, H_PJ), Image.LANCZOS, box=box)
@@ -518,19 +528,22 @@ class Editor:
         for reac in m.get("reacciones", []):  # reacción en silencio: zoom a su cara + vórtice
             sr, dur = reac[0], reac[1]
             kmax = reac[2] if len(reac) > 2 else VORTICE   # 0 = solo su cara en grande (p. ej. si el juego se queda en negro)
+            ef_r = reac[3] if len(reac) > 3 else None       # efecto propio de esta frase grave (si no, el del clip)
             ur = self.L.u_de(m["id"], sr)
             if ur is None or not (ur <= u < ur + dur):
                 continue
             p = (u - ur) / dur
             kv = kmax * (ease_out_cubic(min(1, p / 0.7)) if p < 0.85 else (1 - p) / 0.15)
+            if EFECTO_FIJO:   # con el efecto fijo, la intensidad no cambia en la reacción (solo se acerca su cara)
+                kv = EFECTO_FIJO * (VORTICE or 1)
             if FORMATO == "partida":
                 lado = W
                 cg = cara_grande(src, p, cara_m, lado, zoom_base=0.95).crop((0, (W - H_PC) // 2, W, (W - H_PC) // 2 + H_PC))
-                frame.paste(efecto_cara(cg, kv / VORTICE if VORTICE else 0, centro=(0.5, 0.5), radio=0.75), (0, Y_PC))
+                frame.paste(efecto_cara(cg, kv / VORTICE if VORTICE else 0, centro=(0.5, 0.5), radio=0.75, efecto=ef_r), (0, Y_PC))
             else:
                 y_ini, alto = (Y_J2, H_J2) if FORMATO == "juego" else (Y_JUEGO, H_JUEGO)
                 lado = min(W, alto)
-                cg = efecto_cara(cara_grande(src, p, cara_m, lado), kv / VORTICE if VORTICE else 0, centro=(0.5, 0.45), radio=0.5)
+                cg = efecto_cara(cara_grande(src, p, cara_m, lado), kv / VORTICE if VORTICE else 0, centro=(0.5, 0.45), radio=0.5, efecto=ef_r)
                 pop = ease_out_back(min(1, p / 0.12), 1.6)
                 if pop < 0.999:
                     cg = cg.resize((max(2, int(lado * pop)), max(2, int(lado * pop))), Image.LANCZOS)
