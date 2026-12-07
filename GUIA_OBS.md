@@ -56,22 +56,42 @@ La Iris Xe puede con esto, pero va justa: hace a la vez el directo, la grabació
    - (b) baja la tasa de bits de la grabación a **8000**;
    - (c) en Ajustes → Vídeo, pon los FPS a **30**.
 
-## Paso 4 · Audio en pistas separadas
-1. En el panel **Mezclador de audio**, pulsa la rueda ⚙️ → **Propiedades de audio avanzadas**.
-2. En la columna **Pistas**, marca solo esto:
+## Paso 4 · Audio: qué va al directo, qué oyes solo tú y qué me llega a mí
+**Idea clave:** el "Audio del escritorio" graba TODO lo que suena en el PC (Discord y Speech Chat incluidos). Se cambia por una **"Captura de audio de aplicación"** por programa, y así se elige qué entra y qué no. Necesita OBS 28 o más nuevo y Windows 10/11 actualizado.
 
-| Fuente | Pistas |
-|---|---|
-| Tu micrófono | **1 y 2** |
-| **Capturadora** (sonido de la consola) | **1 y 3** |
-| Audio del escritorio (si lo usas) | **1 y 3** |
-| Música (Spotify, navegador…) | **1 y 4** |
-| Discord o llamada con amigos | **1 y 3** |
+### 4.1 · Preparar
+1. **Música en un navegador y Speech Chat en OTRO.** Por ejemplo, YouTube en **Chrome** y Speech Chat en **Edge**. Si los dos van en el mismo navegador, OBS no los puede separar.
+2. **Ajustes → Audio → Avanzado → Dispositivo de monitorización:** tus **auriculares**.
+3. **Quitar "Audio del escritorio"**: en Ajustes → Audio pon "Audio del escritorio" en **Desactivado**, o bórralo de la escena.
+4. **Borrar el micro antiguo** de la escena (clic derecho → Eliminar). Si sigue encendido, tu voz se duplica con eco. Si algún día falla el voice mode, se vuelve a añadir.
 
-La pista 1 lleva todo mezclado (la que va a Twitch). Las demás me sirven a mí para:
-- **quitar la música** si da problemas de derechos de autor;
-- **subir tu voz** cuando el juego la tapa;
-- **oír bien a la IA o a tus amigos**.
+### 4.2 · Añadir las fuentes nuevas
+**+** en Fuentes → **Captura de audio de aplicación**. En cada una pon **"Prioridad de coincidencia de ventana: El ejecutable debe coincidir"**, para que no se pierda al cambiar de pestaña.
+- **"Música"** → la ventana de Chrome (`chrome.exe`).
+- **"Speech Chat"** → la ventana de Edge (`msedge.exe`).
+- **"Discord"** → `Discord.exe`. Es opcional: si no quieres que se grabe, no lo añadas.
+
+**Alertas (Overlay y TriggerFyre):** doble clic en cada una → marca ✅ **"Controlar el audio mediante OBS"**. Si no, su sonido iba por el audio del escritorio y, al quitarlo, se perdería.
+
+### 4.3 · Pistas y monitorización
+**Mezclador de audio → ⚙️ → Propiedades de audio avanzadas:**
+
+| Fuente | Monitorización | Pistas | Resultado |
+|---|---|---|---|
+| Micro (voice mode) | Desactivada | **1 y 2** | Directo ✅ · tu voz aparte para mí |
+| Capturadora (juego) | La que tengas ahora | **1 y 3** | Directo ✅ · lo oyes ✅ |
+| Overlay (alertas) | **Monitorizar y salida** | **1 y 3** | Directo ✅ · lo oyes ✅ |
+| TriggerFyre | **Monitorizar y salida** | **1 y 3** | Directo ✅ · lo oyes ✅ |
+| Música (Chrome) | Desactivada | **1 y 4** | Directo ✅ · la oyes ✅ (Windows) |
+| Speech Chat (Edge) | Desactivada | **solo 5** | Directo ❌ · lo oyes ✅ (Windows) · grabado para mí |
+| Discord | Desactivada | **solo 5** | Directo ❌ · lo oyes ✅ (Windows) · grabado para mí |
+
+¿Por qué funciona? A Twitch solo va la **pista 1**, así que lo que está **solo en la 5** no sale en el directo. Speech Chat y Discord los sigues oyendo normal por Windows, y quedan grabados en la pista 5. Así sé qué te dijo el chat o tu amigo cuando reaccionas, para el contexto de los clips.
+
+### 4.4 · Comprobar
+- **Ajustes → Salida → Emisión → Pista de audio: 1.**
+- **Ajustes → Salida → Grabación → Pistas de audio: 1, 2, 3, 4 y 5** marcadas.
+- En el mezclador, al hablar el Speech Chat se mueve su barra, pero la de Twitch no cambia. La prueba de verdad es la del paso 8: la escucho yo pista por pista.
 
 ## Paso 5 · Tu cámara grabada aparte (plugin "Source Record")
 Esto hace que la pantalla partida y las miniaturas salgan con tu cara nítida.
@@ -105,7 +125,8 @@ Esto hace que la pantalla partida y las miniaturas salgan con tu cara nítida.
 2. En la carpeta tienen que salir **2 archivos .mkv** de la misma hora:
    - el **grande**, con la escena completa (partida + tu cámara + alertas), como se ve en Twitch;
    - el **de la cámara**, solo tu cara.
-3. Súbelos a Drive tal cual y dímelo: miro la imagen, las 4 pistas de audio y la calidad, y te digo si está listo.
+3. Durante esos 2 minutos: pon música en Chrome, haz que Speech Chat lea un mensaje, lanza una **alerta de prueba** y habla.
+4. Súbelos a Drive tal cual y dímelo: miro la imagen, las 5 pistas de audio (que el Speech Chat NO esté en la pista 1) y la calidad, y te digo si está listo.
 
 ## Problemas ya vistos (8.º directo, 5 dic)
 - **Solo salió la cámara (boca abajo) y no la partida:** ese archivo era el del filtro Source Record. La grabación principal no llegó a empezar. Arreglo: **Ajustes → General → "Grabar automáticamente al emitir"** ✅, y comprobar que el **punto rojo de grabación** de abajo de OBS está encendido al empezar el directo.
