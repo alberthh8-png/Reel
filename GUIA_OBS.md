@@ -91,7 +91,7 @@ La Iris Xe puede con esto, pero va justa: hace a la vez el directo, la grabació
 ### 4.3b · Volumen del micro (voice mode)
 - **Voice mode: entrada 100 y salida 100** (escala 0-200; 100 = sin tocar). Por encima de 100 la voz satura en los gritos y eso no se arregla al editar.
 - **Windows** (Configuración → Sonido → Entrada → tu micro): ~**80-100**.
-- **En OBS**: hablando normal, la barra del micro en lo **amarillo** (~-15 a -10 dB); gritando, que **no llegue al rojo**. Si se queda corta, sube el control del mezclador de OBS (o un filtro "Ganancia"), no el voice mode.
+- **En OBS**: hablando normal, la barra del micro en lo **amarillo** (~-15 a -10 dB); gritando, que **no llegue al rojo**. Si se queda corta (le pasó a Albert el 8 dic): Windows a 100, el control del mezclador de OBS al máximo (0 dB; ese control solo baja, nunca sube) y un filtro **"Ganancia"** de +6 a +15 dB **encima** del Limitador en la lista de filtros. No subir el voice mode.
 - **Filtro "Limitador"** en el micro (clic derecho → Filtros → + → Limitador, **umbral -3 dB**): evita que los gritos saturen en el directo y en la grabación.
 
 ### 4.4 · Comprobar
