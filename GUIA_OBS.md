@@ -100,6 +100,19 @@ Esto hace que la pantalla partida y las miniaturas salgan con tu cara nítida.
 > - **Google One de 100 GB** (unos 2 €/mes).
 > - **Bajar la tasa de bits del paso 3 a 8000 Kbps** (unos 3,6 GB por hora). Sigue siendo mejor que el VOD de Twitch.
 
+## Paso 8 · Prueba de 2 minutos (hacerla una vez, antes del próximo directo)
+1. Con el juego en marcha, tu cámara, el micro y algo de música, pulsa **Iniciar grabación** (no hace falta emitir), habla un poco y para a los 2 minutos.
+2. En la carpeta tienen que salir **2 archivos .mkv** de la misma hora:
+   - el **grande**, con la escena completa (partida + tu cámara + alertas), como se ve en Twitch;
+   - el **de la cámara**, solo tu cara.
+3. Súbelos a Drive tal cual y dímelo: miro la imagen, las 4 pistas de audio y la calidad, y te digo si está listo.
+
+## Problemas ya vistos (8.º directo, 5 dic)
+- **Solo salió la cámara (boca abajo) y no la partida:** ese archivo era el del filtro Source Record. La grabación principal no llegó a empezar. Arreglo: **Ajustes → General → "Grabar automáticamente al emitir"** ✅, y comprobar que el **punto rojo de grabación** de abajo de OBS está encendido al empezar el directo.
+- **Cámara boca abajo:** en la escena la tienes girada, pero Source Record graba la cámara "en bruto", sin el giro. No pasa nada: la giro yo al editar.
+- **Un .mp4 y un .mkv iguales:** no hace falta convertir ni "remultiplexar"; sube solo el .mkv.
+- **Pistas de audio vacías:** en el filtro Source Record no importa; en la grabación grande se revisan con la prueba del paso 8.
+
 ---
 
 **Si algún día no grabas en local, no pasa nada:** me pasas el enlace del directo de Twitch y lo descargo yo como hasta ahora.
