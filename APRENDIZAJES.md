@@ -198,6 +198,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 ## 9. Errores que no hay que repetir
 - Avance con pantalla negra (el ejército en vod7): revisar fotogramas del avance.
 - Clips cortados a mitad de frase o sin desenlace: `fin=` y revisar el final.
+- **Última palabra cortada con la voz grave** (obra, 7 dic: "la última palabra no se escucha"): Scribe da el final de la palabra ~0,3-0,4 s antes de que deje de sonar, y la voz grave la estira. Si la frase grave es la última, acabar el clip (y la frase grave) en el silencio de después (medir el volumen del original) y comprobar que el audio del clip se apaga antes del final.
 - Primer segundo con pantalla gris o de carga: revisar el arranque.
 - Fotogramas a medias → clip congelado: comprobar con `freezedetect` y varios fotogramas seguidos.
 - Logo del juego hecho a mano: usar el oficial.
