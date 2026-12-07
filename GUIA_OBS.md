@@ -8,7 +8,7 @@ Se configura **una sola vez** (unos 15 minutos). Los nombres de los menús son l
 
 ## Paso 0 · Consola y capturadora (tu caso)
 1. **En la PS5/Xbox:** Ajustes → Pantalla y vídeo:
-   - **HDR: desactivado.** Con HDR, la imagen llega a OBS lavada y gris.
+   - **HDR: desactivado** (Ajustes → Pantalla y vídeo → Salida de vídeo → HDR). Con HDR, la imagen llega a OBS oscura y sin color en los juegos HDR, como GTA 6 (Rocket League no usa HDR y por eso se ve bien). Comprobado en la prueba del 8 dic.
    - **Salida de vídeo: 1080p**, o 4K si tu capturadora lo admite (tiene "passthrough" a la tele).
    - **Rango RGB: Limitado**, el mismo que pongas en OBS.
 2. **En OBS**, doble clic en la fuente de la **capturadora** (Dispositivo de captura de vídeo):
