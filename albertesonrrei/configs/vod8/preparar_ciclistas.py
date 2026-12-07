@@ -31,12 +31,14 @@ momentos = [
     # con la caja fuerte atada detrás: "la policía es mejor que no se acerque a mí", los ciclistas al fondo,
     # "¡LOS CICLISTAS!", los atropella, uno cae en la caja de la pickup, se ríe
     M("ci1", D(6490.45), D(6502.4),
-      graves=[(D(6499.55), D(6501.95))]),      # "Eso por no ir en el carril bici" (grave)
+      graves=[(D(6499.55), D(6501.95))],       # "Eso por no ir en el carril bici" (grave)
+      zoom_punto=[[D(6492.2), 4.3, 640, 345, 1.6]]),   # zoom a la pickup: los ciclistas, el atropello y el de la caja
     # "¿alguien me explica por qué llevo un ciclista muerto?", cae y la caja fuerte lo aplasta (6591.2-6592.3):
     # zoom a su cara en ese instante, luego Mr. Increíble traumado, y "No estaba muerto, pero ahora sí que lo está"
     M("ci2", D(6587.35), D(6597.45),
       graves=[(D(6595.05), D(6597.2))],        # "No estaba muerto, pero ahora sí que lo está" (grave)
       reacciones=[[D(6591.3), 1.1, 0]],        # zoom a su cara mientras lo aplasta
+      zoom_punto=[[D(6590.9), 1.8, 745, 440, 1.9]],   # zoom de la partida al ciclista mientras le pasa la caja por encima
       memes=[{"s": D(6592.45), "dur": 2.5, "png": "meme.png", "wav": "trauma.wav", "volumen": 0.7, "llenar": False,
               "y": 0.5}]),
 ]

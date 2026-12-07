@@ -171,6 +171,23 @@ def cara_grande(src, p, cara=None, lado=None, zoom_base=0.85):
     return im
 
 
+def zoom_punto(box, m, s):
+    """"zoom_punto": [[s, dur, cx, cy, zoom]] (segundos del vídeo; centro en 1280x720): la partida se acerca a ese punto
+    (p. ej. donde la caja fuerte aplasta al ciclista) con entrada y salida suaves (Albert, 7 dic)."""
+    for s0, dur, zx, zy, zf in m.get("zoom_punto", []):
+        if s0 <= s < s0 + dur:
+            k = (s - s0) / dur
+            env = ease_out_cubic(min(1, k / 0.2)) if k < 0.8 else 1 - ease_out_cubic((k - 0.8) / 0.2)
+            z = 1 + (zf - 1) * env
+            bx0, by0, bx1, by1 = box
+            bw, bh = (bx1 - bx0) / z, (by1 - by0) / z
+            mx = (bx0 + bx1) / 2 + (zx - (bx0 + bx1) / 2) * env
+            my = (by0 + by1) / 2 + (zy - (by0 + by1) / 2) * env
+            mx, my = min(max(mx, bw / 2), 1280 - bw / 2), min(max(my, bh / 2), 720 - bh / 2)
+            return (mx - bw / 2, my - bh / 2, mx + bw / 2, my + bh / 2)
+    return box
+
+
 def cargar_config(ruta):
     """Lee momentos y títulos de un JSON (si no, se usan los de "El directo más pobre")."""
     global MOMENTOS, TITULOS, FORMATO, CAM, CAM_ENTERA, DEFORMAR, CARA, TITULO_VS
@@ -531,7 +548,7 @@ class Editor:
                 cen = ((x0 + (x1 - x0) * fx - int(x0) - bx0) / (bx1 - bx0), (y0 + (y1 - y0) * fy - int(y0) - by0) / (by1 - by0))
                 camp = efecto_cara(camp, EFECTO_FIJO, centro=cen, radio=0.55)
             frame.paste(camp.filter(ImageFilter.UnsharpMask(radius=2.4, percent=70, threshold=3)), (0, Y_PC))
-            box = tuple(m["box_partida"]) if "box_partida" in m else JUEGO_P
+            box = zoom_punto(tuple(m["box_partida"]) if "box_partida" in m else JUEGO_P, m, s)
             juego = src.resize((W, H_PJ), Image.LANCZOS, box=box)
             if m.get("brillo"):
                 g = float(m["brillo"])
