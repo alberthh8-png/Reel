@@ -29,10 +29,14 @@ momentos = [
     # coge la pala de la carretilla: "Lo mejor va a ser coger la pala y ponerse a chambear, ¿vale?"
     M("ob1", D(11353.4), D(11357.4)),
     # la pelea entera (fuera solo lo que lee del chat: "tal vez algún juego o algo digital, papu")
-    M("ob2", D(11360.1), D(11384.9),         # acaba con la pelea (Albert): tras el último "¡Y toma, y toma!"
+    # hasta "Y así se paran las obras, por eso se suelen tardar tanto." (Albert, 7 dic: "alárgalo hasta ahí")
+    M("ob2", D(11360.1), D(11388.35),
       graves=[(D(11367.65), D(11369.65)),    # "Y me peleo con todos los obreros, chaval"
-              (D(11377.75), D(11379.55))]),  # "No hay casco que te salve de esta pala"
+              (D(11377.75), D(11379.55)),    # "No hay casco que te salve de esta pala"
+              (D(11385.25), D(11388.35))]),  # "Y así se paran las obras, por eso se suelen tardar tanto" (Albert)
 ]
+# al acabar "…tardar tanto" el juego abre el menú de guardar partida: la imagen se queda quieta justo antes
+momentos[-1]["congelar"] = D(11387.95)
 base = {"efecto": "vortice", "efecto_fijo": 1.0, "titulos": ["TU COLEGA CUANDO SE PONE A", "CHAMBEAR POR PRIMERA VEZ:"],
         "cam": [45, 221, 261, 384], "cam_entera": True, "cara": [0.45, 0.34], "momentos": momentos}
 json.dump(dict(base, formato="partida"), open("cfg_obra_partida.json", "w"), ensure_ascii=False, indent=1)

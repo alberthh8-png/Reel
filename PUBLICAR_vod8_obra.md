@@ -1,6 +1,6 @@
-# Clip "Tu colega cuando se pone a chambear por primera vez" (8.º directo, ~30 s, 📱 pantalla partida)
+# Clip "Tu colega cuando se pone a chambear por primera vez" (8.º directo, ~34 s, 📱 pantalla partida)
 
-Capítulo final del largo *"Intento ser el MEJOR LADRÓN de GTA 6"*: Lucía coge la pala y se pelea con todos los obreros. Pantalla partida con el vórtice fijo en tu cámara y voz grave en dos frases. Pensado para **TikTok e Instagram**; en YouTube Shorts también se puede subir tal cual.
+Capítulo final del largo *"Intento ser el MEJOR LADRÓN de GTA 6"*: Lucía coge la pala y se pelea con todos los obreros. Pantalla partida con el vórtice fijo en tu cámara y voz grave en tres frases (la última, "y así se paran las obras…"). Pensado para **TikTok e Instagram**; en YouTube Shorts también se puede subir tal cual.
 
 **Vídeo relacionado** (YouTube Studio): *"Intento ser el MEJOR LADRÓN de GTA 6"*.
 
