@@ -88,6 +88,12 @@ La Iris Xe puede con esto, pero va justa: hace a la vez el directo, la grabació
 
 ¿Por qué funciona? A Twitch solo va la **pista 1**, así que lo que está **solo en la 5** no sale en el directo. Speech Chat y Discord los sigues oyendo normal por Windows, y quedan grabados en la pista 5. Así sé qué te dijo el chat o tu amigo cuando reaccionas, para el contexto de los clips.
 
+### 4.3b · Volumen del micro (voice mode)
+- **Voice mode: entrada 100 y salida 100** (escala 0-200; 100 = sin tocar). Por encima de 100 la voz satura en los gritos y eso no se arregla al editar.
+- **Windows** (Configuración → Sonido → Entrada → tu micro): ~**80-100**.
+- **En OBS**: hablando normal, la barra del micro en lo **amarillo** (~-15 a -10 dB); gritando, que **no llegue al rojo**. Si se queda corta, sube el control del mezclador de OBS (o un filtro "Ganancia"), no el voice mode.
+- **Filtro "Limitador"** en el micro (clic derecho → Filtros → + → Limitador, **umbral -3 dB**): evita que los gritos saturen en el directo y en la grabación.
+
 ### 4.4 · Comprobar
 - **Ajustes → Salida → Emisión → Pista de audio: 1.**
 - **Ajustes → Salida → Grabación → Pistas de audio: 1, 2, 3, 4 y 5** marcadas.
@@ -125,7 +131,7 @@ Esto hace que la pantalla partida y las miniaturas salgan con tu cara nítida.
 2. En la carpeta tienen que salir **2 archivos .mkv** de la misma hora:
    - el **grande**, con la escena completa (partida + tu cámara + alertas), como se ve en Twitch;
    - el **de la cámara**, solo tu cara.
-3. Durante esos 2 minutos: pon música en Chrome, haz que Speech Chat lea un mensaje, lanza una **alerta de prueba** y habla.
+3. Durante esos 2 minutos: pon música en Chrome, haz que Speech Chat lea un mensaje, lanza una **alerta de prueba**, habla y **pega un grito** (para comprobar que no satura).
 4. Súbelos a Drive tal cual y dímelo: miro la imagen, las 5 pistas de audio (que el Speech Chat NO esté en la pista 1) y la calidad, y te digo si está listo.
 
 ## Problemas ya vistos (8.º directo, 5 dic)
