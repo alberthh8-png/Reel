@@ -126,6 +126,78 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Grabados en el curro, en menos de una hora.
 - Comentarios del público de GTA 6: piden "parte 2/3" (las series hacen volver) y se quejan de que "no hay en qué gastar el dinero".
 
+### "Se quedaron a verlo" por Short (extensión de vidIQ, 7 dic): EL dato que decide si un Short despega
+- **YouTube prueba cada Short con ~1.100-1.300 impresiones en el feed y solo lo amplía si pasa de ~65 % "se quedaron a verlo"** (lo contrario de deslizar).
+  - Despegaron (más de 2.000 impresiones):
+    - Diamante: 71 %, 22.273 impresiones, 32 K visitas.
+    - Battlefield es cine: 66 %, 7.276.
+    - Apolo "no quiero ir a trabajar": 66 %, 2.476.
+    - "Hoy no se duerme soldado": 64 %, 2.152.
+  - Se quedaron en ~1.200 todos los de menos de ~60 %.
+- **Shorts del 20 nov al 7 dic, de más a menos:**
+  - Válvula: 66 % (puede despegar).
+  - Porsche: 57 %.
+  - "Siempre me la paran": 54 %.
+  - Pelícano: 52 %.
+  - Ping: 48 %.
+  - Camión: 47 %.
+  - Obra VS: 47 % (aún en prueba).
+  - Lanzagranadas: 36 %.
+  - Gol penetrante: 35 %.
+  - Contenedor: 35 %.
+  - Pavo: 33 %.
+  - IA de Fortnite: 31 %.
+  - Media del canal: 46 %. En abril-mayo era 66 %, gracias a Diamante.
+- **Por qué fallan los de 31-36 % (vidIQ viendo sus 3 primeros segundos):**
+  - **Lanzagranadas:** empieza titubeando ("Mira… voy a atracar… de…") con el personaje corriendo por una calle vacía, y el título ya cuenta el chiste entero. Arreglo: empezar cuando saca el lanzagranadas dentro del banco y usar un título que dé intriga.
+  - **IA de Fortnite:** "Hola, muy buenas" + personaje corriendo sin nada; la IA no aparece en los 3 primeros segundos. Arreglo: sin saludo, la voz o la pantalla de la IA en el segundo 1.
+  - **Pavo:** trotando por un campo vacío con voz tranquila ("bosque a través… y pavos…"); el título promete una huida que no se ve. Arreglo: empezar cuando coge el pavo o con su frase.
+- **Por qué enganchan los de 66-71 %:**
+  - **Battlefield:** el disparo y la explosión del helicóptero en los 2 primeros segundos + texto con el que se identifica cualquiera ("…le das al que te ha jodido toda la partida") + ópera de fondo.
+  - **Apolo:** primer plano expresivo del perro desde el fotograma 0 + **narrador de documental** ("probablemente el animal más vago de la creación") + situación cotidiana (madrugar).
+  - **La válvula (66 %) también abre con el narrador insultándolo:** **el narrador de documental engancha**. Usarlo en más clips, como quería Albert.
+  - **Diamante:** texto cotidiano + audio absurdo desde el segundo 0.
+- **Regla:** fotograma 0 = la acción o la frase más fuerte. Nada de saludos, dudas, trayectos ni un título que destripe el chiste. Lo que cuente el título tiene que verse en los 3 primeros segundos.
+- **Público:** **99 % espectadores nuevos**, 0,9 % ocasionales y 0,08 % habituales. Aún no hay comunidad que vuelva: series ("parte 2"), coletillas y caras repetidas (Apolo, "el Alberte") ayudan a que te recuerden.
+- **Largos, CTR de la miniatura:**
+  - Rocket "DESESPERADO": 1,2 % de 3.505 impresiones.
+  - "NOOB se vuelve SSL": 0,48 % de 3.517.
+  - Primer día de GTA 6: 0,84 % de 1.196.
+  - Lanzagranadas: 1,6 % de 494.
+  - Fiesta en helicóptero: 3,3 % de 61.
+  - **YouTube sí les da impresiones, pero casi nadie hace clic** (lo normal es 2-10 %). Hay que trabajar la miniatura y el título de los largos; probar con "Probar y comparar" de YouTube (3 miniaturas).
+- **Studio Trends del canal:** lo que buscan sus espectadores es "rocket league highlights" (volumen alto) y cosas de Andorra (vlog, après-ski, El Tarter). Vídeos parecidos que funcionan: DaniRep "Gané 100.000 $ jugando la carrera más difícil de GTA 6" (521 K), "Seguí a esta NPC en GTA 6 y no me esperaba esto 😱" (108 K) y "Robo un McLaren Senna y lo tuneo en GTA 6" (90 K).
+
+### Banco de ideas (7 dic; mirar antes de cada boceto, proponer 1-2 y tachar las hechas)
+- **GTA 6:**
+  - **El fontanero y el fregadero de Mandy** (tendencia: escena del fregadero y teorías de que Mandy es asesina, 0,4-1,2 M por vídeo esta semana). Real (él en una obra) o en el juego.
+  - **Drama con Lucía**: cada vez que baje la relación o Lucía se enfade ("hace UNA misión sin Lucía y se le raya" 1,3 M).
+  - **GTA 5 vs GTA 6** con sus clips (policías, gente, física).
+  - **Realismo y detalles** que le dejan loco ("3 detalles de GTA 6 que me dejaron loco").
+  - **Reacciones a la radio** (3-5 s de canción).
+  - NPC haciendo locuras.
+  - Su versión del sketch **"Cuando juegas demasiado GTA 6… y vas a la obra"** (1,8 M y 5,5 M en otros).
+  - "No hay en qué gastar el dinero en GTA 6" (queja del público).
+  - Seguir a un NPC hasta ver qué pasa.
+- **Rocket League:**
+  - Fórmula Diamante "Yo intentando ganar / Lo que pone mi bro:" o "Nosotros hoy modo serio / La plática de mis bros:".
+  - Comentario de un hater del chat en pantalla + jugada que lo calla.
+  - Su versión del meme español **"Coches flipantes al lado del balón"** (3 M).
+  - Rabia.
+  - Compilación "Rocket League highlights" (es lo que más buscan sus espectadores).
+- **Fortnite:**
+  - El clip el mismo día de un evento o temporada nueva.
+  - Golpes de suerte o mala suerte con objetos nuevos o con el token.
+- **Obra y fontanero (sobre todo TikTok e Instagram):**
+  - **"Fontaneros de los 90 vs los de 2026"**.
+  - "Todo el mundo preocupado porque la IA les quite el trabajo… / Yo, fontanero:".
+  - "Me agrega mi suegro al WhatsApp: / Mis estados:".
+  - "¿Por qué la obra tarda tanto?".
+  - Más vídeos con el narrador Leónidas (la válvula: 66 %, el mejor gancho reciente).
+  - Apolo con narrador de documental (66 %).
+  - Andorra (vlog, nieve, El Tarter).
+- **Series:** "Parte 2" de lo que funcione, para que vuelvan (99 % son nuevos).
+
 ### TikTok e Instagram
 - **TikTok:** el gaming se queda en 100-650; lo que funciona es **su vida real** (boda 7,8 K, "La rutina del mejor fontanero de Andorra" 3,8 K, "trabajando en Andorra" 3,4 K). En TikTok se van en el segundo 2: el primer fotograma tiene que ser ya el clímax.
 - **Repaso de TikTok del 5 dic (vidIQ, datos públicos):** 379 seguidores, 1,8 K likes, 104 vídeos. Los 7 de gaming del 21 nov al 4 dic: **98-435 visitas**, 0-1 compartidos. El mejor, **el contenedor (49 s, 435 visitas, 5 comentarios)** con "Etiqueta al que te escondería así": el que fracasó en YouTube (144) funciona en TikTok, donde se aguanta mejor una historia larga y la llamada a etiquetar trae comentarios. Del 7.º directo solo hay 1 subido en TikTok. **Bio sin enlace a Twitch** y foto de perfil con un logo genérico (en TikTok, donde funciona su vida real, mejor su cara).
@@ -153,7 +225,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 ### Cómo medir
 - Mirar a las **24 h** y a los **3 días**. Por orden: % que se queda / omisión (gancho), retención (>60 %), compartidos y guardados (>1 %), seguidores nuevos.
 - Cambiar 1-2 cosas por vídeo. Lo que funciona dos veces seguidas pasa a regla; lo que falla dos veces, se descarta.
-- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. **Albert amplió el plan el 7 dic: 2.000 créditos al mes** (renueva el 7 de cada mes; el 7 dic quedan 1.758). Ver un Short segundo a segundo (`vidiq_watch_shortform_content`) cuesta 10 y es lo más útil para saber qué pasa en el segundo en que se va la gente.
+- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. **Albert amplió el plan el 7 dic: 2.000 créditos al mes** (renueva el 7 de cada mes; el 7 dic quedan 1.678) y **la extensión de vidIQ instalada** en su navegador (da "se quedaron a verlo", CTR de miniaturas, Studio Trends). Ver un Short segundo a segundo (`vidiq_watch_shortform_content`) cuesta 10 y es lo más útil para saber qué pasa en el segundo en que se va la gente.
 
 ## 3. Estrategia vigente (3 dic, aprobada por Albert)
 1. **2 Shorts al día**, en prueba 2 semanas (hasta ~17 dic): **19:00 y 21:30 (España)**. Después comparar con vidIQ (`channel_analytics` por vídeo y por día) y quedarse con la mejor hora.
@@ -320,14 +392,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 
 ## 11. Pendiente
 - Confirmar con Albert si la obra v4 y Rápidos v2 son ✅ VERSIÓN FINAL (el de los ciclistas ya lo es).
-- **Propuestas del análisis del 7 dic, pendientes de su "sí" (no son reglas todavía):**
-  1. Nada de más de ~2 s sin acción: trayectos cortados o ×2.
-  2. Cortar al acabar el remate y su reacción; nunca la repetición del juego. En la obra, aplausos de 2-3 s.
-  3. Conflicto en el fotograma 0 (chat en pantalla, notificación del juego, texto "Yo… / Mi bro:").
-  4. Mensajes de su chat superpuestos en el momento cumbre.
-  5. Top 3 de ~30 s en vez de 45-60.
-  6. Ideas: el fontanero y el fregadero de Mandy; "Fontaneros de los 90 vs los de 2026"; "Todo el mundo preocupado por la IA… / Yo, fontanero:"; sketch real "Cuando juegas demasiado GTA 6 y vas a la obra"; GTA 5 vs GTA 6 con sus clips; drama con Lucía.
-  7. Instalar la extensión de vidIQ para ver "se quedaron / deslizaron" por Short.
+- (7 dic) Las propuestas del análisis las **aprobó Albert**: reglas en `CLAUDE.md` (Ritmo y gancho, Top 3 de ~30 s, aplausos cortos) e ideas en el "Banco de ideas" (sección 2).
 - Métricas de los Shorts del 7.º directo y de la prueba de horarios (19:00 y 21:30) con vidIQ hacia el 17 dic.
 - Vídeo largo de Rocket League del 3.er directo: aplazado ("ya haremos otro").
 - Mejoras del canal del punto 3.6, si Albert quiere.
