@@ -60,6 +60,72 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **TikTok:** el gaming sigue en **12-184 visitas** (obra 12, Rápidos 28 el primer día); lo que funciona es su vida real (boda fijada 7,8 K).
 - Gasto: 35 créditos (quedan 5 hasta el 3 ene).
 
+### Análisis a fondo del 7 dic (vidIQ, 262 créditos: curvas de retención, 14 Shorts vistos segundo a segundo, nicho en YT/IG/TikTok)
+**Por qué se va la gente de sus Shorts (curvas de retención + qué pasa en pantalla en ese segundo):**
+- **Tiempo muerto = fuga.** Siempre que no pasa nada 3-5 s, se pierde un tercio:
+  - camión: 4,5-10 s Jason andando y hablando por teléfono, de 116 % a 48 %;
+  - Porsche: 5-12 s conduciendo recto, de 100 % a 66 %;
+  - gol penetrante: 4-9 s colocándose;
+  - pelícano: de 4 a 15 s sin un solo corte;
+  - válvula: 6-13 s forcejeando con la primera válvula, de 93 % a 66 %.
+  - **Regla propuesta:** ningún tramo de más de ~2 s sin acción ni frase. Los trayectos (conducir, andar, colocarse) se cortan o se aceleran, y el planteamiento lo cuenta el texto de arriba.
+- **Pasado el remate, se van:**
+  - la repetición del gol en el pelícano (22-24 s);
+  - los aplausos y "dale like" en la válvula: del 35 % al 11 % en los últimos 10 s;
+  - la voz grave con vórtice después del gol en "el gol más penetrante" (12-14 s).
+  - **Propuesta:** cortar como mucho ~1-2 s después del remate si es su reacción, nunca la repetición del juego. En la obra, aplausos de 2-3 s como mucho y la llamada a la acción en el título o la descripción.
+- **Lo que retiene es el chiste, no la edición:**
+  - **Diamante (32 K, 142 compartidos y 14 subs, frente a 0-6 compartidos del resto):** plano continuo SIN un efecto. Texto meme que plantea algo cotidiano ("Estás intentando salir de Brócoli 3 / Mi pana en el Mic:"), audio absurdo del colega y gol al final con su celebración.
+  - **"Siempre me la paran" (132 % visto):** voz grave épica desde el fotograma 0 ("puedo con todos ellos"), un nombre absurdo para el tiro y un **bucle narrativo**: acaba en "me lo salvan, tío" y vuelve a "puedo pelear".
+  - Los efectos (vórtice, zoom) ayudan, pero no sustituyen a una situación con la que te identificas.
+- Curvas relativas (frente a Shorts de la misma duración):
+  - Diamante 77-83 % y "siempre me la paran" ~70 %: muy buenas.
+  - Lanzagranadas 50-78 %.
+  - Porsche, camión y pelícano 23-50 %.
+  - Válvula 26-50 %.
+- **Las visitas siguen a los días con Short:** del 24 al 28 nov, sin Shorts, 0-38 visitas al día; el 4 y el 5 dic, ~2.000.
+- **Público:** hombres 79 %; 25-34 años 44 %, 35-44 24 %.
+- **Sin la extensión de vidIQ** en su navegador no se ve el dato clave "se quedaron a verlo / deslizaron" por Short. Recomendado instalarla (vidiq.com/extension).
+
+**Lo que despega en su nicho (Shorts, Reels y TikTok en español; canales pequeños ×10-1.000):**
+- **El formato ganador en IG y TikTok es su pantalla partida, y casi estática:** cara arriba, juego abajo, texto arriba y reacción real. Ejemplos:
+  - IlloJuan con la radio Cocoteo FM: 4,1 M (×1.326), texto "el GTA 6 ya no tiene misiones, solo playlist".
+  - "Cuando no vas al gym en GTA VI": 848 K.
+  - "LUCÍA DEJA A JASON": 379 K.
+  - "GTA 5 parece un pueblo fantasma al lado de GTA 6": 759 K.
+- **Temas de GTA 6 que petan:**
+  - drama con Lucía: "hace UNA misión sin Lucía y se le raya 💔", 1,3 M en un canal de 460 subs;
+  - la radio;
+  - NPC haciendo locuras;
+  - GTA 5 vs GTA 6: "Policías en GTA 5 vs GTA 6", 3,1 M;
+  - realismo: "Se descompone el cuerpo en GTA 6", 2 M;
+  - y ahora **Mandy** (escena del fregadero, teorías de asesina): 0,4-1,2 M cada vídeo esta semana.
+  - **Idea de oro:** el fontanero arreglándole el fregadero a Mandy (idea que ya propuso Albert).
+- **Sketches de vida real sobre GTA 6** ("Cuando juegas demasiado GTA 6" 1,8 M, "Truco para jugar GTA 6" 5,5 M): su cruce obra + GTA es terreno libre.
+- **Trucos de gancho de los virales:**
+  - **conflicto en el fotograma 0**: comentario del chat en pantalla, como "sos malísimo amigo" (713 K, 14 s); la notificación del juego "La relación de Jason y Lucía ha bajado a Cómplices 💔";
+  - **mensajes del chat superpuestos** en el momento cumbre;
+  - **corte en seco en mitad del grito**;
+  - el remate sincronizado con su reacción física (levantarse de la silla).
+- **Top 3 de canales de clips:** "TOP 3 LOCURAS de IlloJuan" 25,8 K, "TOP 5 momentos del primer día" 86,6 K y Danirep 568 K.
+  - ~30 s, clips de 7-9 s y un cartel "#3 …" con lo que va a pasar.
+  - Se enseña 1 s del #1 al principio.
+  - (Nuestro Top 3 estaba pensado de 45-60 s: mejor ~30 s.)
+- **Rocket League:**
+  - fórmula Diamante "Yo intentando… / Lo que pone mi bro:": "6 de mi 7🫩" 936 K; "Nosotros hoy modo serio para subir de rango / La plática de mis bros:" 448 K en IG;
+  - hater del chat + jugada que lo calla;
+  - el meme español **"Coches flipantes al lado del balón"**: 3 M y 2,1 M (16 s);
+  - rabia ("Rompe el set up como padre alcohólico 😭" 430 K).
+- **Fortnite:** golpes de suerte de streamers con la temporada (Rubius y el objeto de One Piece, 2,5 M en 11 s), suerte con el token (32 K), noticias y eventos.
+- **Obra y fontanero (para TikTok e Instagram, donde funciona su vida real):** texto meme sobre trabajo real.
+  - "Todo el mundo preocupado porque la IA los dejará sin trabajo…" + electricista: 918 K (×300).
+  - "Me agrega mi suegro al WhatsApp: / Mis estados:" POV: 1,7 M.
+  - "ING: ¿por qué la obra está tardando tanto?": 4,4 M.
+  - "Albañiles de los 90 vs los de 2026": 1,1 M (×283) y 3,1 M.
+  - Demolición con audio cómico: 16,5 M.
+  - Grabados en el curro, en menos de una hora.
+- Comentarios del público de GTA 6: piden "parte 2/3" (las series hacen volver) y se quejan de que "no hay en qué gastar el dinero".
+
 ### TikTok e Instagram
 - **TikTok:** el gaming se queda en 100-650; lo que funciona es **su vida real** (boda 7,8 K, "La rutina del mejor fontanero de Andorra" 3,8 K, "trabajando en Andorra" 3,4 K). En TikTok se van en el segundo 2: el primer fotograma tiene que ser ya el clímax.
 - **Repaso de TikTok del 5 dic (vidIQ, datos públicos):** 379 seguidores, 1,8 K likes, 104 vídeos. Los 7 de gaming del 21 nov al 4 dic: **98-435 visitas**, 0-1 compartidos. El mejor, **el contenedor (49 s, 435 visitas, 5 comentarios)** con "Etiqueta al que te escondería así": el que fracasó en YouTube (144) funciona en TikTok, donde se aguanta mejor una historia larga y la llamada a etiquetar trae comentarios. Del 7.º directo solo hay 1 subido en TikTok. **Bio sin enlace a Twitch** y foto de perfil con un logo genérico (en TikTok, donde funciona su vida real, mejor su cara).
@@ -87,7 +153,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 ### Cómo medir
 - Mirar a las **24 h** y a los **3 días**. Por orden: % que se queda / omisión (gancho), retención (>60 %), compartidos y guardados (>1 %), seguidores nuevos.
 - Cambiar 1-2 cosas por vídeo. Lo que funciona dos veces seguidas pasa a regla; lo que falla dos veces, se descarta.
-- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. El 7 dic quedan 5 (renueva el 3 ene).
+- **vidIQ** (conectado al canal): repaso cada 1-2 semanas. **150 créditos al mes** (renueva el 3 de cada mes; ~5 por consulta, 10 la auditoría). Decirle a Albert los créditos gastados. **Albert amplió el plan el 7 dic: 2.000 créditos al mes** (renueva el 7 de cada mes; el 7 dic quedan 1.758). Ver un Short segundo a segundo (`vidiq_watch_shortform_content`) cuesta 10 y es lo más útil para saber qué pasa en el segundo en que se va la gente.
 
 ## 3. Estrategia vigente (3 dic, aprobada por Albert)
 1. **2 Shorts al día**, en prueba 2 semanas (hasta ~17 dic): **19:00 y 21:30 (España)**. Después comparar con vidIQ (`channel_analytics` por vídeo y por día) y quedarse con la mejor hora.
@@ -254,6 +320,14 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 
 ## 11. Pendiente
 - Confirmar con Albert si la obra v4 y Rápidos v2 son ✅ VERSIÓN FINAL (el de los ciclistas ya lo es).
+- **Propuestas del análisis del 7 dic, pendientes de su "sí" (no son reglas todavía):**
+  1. Nada de más de ~2 s sin acción: trayectos cortados o ×2.
+  2. Cortar al acabar el remate y su reacción; nunca la repetición del juego. En la obra, aplausos de 2-3 s.
+  3. Conflicto en el fotograma 0 (chat en pantalla, notificación del juego, texto "Yo… / Mi bro:").
+  4. Mensajes de su chat superpuestos en el momento cumbre.
+  5. Top 3 de ~30 s en vez de 45-60.
+  6. Ideas: el fontanero y el fregadero de Mandy; "Fontaneros de los 90 vs los de 2026"; "Todo el mundo preocupado por la IA… / Yo, fontanero:"; sketch real "Cuando juegas demasiado GTA 6 y vas a la obra"; GTA 5 vs GTA 6 con sus clips; drama con Lucía.
+  7. Instalar la extensión de vidIQ para ver "se quedaron / deslizaron" por Short.
 - Métricas de los Shorts del 7.º directo y de la prueba de horarios (19:00 y 21:30) con vidIQ hacia el 17 dic.
 - Vídeo largo de Rocket League del 3.er directo: aplazado ("ya haremos otro").
 - Mejoras del canal del punto 3.6, si Albert quiere.
