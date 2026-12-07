@@ -36,7 +36,7 @@ En **Ajustes → Salida → pestaña Grabación**:
 |---|---|
 | Ruta de grabación | Una carpeta fácil, p. ej. `Vídeos\Directos` |
 | Formato de grabación | **MKV** (si se cuelga el PC, la grabación no se pierde) |
-| Pistas de audio | Marca **1, 2, 3 y 4** |
+| Pistas de audio | Marca **1, 2, 3, 4 y 5** |
 | Codificador de vídeo | **QuickSync H.264** (tu Intel Iris Xe; en algunas versiones sale como "Intel QSV H.264") |
 | Reescalar salida | **Sin marcar** |
 | Control de frecuencia | **VBR** |
