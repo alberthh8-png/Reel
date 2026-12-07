@@ -2,7 +2,7 @@
 
 (Albert, 7 dic: los dos largos de prueba se sustituyen por este.)
 
-## 📺 Intento ser el MEJOR LADRÓN de GTA 6 (26:00)
+## 📺 Intento ser el MEJOR LADRÓN de GTA 6 (26:00) · ✅ VERSIÓN FINAL
 Archivo: Drive, carpeta del 8.º directo, "LARGO - Intento ser el mejor ladrón de GTA 6 (FINAL).mp4" (1440p, empieza con el narrador) · Miniatura: `albertesonrrei/configs/vod8/miniatura_caja_fuerte.jpg`
 
 **Título:**
