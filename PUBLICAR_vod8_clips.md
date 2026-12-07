@@ -36,6 +36,7 @@
 **TikTok:** `atracas un banco y la escapada sale de cine 🚗🔥 #gta6 #gta #humor #gaming #parati`
 **Instagram:** `Atracas un banco en GTA 6 y la escapada sale de cine 🚗🔥 Envíaselo a tu Toretto 👇 #gta6 #gta #gaming #humorgamer #twitch`
 **Pregunta:** ¿Toretto o Albert?
+**Etiquetas de YouTube:** `gta 6, gta vi, gta 6 gameplay, gta 6 español, gta 6 momentos graciosos, gta 6 humor, gta 6 atraco, gta 6 banco, gta 6 persecucion, gta 6 policia, gta 6 salto, gta 6 mustang, rapidos y furiosos, toretto, gta 6 clips, gta 6 shorts, humor gamer, streamer español, twitch clips, albertesonrrei`
 
 ## Persecución en barco (~55 s)
 **YouTube Shorts:** `Huyo de la policía en barco y los arrollo a todos en GTA 6 🚤💥 #gta6 #shorts #gaming`

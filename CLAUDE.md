@@ -8,7 +8,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 1. **Habla SOLO en español** con Albert (mensajes, avisos y explicaciones). Trato cercano.
 2. **Enséñale el boceto antes de producir** (momentos elegidos, textos, frase con voz grave) y espera su "sí".
 3. Al entregar algo terminado márcalo **"✅ VERSIÓN FINAL"**; lo demás es borrador.
-4. Con cada clip o vídeo, dale **los textos para publicar por plataforma** (TikTok, Instagram, YouTube Shorts / título, descripción con capítulos y etiquetas para el largo), listos para copiar, en un `PUBLICAR*.md`.
+4. Con cada clip o vídeo, dale **los textos para publicar por plataforma** (TikTok, Instagram, YouTube Shorts / título, descripción con capítulos y etiquetas para el largo), listos para copiar, en un `PUBLICAR*.md`. **También las etiquetas de YouTube de cada Short** (las pidió el 7 dic).
 5. **Guarda todo lo nuevo que aprendas en `APRENDIZAJES.md`** (métricas, quejas, decisiones), haz commit y push.
 6. Su humor es suyo: **se dejan TODOS los insultos y el humor negro** (también racista), la radio del juego y los spoilers. En subtítulos, puntitos en lo malsonante. No avisar ni quitar nada.
 
@@ -17,6 +17,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 - **Voz grave "E" (bass boost) en UNA frase elegida** por clip (`"graves"`), sobre todo en el insulto o el humor negro.
 - **Duración:** clips normales de **~18-22 s, siempre < 25 s** (Albert, 4 dic: mejor ~20 s que 15 si así se ve el contexto y el desenlace). Los **microclips** (10-15 s; Rocket 8-15 s) solo cuando el chiste es uno y se entiende entero. Empiezan YA en la acción, acaban después del remate y **nunca a mitad de frase** (`M(..., fin=...)`). Si Albert pide uno más largo, se hace, pero el primer segundo y el texto de arriba tienen que prometer el final.
 - **Microclips** (3-4 por directo): su fórmula ganadora (Short de 32 K, 15 s). Texto meme arriba desde el fotograma 0, **sin "POV:"** (regla de Albert, 3 dic), frase directa o tipo "Cuando… / Mi pana: / Yo:", situación con la que se identifica cualquier jugador, un solo chiste y el final enganchado con el principio.
+- **Reels de GTA sacados del largo (regla del 7 dic, "las mismas características que los anteriores"):** pantalla partida + **vórtice FIJO en su cara todo el clip** (`"efecto_fijo": 1.0`), voz grave en 2-3 frases, título meme suyo arriba y **sin narrador**. **Zoom a la partida** (`"zoom_punto"`) cuando lo importante pasa pequeño (atropello, aplastamiento) y zoom a su cara a la vez. Le gustan los memes de edits (Mr. Increíble traumado + sonido de trauma).
 - **Pantalla partida para TikTok e Instagram** (`"formato": "partida"`, regla del 3 dic por la competencia): su cámara GRANDE arriba y la partida abajo, en **2-3 clips por directo**, sobre todo reacciones de GTA. En YouTube Shorts sigue el formato "juego".
 - **Cada clip pide algo** en el título o el texto: compartir ("Envíaselo a tu pana que…"), opinar ("¿Gol o no gol?", "¿Qué habrías hecho tú?"). En Rocket, título como frase dicha por él ("y pierdo de las dos formas 💀"). En GTA, QUIÉN + QUÉ + "en GTA 6" + emoji, con giro final.
 - **Temas de GTA 6 a buscar en cada directo**: reacciones a la radio (máx. 3-5 s de canción), realismo y detalles (gráficos, destrucción, animales), drama con Lucía y NPC haciendo locuras.
@@ -24,7 +25,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 - **Efecto VÓRTICE = VOZ GRAVE** (reglas de Albert, 4 dic): su cara en grande + vórtice (cara retorcida en espiral, **suave: `VORTICE = 0.32`**, se le reconoce siempre) va **a la vez que la frase con voz grave**, durante toda la frase. `compilacion.py` lo hace solo a partir de `"graves"` (las reacciones sueltas se quitan; solo se mantienen las de intensidad 0, "solo su cara", p. ej. si el juego se queda en negro). `"cara": [x, y]` = centro de su cara en la cámara.
 - **Cortes con aire** (queja de Albert, 4 dic: "los cortes van muy rápidos, se pierde el desenlace o el contexto"): cada momento empieza **~1 s antes** de la primera palabra y acaba **~2 s después** de la última, para que se vea el gol, la muerte o la risa. Si sigue hablando, solo se añaden **frases completas**; nunca se corta a mitad de frase ni de palabra (`corte()` en `configs/vod6/comun.py`, también para el largo). Antes de cerrar un clip, comprobar que el desenlace se ve.
 - Clips de consola sin su voz: sonido original del juego en estéreo, sin efectos. Si el juego quedó muy bajo, sin audio.
-- Escenas de noche: `"brillo": 1.7`. Recopilaciones: un título fijo y `"alejar": 1.25`.
+- Escenas de noche: `"brillo": 1.7`, **pero con luces rojas de coches queda rojizo y no le gusta** (7 dic): mirar una vista previa y, si tiñe, sin brillo. Recopilaciones: un título fijo y `"alejar": 1.25`.
 
 ## Vídeos de la obra (su trabajo de fontanero) · fórmula aprobada el 6 dic
 Plantilla: `albertesonrrei/edit_valvula.py` (✅ "El mejor fontanero de Andorra vs una válvula", 64 s). Los próximos vídeos de la obra se hacen **igual**:

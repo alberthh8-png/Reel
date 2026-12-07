@@ -20,6 +20,8 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Todo lo aprendido se guarda aquí.
 - **Humor (decisión suya, 17 y 22 nov):** se dejan TODOS los insultos y el humor negro (también racista), la radio del juego y los spoilers. La voz va tal cual; en los subtítulos, puntitos en lo malsonante ("p••a", "n•••o"). Ya se le avisó de que las plataformas analizan el audio: no insistir ni quitar nada.
 - **Si pide un momento concreto** ("busca cuando el chat me dice X"), es prioridad: buscarlo (OCR del chat, transcripción) y meterlo en el largo y como clip.
+- **Sesiones largas (7 dic):** cuando la conversación se hace muy larga, Albert abre una sesión nueva. Para ampliar la memoria de la sesión a 1 M de tokens: `/model opus[1m]` (depende del plan).
+- **Va añadiendo peticiones a mitad de trabajo** (interrumpe para cambiar el título, el formato, un zoom…): apuntar cada cambio, no perder los anteriores y seguir.
 - **Si él pone el título o el título de un capítulo**, se usa tal cual ("Raúl se vuelve comunista por culpa del chat"; "temaxo").
 
 ## 2. Qué funciona (métricas)
@@ -112,6 +114,9 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Varias voces graves si él las pide** ("con sus voces graves"): en el clip de la obra, dos frases ("Y me peleo con todos los obreros, chaval" y "No hay casco que te salve de esta pala").
 
 ### Formatos
+- **Reels de GTA para redes sacados del largo (Albert, 7 dic: "que tengan las mismas características que los anteriores"):** **pantalla partida + vórtice FIJO en su cara todo el clip** (`"formato": "partida"`, `"efecto_fijo": 1.0`), voz grave en 2-3 frases (las mejores), **título meme suyo** en la franja de arriba ("Cuando…", "Tu colega cuando…", "Todo el mundo… VS lo que yo…") y **sin narrador** ("aquí no quiero ningún narrador ni nada por el estilo, solo la voz grave"). Se le puede proponer el narrador, pero en estos clips lo rechazó.
+- **Zoom a la partida en el momento clave** (Albert, 7 dic: "que se haga un zoom hacia él para que se note cómo pasa por encima"): cuando lo importante pasa pequeño o lejos (un atropello, algo que aplasta), `"zoom_punto": [[s, dur, cx, cy, zoom]]` (centro en 1280x720, ×1,6-1,9) + zoom a su cara a la vez (`"reacciones": [[s, dur, 0]]`).
+- **Memes de edits de Reels (Albert, 7 dic):** le gustan (Mr. Increíble traumado justo después de lo bestia, con sonido de trauma). Ver el clip de los ciclistas en el historial.
 - **"juego"** (YouTube Shorts): partida 4:5 a todo el ancho, cámara pequeña arriba a la derecha, subtítulos karaoke abajo. Le gusta más que la cámara grande.
 - **"partida"** (TikTok/IG, 2-3 por directo): títulos arriba, cámara 1080x640, partida 1080x984 debajo, subtítulos bajo la costura (`JUEGO_P` o `"box_partida"`).
 - **`"cam": [x0, y0, x1, y1]`** en 1280x720 si la cámara del directo cambia de sitio (vod4-vod7: `[45, 221, 261, 384]`). **`"cam_entera": true`** si la cámara no es 16:9 (si no, se recorta y se amplía ×2 y queda borrosa y rojiza).
@@ -163,6 +168,8 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 
 ## 7. Publicación
 - Textos de cada entrega en `PUBLICAR_*.md`: por plataforma, con la línea fija del horario del directo (en `CLAUDE.md`) y una pregunta para el comentario fijado.
+- **Etiquetas de YouTube (Albert, 7 dic, las pidió):** en cada `PUBLICAR*.md`, además de títulos y descripciones, el campo **"Etiquetas"** de YouTube Studio (~15-20, separadas por comas, <500 caracteres): gta 6, gta vi, gta 6 español, gta 6 momentos graciosos, el tema del clip, humor gamer, streamer español, twitch clips, albertesonrrei.
+- **Textos por el chat:** cuando los pide, pegarlos en el chat por red (TikTok, Instagram, YouTube título/descripción/etiquetas, comentario fijado), además del archivo.
 - **Hashtags:** Instagram máximo 5, palabra clave en la primera frase; YouTube 3, título de 5-10 palabras con la palabra clave delante; TikTok 4-5, la primera frase hace de título.
 - En títulos, evitar jerga solo de España (más de la mitad del público es latino).
 - **Consejos ya dados:** constancia, siempre desde el archivo original (sin marca de agua de otra red), no borrar vídeos lentos, no comprar seguidores, responder comentarios en la primera hora, historias con encuesta en Instagram, fijar los 3 mejores reels.
@@ -171,6 +178,8 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 
 ## 8. Recetas técnicas
 ### Descargar y transcribir un directo
+- **Para un clip suelto, bajar solo el trozo** (7 dic): `yt-dlp -N 6 -f 720p60-1 --download-sections "*INI-FIN" -o video.mp4 https://www.twitch.tv/videos/ID` (200 s en ~1 min) y `transcribir.py video.mp4 tr`. En el preparar, `OFF = INI` y `D(t) = t - OFF` para escribir los tiempos del directo. **Ojo: Twitch ya no da `720p60`**: los formatos son `720p60-0` (3,4 Mbps) y **`720p60-1` (Source, 6 Mbps)**; mirar con `--list-formats` si falla.
+- **Webs bloqueadas en el entorno:** knowyourmeme, meming.world, imgflip, wikimedia (tampoco con WebFetch). Si hace falta una imagen de meme, **pedírsela a Albert por el chat** (la manda y llega como archivo).
 - VOD de Twitch: `yt-dlp -N 6 -f 720p60` (~9 GB en ~3 min) + audio aparte (`-f Audio_Only`). **Twitch solo guarda 720p60 a ~6 Mbps**: su cámara queda en 216x163 px (blanda en pantalla partida y en el vórtice). Con la grabación local de OBS (1080p + cámara aparte con Source Record) sale nítido.
 - Archivos de Albert por Drive: enlace "Cualquier persona con el enlace" y `https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t`. Si no se baja, no está compartido con enlace.
 - **Scribe** (ElevenLabs) del directo **entero** en trozos de 30 min, **de uno en uno** (en paralelo da 429). Leer la transcripción completa para elegir. Etiquetas útiles: `[música electrónica]`, `[voz distorsionada]`, `[ríe]`. En los directos con grabación local, buscar "clip" (Albert dice "¡CLIP!" en los momentos buenos).
@@ -180,6 +189,9 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - Preparación por directo en `configs/vodN/preparar_clips*.py`: `M(id, t0, t1, graves, zooms, antes, despues, fin)`. Guarda `inicio.txt` y vuelve a sacar fotogramas si faltan o cambió el corte (la bachata salió congelada por una extracción a medias).
 - Render: `python3 albertesonrrei/compilacion.py --dir VOD --salida salida_clips/NOMBRE --config cfg_NOMBRE.json` (~1-1,5 min por clip). En bucle secuencial, nunca a la vez que el largo.
 - Congelados: `ffmpeg -vf "crop=1080:690:0:950,freezedetect=n=0.002:d=1.2"`.
+
+- **Opciones nuevas del cfg de `compilacion.py` (7 dic):** `"efecto_fijo": 1.0` (vórtice todo el clip en su cámara, por ahora en "partida") · por momento `"efectos": [...]` (un efecto de cara por frase grave) · `"congelar": s` (imagen quieta desde ese segundo; p. ej. si el juego abre un menú mientras habla) · `"zoom_punto": [[s, dur, cx, cy, zoom]]` · `"memes": [{"s", "dur", "png", "wav", "volumen", "llenar": false, "y"}]` (imagen tapando su cámara + sonido) · `"titulo_vs": [[líneas amarillas], "VS" o null, "línea blanca" o [2 líneas]]` (título de 3-5 filas en la franja de arriba; mismas letras en las líneas amarillas). Vista previa antes del render: `--preview 2 10 20` (fotogramas sueltos).
+- **Sonidos con ElevenLabs** (`/v1/sound-generation`, `duration_seconds` 3, `prompt_influence` 0.7) → wav 48 kHz mono con loudnorm. El de trauma: "sudden heavy distorted deep bass boom hit, then eerie high-pitched ear ringing… creepy and traumatizing".
 
 ### Vídeo largo (`largo_directo.py`)
 - Preparación en `configs/vodN/preparar_*.py` con `preparar()` de `configs/vod6/comun.py`: `corte()` ajusta a palabras; `frase(t, p1, p2)` localiza la frase grave por su primera y última palabra; el avance usa `corte(t0, t1, 0.15, 0.4)` y un 3.er valor `False` deja el trozo tal cual (sin palabras).
@@ -221,9 +233,12 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Rápidos y Furiosos rehecho (7 dic):** "se ve como un efecto rojizo" → era el `"brillo": 1.4` de noche: **en escenas de noche con luces rojas (coches), sin brillo**; probar antes con una vista previa. Nueva versión (38 s): subida del parking → salto → "¡pum!" al caer → "nos vamos tranquilamente" → "esa sí que es de Rápidos y Furiosos", sin el gato. Título suyo: "Atracas un banco y la escapada sale de cine". `configs/vod8/preparar_rapidos.py`.
 - **Clip de la obra (7 dic):** del capítulo final del largo del 8.º directo ("Así se paran las obras"), ~34 s en pantalla partida, vórtice fijo, 3 voces graves (alargado a petición suya hasta "y así se paran las obras, por eso se suelen tardar tanto", con voz grave; imagen quieta al final porque el juego abre un menú) y sin narrador (Albert: "aquí no quiero ningún narrador"). `configs/vod8/preparar_obra.py` (trozo del VOD 11250-11450 s) y `PUBLICAR_vod8_obra.md`.
 
-- **Clip de los ciclistas (7 dic):** caja fuerte + ciclistas, 23 s, pantalla partida con vórtice fijo, título suyo de varias líneas. **Lo pidió con la cara de Mr. Increíble traumado** (meme de los Reels; se le avisó del riesgo de reclamación de Disney y lo quiso igual): `"memes": [{s, dur, png, wav}]` tapa su cámara ~2,5 s con un sonido de trauma (ElevenLabs sound-generation: golpe grave distorsionado + pitido). **Zoom a la partida en el momento clave** (`"zoom_punto": [[s, dur, cx, cy, zoom]]`, centro en 1280x720) cuando algo pasa pequeño (el atropello, la caja fuerte aplastándolo) + zoom a su cara (`"reacciones": [[s, dur, 0]]`). Las webs de memes están bloqueadas en el entorno: pedirle la imagen. `configs/vod8/preparar_ciclistas.py`, `PUBLICAR_vod8_ciclistas.md`.
+- **Clip de los ciclistas (7 dic) ✅ VERSIÓN FINAL ("Perfecto"):** caja fuerte + ciclistas, 23 s, pantalla partida con vórtice fijo, título suyo de varias líneas. **Lo pidió con la cara de Mr. Increíble traumado** (meme de los Reels; se le avisó del riesgo de reclamación de Disney y lo quiso igual): `"memes": [{s, dur, png, wav}]` tapa su cámara ~2,5 s con un sonido de trauma (ElevenLabs sound-generation: golpe grave distorsionado + pitido). **Zoom a la partida en el momento clave** (`"zoom_punto": [[s, dur, cx, cy, zoom]]`, centro en 1280x720) cuando algo pasa pequeño (el atropello, la caja fuerte aplastándolo) + zoom a su cara (`"reacciones": [[s, dur, 0]]`). Las webs de memes están bloqueadas en el entorno: pedirle la imagen. `configs/vod8/preparar_ciclistas.py`, `PUBLICAR_vod8_ciclistas.md`.
+
+- **Entregas del 7 dic, todas por el chat (no están en Drive; el contenedor se borra):** obra v4 (`gta6_historia_vs_obra_partida_v4.mp4`, 34,6 s), Rápidos y Furiosos v2 (38 s) y ciclistas (23 s). Textos en `PUBLICAR_vod8_obra.md`, `PUBLICAR_vod8_clips.md` (Rápidos) y `PUBLICAR_vod8_ciclistas.md`. Para rehacerlos: bajar el trozo del VOD y ejecutar `configs/vod8/preparar_obra.py`, `preparar_rapidos.py` o `preparar_ciclistas.py` (cada uno dice el trozo y el comando).
 
 ## 11. Pendiente
+- Confirmar con Albert si la obra v4 y Rápidos v2 son ✅ VERSIÓN FINAL (el de los ciclistas ya lo es).
 - Métricas de los Shorts del 7.º directo y de la prueba de horarios (19:00 y 21:30) con vidIQ hacia el 17 dic.
 - Vídeo largo de Rocket League del 3.er directo: aplazado ("ya haremos otro").
 - Mejoras del canal del punto 3.6, si Albert quiere.

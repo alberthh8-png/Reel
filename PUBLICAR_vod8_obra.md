@@ -25,3 +25,6 @@ Todos pasándose la historia y yo: lo mejor va a ser coger la pala y ponerse a c
 
 #gta6 #shorts #gaming
 ```
+
+**Etiquetas de YouTube:**
+`gta 6, gta vi, gta 6 gameplay, gta 6 español, gta 6 momentos graciosos, gta 6 humor, gta 6 obra, gta 6 pala, gta 6 pelea, gta 6 lucia, gta 6 historia, gta 6 clips, gta 6 shorts, fontanero, chambear, humor gamer, momentos graciosos, streamer español, twitch clips, albertesonrrei`
