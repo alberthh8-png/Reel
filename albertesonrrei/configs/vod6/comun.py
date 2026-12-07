@@ -34,6 +34,17 @@ def corte(t0, t1, antes=None, despues=None):
             fin = cierre[-1][1] + 0.3
         else:
             fin = max(min(b[1] + despues, tras[0][0] - 0.05), b[1] + 0.35)
+    # nunca acabar con el principio de la frase siguiente ("…me haga caso. Ahí, vale. Nos"): se vuelve al último
+    # cierre de frase y se corta justo antes de la palabra que viene (vod8, 7 dic)
+    fin_frase = lambda w: w[2].rstrip().endswith((".", "?", "!", "]")) or w[3] == "audio_event"
+    cola = [w for w in hablado if a[0] <= w[0] < fin]
+    if cola and not (fin_frase(cola[-1]) and cola[-1][1] <= fin):
+        cierres = [w for w in cola if w[1] <= fin and fin_frase(w)]
+        if cierres and cola[-1][1] - cierres[-1][1] <= 3.0:     # solo si lo que sobra es un trocito (≤ 3 s)
+            ult = cierres[-1][1]
+            sig = [w for w in hablado if w[0] > ult]
+            fin = min(ult + 0.3, sig[0][0] - 0.05) if sig else ult + 0.3
+            fin = max(fin, ult + 0.03)
     return round(ini, 2), round(fin, 2)
 
 
@@ -51,8 +62,9 @@ def preparar(segs, avance, graves, chat, titulo, sub, marco_png, salida, marco_t
     zoom_juego: [(t, dur, cx, cy, zoom)] en 1280x720, reacciones (vórtice): [(t, dur)]."""
     os.makedirs(os.path.join(salida, "ts"), exist_ok=True)
     S, nombres = [], []
-    for i, (tit, t0, t1) in enumerate(segs):
-        a, b = corte(t0, t1)
+    for i, sg in enumerate(segs):
+        tit, t0, t1 = sg[:3]
+        a, b = corte(t0, t1, despues=sg[3] if len(sg) > 3 else None)   # 4.º valor opcional: margen final
         n = f"s{i:02d}"
         S.append([n, tit, a, b])
         nombres.append((n, a, b))
