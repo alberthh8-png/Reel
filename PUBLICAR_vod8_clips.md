@@ -30,11 +30,11 @@
 **Instagram:** `Atraco un banco en GTA 6 fumando un puro y con un lanzagranadas 🚬💥 Envíaselo al que siempre entra a lo loco 👇 #gta6 #gta #gaming #humorgamer #twitch`
 **Pregunta:** ¿Sigilo o puro y lanzagranadas?
 
-## Rápidos y Furiosos (~66 s)
-**YouTube Shorts:** `Me escapo del banco en GTA 6 como en Rápidos y Furiosos 🚗🔥 #gta6 #shorts #gaming`
-**Descripción:** `Acaricio al gato del banco, salgo tan tranquilo… y 5 estrellas con los frenos ardiendo 🔥 ¿Os ha salido alguna huida así? 👇` + línea del directo + `#gta6 #shorts #gaming`
-**TikTok:** `solo quería invitar a comer a mi mujer 🚗🔥 #gta6 #gta #humor #gaming #parati`
-**Instagram:** `Me escapo del banco en GTA 6 como en Rápidos y Furiosos 🚗🔥 Etiqueta a tu Toretto 👇 #gta6 #gta #gaming #humorgamer #twitch`
+## Rápidos y Furiosos (v2, 7 dic, ~38 s) · texto de arriba: "ATRACAS UN BANCO Y LA ESCAPADA SALE DE CINE"
+**YouTube Shorts:** `Atracas un banco y la escapada sale de cine en GTA 6 🚗🔥 #gta6 #shorts #gaming`
+**Descripción:** `"Estás en un parking, estás encerrado"… Yo nunca estoy encerrado 🚗💨 Salto desde la azotea, ¡pum!, y nos vamos tranquilamente… hasta las 5 estrellas 💀 ¿Toretto o Albert? 👇` + línea del directo + `#gta6 #shorts #gaming`
+**TikTok:** `atracas un banco y la escapada sale de cine 🚗🔥 #gta6 #gta #humor #gaming #parati`
+**Instagram:** `Atracas un banco en GTA 6 y la escapada sale de cine 🚗🔥 Envíaselo a tu Toretto 👇 #gta6 #gta #gaming #humorgamer #twitch`
 **Pregunta:** ¿Toretto o Albert?
 
 ## Persecución en barco (~55 s)

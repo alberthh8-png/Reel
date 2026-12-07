@@ -115,7 +115,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **"juego"** (YouTube Shorts): partida 4:5 a todo el ancho, cámara pequeña arriba a la derecha, subtítulos karaoke abajo. Le gusta más que la cámara grande.
 - **"partida"** (TikTok/IG, 2-3 por directo): títulos arriba, cámara 1080x640, partida 1080x984 debajo, subtítulos bajo la costura (`JUEGO_P` o `"box_partida"`).
 - **`"cam": [x0, y0, x1, y1]`** en 1280x720 si la cámara del directo cambia de sitio (vod4-vod7: `[45, 221, 261, 384]`). **`"cam_entera": true`** si la cámara no es 16:9 (si no, se recorta y se amplía ×2 y queda borrosa y rojiza).
-- **Noche:** `"brillo": 1.7` (gamma solo a la partida).
+- **Noche:** `"brillo": 1.7` (gamma solo a la partida). **Ojo (7 dic): con luces rojas de coches queda rojizo y a Albert no le gusta**; mirar una vista previa y, si tiñe, sin brillo.
 - **Top 3:** sticker `"tipo": "numero"` (número gigante amarillo con brillo rosa).
 - **Recopilaciones de capturas de consola:** un título fijo, sin cámara, `"alejar": 1.25` (Albert: "se recortaba demasiado"), `"box"`/`"crop_x"`, sonido del juego en estéreo (`recopilacion_consola.py`).
 
@@ -217,6 +217,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 
 - **8.º directo (5-6 dic):** 12 clips de acción + 4 microclips. Los dos largos de prueba (bancos/barco y caja fuerte/helicóptero) se descartaron el 7 dic: Albert pidió **UN solo vídeo con lo mejor de todo el directo (20-25 min)** y un narrador con más gracia (`configs/vod8/preparar_todo.py` + `intro_todo.json`): ✅ "Intento ser el MEJOR LADRÓN de GTA 6" (26:00, 7 dic, Drive `18W7d0fVOJ7RFrPBzqKHN1U5KmRk7iMjw`). Todo en la carpeta de Drive "8.º directo (5 dic) - clips" (`17fnLuu_ZtqMGe9NJ24z67lKTbERPr1GP`). Textos en `PUBLICAR_vod8_clips.md` y `PUBLICAR_vod8_largos.md`; miniaturas en `configs/vod8/`.
 
+- **Rápidos y Furiosos rehecho (7 dic):** "se ve como un efecto rojizo" → era el `"brillo": 1.4` de noche: **en escenas de noche con luces rojas (coches), sin brillo**; probar antes con una vista previa. Nueva versión (38 s): subida del parking → salto → "¡pum!" al caer → "nos vamos tranquilamente" → "esa sí que es de Rápidos y Furiosos", sin el gato. Título suyo: "Atracas un banco y la escapada sale de cine". `configs/vod8/preparar_rapidos.py`.
 - **Clip de la obra (7 dic):** del capítulo final del largo del 8.º directo ("Así se paran las obras"), ~30 s en pantalla partida, vórtice fijo, 2 voces graves y sin narrador (Albert: "aquí no quiero ningún narrador"). `configs/vod8/preparar_obra.py` (trozo del VOD 11250-11450 s) y `PUBLICAR_vod8_obra.md`.
 
 ## 11. Pendiente
