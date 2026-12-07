@@ -37,7 +37,7 @@ momentos = [
 ]
 # al acabar "…tardar tanto" el juego abre el menú de guardar partida: la imagen se queda quieta justo antes
 momentos[-1]["congelar"] = D(11387.95)
-base = {"efecto": "vortice", "efecto_fijo": 1.0, "titulos": ["TU COLEGA CUANDO SE PONE A", "CHAMBEAR POR PRIMERA VEZ:"],
+base = {"efecto": "vortice", "efecto_fijo": 1.0, "titulo_vs": [["TODO EL MUNDO ACABANDO", "LA HISTORIA DE GTA 6"], "VS", "LO QUE YO ME DEDICO A HACER:"],
         "cam": [45, 221, 261, 384], "cam_entera": True, "cara": [0.45, 0.34], "momentos": momentos}
 json.dump(dict(base, formato="partida"), open("cfg_obra_partida.json", "w"), ensure_ascii=False, indent=1)
 tot = sum(m["s1"] - m["s0"] + sum(b - a for a, b in m["graves"]) * (1 / 0.78 - 1) for m in momentos)

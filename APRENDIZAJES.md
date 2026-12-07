@@ -98,7 +98,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Correcciones del 8.º directo (6 dic):** el clip de la alarma no le gustó nada, **y quiere fuera también del largo** (la alarma y "la señora del culo"); el del "ñoche" tampoco le convenció; se quedó "me escondo de la policía debajo del agua"; el de Jason inmortal, **más largo** para que se vea cómo aparece Jason de la nada (42 s); el de los muertos abrazados, **empezar en el planteamiento** (entra al banco y reparte granadazos) y luego el desenlace. Lección: también en los clips, si el chiste depende de algo que pasa antes (la explosión) o después (Jason reaparece), se incluye aunque pase de 25 s.
 
 ### Texto de arriba y títulos
-- **Título que puso él (7 dic): "TU COLEGA CUANDO SE PONE A / CHAMBEAR POR PRIMERA VEZ:"** (formato "Tu colega cuando…", sin "POV:").
+- **Títulos que puso él (7 dic):** primero "TU COLEGA CUANDO SE PONE A / CHAMBEAR POR PRIMERA VEZ:" y luego lo cambió a **"TODO EL MUNDO ACABANDO LA HISTORIA DE GTA 6 / VS / LO QUE YO ME DEDICO A HACER:"** con la parte de arriba en amarillo, el "VS" en medio y lo suyo separado en blanco → `"titulo_vs": [[líneas amarillas], "VS", "línea blanca"]` en el cfg de `compilacion.py` (4 filas en la franja de arriba; probado en "partida").
 - Texto meme arriba desde el fotograma 0, en 2 líneas, **sin "POV:"**: frase directa o "Cuando… / Mi pana: / Yo:".
 - Cada clip **pide algo**: compartir ("Envíaselo a tu pana que…") u opinar ("¿Gol o no gol?").
 

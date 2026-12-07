@@ -57,6 +57,7 @@ MOMENTOS = [
 
 
 TITULOS = ("EL DIRECTO MÁS POBRE", "DE TWITCH")
+TITULO_VS = None   # [[líneas amarillas], "VS", "línea blanca"]: título tipo "esto VS lo otro" (Albert, 7 dic)
 
 
 FORMATO = "camara"   # "camara": cámara grande arriba · "juego": la partida ocupa casi todo y la cámara va pequeña
@@ -172,7 +173,8 @@ def cara_grande(src, p, cara=None, lado=None, zoom_base=0.85):
 
 def cargar_config(ruta):
     """Lee momentos y títulos de un JSON (si no, se usan los de "El directo más pobre")."""
-    global MOMENTOS, TITULOS, FORMATO, CAM, CAM_ENTERA, DEFORMAR, CARA
+    global MOMENTOS, TITULOS, FORMATO, CAM, CAM_ENTERA, DEFORMAR, CARA, TITULO_VS
+    TITULO_VS = None
     cfg = json.load(open(ruta))
     DEFORMAR = float(cfg.get("deformar", 0.0))
     global VORTICE, EFECTO, EFECTO_FIJO
@@ -196,7 +198,8 @@ def cargar_config(ruta):
                 m["reacciones"] = [r for r in m.get("reacciones", []) if len(r) > 2 and r[2] == 0] + \
                     [[a, (min(b, m["s1"]) - a) / LENTO + 0.25] + ([VORTICE, ef[(a, b)]] if (a, b) in ef else [])
                      for a, b in gr]
-    TITULOS = tuple(cfg["titulos"])
+    TITULO_VS = cfg.get("titulo_vs")
+    TITULOS = tuple(cfg.get("titulos") or (" ", " "))
     FORMATO = cfg.get("formato", "camara")
 
 
@@ -266,6 +269,14 @@ class Editor:
         self.titulo1 = texto_con_estilo(TITULOS[0], ajustar_fuente(TITULOS[0], 940, 78, tam_min=48, borde=10), AMARILLO + (255,), borde=10,
                                         color_borde=OSCURO, brillo=ROSA)
         self.titulo2 = texto_con_estilo(TITULOS[1], ajustar_fuente(TITULOS[1], 940, 64, tam_min=40, borde=8), BLANCO + (255,), borde=8, color_borde=OSCURO)
+        self.vs = None
+        if TITULO_VS:   # amarillo arriba (1-2 líneas), "VS" rosa en medio y la línea blanca debajo, separada
+            arriba, vs, abajo = TITULO_VS
+            self.vs = [texto_con_estilo(l, ajustar_fuente(l, 960, 62, tam_min=40, borde=9), AMARILLO + (255,), borde=9,
+                                        color_borde=OSCURO, brillo=ROSA) for l in arriba]
+            self.vs.append(texto_con_estilo(vs, fuente(54), ROSA + (255,), borde=8, color_borde=OSCURO))
+            self.vs.append(texto_con_estilo(abajo, ajustar_fuente(abajo, 960, 58, tam_min=38, borde=8), BLANCO + (255,),
+                                            borde=8, color_borde=OSCURO))
         self.fondo = Image.new("RGB", (W, H), (13, 9, 24))
         d = ImageDraw.Draw(self.fondo)
         if FORMATO == "partida":
@@ -549,8 +560,18 @@ class Editor:
                     cg = cg.resize((max(2, int(lado * pop)), max(2, int(lado * pop))), Image.LANCZOS)
                 frame.paste(cg, ((W - cg.width) // 2, y_ini + (alto - cg.height) // 2))
         frame = frame.convert("RGBA")
-        pegar_centrado(frame, self.titulo1, W / 2, 125, escala=1 + 0.03 * max(0, math.sin(u * 5)), angulo=-2)
-        pegar_centrado(frame, self.titulo2, W / 2, 222)
+        if self.vs:
+            n = len(self.vs)
+            ys = [56 + k * (244 - 56) / (n - 1) for k in range(n)] if FORMATO == "partida" else \
+                [70 + k * (300 - 70) / (n - 1) for k in range(n)]
+            for k, (img, y) in enumerate(zip(self.vs, ys)):
+                if k < n - 2:   # las líneas amarillas laten un poco, como el título normal
+                    pegar_centrado(frame, img, W / 2, y, escala=1 + 0.02 * max(0, math.sin(u * 5)), angulo=-1.5)
+                else:
+                    pegar_centrado(frame, img, W / 2, y)
+        else:
+            pegar_centrado(frame, self.titulo1, W / 2, 125, escala=1 + 0.03 * max(0, math.sin(u * 5)), angulo=-2)
+            pegar_centrado(frame, self.titulo2, W / 2, 222)
         for st in m["stickers"]:
             us = self.L.u_de(m["id"], st["s"])
             uh = self.L.u_de(m["id"], st["hasta"]) if st.get("hasta") else None

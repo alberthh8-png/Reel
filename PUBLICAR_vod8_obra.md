@@ -1,24 +1,27 @@
-# Clip "Tu colega cuando se pone a chambear por primera vez" (8.º directo, ~34 s, 📱 pantalla partida)
+# Clip de la obra: "Todo el mundo acabando la historia de GTA 6 VS lo que yo me dedico a hacer" (8.º directo, ~35 s, 📱 pantalla partida)
 
-Capítulo final del largo *"Intento ser el MEJOR LADRÓN de GTA 6"*: Lucía coge la pala y se pelea con todos los obreros. Pantalla partida con el vórtice fijo en tu cámara y voz grave en tres frases (la última, "y así se paran las obras…"). Pensado para **TikTok e Instagram**; en YouTube Shorts también se puede subir tal cual.
+Capítulo final del largo *"Intento ser el MEJOR LADRÓN de GTA 6"*: Lucía coge la pala y se pelea con todos los obreros. Pantalla partida, vórtice fijo en tu cámara, voz grave en tres frases (la última, "y así se paran las obras…"). Título arriba: amarillo "TODO EL MUNDO ACABANDO LA HISTORIA DE GTA 6", "VS" rosa en medio y "LO QUE YO ME DEDICO A HACER:" en blanco. Pensado para **TikTok e Instagram**; en YouTube Shorts también se puede subir tal cual.
 
 **Vídeo relacionado** (YouTube Studio): *"Intento ser el MEJOR LADRÓN de GTA 6"*.
 
-**Comentario fijado:**
-`👇 ¿Cuántos días le das a tu colega en la obra? · Cada día clips nuevos, pelotuditos: suscríbete 🤝 · Directos en Twitch → twitch.tv/albertesonrrei`
+**Comentario fijado (las tres redes):**
+`👇 ¿Tú ya te has pasado la historia o también estás en la obra? · Cada día clips nuevos, pelotuditos: suscríbete 🤝 · Directos en Twitch → twitch.tv/albertesonrrei`
 
 ---
 
 **TikTok:**
-`tu colega cuando se pone a chambear por primera vez 💀🔨 Envíaselo al que trabaja así #gta6 #obra #humor #gaming #parati`
+`todo el mundo acabando la historia de GTA 6 vs lo que yo me dedico a hacer 💀🔨 Envíaselo a tu colega que juega así #gta6 #obra #humor #gaming #parati`
 
 **Instagram:**
-`Tu colega cuando se pone a chambear por primera vez 💀🔨 Un fontanero de verdad entra en una obra de GTA 6… y acaba a palazos con todos los obreros. Envíaselo a tu compañero de curro 👇 #gta6 #obra #humor #gaming #twitch`
+`Todo el mundo acabando la historia de GTA 6… VS lo que yo me dedico a hacer 💀🔨 Un fontanero de verdad entra en una obra y acaba a palazos con todos los obreros. Envíaselo a tu colega que juega así 👇 #gta6 #obra #humor #gaming #twitch`
 
 **YouTube Shorts:**
-`Tu colega cuando se pone a CHAMBEAR por primera vez en GTA 6 💀🔨 #gta6 #shorts #gaming`
-**Descripción:** `Llevo 3 horas robando bancos y digo: lo mejor va a ser coger la pala y ponerse a chambear… No hay casco que te salve de esta pala 🔨 Envíaselo a tu colega 👇`
-`🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei`
-`#gta6 #shorts #gaming`
+`Todo el mundo acabando la historia de GTA 6 VS lo que yo hago 💀🔨 #gta6 #shorts #gaming`
+**Descripción:**
+```
+Todos pasándose la historia y yo: lo mejor va a ser coger la pala y ponerse a chambear… No hay casco que te salve de esta pala 🔨 Y así se paran las obras 💀 ¿Tú ya te has pasado la historia? 👇
 
-**Pregunta para comentarios:** ¿Cuántos días le das a tu colega en la obra?
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
+
+#gta6 #shorts #gaming
+```
