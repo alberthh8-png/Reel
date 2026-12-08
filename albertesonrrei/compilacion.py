@@ -618,7 +618,7 @@ class Editor:
                 continue
             b = u - us
             if st["tipo"] == "chat":
-                pegar_centrado(frame, self._chat(st["texto"]), W / 2, 1080, escala=ease_out_back(b / 0.3, 2.0),
+                pegar_centrado(frame, self._chat(st["texto"]), W / 2, st.get("y", 1080), escala=ease_out_back(b / 0.3, 2.0),
                                angulo=-2)
             elif st["tipo"] == "ventilador":
                 giro = 1 + 0.04 * math.sin(b * 8)
