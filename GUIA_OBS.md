@@ -134,6 +134,18 @@ Esto hace que la pantalla partida y las miniaturas salgan con tu cara nítida.
 3. Durante esos 2 minutos: pon música en Chrome, haz que Speech Chat lea un mensaje, lanza una **alerta de prueba**, habla y **pega un grito** (para comprobar que no satura).
 4. Súbelos a Drive tal cual y dímelo: miro la imagen, las 5 pistas de audio (que el Speech Chat NO esté en la pista 1) y la calidad, y te digo si está listo.
 
+## Si el directo va a tirones (sobre todo al saltar alertas)
+El portátil (Iris Xe) hace a la vez el directo, la grabación, la cámara aparte, las alertas (navegador) y Chrome/Edge/Discord. Por orden, de lo que más ayuda a lo que menos:
+1. **Mirar qué falla:** Ver → Estadísticas durante una alerta de prueba. "Perdidos por renderizado" = la gráfica no llega; "por codificación" = el codificador no llega; "perdidos (red)" = internet.
+2. **OBS como administrador** (clic derecho en el icono → Ejecutar como administrador; o Propiedades → Compatibilidad → siempre). Da prioridad a OBS en la gráfica: suele quitar los tirones de render en gráficas integradas.
+3. **Ajustes → Vídeo → FPS: 30** para GTA 6 (la PS5 lo saca a 30: a 60 se graban fotogramas repetidos). La mitad de trabajo para todo. En Rocket League se puede probar 60.
+4. **Source Record en QuickSync, no x264** (x264 tira del procesador), y **la cámara a 1280x720 y 30 FPS**. Si aun así va justo, quitar Source Record.
+5. **Alertas (Overlay y TriggerFyre):** en sus propiedades, "Usar FPS personalizados" = **30**, tamaño **1920x1080** (no más), y alertas de vídeo cortas y ligeras. Ajustes → Avanzado: aceleración por hardware de la fuente del navegador **activada**.
+6. **Emisión en QuickSync** (nunca x264) y, si va a 30 FPS, ~4500 Kbps.
+7. **Audio a 48 kHz** en OBS (Ajustes → Audio) y en Windows (micro y auriculares → Propiedades → Avanzado → 48000 Hz).
+8. **Windows:** enchufado, "Máximo rendimiento", **Modo de juego activado**; cerrar pestañas que no se usen; en Discord, Ajustes → Avanzado → aceleración por hardware desactivada.
+9. Si aún va justo: grabación a **8000 Kbps**.
+
 ## Problemas ya vistos (8.º directo, 5 dic)
 - **Solo salió la cámara (boca abajo) y no la partida:** ese archivo era el del filtro Source Record. La grabación principal no llegó a empezar. Arreglo: **Ajustes → General → "Grabar automáticamente al emitir"** ✅, y comprobar que el **punto rojo de grabación** de abajo de OBS está encendido al empezar el directo.
 - **Cámara boca abajo:** en la escena la tienes girada, pero Source Record graba la cámara "en bruto", sin el giro. No pasa nada: la giro yo al editar.
