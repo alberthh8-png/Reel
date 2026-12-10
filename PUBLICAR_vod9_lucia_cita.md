@@ -1,6 +1,6 @@
-# Cuando Lucía acepta cualquier plan para una cita · v1 (grabación del 9 dic, 17,7 s) · BORRADOR
+# Cuando Lucía acepta cualquier plan para una cita · v2 (grabación del 9 dic, 30,4 s) · BORRADOR
 
-Grabación de solo gameplay (sin voz ni cámara). Marca en el mapa la Base aérea Mile Zero y, en la camioneta, se ven con zoom los subtítulos: Jason «¿Quieres ver este barrio?» / Lucía «Me parece estupendo…». Corte en seco y caos total a cortes de ~1,3 s: el jet privado contra el caza, helicópteros reventando, misiles desde el tanque, explosiones con 6 estrellas… y «ELIMINADA» (enganchado con el principio). Sin narrador ni música, solo el sonido del juego.
+Grabación de solo gameplay (sin voz ni cámara). Marca en el mapa la Base aérea Mile Zero y, en la camioneta, se ven con zoom los subtítulos: Jason «¿Quieres ver este barrio?» / Lucía «Me parece estupendo…». Corte en seco y caos total a cortes de ~2,5-3 s: pilotando el jet privado de noche hasta que choca con el caza, helicópteros reventando, misiles desde el tanque, explosiones con 6 estrellas… y «ELIMINADA» (enganchado con el principio). Sin narrador ni música, solo el sonido del juego.
 
 - **Formato "juego"** (partida 4:5): sirve para YouTube Shorts, TikTok e Instagram.
 - **Hora:** 19:00 o 21:30 (España).

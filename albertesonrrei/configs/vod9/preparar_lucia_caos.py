@@ -44,17 +44,18 @@ def momentos():
         #      Lucía: "Me parece estupendo…" (1854.0-1854.65) -> corte en seco al irse el subtítulo
         M("d0", 1852.0, 1854.7, 640, vf=SUBS, ganancia=2.0,
           zoom_sigue=[{"puntos": [[1852.0, 640, 600], [1854.7, 640, 600]], "zoom": 1.7, "rampa": 0.5}]),
-        # CAOS TOTAL
-        M("c1", 378.5, 379.9, 640),                       # 4. el jet privado contra el caza (noche)
-        M("c2", 1077.9, 1079.3, 740),                     # 5. helicóptero estalla encima del tanque
-        M("c3", 1165.9, 1167.5, 620),                     # 6. ráfaga de misiles desde el tanque
-        M("c4", 1219.3, 1220.8, 760),                     # 7. explosión enorme con 6 estrellas
-        M("c5", 1096.9, 1098.1, 640),                     # 8. otro helicóptero reventado
-        M("c6", 1306.4, 1307.9, 780),                     # 9. coches ardiendo y explotando junto al tanque
-        M("c7", 1319.6, 1320.9, 620),                     # 10. helicóptero derribado en el cielo naranja
-        M("c8", 1398.8, 1400.2, 720, alejar=1.25,
-          crop_x=[[1398.8, 720], [1399.5, 880], [1400.2, 940]]),   # 11. explosión pegada al tanque
-        M("c9", 1423.6, 1424.75, 640, alejar=1.2),        # 12. le dan al tanque…
+        # CAOS TOTAL. v2 (Albert, 10 dic): "que se alarguen un poco más las peleas con el tanque, hasta que el clip dure
+        # unos 30 segundos" y el avión "que empiece un poquito más atrás, pilotando el avión, unos segundos"
+        M("c1", 375.5, 379.9, 640),                       # 4. pilotando el jet de noche… y el caza contra él
+        M("c2", 1076.6, 1079.35, 700),                    # 5. helicóptero encima del tanque: le da y estalla
+        M("c3", 1165.0, 1167.9, 620),                     # 6. ráfaga de misiles desde el tanque
+        M("c4", 1218.6, 1221.4, 760),                     # 7. coches de frente y explosión enorme con 6 estrellas
+        M("c5", 1095.5, 1098.2, 620),                     # 8. el misil sube y revienta otro helicóptero
+        M("c6", 1305.3, 1308.2, 780),                     # 9. coches ardiendo y explotando junto al tanque
+        M("c7", 1318.3, 1320.9, 660),                     # 10. helicóptero derribado en el cielo naranja
+        M("c8", 1398.2, 1400.6, 720, alejar=1.25,
+          crop_x=[[1398.2, 640], [1398.8, 720], [1399.5, 880], [1400.6, 960]]),   # 11. explosión pegada al tanque
+        M("c9", 1423.0, 1424.75, 640, alejar=1.2),        # 12. le dan al tanque…
         M("c10", 1426.65, 1428.25, 640, alejar=1.3, ganancia=1.5),      # 13. …"ELIMINADA"
     ]
 
