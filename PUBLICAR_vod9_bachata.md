@@ -1,4 +1,4 @@
-# Reel 6 · Cuando ponen bachata en GTA 6 y te acuerdas de tu ex · v1 (grabación del 9 dic, 21 s) · BORRADOR
+# Reel 6 · Cuando ponen bachata en GTA 6 y te acuerdas de tu ex · v1 (grabación del 9 dic, 21 s) · ✅ VERSIÓN FINAL
 
 Grabación de solo gameplay (sin voz ni cámara). En la avioneta biplano cambia de emisora y cae en una bachata en español justo en «si te engañan duele»; tirabuzón sobre el mar, «llorarás y llorarás sin nadie que te consuele», «¡te lo juro que sí! ¡Bandolera!» (golpe de zoom) y remate: «Adiós. Bye.» y se tira en paracaídas dejando el avión solo. Subtítulos karaoke con la letra. Sin narrador ni música añadida.
 

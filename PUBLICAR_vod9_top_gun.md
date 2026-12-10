@@ -1,4 +1,4 @@
-# Reel 4 · Creyéndome Top Gun · v3 (grabación del 9 dic, 23 s) · BORRADOR
+# Reel 4 · Creyéndome Top Gun · v3 (grabación del 9 dic, 23 s) · ✅ VERSIÓN FINAL
 
 Grabación de solo gameplay (sin voz ni cámara). El caza que roba en la base vuela pegado al mar, gira y pasa rozando el agua con el ala hasta que vuelve a subir, en un solo trozo sin cortes; luego se repite el rasante a cámara lenta (×0,5) con música épica (ElevenLabs) y un sonido de rebobinar en el corte; la música se corta en seco y el último misil le revienta el avión. Título en pantalla: "CREYÉNDOME TOP GUN". Sin narrador.
 
