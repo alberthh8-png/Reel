@@ -1,4 +1,4 @@
-# Cuando Lucía acepta cualquier plan para una cita · v3 (grabación del 9 dic, 36,7 s) · BORRADOR
+# Cuando Lucía acepta cualquier plan para una cita · v3 (grabación del 9 dic, 36,7 s) · ✅ VERSIÓN FINAL
 
 Grabación de solo gameplay (sin voz ni cámara). Marca en el mapa la Base aérea Mile Zero y, en la camioneta, se ven con zoom los subtítulos: Jason «¿Quieres ver este barrio?» / Lucía «Me parece estupendo…». Corte en seco y caos total: pilotando el jet privado de noche, choca con el caza y gira sin control («Esto no aguantará mucho más…»); luego el tanque: helicópteros que esquivan los misiles echando humo y acaban estallando, la explosión enorme con 6 estrellas, la pelea en la verja de la base, el tanque de al lado reventando, piezas volando… y acaba con la persecución del helicóptero hasta que estalla (zoom a la explosión). Sin narrador ni música, solo el sonido del juego.
 

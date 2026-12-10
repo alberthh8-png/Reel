@@ -401,7 +401,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Arranque de títulos (vidIQ, 8 dic): "Cuando te desahogas con los CICLISTAS en GTA 6 🚲💀", **110 visitas/hora en las primeras 3 h**, el mejor de siempre; "Todo el mundo… VS lo que yo hago" 1.161. Seguir con "Cuando…" + situación + "en GTA 6" + 💀.
 
 ## 11. Pendiente
-- (9 dic) Clips de las grabaciones de solo gameplay del 9 dic: boceto enviado; él empezó por el avión ("¿ROCKSTAR?" v5: dijo "Perfecto"; falta el sonido original de Expediente X si lo sube al Drive y marcarlo ✅) y "Cuando Lucía acepta cualquier plan para una cita" (v3 de 36,7 s enviada el 10 dic, espera su opinión); el resto del boceto sigue esperando su "sí" (notas de momentos en el scratchpad `vod9/notas_momentos.md`).
+- (9 dic) Clips de las grabaciones de solo gameplay del 9 dic: boceto enviado; él empezó por el avión ("¿ROCKSTAR?" v5: dijo "Perfecto"; falta el sonido original de Expediente X si lo sube al Drive y marcarlo ✅) y "Cuando Lucía acepta cualquier plan para una cita" (v3 de 36,7 s: ✅ VERSIÓN FINAL, 10 dic); el resto del boceto sigue esperando su "sí" (notas de momentos en el scratchpad `vod9/notas_momentos.md`).
 - Confirmar con Albert si la obra v4 y Rápidos v2 son ✅ VERSIÓN FINAL (el de los ciclistas ya lo es).
 - (7 dic) Las propuestas del análisis las **aprobó Albert**: reglas en `CLAUDE.md` (Ritmo y gancho, Top 3 de ~30 s, aplausos cortos) e ideas en el "Banco de ideas" (sección 2).
 - Métricas de los Shorts del 7.º directo y de la prueba de horarios (19:00 y 21:30) con vidIQ hacia el 17 dic.
