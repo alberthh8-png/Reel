@@ -11,6 +11,7 @@ Uso: python3 nieve_texto.py ENTRADA.mp4 GIF_ORIGINAL.mp4 SALIDA.mp4
 import subprocess
 import sys
 
+import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -32,6 +33,8 @@ def info(ruta):
 
 W, H, FPS, N = info(ENT)
 T = N / FPS
+K = H / 834  # escala de tamaños (todo se ajustó a 834 px de alto)
+LARGO = T >= 7  # en vídeos de 8 s el texto se forma algo más despacio
 print(f"{W}x{H} {FPS:.2f} fps, {N} fotogramas, {T:.2f} s")
 
 # ---------- texto: máscara ----------
@@ -69,7 +72,111 @@ relleno = base * (0.95 + 0.06 * ruido[..., None])
 # borde superior con luz (como nieve acumulada encima de cada letra)
 arriba = np.clip(mask - np.roll(mask, 3, axis=0), 0, 1)
 relleno = np.clip(relleno + 25 * arriba[..., None], 0, 255)
-sombra = np.asarray(Image.fromarray((mask * 255).astype(np.uint8))
+# ---------- borde dorado con luces de Navidad ----------
+B = max(3, int(tam * 0.055))  # grosor del borde
+m8 = (mask > 0.5).astype(np.uint8) * 255
+_k = lambda r: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1))
+dil = cv2.dilate(m8, _k(B)).astype(np.float32) / 255
+borde = np.clip(cv2.GaussianBlur(dil, (0, 0), 0.8) - mask_nieve, 0, 1)
+oro = np.stack([255 - 10 * grad, 222 - 70 * grad, 110 - 80 * grad], -1)
+# un poco de relieve: la parte de arriba del borde más clara
+oro = np.clip(oro + 30 * np.clip(dil - np.roll(dil, int(B * 0.6), 0), 0, 1)[..., None], 0, 255)
+# ---------- luces en enredadera que se enroscan en las letras ----------
+xs_m = np.nonzero(mask.max(0) > 0.5)[0]
+xL, xR = xs_m[0] - B * 2, xs_m[-1] + B * 2
+yc, hT = (ty0 + ty1) / 2, (ty1 - ty0)
+LAMBDA = hT * 1.25
+T_V0 = (3.0 if LARGO else 2.5) + 0.2  # empiezan a crecer cuando el texto ya es de nieve
+DUR_V = 1.9
+PASO = tam * 0.16
+
+
+def tira(fase, retraso, semilla):
+    r = np.random.default_rng(semilla)
+    x = np.arange(xL, xR, 1.5, dtype=np.float32)
+    u = 2 * np.pi * (x - xL) / LAMBDA + fase
+    y = yc + 0.6 * hT * np.sin(u) + 0.06 * hT * np.sin(0.37 * u + r.uniform(0, 6))
+    delante = np.cos(u) > 0  # mitad de cada vuelta por delante de las letras, mitad por detrás
+    arco = np.r_[0, np.cumsum(np.hypot(np.diff(x), np.diff(y)))]
+    nb = int(arco[-1] / PASO)
+    ib = np.searchsorted(arco, (np.arange(nb) + 0.5) * PASO)
+    nh = int(arco[-1] / (PASO * 0.55))
+    ih = np.searchsorted(arco, (np.arange(nh) + 0.25) * PASO * 0.55)
+    return dict(x=x, y=y, delante=delante, ib=ib, ih=ih, retraso=retraso,
+                fase_b=r.uniform(0, 2 * np.pi, nb), lado=r.choice([-1, 1], nh))
+
+
+TIRAS = [tira(0.0, 0.0, 1), tira(np.pi, 0.3, 2)]
+HOJA = (30, 78, 40)
+CABLE = (28, 52, 30)
+# sprite de una bombilla: centro casi blanco y halo cálido
+R = int(B * 3)
+_yy, _xx = np.mgrid[-R:R + 1, -R:R + 1].astype(np.float32)
+_d = np.hypot(_xx, _yy)
+nucleo = np.clip((B * 0.62 - _d) / 1.2 + 0.5, 0, 1)
+halo = np.exp(-(_d / (B * 1.1)) ** 2)
+SPR = (nucleo[..., None] * np.array([255, 248, 215], np.float32)
+       + halo[..., None] * np.array([255, 185, 60], np.float32) * 0.5)
+print(sum(len(tr["ib"]) for tr in TIRAS), "bombillas")
+
+
+def pinta_tiras(fr, t):
+    """Cable verde con hojas + bombillas; lo de detrás queda tapado por las letras."""
+    tapa = 1 - np.clip(dil * 1.2, 0, 1)
+    for tr in TIRAS:
+        p_ = np.clip((t - T_V0 - tr["retraso"]) / DUR_V, 0, 1)
+        if p_ <= 0:
+            continue
+        p_ = 1 - (1 - p_) ** 2
+        n = int(len(tr["x"]) * p_)
+        for capa_delante in (False, True):
+            cap = Image.new("L", (W, H), 0)
+            dc = ImageDraw.Draw(cap)
+            sel = tr["delante"][:n] == capa_delante
+            pts = list(zip(tr["x"][:n], tr["y"][:n]))
+            # cable, por tramos según vaya por delante o por detrás
+            k = 0
+            while k < n - 1:
+                if sel[k]:
+                    m = k
+                    while m < n - 1 and sel[m]:
+                        m += 1
+                    dc.line(pts[k:m + 1], fill=255, width=max(2, int(B * 0.45)))
+                    k = m
+                k += 1
+            # hojitas
+            for h, ld in zip(tr["ih"], tr["lado"]):
+                if h >= n or tr["delante"][h] != capa_delante:
+                    continue
+                hx, hy = tr["x"][h], tr["y"][h]
+                rr = B * 0.75
+                dc.ellipse((hx - rr * 0.6, hy + ld * rr * 0.6 - rr * 0.35, hx + rr * 0.6, hy + ld * rr * 0.6 + rr * 0.35), fill=255)
+            a = np.asarray(cap.filter(ImageFilter.GaussianBlur(0.7)), np.float32) / 255
+            if not capa_delante:
+                a = a * tapa * 0.85
+            col = np.array(HOJA if capa_delante else CABLE, np.float32)
+            fr = fr * (1 - a[..., None]) + col * a[..., None]
+        # bombillas: se encienden con un destello al pasar la punta y luego parpadean suave
+        luz = np.zeros_like(fr)
+        for b, fb in zip(tr["ib"], tr["fase_b"]):
+            if b >= n:
+                continue
+            t_enc = T_V0 + tr["retraso"] + DUR_V * (1 - np.sqrt(1 - b / len(tr["x"])))
+            dt = t - t_enc
+            bv = 0.65 + 0.35 * np.sin(2 * np.pi * 0.9 * t + fb) + 0.6 * np.exp(-max(dt, 0) / 0.12)
+            bx, by = int(round(tr["x"][b])), int(round(tr["y"][b]))
+            if not tr["delante"][b] and dil[min(H - 1, max(0, by)), min(W - 1, max(0, bx))] > 0.3:
+                continue
+            y0_, y1_, x0_, x1_ = by - R, by + R + 1, bx - R, bx + R + 1
+            sy0, sx0 = max(0, -y0_), max(0, -x0_)
+            sy1 = SPR.shape[0] - max(0, y1_ - H)
+            sx1 = SPR.shape[1] - max(0, x1_ - W)
+            luz[max(0, y0_):min(H, y1_), max(0, x0_):min(W, x1_)] += SPR[sy0:sy1, sx0:sx1] * bv
+        fr = fr + luz * (1 - fr / 330)
+    return fr
+
+
+sombra = np.asarray(Image.fromarray((dil * 255).astype(np.uint8))
                     .filter(ImageFilter.GaussianBlur(H * 0.012)), np.float32) / 255
 sombra = np.roll(np.roll(sombra, int(H * 0.006), 0), int(H * 0.004), 1)
 
@@ -84,15 +191,16 @@ tx, ty = xs[sel].astype(np.float32), ys[sel].astype(np.float32)
 # llegan de izquierda a derecha con mucho desorden (como si la nieve "escribiera")
 VIAJE = 1.3
 orden = (tx - tx.min()) / (tx.max() - tx.min())
-t_lleg = 1.0 + 2.5 * (0.45 * orden + 0.55 * rng.random(NT))
+t_lleg = (1.2 + 3.0 * (0.45 * orden + 0.55 * rng.random(NT))) if LARGO else (1.0 + 2.5 * (0.45 * orden + 0.55 * rng.random(NT)))
 t_ap = np.maximum(t_lleg - VIAJE - rng.uniform(0.4, 1.8, NT), rng.uniform(0.0, 1.2, NT))
 vy = H * rng.uniform(0.09, 0.17, NT)
 viento = W * rng.uniform(0.005, 0.03, NT)
 dx = rng.normal(0, W * 0.14, NT)
 caida = H * rng.uniform(0.12, 0.3, NT)
 fase = rng.uniform(0, 2 * np.pi, NT)
-amp = rng.uniform(3, 10, NT)
-r_t = rng.uniform(0.9, 2.0, NT)
+amp = rng.uniform(3, 10, NT) * K
+r_t = rng.uniform(0.9, 2.0, NT) * K
+a_t = rng.uniform(0.55, 1.0, NT)
 
 
 def copos_texto(t):
@@ -108,21 +216,25 @@ def copos_texto(t):
 
 
 # ---------- nieve de ambiente (bucle perfecto de T segundos) ----------
-def capa(n, rmin, rmax, k, alfa):
+def capa(n, rmin, rmax, k, amin, amax):
     return dict(x=rng.uniform(0, W, n), y=rng.uniform(0, H + 40, n),
-                r=rng.uniform(rmin, rmax, n), k=k, a=alfa,
-                fase=rng.uniform(0, 2 * np.pi, n), amp=rng.uniform(4, 18, n),
-                j=rng.integers(1, 3, n))
+                r=rng.uniform(rmin, rmax, n) * K, k=k, a=rng.uniform(amin, amax, n),
+                fase=rng.uniform(0, 2 * np.pi, n), fase2=rng.uniform(0, 2 * np.pi, n),
+                amp=rng.uniform(4, 22, n) * K, j=rng.integers(1, 3, n), j2=rng.integers(3, 6, n))
 
 
-CAPAS = [capa(520, 0.7, 1.3, 1, 0.65), capa(200, 1.5, 2.6, 2, 0.85), capa(36, 3.5, 6.0, 3, 0.75)]
+# lejos (muchos, pequeños, tenues), medio, y cerca (pocos, grandes y desenfocados)
+CAPAS = [capa(340, 0.6, 1.2, 1, 0.3, 0.7), capa(120, 1.3, 2.3, 2, 0.5, 0.9), capa(16, 4.0, 7.0, 3, 0.35, 0.6)]
 
 
 def pinta_capa(c, t, draw):
+    # movimiento irregular (dos balanceos) y estela de movimiento según la velocidad
     y = (c["y"] + c["k"] * (H + 40) * t / T) % (H + 40) - 20
-    x = c["x"] + c["amp"] * np.sin(2 * np.pi * c["j"] * t / T + c["fase"])
-    for xi, yi, ri in zip(x, y, c["r"]):
-        draw.ellipse((xi - ri, yi - ri, xi + ri, yi + ri), fill=int(255 * c["a"]))
+    x = (c["x"] + c["amp"] * np.sin(2 * np.pi * c["j"] * t / T + c["fase"])
+         + 0.35 * c["amp"] * np.sin(2 * np.pi * c["j2"] * t / T + c["fase2"]))
+    estela = c["k"] * (H + 40) / T / (2 * FPS)
+    for xi, yi, ri, ai in zip(x, y, c["r"], c["a"]):
+        draw.ellipse((xi - ri, yi - ri - estela / 2, xi + ri, yi + ri + estela / 2), fill=int(255 * ai))
 
 
 # ---------- logo del concesionario ----------
@@ -166,11 +278,14 @@ for i in range(N):
     fr *= 1 - oscuro[..., None] * a_osc
 
     # texto: sombra + relleno de nieve que aparece cuando ya han llegado los copos
-    a_rel = np.clip((t - 2.5) / 1.4, 0, 1) ** 1.3
+    a_rel = np.clip((t - (3.0 if LARGO else 2.5)) / 1.6, 0, 1) ** 1.3
     if a_rel > 0:
         fr *= 1 - (sombra * 0.55 * a_rel)[..., None]
         m = (mask_nieve * a_rel * 0.96)[..., None]
         fr = fr * (1 - m) + relleno * m
+        mb = (borde * a_rel)[..., None]
+        fr = fr * (1 - mb) + oro * mb
+    fr = pinta_tiras(fr, t)
 
     # copos: ambiente lejos/medio + copos del texto (nítidos) y cercanos (desenfocados)
     capa_n = Image.new("L", (W, H), 0)
@@ -179,15 +294,15 @@ for i in range(N):
     pinta_capa(CAPAS[1], t, dn)
     x, y, s, ap = copos_texto(t)
     vis = (y > -10) & (ap > 0)
-    for xi, yi, ri, si, ai in zip(x[vis], y[vis], r_t[vis], s[vis], ap[vis]):
+    for xi, yi, ri, si, ai, at in zip(x[vis], y[vis], r_t[vis], s[vis], ap[vis], a_t[vis]):
         rr = ri * (1 - 0.3 * si)
-        dn.ellipse((xi - rr, yi - rr, xi + rr, yi + rr), fill=int(255 * ai * (1 - 0.45 * a_rel * (si >= 1))))
-    capa_n = capa_n.filter(ImageFilter.GaussianBlur(0.6))
+        dn.ellipse((xi - rr, yi - rr, xi + rr, yi + rr), fill=int(255 * ai * at * (1 - 0.45 * a_rel * (si >= 1))))
+    capa_n = capa_n.filter(ImageFilter.GaussianBlur(0.6 * K))
     capa_c = Image.new("L", (W, H), 0)
     pinta_capa(CAPAS[2], t, ImageDraw.Draw(capa_c))
-    capa_c = capa_c.filter(ImageFilter.GaussianBlur(2.2))
+    capa_c = capa_c.filter(ImageFilter.GaussianBlur(2.8 * K))
     a = np.maximum(np.asarray(capa_n, np.float32), np.asarray(capa_c, np.float32)) / 255
-    fr = fr * (1 - a[..., None]) + np.array([248, 250, 255], np.float32) * a[..., None]
+    fr = fr * (1 - a[..., None]) + np.array([242, 245, 250], np.float32) * a[..., None]
 
     img = Image.fromarray(np.clip(fr, 0, 255).astype(np.uint8))
     # logo: entra suave entre 0,4 y 1,2 s
