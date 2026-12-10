@@ -1,6 +1,6 @@
-# Reel 4 · Creyéndome Top Gun · v1 (grabación del 9 dic, 20,5 s) · BORRADOR
+# Reel 4 · Creyéndome Top Gun · v2 (grabación del 9 dic, 19,7 s) · BORRADOR
 
-Grabación de solo gameplay (sin voz ni cámara). El caza que roba en la base hace un picado desde la costa hasta el mar turquesa y pasa rozando el agua con el ala; luego se repite el rasante a cámara lenta (×0,5) con música épica (ElevenLabs) y un sonido de rebobinar en el corte. Título en pantalla: "CREYÉNDOME TOP GUN". Sin narrador.
+Grabación de solo gameplay (sin voz ni cámara). El caza que roba en la base vuela pegado al mar, gira y pasa rozando el agua con el ala hasta que vuelve a subir, en un solo trozo sin cortes; luego se repite el rasante a cámara lenta (×0,5) con música épica (ElevenLabs) y un sonido de rebobinar en el corte. Título en pantalla: "CREYÉNDOME TOP GUN". Sin narrador.
 
 - **Formato "juego"** (partida 4:5): sirve para YouTube Shorts, TikTok e Instagram.
 - **Hora:** 19:00 o 21:30 (España).

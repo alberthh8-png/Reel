@@ -1,8 +1,7 @@
 """Reel 4 "CREYÉNDOME TOP GUN" (grabación de solo gameplay del 9 dic, c_22-16-12.mkv).
 Petición de Albert (10 dic): el caza que ha robado en la base vuela rozando el mar; título "Creyéndome Top Gun" y luego
 se repite esa parte a cámara lenta con música épica. Sin narrador.
-   - a1: picado desde la costa hasta el mar turquesa (velocidad real, sonido del juego)
-   - a2: gira y pasa rozando el agua con el ala (velocidad real)
+   - a2: vuela pegado al mar, gira y pasa rozando el agua con el ala (velocidad real, sonido del juego)
    - l1: lo mismo a cámara lenta ×0,5 (fotogramas duplicados con setpts=2*PTS) sin el sonido del juego (chasquea al
          ralentizarlo) y con música épica (ElevenLabs /v1/music); sonido de rebobinar en el corte.
 
@@ -39,8 +38,9 @@ def M(id_, s0, s1, cx, lento=1.0, **extra):
 
 def momentos():
     return [
-        M("a1", 4483.6, 4489.0, 640, alejar=1.25),    # picado desde la costa hasta el mar turquesa
-        M("a2", 4517.8, 4524.5, 640, alejar=1.25),    # gira y pasa rozando el agua con el ala
+        # v2 (Albert, 10 dic): fuera el picado del principio (v1: a1 4483.6-4489.0) y el rasante seguido, sin cortes,
+        # 2,5 s antes (vuela recto pegado al agua) y hasta que sube y se nivela (a 4526.7 sale la rueda de armas)
+        M("a2", 4515.3, 4526.55, 640, alejar=1.25),   # vuela pegado al mar, gira y pasa rozando el agua con el ala
         M("l1", 4519.8, 4524.0, 640, lento=LENTO, alejar=1.25),   # otra vez, a cámara lenta y con música épica
     ]
 
