@@ -4,6 +4,7 @@ se repite esa parte a cámara lenta con música épica. Sin narrador.
    - a2: vuela pegado al mar, gira y pasa rozando el agua con el ala (velocidad real, sonido del juego)
    - l1: lo mismo a cámara lenta ×0,5 (fotogramas duplicados con setpts=2*PTS) sin el sonido del juego (chasquea al
          ralentizarlo) y con música épica (ElevenLabs /v1/music); sonido de rebobinar en el corte.
+   - e1 (v3): corte y el último misil le revienta el avión (sonido del juego; la música se corta en seco).
 
 Ejecutar en el directorio de trabajo (con raw/c_22-16-12.mkv un nivel por encima y sfx/musica_epica.mp3, rebobinar.mp3):
    python3 RUTA/preparar_caza.py            -> fotogramas, wav y cfg.json
@@ -42,6 +43,9 @@ def momentos():
         # 2,5 s antes (vuela recto pegado al agua) y hasta que sube y se nivela (a 4526.7 sale la rueda de armas)
         M("a2", 4515.3, 4526.55, 640, alejar=1.25),   # vuela pegado al mar, gira y pasa rozando el agua con el ala
         M("l1", 4519.8, 4524.0, 640, lento=LENTO, alejar=1.25),   # otra vez, a cámara lenta y con música épica
+        # v3 (Albert, 10 dic): "luego corte y salga cuando el último misil me revienta el avión": las estelas de los
+        # misiles, el impacto, el fogonazo y los trozos; acaba justo antes del "ELIMINADO" (4531.5)
+        M("e1", 4528.0, 4531.4, 640, alejar=1.25),
     ]
 
 
@@ -98,7 +102,7 @@ def audio():
     ms = {m["id"]: m for m in c["momentos"]}
     t_lento = pos["l1"]
     mus = leer(os.path.join(SFX, "musica_epica.mp3"))
-    poner("musica_epica.mp3", t_lento, ref / rms(mus) * 1.25, hasta=N / sr, fundido=0.6)   # algo por encima del juego
+    poner("musica_epica.mp3", t_lento, ref / rms(mus) * 1.25, hasta=pos["e1"], fundido=0.04)   # se corta en seco en el misil
     poner("rebobinar.mp3", t_lento - 0.35, ref / rms(leer(os.path.join(SFX, "rebobinar.mp3"))) * 0.7)
     out = out / (np.abs(out).max() + 1e-9) * 0.89
     crudo = "salida/mezcla_cruda.wav"
