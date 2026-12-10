@@ -1,6 +1,6 @@
-# El avión que desaparece · microclip (grabación del 9 dic, 14,4 s) · BORRADOR
+# El avión que desaparece · v2 larga (grabación del 9 dic, 72,9 s) · BORRADOR
 
-Grabación de solo gameplay (sin voz ni cámara): el avión comercial se queda colgado en el aire, me acerco con la avioneta, me tiro en paracaídas, aterrizo en el morro… y al llegar a la pista ya no está. Sonido del juego + rayada de disco, "¿eh?" y vine boom. Sin narrador.
+Grabación de solo gameplay (sin voz ni cámara): pilotando el avión comercial con los cazas detrás y el motor dañado, me tiro, cojo una avioneta, el avión comercial se queda colgado en el aire, me acerco, me tiro en paracaídas, aterrizo en el morro… y al llegar a la pista ya no está. Sonido del juego + rayada de disco, "¿eh?" y vine boom. Sin narrador.
 
 - **Formato "juego"** (partida 4:5): sirve para YouTube Shorts, TikTok e Instagram.
 - **Hora:** 19:00 o 21:30 (España).
@@ -16,7 +16,7 @@ Esto es lo que me pasa cuando estoy jugando solo en GTA 6 ✈️💀 #gta6 #shor
 ```
 **Descripción:**
 ```
-Un avión comercial colgado en el aire, me tiro en paracaídas para subirme encima, aterrizo en el morro… y desaparece de la nada 😳 ¿Bug o el avión era un fantasma? 👇
+Robo un avión comercial, me tiro, se queda colgado en el aire, voy a por él con una avioneta, me tiro en paracaídas para subirme encima, aterrizo en el morro… y desaparece de la nada 😳 ¿Bug o el avión era un fantasma? 👇
 
 🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 

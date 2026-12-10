@@ -32,20 +32,26 @@ def M(id_, s0, s1, cx, **extra):
 
 
 def momentos():
+    # v2 (10 dic, Albert: "hazlo más largo, desde que voy conduciendo el propio avión hasta que me tiro y sin tanto
+    # corte, dejando los cachos largos"). La v1 (14,4 s) eran 6 cortes de 1,4-3,4 s desde 4172.
     return [
-        # fotograma 0: el avión comercial colgado de pie en el aire junto a la avioneta (y casi lo roza a 4174.5)
-        M("a1", 4172.0, 4175.2, 620, alejar=1.2),
-        # se tira de la avioneta, con el avión al fondo
-        M("a2", 4177.6, 4179.8, 680, alejar=1.2),
-        # baja en paracaídas y el avión cae en vertical a su lado hasta el suelo
-        M("a3", 4192.6, 4194.4, 700, alejar=1.2),
+        # pilotando el avión comercial: los cazas al lado, el giro loco y "Motor dañado"
+        M("a0", 4050.5, 4069.35, 640, alejar=1.2),
+        # se tira (el fundido a negro de 4069.4-4069.6 fuera): sale junto a la cola y abre el paracaídas
+        M("a1", 4069.65, 4076.0, 640, alejar=1.2),
+        # coge la avioneta del hangar
+        M("a2", 4104.3, 4107.5, 640, ganancia=3.0),
+        # tramo largo seguido: vuela hacia el avión colgado en el aire, casi lo roza, se tira, abre el paracaídas
+        # y el avión cae en vertical a su lado hasta el suelo
+        M("a3", 4166.0, 4197.0, 640, alejar=1.2,
+          crop_x=[[4166, 640], [4172, 620], [4176, 640], [4178, 680], [4185, 640], [4193, 700]]),
         # aterriza ENCIMA del morro del avión
-        M("a4", 4206.4, 4207.8, 720, ganancia=2.0),
+        M("a4", 4202.0, 4208.0, 700, ganancia=2.0),
         # llega a la pista… y el avión ya no está
-        M("a5", 4218.0, 4221.0, 540, zooms=[4218.1], ganancia=5.0,
-          stickers=[dict(tipo="texto", s=4218.1, hasta=4221.0, lineas=["¿¿Y EL AVIÓN??"])]),
+        M("a5", 4217.2, 4221.5, 540, zooms=[4218.1], ganancia=5.0,
+          stickers=[dict(tipo="texto", s=4218.1, hasta=4221.5, lineas=["¿¿Y EL AVIÓN??"])]),
         # mira al cielo buscándolo y su cara flipando; corte en seco
-        M("a6", 4237.0, 4239.8, 300, zooms=[4239.0], golpes=[4239.0], ganancia=5.0),
+        M("a6", 4236.8, 4240.0, 300, zooms=[4239.0], golpes=[4239.0], ganancia=5.0),
     ]
 
 
@@ -86,8 +92,8 @@ def audio():
         out[i:i + k] += s[:k, None]
 
     ms = {m["id"]: m for m in c["momentos"]}
+    poner("huh", pos["a3"] + (4171.0 - ms["a3"]["s0"]), 0.5)              # "¿eh?" al ver el avión colgado en el aire
     poner("scratch", pos["a5"] - 0.05, 0.55)                              # corte a la pista vacía: rayada de disco
-    poner("huh", pos["a5"] + (4218.1 - 4218.0) + 0.35, 0.6)               # "¿eh?" con el texto ¿¿Y EL AVIÓN??
     poner("boom", pos["a6"] + (4239.0 - ms["a6"]["s0"]), 0.9)              # vine boom en su cara de flipar
     out = out / (np.abs(out).max() + 1e-9) * 0.89
     crudo = "salida/mezcla_cruda.wav"
