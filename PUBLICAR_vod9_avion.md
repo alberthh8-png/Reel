@@ -1,6 +1,6 @@
-# El avión que desaparece · v4 "¿ROCKSTAR?" (grabación del 9 dic, 83,1 s) · BORRADOR
+# El avión que desaparece · v5 "¿ROCKSTAR?" (grabación del 9 dic, 83,1 s) · BORRADOR
 
-Grabación de solo gameplay (sin voz ni cámara): pilotando el avión comercial con los cazas detrás y el motor dañado, me tiro, cojo una avioneta, el avión comercial se queda colgado en el aire, me acerco, me tiro en paracaídas, aterrizo en el morro, me estampo contra el hangar… y al llegar a la pista ya no está. Una "?" sigue al avión colgado en el aire. Final: imagen parada con la silueta discontinua del avión de frente, a todo el ancho, y una "?" parpadeando, con misterio tipo Expediente X. Título en pantalla: "¿ROCKSTAR?". Sin narrador.
+Grabación de solo gameplay (sin voz ni cámara): pilotando el avión comercial con los cazas detrás y el motor dañado, me tiro, cojo una avioneta, el avión comercial se queda colgado en el aire, me acerco, me tiro en paracaídas, aterrizo en el morro, me estampo contra el hangar… y al llegar a la pista ya no está. Zoom ×2 al avión colgado en el aire con una "?" que lo sigue. Final: imagen parada con la silueta discontinua del avión de frente, a todo el ancho, y una "?" parpadeando, con misterio tipo Expediente X. Título en pantalla: "¿ROCKSTAR?". Sin narrador.
 
 - **Formato "juego"** (partida 4:5): sirve para YouTube Shorts, TikTok e Instagram.
 - **Hora:** 19:00 o 21:30 (España).

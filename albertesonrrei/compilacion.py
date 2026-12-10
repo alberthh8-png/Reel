@@ -188,6 +188,45 @@ def zoom_punto(box, m, s):
     return box
 
 
+def zoom_sigue(box, m, s):
+    """"zoom_sigue": [{"puntos": [[s, x, y], ...], "zoom": 1.9, "rampa": 0.7}]: la partida se acerca a algo que se mueve
+    (p. ej. el avión colgado en el aire, Albert 10 dic) siguiendo sus posiciones en 1280x720, con entrada y salida suaves."""
+    for zs in m.get("zoom_sigue", []):
+        pts, zf, r = zs["puntos"], float(zs["zoom"]), float(zs.get("rampa", 0.7))
+        if not (pts[0][0] <= s < pts[-1][0]):
+            continue
+        zx, zy = pts[-1][1], pts[-1][2]
+        for (ta, xa, ya), (tb, xb, yb) in zip(pts, pts[1:]):
+            if ta <= s < tb:
+                k = (s - ta) / (tb - ta)
+                zx, zy = xa + (xb - xa) * k, ya + (yb - ya) * k
+        env = min(1.0, (s - pts[0][0]) / r, (pts[-1][0] - s) / r)
+        env = (1 - math.cos(math.pi * max(0.0, env))) / 2
+        z = 1 + (zf - 1) * env
+        bx0, by0, bx1, by1 = box
+        bw, bh = (bx1 - bx0) / z, (by1 - by0) / z
+        mx = (bx0 + bx1) / 2 + (zx - (bx0 + bx1) / 2) * env
+        my = (by0 + by1) / 2 + (zy - (by0 + by1) / 2) * env
+        mx, my = min(max(mx, bw / 2), 1280 - bw / 2), min(max(my, bh / 2), 720 - bh / 2)
+        return (mx - bw / 2, my - bh / 2, mx + bw / 2, my + bh / 2)
+    return box
+
+
+def caja_juego(m, s):
+    """Recorte de la partida en el formato "juego" antes de "alejar": "box", "crop_x" y "zoom_sigue"."""
+    box = tuple(m["box"]) if "box" in m else JUEGO2  # recorte fijo (x0, y0, x1, y1) en 1280x720
+    if "crop_x" in m:  # clips de consola: el encuadre 4:5 sigue al personaje ([[t, x_centro], ...] en 1280x720)
+        kx = m["crop_x"]
+        cx = kx[0][1] if s <= kx[0][0] else kx[-1][1]
+        for (ta, xa), (tb, xb) in zip(kx, kx[1:]):
+            if ta <= s < tb:
+                k = (s - ta) / (tb - ta)
+                cx = xa + (xb - xa) * (1 - math.cos(math.pi * k)) / 2
+        cx = min(max(cx, 288), 1280 - 288)
+        box = (cx - 288, 0, cx + 288, 720)
+    return zoom_sigue(box, m, s)
+
+
 def cargar_config(ruta):
     """Lee momentos y títulos de un JSON (si no, se usan los de "El directo más pobre")."""
     global MOMENTOS, TITULOS, FORMATO, CAM, CAM_ENTERA, DEFORMAR, CARA, TITULO_VS
@@ -471,16 +510,7 @@ class Editor:
         cam = src.resize((W, H_CAM), Image.LANCZOS, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
         frame = self.fondo.copy()
         if FORMATO == "juego":
-            box = tuple(m["box"]) if "box" in m else JUEGO2  # recorte fijo (x0, y0, x1, y1) en 1280x720
-            if "crop_x" in m:  # clips de consola: el encuadre 4:5 sigue al personaje ([[t, x_centro], ...] en 1280x720)
-                kx = m["crop_x"]
-                cx = kx[0][1] if s <= kx[0][0] else kx[-1][1]
-                for (ta, xa), (tb, xb) in zip(kx, kx[1:]):
-                    if ta <= s < tb:
-                        k = (s - ta) / (tb - ta)
-                        cx = xa + (xb - xa) * (1 - math.cos(math.pi * k)) / 2
-                cx = min(max(cx, 288), 1280 - 288)
-                box = (cx - 288, 0, cx + 288, 720)
+            box = caja_juego(m, s)
             if (m.get("sin_cam") or m.get("zoom_juego")) and zoom > 1:  # zoom sobre la partida (sin cámara, o pedido)
                 bx0, by0, bx1, by1 = box
                 mx, my, hw, hh = (bx0 + bx1) / 2, (by0 + by1) / 2 - 40 * (zoom - 1), (bx1 - bx0) / 2 / zoom, (by1 - by0) / 2 / zoom

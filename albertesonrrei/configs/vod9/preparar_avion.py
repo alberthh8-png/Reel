@@ -31,6 +31,13 @@ def M(id_, s0, s1, cx, **extra):
     return m
 
 
+# "?" encima del avión colgado en el aire mientras va en la avioneta (Albert, v4): posición del avión en el 1280x720
+# original cada 0,5 s (segundo del vídeo, x, y), leída a mano en mosaicos con rejilla
+AVION_AIRE = [(4167.0, 600, 401), (4167.5, 566, 414), (4168.0, 526, 393), (4168.5, 516, 372), (4169.0, 518, 347),
+              (4169.5, 554, 304), (4170.0, 558, 306), (4170.5, 592, 313), (4171.0, 621, 313), (4171.5, 663, 355),
+              (4172.0, 619, 353), (4172.5, 568, 353), (4173.0, 537, 342), (4173.5, 528, 213), (4174.0, 632, 228)]
+
+
 def momentos():
     # v2 (10 dic, Albert: "hazlo más largo, desde que voy conduciendo el propio avión hasta que me tiro y sin tanto
     # corte, dejando los cachos largos"). La v1 (14,4 s) eran 6 cortes de 1,4-3,4 s desde 4172.
@@ -45,9 +52,11 @@ def momentos():
         # tramo largo seguido: vuela hacia el avión colgado en el aire, casi lo roza, se tira, abre el paracaídas, el avión
         # cae en vertical a su lado, aterriza ENCIMA del morro, lo pierde de vista y se estampa contra el hangar
         # (v3, Albert: "que se vea bien cuando pierdo de repente el avión de vista… me estrello contra un edificio")
+        # v5 (Albert): zoom hacia el avión estático en el aire mientras va en la avioneta ("zoom_sigue" lo sigue)
         M("a3", 4166.0, 4212.6, 640, alejar=1.2, ganancia=1.0,
           crop_x=[[4166, 640], [4172, 620], [4176, 640], [4178, 680], [4185, 640], [4193, 700], [4207.6, 700],
-                  [4208.6, 640]]),
+                  [4208.6, 640]],
+          zoom_sigue=[{"puntos": [[t, x, y - 45] for t, x, y in AVION_AIRE], "zoom": 2.0, "rampa": 0.8}]),
         # llega a la pista… y el avión ya no está
         M("a5", 4217.2, 4219.6, 540, zooms=[4218.1], ganancia=5.0,
           stickers=[dict(tipo="texto", s=4218.1, hasta=4219.6, lineas=["¿¿Y EL AVIÓN??"])]),
@@ -93,7 +102,7 @@ def silueta(fotograma, salida="silueta.png", salida_q="interrogacion.png", salid
     import math
     import cv2
     from PIL import Image, ImageDraw, ImageFilter
-    cx = 540
+    cx, dy = 540, -237   # dy: ruedas en la pista justo delante del bosque (y≈905) y el resto por encima de los árboles
 
     def circulo(x, y, r, n=48):
         return [(x + r * math.cos(2 * math.pi * k / n), y + r * math.sin(2 * math.pi * k / n)) for k in range(n + 1)]
@@ -113,13 +122,20 @@ def silueta(fotograma, salida="silueta.png", salida_q="interrogacion.png", salid
                    lado(circulo(cx - 250, 990, 56)), lado(circulo(cx - 250, 990, 30)),   # motor y ventilador
                    lado([(cx - 112, 962), (cx - 112, 1108)]),                            # tren principal
                    lado([(cx - 134, 1108), (cx - 134, 1142), (cx - 90, 1142), (cx - 90, 1108), (cx - 134, 1108)])]
+    piezas = [[(x, y + dy) for x, y in pts] for pts in piezas]
     img = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
-    for color, ancho in (((0, 0, 0, 190), 15), ((255, 255, 255, 255), 8)):
+    fantasma = Image.new("RGBA", img.size, (0, 0, 0, 0))   # relleno blanco muy suave: se lee como un avión "fantasma"
+    df = ImageDraw.Draw(fantasma)
+    for pts in piezas:
+        if len(pts) > 3:
+            df.polygon(pts, fill=(255, 255, 255, 55))
+    img.alpha_composite(fantasma)
+    for color, ancho in (((0, 0, 0, 200), 19), ((255, 255, 255, 255), 11)):
         capa = Image.new("RGBA", img.size, (0, 0, 0, 0))
         d = ImageDraw.Draw(capa)
         for pts in piezas:
             discontinua(d, pts, color, ancho)
-        if ancho > 8:
+        if ancho > 11:
             capa = capa.filter(ImageFilter.GaussianBlur(2))
         img.alpha_composite(capa)
     # Jason por delante: GrabCut dentro de su recuadro y se borra la silueta donde está él
@@ -135,34 +151,23 @@ def silueta(fotograma, salida="silueta.png", salida_q="interrogacion.png", salid
     a[:, :, 3] = (a[:, :, 3].astype(np.float32) * (1 - jason / 255.0)).astype(np.uint8)
     Image.fromarray(a).save(salida)
     lienzo = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
-    q = interrogacion(260)
-    lienzo.alpha_composite(q, (470 - q.width // 2, 650 - q.height // 2))   # encima de la cabeza de Jason
+    q = interrogacion(230)
+    lienzo.alpha_composite(q, (405 - q.width // 2, 680 - q.height // 2))   # encima de Jason, sin tapar el morro
     lienzo.save(salida_q)
     interrogacion(190, angulo=8).save(salida_q2)
 
 
-# "?" encima del avión colgado en el aire mientras va en la avioneta (Albert, v4): posición del avión en el 1280x720
-# original cada 0,5 s (segundo del vídeo, x, y), leída a mano en mosaicos con rejilla
-AVION_AIRE = [(4167.0, 600, 401), (4167.5, 566, 414), (4168.0, 526, 393), (4168.5, 516, 372), (4169.0, 518, 347),
-              (4169.5, 554, 304), (4170.0, 558, 306), (4170.5, 592, 313), (4171.0, 621, 313), (4171.5, 663, 355),
-              (4172.0, 619, 353), (4172.5, 568, 353), (4173.0, 537, 342), (4173.5, 528, 213), (4174.0, 632, 228)]
-
-
 def pos_salida(m, s, x, y):
-    """Punto del 1280x720 original -> vídeo final (formato "juego" con "alejar" y "crop_x" de compilacion.py)."""
-    import math
-    kx = m["crop_x"]
-    cx = kx[0][1] if s <= kx[0][0] else kx[-1][1]
-    for (ta, xa), (tb, xb) in zip(kx, kx[1:]):
-        if ta <= s < tb:
-            k = (s - ta) / (tb - ta)
-            cx = xa + (xb - xa) * (1 - math.cos(math.pi * k)) / 2
-    cx = min(max(cx, 288), 1280 - 288)
+    """Punto del 1280x720 original -> vídeo final (formato "juego": "crop_x", "zoom_sigue" y "alejar" de compilacion.py)."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+    import compilacion
+    bx0, by0, bx1, by1 = compilacion.caja_juego(m, s)
     f = m.get("alejar", 1.0)
-    bw, bh = min(1280, 576 * f), min(720, 720 * f)
-    bx0 = min(max(cx - bw / 2, 0), 1280 - bw)
+    cx, cy = (bx0 + bx1) / 2, (by0 + by1) / 2
+    bw, bh = min(1280, (bx1 - bx0) * f), min(720, (by1 - by0) * f)
+    rx0, ry0 = min(max(cx - bw / 2, 0), 1280 - bw), min(max(cy - bh / 2, 0), 720 - bh)
     hh = min(1350, int(round(1080 * bh / bw)))
-    return (x - bx0) * 1080 / bw, 290 + (1350 - hh) // 2 + y * hh / bh
+    return (x - rx0) * 1080 / bw, 290 + (1350 - hh) // 2 + (y - ry0) * hh / bh
 
 
 def expr_tramos(puntos):
@@ -171,6 +176,13 @@ def expr_tramos(puntos):
     for (ta, va), (tb, vb) in reversed(list(zip(puntos, puntos[1:]))):
         e = f"if(lt(t,{tb:.3f}),{va:.1f}+({vb - va:.1f})*(t-{ta:.3f})/{tb - ta:.3f},{e})"
     return e
+
+
+def cfg():
+    json.dump({"words": []}, open("vacio.json", "w"))
+    c = {"titulos": ["¿ROCKSTAR?", " "], "formato": "juego", "momentos": momentos()}
+    json.dump(c, open("cfg.json", "w"), indent=1, ensure_ascii=False)
+    print("cfg.json listo")
 
 
 def leer(ruta, canales=2):
@@ -219,7 +231,13 @@ def audio():
     t0 = pos["a7"] + 0.12   # tras el destello del corte
     parpadeo = f"gte(t,{t0:.2f})*lt(mod(t-{t0:.2f},0.45),0.3)"   # 0,3 s encendida, 0,15 s apagada
     m3 = ms["a3"]
-    pts = [(pos["a3"] + s_ - m3["s0"],) + pos_salida(m3, s_, x, y) for s_, x, y in AVION_AIRE]
+    muestras = []
+    for k in range(int((AVION_AIRE[-1][0] - AVION_AIRE[0][0]) / 0.2) + 1):   # cada 0,2 s (con el zoom no es lineal)
+        s_ = AVION_AIRE[0][0] + 0.2 * k
+        x, y = np.interp(s_, [p_[0] for p_ in AVION_AIRE], [p_[1] for p_ in AVION_AIRE]), \
+            np.interp(s_, [p_[0] for p_ in AVION_AIRE], [p_[2] for p_ in AVION_AIRE])
+        muestras.append((s_, x, y))
+    pts = [(pos["a3"] + s_ - m3["s0"],) + pos_salida(m3, s_, x, y) for s_, x, y in muestras]
     ta, tb = pts[0][0], pts[-1][0] + 0.15
     qx = expr_tramos([(t, x) for t, x, _ in pts])
     qy = expr_tramos([(t, y) for t, _, y in pts])
