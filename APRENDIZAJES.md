@@ -199,6 +199,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - ✅ **Funciona:** la vida real con el narrador (la válvula es la mejor en las 3 redes); las historias de GTA con trozos largos y desenlace (avión: el mejor tiempo visto del canal en los recientes); los títulos con intriga ("¿ROCKSTAR?") y "Cuando…" (los que más gustan); la llamada a etiquetar cuando el tema es cercano ("tu fontanero").
   - ❌ **No funciona:** "Envíaselo a tu pana" (0 compartidos); la partida + vórtice fijo **en YouTube**; los montajes de caos de más de ~12 s seguidos; el largo tal y como está (8 visitas); y los días sin Short.
   - ⚠️ **Hay que revisar** la regla de "< 25 s": en YouTube los de 22-24 s se ven 11-13 s y los de 65-84 s, 39-48 s. Mantener cortos los microclips de un chiste, pero dejar que las historias duren lo que pidan.
+- **Aprobado por Albert (13 dic):** reglas nuevas en `CLAUDE.md`: listón del 70 %, historias de la duración que necesiten, caos de ~12 s como mucho, partida nunca en YouTube, "Etiqueta a tu…" en vez de "Envíaselo a tu pana" y Rocket "en crudo" para TikTok (él les pone el audio viral). **El "vídeo relacionado" aún no se lo deja YouTube** ("tienes que seguir creciendo"): avisará cuando se desbloquee.
 
 ### Banco de ideas (7 dic; mirar antes de cada boceto, proponer 1-2 y tachar las hechas)
 - **GTA 6:**
