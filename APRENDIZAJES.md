@@ -372,6 +372,8 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Scribe** (ElevenLabs) del directo **entero** en trozos de 30 min, **de uno en uno** (en paralelo da 429). Leer la transcripción completa para elegir. Etiquetas útiles: `[música electrónica]`, `[voz distorsionada]`, `[ríe]`. En los directos con grabación local, buscar "clip" (Albert dice "¡CLIP!" en los momentos buenos).
 - Trabajo (VOD, transcripciones, fotogramas) en el scratchpad, no en el repo.
 
+- **Encontrar goles en grabaciones de Rocket sin voz (13 dic):** el volumen no sirve (audio plano). Recortar el marcador a 1 fps (`crop=340:80:790:0`), agrupar los dígitos en plantillas y sacar cuándo cambia el marcador (`configs/vod13/marcador2.py` y `goles.py`); el cartel central "¡ANOTÓ X!"/"SALVADA ÉPICA" con tesseract (`OMP_THREAD_LIMIT=1`, `--psm 11`, 4 en paralelo; sin el límite de hilos va 30 veces más lento). Mosaicos de 9 fotogramas antes de cada gol (`tiras.py`). Scribe con solo juego de GTA: `language_code=eng` (el audio va en inglés con subtítulos en castellano en pantalla).
+
 ### Clips (`compilacion.py`)
 - Preparación por directo en `configs/vodN/preparar_clips*.py`: `M(id, t0, t1, graves, zooms, antes, despues, fin)`. Guarda `inicio.txt` y vuelve a sacar fotogramas si faltan o cambió el corte (la bachata salió congelada por una extracción a medias).
 - Render: `python3 albertesonrrei/compilacion.py --dir VOD --salida salida_clips/NOMBRE --config cfg_NOMBRE.json` (~1-1,5 min por clip). En bucle secuencial, nunca a la vez que el largo.
@@ -436,6 +438,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Arranque de títulos (vidIQ, 8 dic): "Cuando te desahogas con los CICLISTAS en GTA 6 🚲💀", **110 visitas/hora en las primeras 3 h**, el mejor de siempre; "Todo el mundo… VS lo que yo hago" 1.161. Seguir con "Cuando…" + situación + "en GTA 6" + 💀.
 
 ## 11. Pendiente
+- (13 dic) **Grabaciones de la carpeta "13 diciembre"** (5 archivos, solo juego, sin voz ni cámara: 2 de Rocket con Reizor04 y 3 de GTA 6): boceto enviado y esperando su "sí". Momentos con tiempos en `albertesonrrei/configs/vod13/notas_momentos.md`. Rocket "en crudo" para TikTok (él pone el audio).
 - (9 dic) Clips de las grabaciones de solo gameplay del 9 dic: boceto enviado; él empezó por el avión ("¿ROCKSTAR?" v5: dijo "Perfecto"; falta el sonido original de Expediente X si lo sube al Drive y marcarlo ✅) y "Cuando Lucía acepta cualquier plan para una cita" (v3 de 36,7 s: ✅ VERSIÓN FINAL, 10 dic); Reel 4 "Creyéndome Top Gun" (v3) y Reel 6 bachata (v1): ✅ VERSIÓN FINAL, 10 dic; el resto del boceto sigue esperando su "sí" (notas de momentos en el scratchpad `vod9/notas_momentos.md`).
 - Confirmar con Albert si la obra v4 y Rápidos v2 son ✅ VERSIÓN FINAL (el de los ciclistas ya lo es).
 - (7 dic) Las propuestas del análisis las **aprobó Albert**: reglas en `CLAUDE.md` (Ritmo y gancho, Top 3 de ~30 s, aplausos cortos) e ideas en el "Banco de ideas" (sección 2).
