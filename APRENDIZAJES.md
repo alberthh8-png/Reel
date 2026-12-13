@@ -168,6 +168,30 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - **YouTube sí les da impresiones, pero casi nadie hace clic** (lo normal es 2-10 %). Hay que trabajar la miniatura y el título de los largos; probar con "Probar y comparar" de YouTube (3 miniaturas).
 - **Studio Trends del canal:** lo que buscan sus espectadores es "rocket league highlights" (volumen alto) y cosas de Andorra (vlog, après-ski, El Tarter). Vídeos parecidos que funcionan: DaniRep "Gané 100.000 $ jugando la carrera más difícil de GTA 6" (521 K), "Seguí a esta NPC en GTA 6 y no me esperaba esto 😱" (108 K) y "Robo un McLaren Senna y lo tuneo en GTA 6" (90 K).
 
+### Repaso del 13 dic (vidIQ, 40 créditos; YouTube Analytics hasta ~12 dic, IG y TikTok públicos)
+- **El "se quedaron a verlo" no salió:** la extensión dio `channel_mismatch` (YouTube Studio abierto con otra cuenta o canal). Albert tiene que abrir Studio con la cuenta del canal y pedir que se repita. Sin ella tampoco hay CTR de las miniaturas.
+- **YouTube, últimos 6 Shorts** (visitas · con interacción · media vista · % visto):
+  - avión "¿ROCKSTAR?" (84 s): 1.600 públicas · **57 %** · **48 s** · 58 %. Es el único que sigue sumando días después.
+  - válvula (65 s): 1.189 · **64 %** · 39 s · 60 %. 3 subs y 2 comentarios: el que más convierte.
+  - Lucía cita (37 s): 920 · 47 % · 20 s · 54 %. 26 likes (2,8 %, el mejor % de likes); 2 subs.
+  - obra VS (35 s, partida + vórtice fijo): 1.267 · 47 % · 16 s · 48 %.
+  - ciclistas (24 s, partida + vórtice fijo): 1.156 · **38 %** · **11 s** · 47 %. Fue el mejor arranque (110/h), pero tiene el peor enganche.
+  - ping (22 s): 1.291 · 46 % · 13 s · 63 %.
+  - **Todos se quedan en el suelo de ~900-1.600**: ninguno ha despegado. Compartidos: 0-1 en todos. Comentarios: solo la válvula.
+- **Curvas:**
+  - **Avión:** 69 % hasta el segundo 30. Cae al pasar del tramo corto al largo (31 s) y a los ~12 s de ese tramo largo (43 s). Luego se queda plano en ~48 % hasta el 65 y acaba en 27 %. **Los trozos largos con historia sí aguantan en YouTube** (lo que prefiere Albert).
+  - **Lucía:** el diálogo tranquilo y el corte en seco aguantan por encima del 110 % los primeros 4,5 s. Se va un 20 % en el tramo del jet (5-6 s) y otro 25 % en los primeros cortes del caos (13-18 s). Acaba en 20 %: **pasados ~12 s, el caos repetido cansa**.
+- **Formato partida + vórtice fijo en YouTube:** los dos peores en enganche (38-47 %) y en media vista (11-16 s). En YouTube, mejor el formato "juego" o la historia a pantalla entera (como ya dice la regla).
+- **Largos:** "Mejor ladrón" (26 min): **8 visitas en 6 días** (3 con interacción). Lanzagranadas: 41 (10,6 % visto). RL "DESESPERADO": 114 (6,8 %). No es el contenido, es que no se hace clic: sin impresiones ni CTR (falta la extensión) no se puede saber más.
+- **Constancia:** el 9 dic, sin Short, hubo 9 visitas; el 10 dic, con 2 Shorts, 2.255. **Del 11 al 13 dic no se ha subido nada**, y hay terminados sin publicar: Top Gun, bachata, porro con Lucía, Jason inmortal, Rápidos (en YouTube e IG) y ciclistas (en IG y TikTok). **La prueba de 2 al día (19:00 y 21:30) no se está haciendo:** se ha subido a las 4:42, 11:49, 12:26, 19:40, 22:09 y 22:27 (España) y casi nunca dos al día. No se puede medir.
+- **Instagram (últimos 6):** válvula **3,4 K** (57 likes, 13 comentarios con "Etiqueta a tu fontanero de confianza") · avión 1,8 K · Lucía 1,5 K (1,7 % likes) · radio 1,4 K · banco 1,4 K · obra VS 1,3 K. Suelo de ~1,3-1,8 K; la vida real dobla al gaming.
+- **TikTok (últimos 6, sin contar la boda fijada):** Lucía 717 · avión 696 · obra VS 646 · Rápidos 387 · radio 132 · ping 115. **El gaming ha subido de 100-190 a 650-720 desde el 7 dic** (historias de GTA de 35-84 s); Lucía, con 4 guardados. Los cortos de RL y la radio, en ~120.
+- **Subs:** 59 (3 dic) → 64 (13 dic).
+- **Conclusiones (propuestas a Albert el 13 dic):**
+  - ✅ **Funciona:** la vida real con el narrador (la válvula es la mejor en las 3 redes); las historias de GTA con trozos largos y desenlace (avión: el mejor tiempo visto del canal en los recientes); los títulos con intriga ("¿ROCKSTAR?") y "Cuando…" (los que más gustan); la llamada a etiquetar cuando el tema es cercano ("tu fontanero").
+  - ❌ **No funciona:** "Envíaselo a tu pana" (0 compartidos); la partida + vórtice fijo **en YouTube**; los montajes de caos de más de ~12 s seguidos; el largo tal y como está (8 visitas); y los días sin Short.
+  - ⚠️ **Hay que revisar** la regla de "< 25 s": en YouTube los de 22-24 s se ven 11-13 s y los de 65-84 s, 39-48 s. Mantener cortos los microclips de un chiste, pero dejar que las historias duren lo que pidan.
+
 ### Banco de ideas (7 dic; mirar antes de cada boceto, proponer 1-2 y tachar las hechas)
 - **GTA 6:**
   - **El fontanero y el fregadero de Mandy** (tendencia: escena del fregadero y teorías de que Mandy es asesina, 0,4-1,2 M por vídeo esta semana). Real (él en una obra) o en el juego.
@@ -406,7 +430,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - (9 dic) Clips de las grabaciones de solo gameplay del 9 dic: boceto enviado; él empezó por el avión ("¿ROCKSTAR?" v5: dijo "Perfecto"; falta el sonido original de Expediente X si lo sube al Drive y marcarlo ✅) y "Cuando Lucía acepta cualquier plan para una cita" (v3 de 36,7 s: ✅ VERSIÓN FINAL, 10 dic); Reel 4 "Creyéndome Top Gun" (v3) y Reel 6 bachata (v1): ✅ VERSIÓN FINAL, 10 dic; el resto del boceto sigue esperando su "sí" (notas de momentos en el scratchpad `vod9/notas_momentos.md`).
 - Confirmar con Albert si la obra v4 y Rápidos v2 son ✅ VERSIÓN FINAL (el de los ciclistas ya lo es).
 - (7 dic) Las propuestas del análisis las **aprobó Albert**: reglas en `CLAUDE.md` (Ritmo y gancho, Top 3 de ~30 s, aplausos cortos) e ideas en el "Banco de ideas" (sección 2).
-- Métricas de los Shorts del 7.º directo y de la prueba de horarios (19:00 y 21:30) con vidIQ hacia el 17 dic.
+- Métricas de los Shorts del 7.º directo y de la prueba de horarios (19:00 y 21:30) con vidIQ hacia el 17 dic. **(13 dic) La prueba no se está haciendo** (horas sueltas, casi nunca 2 al día): reempezarla si Albert quiere. Repetir el "se quedaron a verlo" cuando arregle la cuenta de Studio en la extensión.
 - Vídeo largo de Rocket League del 3.er directo: aplazado ("ya haremos otro").
 - Mejoras del canal del punto 3.6, si Albert quiere.
 - **Windsor.ai for Social Media** (conector de Claude; estadísticas de Instagram/TikTok sin capturas; prueba gratis y luego de pago): el 5 dic se le explicó cómo conectarlo (claude.ai → Ajustes → Conectores; Instagram tiene que ser cuenta profesional). Antes probar las de vidIQ (`vidiq_instagram_my_account_analytics`, `vidiq_tiktok_my_account_analytics`), que ya están conectadas.
