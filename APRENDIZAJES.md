@@ -408,6 +408,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - Un fotograma negro suelto en el control de calidad puede ser solo un fundido del juego: mirar varios instantes antes de rehacer.
 
 ## 10. Historial de entregas
+- **Grabaciones del 11-12 dic (14 dic):** Albert aprobó el boceto pero pidió los clips **SIN ningún título ni texto**. Formato nuevo "en crudo" (`configs/vod13/crudo.py`): vertical 1080x1920 con la partida 4:3 en el centro y el mismo plano desenfocado de fondo, solo el sonido del juego, cortes con fundido de 30 ms. Las historias de GTA, de 22-82 s con trozos largos (excavadora 82 s, base militar 77 s). Al revisar: no acabar en la repetición de Rocket ni en un menú o fundido a negro (se recortaron 0,6-0,8 s).
 - **17-28 nov:** primeros clips (VAR, pavo, camión, Porsche, contenedor…), recopilación "Este juego me hace feliz", 4.º directo (RL + GTA, dos largos y 10 clips).
 - **6.º directo (29 nov, RL + Fortnite):** 2 largos en 1440p y 8 clips (`PUBLICAR_vod6_*.md`). Título que puso él: "El ALBERTE crea un modo en Rocket League INJUGABLE".
 - **7.º directo (30 nov, GTA 6 + RL):**
@@ -438,7 +439,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Arranque de títulos (vidIQ, 8 dic): "Cuando te desahogas con los CICLISTAS en GTA 6 🚲💀", **110 visitas/hora en las primeras 3 h**, el mejor de siempre; "Todo el mundo… VS lo que yo hago" 1.161. Seguir con "Cuando…" + situación + "en GTA 6" + 💀.
 
 ## 11. Pendiente
-- (13 dic) **Grabaciones de la carpeta "13 diciembre"** (5 archivos, solo juego, sin voz ni cámara: 2 de Rocket con Reizor04 y 3 de GTA 6): boceto enviado y esperando su "sí". Momentos con tiempos en `albertesonrrei/configs/vod13/notas_momentos.md`. Rocket "en crudo" para TikTok (él pone el audio).
+- (14 dic) **Grabaciones de la carpeta "13 diciembre"**: 9 clips de GTA y 8 de Rocket entregados por el chat (borrador, esperando su revisión). Textos en `PUBLICAR_vod13.md`; para rehacerlos, bajar los 5 mkv del Drive (carpeta `1P5W_gJUTRN07F4Vg_BupY_xsD6VdW2qW`), cambiar `RAW/` en `configs/vod13/gta.json`/`rl.json` y `python3 configs/vod13/crudo.py gta.json`.
 - (9 dic) Clips de las grabaciones de solo gameplay del 9 dic: boceto enviado; él empezó por el avión ("¿ROCKSTAR?" v5: dijo "Perfecto"; falta el sonido original de Expediente X si lo sube al Drive y marcarlo ✅) y "Cuando Lucía acepta cualquier plan para una cita" (v3 de 36,7 s: ✅ VERSIÓN FINAL, 10 dic); Reel 4 "Creyéndome Top Gun" (v3) y Reel 6 bachata (v1): ✅ VERSIÓN FINAL, 10 dic; el resto del boceto sigue esperando su "sí" (notas de momentos en el scratchpad `vod9/notas_momentos.md`).
 - Confirmar con Albert si la obra v4 y Rápidos v2 son ✅ VERSIÓN FINAL (el de los ciclistas ya lo es).
 - (7 dic) Las propuestas del análisis las **aprobó Albert**: reglas en `CLAUDE.md` (Ritmo y gancho, Top 3 de ~30 s, aplausos cortos) e ideas en el "Banco de ideas" (sección 2).

@@ -1,0 +1,10 @@
+{
+ "rl1_salvada_y_gol_aereo": {"src": "RAW/g1_2026-12-11_22-48-49.mkv", "trozos": [[3340.0, 3348.5], [3379.0, 3390.7]]},
+ "rl2_salvada_epica":       {"src": "RAW/g1_2026-12-11_22-48-49.mkv", "trozos": [[1336.0, 1346.5]]},
+ "rl3_gol":                 {"src": "RAW/g1_2026-12-11_22-48-49.mkv", "trozos": [[340.0, 353.0]]},
+ "rl4_gol_ultimo_minuto":   {"src": "RAW/g1_2026-12-11_22-48-49.mkv", "trozos": [[859.0, 871.7]]},
+ "rl5_gol":                 {"src": "RAW/g0_2026-12-11_21-28-43.mkv", "trozos": [[478.0, 491.8]]},
+ "rl6_gol":                 {"src": "RAW/g0_2026-12-11_21-28-43.mkv", "trozos": [[545.0, 558.8]]},
+ "rl7_gol_disparo":         {"src": "RAW/g0_2026-12-11_21-28-43.mkv", "trozos": [[1887.0, 1903.8]]},
+ "rl8_gol_disparo":         {"src": "RAW/g0_2026-12-11_21-28-43.mkv", "trozos": [[2149.0, 2165.0]]}
+}
