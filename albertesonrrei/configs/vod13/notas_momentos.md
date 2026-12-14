@@ -66,6 +66,19 @@ g0 (21:28, 49 min): goles suyos 559, 1901 (disparo), 2163 (disparo); asistencias
 - 58:20-1:05:00 atraco al Fleeca disfrazado de abuelo; huida: roba una AMBULANCIA (1:02:36-1:02:52), la mete en un canal (1:03:20) y escapa nadando (1:03:24-1:04:16, debajo del agua 1:03:28). Posible clip 'me escondo de la policía debajo del agua' (ya hubo uno parecido en vod8).
 - 1:05:00-1:10:28 conduce, entrega en la tienda de vapeo, cajero, patinete, guarda la partida. Nada.
 
-## Extra (gasolinera g4, comprobado a 0,5 fps)
-- 100-124 s el paleto de la camioneta le insulta ("¿Quién coño te ha dado tu puta… libertad?", "Putos borregos"); 136 s Jason tira el cigarro → fuego junto a la camioneta; 220-232 s la camioneta sale ardiendo y se estampa en la carretera.
-- Carrera g4 (3290-3446): larga y oscura, el rival vuelca al final (3426). Floja.
+## Base militar g3, a 1 fps (14 dic)
+- 3894-3912 fuego y explosiones en cadena junto a la nave, con el blindado.
+- 3917-3923 misiles a lo lejos; 3929-3930 explosión en la calle; **3933-3937 fogonazo enorme (blanco) + doble explosión 3937**.
+- 3945-3949 explosión delante del blindado; 3952-3958 fuego en la valla.
+- 3961-3962 rayo de misil y explosión de un vehículo.
+- **3965-3972 HELICÓPTERO: le lanza 2 misiles con estelas (3966-3970) y se ven subir**; 3973-3974 explosión grande al lado.
+- 3983 fuegos/chispas; 3987-3991 explosiones en la pista; **4006 explosión arriba a la izquierda**; 4011-4012 explosión en el hangar.
+- 4013-4023 dispara al cielo contra helicópteros (de noche, puntitos: flojo); 4028, 4031, 4035 explosiones en la pista.
+- 4040-4042 explosiones en la pista (el blindado al lado); 4059-4063 helicópteros aparcados junto al blindado.
+- **4076-4078 explosión grande contra la nave**; **4086-4089 explosiones entre los blindados aparcados**.
+- 4093-4098 Lucía cambia de blindado (se sube).
+- **4108-4112 MISIL AL HELICÓPTERO BAJO LA LUNA: lo persigue y lo revienta (4112, fuegos artificiales)**. TOP.
+- **4114-4117 explosión en V + fuego entre los blindados**; 4122-4125 helicóptero en llamas en el suelo y explosiones.
+- 4146-4147, 4152 explosiones a lo lejos; **4161-4163 coche patrulla reventado (explosión cercana)**; **4167-4168 explosión con chispas muy cerca**.
+- 4182, 4188, 4192 explosiones; **4231-4237 ráfaga de explosiones grandes delante del blindado**; 4249-4250 coche ardiendo y explotando; **4255-4260 explosiones con chispas y fuego**; 4266-4267 explosión en V muy cerca; 4288, 4297, 4300-4301 explosiones; **4313-4316 y 4323 explosiones grandes en la pista**. (Casi todo de noche en la pista: se repite mucho.)
+- **4424-4430 explosiones de fuego enormes**; **4499-4506 dos helicópteros derribados y explosiones grandes**; 4529 explosión en la valla.
