@@ -1,0 +1,17 @@
+import subprocess, glob
+V='/tmp/claude-0/s/305599892752/scratchpad/vod13/'
+src={g:glob.glob(V+g+'_*.mkv')[0] for g in ['g0','g1','g3']}
+seg=[('g3',4110.4,2.0,1.2),('g3',3933.6,1.4,0.95),('g3',3966.4,1.8,1.2),('g3',4425.0,1.8,1.15),
+     ('g3',4086.4,1.5,1.2),('g3',4114.0,1.5,1.15),('g3',4505.0,1.6,1.15),('g3',4231.0,1.6,1.15)]
+args=['ffmpeg','-v','error','-y']; f=[]; lab=''
+for i,(g,t0,d,gam) in enumerate(seg):
+    args+=['-ss',str(t0),'-t',str(d),'-i',src[g]]
+    f.append(f"[{i}:v]fps=60,eq=gamma={gam}:saturation=1.3:contrast=1.08,crop=iw/1.2:ih/1.2,setsar=1,split[a{i}][b{i}];"
+             f"[a{i}]scale=-2:1920,crop=1080:1920,boxblur=30:2,eq=brightness=-0.18[bg{i}];"
+             f"[b{i}]scale=1080:608:flags=lanczos,zoompan=z='1+0.06*on/({int(d*60)})':d=1:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x608:fps=60[fg{i}];"
+             f"[bg{i}][fg{i}]overlay=0:656,fade=t=in:st=0:d=0.12:color=white,format=yuv420p[v{i}]")
+    lab+=f'[v{i}]'
+f.append(lab+f"concat=n={len(seg)}:v=1:a=0,vignette=PI/5[v]")
+args+=['-filter_complex',';'.join(f),'-map','[v]','-c:v','libx264','-crf','18','-preset','medium','-pix_fmt','yuv420p','-r','60','-movflags','+faststart',
+       '/tmp/claude-0/s/305599892752/scratchpad/tiktok_fondo/fondo_tiktok_animado.mp4']
+subprocess.run(args,check=True); print('ok', sum(s[2] for s in seg))
