@@ -1,5 +1,8 @@
-import subprocess, glob
-V='/tmp/claude-0/s/305599892752/scratchpad/vod13/'
+# Vídeo para el fondo del perfil de TikTok (15 dic): ráfaga SIN texto de la base militar de GTA (grabación g3 del 11 dic).
+# TikTok deja escoger una franja horizontal (~2,3:1): todo pasa en la banda central 1080x608 (y=656).
+# Uso: python3 fondo_tiktok_animado.py CARPETA_GRABACIONES/ salida.mp4
+import subprocess, glob, sys
+V=sys.argv[1]
 src={g:glob.glob(V+g+'_*.mkv')[0] for g in ['g0','g1','g3']}
 seg=[('g3',4110.4,2.0,1.2),('g3',3933.6,1.4,0.95),('g3',3966.4,1.8,1.2),('g3',4425.0,1.8,1.15),
      ('g3',4086.4,1.5,1.2),('g3',4114.0,1.5,1.15),('g3',4505.0,1.6,1.15),('g3',4231.0,1.6,1.15)]
@@ -13,5 +16,5 @@ for i,(g,t0,d,gam) in enumerate(seg):
     lab+=f'[v{i}]'
 f.append(lab+f"concat=n={len(seg)}:v=1:a=0,vignette=PI/5[v]")
 args+=['-filter_complex',';'.join(f),'-map','[v]','-c:v','libx264','-crf','18','-preset','medium','-pix_fmt','yuv420p','-r','60','-movflags','+faststart',
-       '/tmp/claude-0/s/305599892752/scratchpad/tiktok_fondo/fondo_tiktok_animado.mp4']
+       sys.argv[2]]
 subprocess.run(args,check=True); print('ok', sum(s[2] for s in seg))
