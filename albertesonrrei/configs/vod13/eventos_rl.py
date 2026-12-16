@@ -17,7 +17,7 @@ def fb(p):
         nar=float(((hsv[...,0]>5)&(hsv[...,0]<25)&(hsv[...,1]>120)&(hsv[...,2]>120)).mean())
         der=im[max(0,y+5):y+40,x+45:x+160]; hsv2=cv2.cvtColor(der,cv2.COLOR_BGR2HSV)
         nar2=float(((hsv2[...,0]>5)&(hsv2[...,0]<25)&(hsv2[...,1]>120)&(hsv2[...,2]>120)).mean())
-        out.append((int(x),int(y),round(float(mx),2),round(nar,2)))
+        out.append((int(x),int(y),round(float(mx),2),round(nar,2),round(nar2,2)))
         r[max(0,y-20):y+20,max(0,x-20):x+20]=-1
     return out
 def fd(p):
@@ -30,7 +30,7 @@ for i,b in enumerate(B):
     for e in b:
         # entrada nueva: no había bomba en esa fila ni en las vecinas el medio segundo anterior
         if not any(abs(e[1]//25-py)<=1 for py in prevy):
-            demos.append({'t':i/2,'tu':e[3]>0.12,'x':e[0],'y':e[1],'conf':e[2]})
+            demos.append({'t':i/2,'tu':e[3]>0.12 or e[4]>0.12,'ataca_tu':e[3]>0.12,'victima_tu':e[4]>0.12,'x':e[0],'y':e[1],'conf':e[2]})
     prevy=ys
 disp=[]; last=-10
 for i,s in enumerate(S):
