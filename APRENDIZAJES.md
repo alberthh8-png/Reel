@@ -201,6 +201,66 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - ⚠️ **Hay que revisar** la regla de "< 25 s": en YouTube los de 22-24 s se ven 11-13 s y los de 65-84 s, 39-48 s. Mantener cortos los microclips de un chiste, pero dejar que las historias duren lo que pidan.
 - **Aprobado por Albert (13 dic):** reglas nuevas en `CLAUDE.md`: listón del 70 %, historias de la duración que necesiten, caos de ~12 s como mucho, partida nunca en YouTube, "Etiqueta a tu…" en vez de "Envíaselo a tu pana" y Rocket "en crudo" para TikTok (él les pone el audio viral). **El "vídeo relacionado" aún no se lo deja YouTube** ("tienes que seguir creciendo"): avisará cuando se desbloquee.
 
+### Repaso del 17 dic (vidIQ, 60 créditos; YouTube 17 nov-17 dic, IG y TikTok públicos, nicho GTA 6 y Rocket en español)
+- **La extensión no estaba conectada** (`extension_not_connected`): no hay "se quedaron a verlo" esta vez. Para el próximo repaso, tener abierto el navegador con vidIQ.
+- **EL DATO: Instagram explota con Rocket League hecho por Albert.**
+  - "Si Rocket League solo fuera un juego...🥲" (16 dic, 13 s): **48,2 K reproducciones y 452 likes**, ×30 su media.
+    - Últimos 30 s del partido, perdiendo 1-2, con el cartel "¡QUEDAN 30 SEGUNDOS!" del juego.
+    - El colega por Discord, tranquilo ("hago fake, ¿eh?"); Albert falla y explota ("¡me cago en tu p•ta m•••e!"); el colega: "es un juego, tío, es un juego, ya está".
+    - **Audio real del chat de voz**, sin música; **una línea arriba: "Bro es un juego...🥲"**. Se identifica cualquier jugador y se comparte ("literalmente tú").
+  - "Mis humildes conversaciones a las 3 AM…" (15 dic, 21 s): **11,9 K reproducciones**, ×8.
+    - Un tiro que bota en el larguero y entra, con la repetición.
+    - Encima, **un audio viral español de una pelea telefónica** (uno insultando a gritos y el otro tranquilo).
+    - Línea arriba: "Mi pana y yo comentando si iba a entrar o no: 🗣️". Corte en seco en el grito.
+  - El resto de reels, entre 1,3 y 3,5 K: la válvula, 3,5 K; las historias de GTA (avión 1,9 K, Lucía 1,5 K, obra 1,3 K), en el suelo.
+- **TikTok:** esos dos de Rocket son los mejores de gaming (780-800), pero TikTok sigue en 100-800 en gaming. Fijado: la boda, 7,8 K.
+- **YouTube (Shorts, 30 días):**
+  - Todos en el suelo de 1,0-1,6 K; ninguno despega.
+  - El que mejor engancha es el de Rocket de las conversaciones (Vms1vpEpiKY): **55 % de visitas con interacción** y 72 % visto (15 s de 22).
+  - Le siguen el avión (57 %, 51 s de media) y la válvula (64 %, 3 subs, el que más convierte).
+  - "Si Rocket League solo fuera un juego": 1.462 en 1 día en YouTube frente a 48 K en Instagram: **el mismo vídeo funciona mucho más en IG**.
+  - Largos: 40-114 visitas. Subs: 66.
+- **Nicho de GTA 6 en YouTube Shorts (español):**
+  - Mandan los **informativos**: "5 DETALLES ALUCINANTES" (Vandal, 713 K y 409 K) y **"GTA 5 vs GTA 6: la MISMA escena (PARTE 3)"** (canal de 611 subs, 25,8 K, ×8).
+  - "GTA 5 vs GTA 6: 13 años de diferencia" (canal de 36 subs, 26,8 K, ×69).
+  - Consolas y PS4 (634 K), trucos, easter eggs (Kraken, payaso, OVNI, ×12), "un oso polar suelto por Vice City" (×12).
+  - Casi ningún clip de humor de streamer despega en YouTube.
+- **Nicho de GTA 6 en IG y TikTok:**
+  - Clips de streamers grandes en **pantalla partida** (cara arriba, juego abajo, frase en grande):
+    - Willyrex contra Lucía, 1,8 M;
+    - "El culo de Lucía" (Auron), 226 K;
+    - "una ABUELA intentó ROBARME" (NPC), 1,2 M;
+    - **"EL ACCIDENTE DE MOTO MÁS BRUTAL DE GTA 6"**, 1,6 M;
+    - **"La teoría del tráfico: Rockstar te pone coches delante"**, 704 K (canal de 3 K);
+    - "JUGAR GTA 6 A LAS 2 A.M. ES RARO", 400 K;
+    - la radio (IlloJuan), 194 K.
+  - Lucía es el tema estrella. También: una chica eligiendo el maquillaje y el peinado de Lucía, 2,4 M.
+- **Nicho de Rocket en YouTube Shorts:**
+  - **humor de chat de voz con amigos**:
+    - "¡MI AMIGO SE PONE A CANTAR EN MITAD DE LA PARTIDA!" (canal de 297 subs, 173 K, **×137**);
+    - "MI AMIGO PONE AUDIOS DE DORAEMON" (84 K);
+    - **"Lo mejor es a las 3am 🤣" (138 K en 1 día: su mismo tema de las 3 AM)**;
+    - "Que cojones dices" (104 K).
+  - Rabia y títulos-lamento: "A una me quedé" (canal de 83 subs, 56 K, ×21), Peereira7.
+  - Coches nuevos y mecánicas.
+- **Nicho de Rocket en IG y TikTok:**
+  - Jugada + texto meme de una línea + canción de moda, sin voz:
+    - "Taggea a tu bro que nunca dejará de gritar FAKE" (239 K);
+    - "Atento bro, voy a centrar" (775 K);
+    - "Fue mi primera vez" (63 K con 66 seguidores).
+  - Remontadas: el gol en el segundo 0, de NeneCreative, 7,5 M; el 99-0 que acaba 100-99, 466 K.
+- **Conclusiones (propuestas a Albert el 17 dic, pendientes de su "sí"):**
+  1. **Rocket con el chat de voz es ahora lo que más funciona en IG.** Sacar 3-4 por directo con su fórmula:
+     - 13-21 s, el momento con su rabia o la charla con el colega, audio real o un audio viral encima;
+     - **una sola línea arriba** tipo "Bro es un juego…" / "Mi pana y yo…" (la línea la pone él: no son los textos meme que no le gustaron);
+     - corte en seco en el grito.
+  2. **Aprovechar el Discord (pista 5 de OBS):** las charlas con los colegas son oro ("amigo canta", "amigo pone audios", "es un juego bro"). Mirar si la pista 5 se puede usar en los clips (avisar a quien salga).
+  3. **Publicar primero en Instagram** lo de Rocket y luego en YouTube y TikTok. El mismo vídeo hace 48 K en IG y 1,5 K en YouTube.
+  4. **GTA 6 en YouTube:** probar un **"GTA 5 vs GTA 6: la misma escena"** o **"3 detalles de GTA 6 que me dejaron loco"** con sus grabaciones, en serie (parte 1, 2, 3); en el nicho es lo que despega en canales pequeños.
+  5. **GTA 6 en IG y TikTok:** pantalla partida con su cara cuando hay cámara. Temas: Lucía, NPC locos, accidentes de moto, "Rockstar te pone coches delante" (sus recopilaciones de conducción encajan ahí).
+  6. **Serie "a las 3 AM"** en Rocket: ya le ha funcionado y está de moda (138 K en 1 día otro canal).
+  7. Conectar la extensión de vidIQ antes del próximo repaso.
+
 ### Banco de ideas (7 dic; mirar antes de cada boceto, proponer 1-2 y tachar las hechas)
 - **GTA 6:**
   - **El fontanero y el fregadero de Mandy** (tendencia: escena del fregadero y teorías de que Mandy es asesina, 0,4-1,2 M por vídeo esta semana). Real (él en una obra) o en el juego.
@@ -230,6 +290,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Apolo con narrador de documental (66 %).
   - Andorra (vlog, nieve, El Tarter).
 - **Series:** "Parte 2" de lo que funcione, para que vuelvan (99 % son nuevos).
+- **Nuevas (17 dic):** "Rockstar te pone coches delante" con sus recopilaciones de conducción · "GTA 5 vs GTA 6: la misma escena" (serie) · "Bro es un juego" parte 2 (rabia + colega tranquilo) · serie "a las 3 AM" en Rocket · "mi amigo hace X en mitad de la partida" (charlas de Discord) · el accidente de moto más bestia (ya hay material de las grabaciones).
 
 ### TikTok e Instagram
 - **TikTok:** el gaming se queda en 100-650; lo que funciona es **su vida real** (boda 7,8 K, "La rutina del mejor fontanero de Andorra" 3,8 K, "trabajando en Andorra" 3,4 K). En TikTok se van en el segundo 2: el primer fotograma tiene que ser ya el clímax.
