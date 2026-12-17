@@ -249,7 +249,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
     - "Atento bro, voy a centrar" (775 K);
     - "Fue mi primera vez" (63 K con 66 seguidores).
   - Remontadas: el gol en el segundo 0, de NeneCreative, 7,5 M; el 99-0 que acaba 100-99, 466 K.
-- **Conclusiones (propuestas a Albert el 17 dic, pendientes de su "sí"):**
+- **Conclusiones (propuestas el 17 dic y APROBADAS todas por Albert: "me gustan, cámbialas todas"; ya están en `CLAUDE.md`):**
   1. **Rocket con el chat de voz es ahora lo que más funciona en IG.** Sacar 3-4 por directo con su fórmula:
      - 13-21 s, el momento con su rabia o la charla con el colega, audio real o un audio viral encima;
      - **una sola línea arriba** tipo "Bro es un juego…" / "Mi pana y yo…" (la línea la pone él: no son los textos meme que no le gustaron);
