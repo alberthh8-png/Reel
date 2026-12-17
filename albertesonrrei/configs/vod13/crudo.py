@@ -6,6 +6,8 @@ con fundidos de 30 ms en los cortes. Efectos opcionales (vine boom…) en segund
 Uso: python3 crudo.py CLIPS.json NOMBRE [NOMBRE…]   (sin NOMBRE: todos)
 CLIPS.json: {"nombre": {"src": "ruta.mkv", "trozos": [[t0, t1, cx?, vel?], …], "sfx": [[t, "x.wav", vol], …],
              "ganancia": 1.0, "filtro": "eq=gamma=1.3"}}  (filtro opcional, p. ej. brillo de noche)
+Recopilaciones de varios vídeos (17 dic): un trozo puede ser {"src", "t0", "t1", "cx"?, "vel"?, "filtro"?}
+(su src y su filtro mandan sobre los del clip). Rutas relativas: desde la variable CRUDO_RAIZ si existe.
 """
 import json, os, subprocess, sys
 
@@ -16,14 +18,21 @@ def clip(nombre, c, salida_dir):
     args, filtros, etiquetas = ["ffmpeg", "-v", "error", "-y"], [], []
     t_total = 0.0
     for i, tr in enumerate(c["trozos"]):
-        t0, t1 = tr[0], tr[1]
-        cx = tr[2] if len(tr) > 2 and tr[2] is not None else 960
-        vel = tr[3] if len(tr) > 3 else 1.0
+        if isinstance(tr, dict):
+            t0, t1, cx, vel = tr["t0"], tr["t1"], tr.get("cx", 960), tr.get("vel", 1.0)
+            src, filtro = tr.get("src", c.get("src")), tr.get("filtro", c.get("filtro"))
+        else:
+            t0, t1 = tr[0], tr[1]
+            cx = tr[2] if len(tr) > 2 and tr[2] is not None else 960
+            vel = tr[3] if len(tr) > 3 else 1.0
+            src, filtro = c["src"], c.get("filtro")
+        if os.environ.get("CRUDO_RAIZ") and not os.path.isabs(src):
+            src = os.path.join(os.environ["CRUDO_RAIZ"], src)
         dur = t1 - t0
-        args += ["-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", c["src"]]
+        args += ["-ss", f"{t0:.3f}", "-t", f"{dur:.3f}", "-i", src]
         x0 = int(min(max(cx - 720, 0), 1920 - 1440))
         pts = f"setpts=PTS/{vel}," if vel != 1.0 else ""
-        extra = (c["filtro"] + ",") if c.get("filtro") else ""
+        extra = (filtro + ",") if filtro else ""
         filtros.append(
             f"[{i}:v]{pts}{extra}fps=60,split=2[a{i}][b{i}];"
             f"[a{i}]scale=-2:{H},crop={W}:{H},boxblur=25:2,eq=brightness=-0.12[bg{i}];"
