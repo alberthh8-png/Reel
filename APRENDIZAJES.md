@@ -201,6 +201,66 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - ⚠️ **Hay que revisar** la regla de "< 25 s": en YouTube los de 22-24 s se ven 11-13 s y los de 65-84 s, 39-48 s. Mantener cortos los microclips de un chiste, pero dejar que las historias duren lo que pidan.
 - **Aprobado por Albert (13 dic):** reglas nuevas en `CLAUDE.md`: listón del 70 %, historias de la duración que necesiten, caos de ~12 s como mucho, partida nunca en YouTube, "Etiqueta a tu…" en vez de "Envíaselo a tu pana" y Rocket "en crudo" para TikTok (él les pone el audio viral). **El "vídeo relacionado" aún no se lo deja YouTube** ("tienes que seguir creciendo"): avisará cuando se desbloquee.
 
+### Repaso del 17 dic (vidIQ, 60 créditos; YouTube 17 nov-17 dic, IG y TikTok públicos, nicho GTA 6 y Rocket en español)
+- **La extensión no estaba conectada** (`extension_not_connected`): no hay "se quedaron a verlo" esta vez. Para el próximo repaso, tener abierto el navegador con vidIQ.
+- **EL DATO: Instagram explota con Rocket League hecho por Albert.**
+  - "Si Rocket League solo fuera un juego...🥲" (16 dic, 13 s): **48,2 K reproducciones y 452 likes**, ×30 su media.
+    - Últimos 30 s del partido, perdiendo 1-2, con el cartel "¡QUEDAN 30 SEGUNDOS!" del juego.
+    - El colega por Discord, tranquilo ("hago fake, ¿eh?"); Albert falla y explota ("¡me cago en tu p•ta m•••e!"); el colega: "es un juego, tío, es un juego, ya está".
+    - **Audio real del chat de voz**, sin música; **una línea arriba: "Bro es un juego...🥲"**. Se identifica cualquier jugador y se comparte ("literalmente tú").
+  - "Mis humildes conversaciones a las 3 AM…" (15 dic, 21 s): **11,9 K reproducciones**, ×8.
+    - Un tiro que bota en el larguero y entra, con la repetición.
+    - Encima, **un audio viral español de una pelea telefónica** (uno insultando a gritos y el otro tranquilo).
+    - Línea arriba: "Mi pana y yo comentando si iba a entrar o no: 🗣️". Corte en seco en el grito.
+  - El resto de reels, entre 1,3 y 3,5 K: la válvula, 3,5 K; las historias de GTA (avión 1,9 K, Lucía 1,5 K, obra 1,3 K), en el suelo.
+- **TikTok:** esos dos de Rocket son los mejores de gaming (780-800), pero TikTok sigue en 100-800 en gaming. Fijado: la boda, 7,8 K.
+- **YouTube (Shorts, 30 días):**
+  - Todos en el suelo de 1,0-1,6 K; ninguno despega.
+  - El que mejor engancha es el de Rocket de las conversaciones (Vms1vpEpiKY): **55 % de visitas con interacción** y 72 % visto (15 s de 22).
+  - Le siguen el avión (57 %, 51 s de media) y la válvula (64 %, 3 subs, el que más convierte).
+  - "Si Rocket League solo fuera un juego": 1.462 en 1 día en YouTube frente a 48 K en Instagram: **el mismo vídeo funciona mucho más en IG**.
+  - Largos: 40-114 visitas. Subs: 66.
+- **Nicho de GTA 6 en YouTube Shorts (español):**
+  - Mandan los **informativos**: "5 DETALLES ALUCINANTES" (Vandal, 713 K y 409 K) y **"GTA 5 vs GTA 6: la MISMA escena (PARTE 3)"** (canal de 611 subs, 25,8 K, ×8).
+  - "GTA 5 vs GTA 6: 13 años de diferencia" (canal de 36 subs, 26,8 K, ×69).
+  - Consolas y PS4 (634 K), trucos, easter eggs (Kraken, payaso, OVNI, ×12), "un oso polar suelto por Vice City" (×12).
+  - Casi ningún clip de humor de streamer despega en YouTube.
+- **Nicho de GTA 6 en IG y TikTok:**
+  - Clips de streamers grandes en **pantalla partida** (cara arriba, juego abajo, frase en grande):
+    - Willyrex contra Lucía, 1,8 M;
+    - "El culo de Lucía" (Auron), 226 K;
+    - "una ABUELA intentó ROBARME" (NPC), 1,2 M;
+    - **"EL ACCIDENTE DE MOTO MÁS BRUTAL DE GTA 6"**, 1,6 M;
+    - **"La teoría del tráfico: Rockstar te pone coches delante"**, 704 K (canal de 3 K);
+    - "JUGAR GTA 6 A LAS 2 A.M. ES RARO", 400 K;
+    - la radio (IlloJuan), 194 K.
+  - Lucía es el tema estrella. También: una chica eligiendo el maquillaje y el peinado de Lucía, 2,4 M.
+- **Nicho de Rocket en YouTube Shorts:**
+  - **humor de chat de voz con amigos**:
+    - "¡MI AMIGO SE PONE A CANTAR EN MITAD DE LA PARTIDA!" (canal de 297 subs, 173 K, **×137**);
+    - "MI AMIGO PONE AUDIOS DE DORAEMON" (84 K);
+    - **"Lo mejor es a las 3am 🤣" (138 K en 1 día: su mismo tema de las 3 AM)**;
+    - "Que cojones dices" (104 K).
+  - Rabia y títulos-lamento: "A una me quedé" (canal de 83 subs, 56 K, ×21), Peereira7.
+  - Coches nuevos y mecánicas.
+- **Nicho de Rocket en IG y TikTok:**
+  - Jugada + texto meme de una línea + canción de moda, sin voz:
+    - "Taggea a tu bro que nunca dejará de gritar FAKE" (239 K);
+    - "Atento bro, voy a centrar" (775 K);
+    - "Fue mi primera vez" (63 K con 66 seguidores).
+  - Remontadas: el gol en el segundo 0, de NeneCreative, 7,5 M; el 99-0 que acaba 100-99, 466 K.
+- **Conclusiones (propuestas el 17 dic y APROBADAS todas por Albert: "me gustan, cámbialas todas"; ya están en `CLAUDE.md`):**
+  1. **Rocket con el chat de voz es ahora lo que más funciona en IG.** Sacar 3-4 por directo con su fórmula:
+     - 13-21 s, el momento con su rabia o la charla con el colega, audio real o un audio viral encima;
+     - **una sola línea arriba** tipo "Bro es un juego…" / "Mi pana y yo…" (la línea la pone él: no son los textos meme que no le gustaron);
+     - corte en seco en el grito.
+  2. **Aprovechar el Discord (pista 5 de OBS):** las charlas con los colegas son oro ("amigo canta", "amigo pone audios", "es un juego bro"). Mirar si la pista 5 se puede usar en los clips (avisar a quien salga).
+  3. **Publicar primero en Instagram** lo de Rocket y luego en YouTube y TikTok. El mismo vídeo hace 48 K en IG y 1,5 K en YouTube.
+  4. **GTA 6 en YouTube:** probar un **"GTA 5 vs GTA 6: la misma escena"** o **"3 detalles de GTA 6 que me dejaron loco"** con sus grabaciones, en serie (parte 1, 2, 3); en el nicho es lo que despega en canales pequeños.
+  5. **GTA 6 en IG y TikTok:** pantalla partida con su cara cuando hay cámara. Temas: Lucía, NPC locos, accidentes de moto, "Rockstar te pone coches delante" (sus recopilaciones de conducción encajan ahí).
+  6. **Serie "a las 3 AM"** en Rocket: ya le ha funcionado y está de moda (138 K en 1 día otro canal).
+  7. Conectar la extensión de vidIQ antes del próximo repaso.
+
 ### Banco de ideas (7 dic; mirar antes de cada boceto, proponer 1-2 y tachar las hechas)
 - **GTA 6:**
   - **El fontanero y el fregadero de Mandy** (tendencia: escena del fregadero y teorías de que Mandy es asesina, 0,4-1,2 M por vídeo esta semana). Real (él en una obra) o en el juego.
@@ -230,6 +290,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Apolo con narrador de documental (66 %).
   - Andorra (vlog, nieve, El Tarter).
 - **Series:** "Parte 2" de lo que funcione, para que vuelvan (99 % son nuevos).
+- **Nuevas (17 dic):** "Rockstar te pone coches delante" con sus recopilaciones de conducción · "GTA 5 vs GTA 6: la misma escena" (serie) · "Bro es un juego" parte 2 (rabia + colega tranquilo) · serie "a las 3 AM" en Rocket · "mi amigo hace X en mitad de la partida" (charlas de Discord) · el accidente de moto más bestia (ya hay material de las grabaciones).
 
 ### TikTok e Instagram
 - **TikTok:** el gaming se queda en 100-650; lo que funciona es **su vida real** (boda 7,8 K, "La rutina del mejor fontanero de Andorra" 3,8 K, "trabajando en Andorra" 3,4 K). En TikTok se van en el segundo 2: el primer fotograma tiene que ser ya el clímax.
@@ -373,6 +434,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Scribe** (ElevenLabs) del directo **entero** en trozos de 30 min, **de uno en uno** (en paralelo da 429). Leer la transcripción completa para elegir. Etiquetas útiles: `[música electrónica]`, `[voz distorsionada]`, `[ríe]`. En los directos con grabación local, buscar "clip" (Albert dice "¡CLIP!" en los momentos buenos).
 - Trabajo (VOD, transcripciones, fotogramas) en el scratchpad, no en el repo.
 
+- **Encontrar lo que dicen los NPC en grabaciones sin voz (19 dic): OCR de los subtítulos del juego.** `ocr2.py` (scratchpad; se rehace en 5 min): ffmpeg a 1 fps → `crop=1160:100:380:910,format=gray,lutyuv=y='if(gt(val,228),0,255)'` (texto negro sobre blanco) → solo los fotogramas con texto centrado (150-25.000 píxeles y centro de masa a ±260 px del centro) → ×3 y `tesseract -l spa --psm 6` con 4 procesos. Luego filtrar las líneas con palabras reales (≥70 % de palabras limpias y ≥2 de 3+ letras) y agrupar las repetidas seguidas. Va a ~4-5 veces la velocidad real (2 h 54 min en ~45 min; el cuello de botella es decodificar el 1080p60). Saca también los diálogos de misión: los NPC se reconocen por ser frases sueltas de insulto o reacción. Funciona muy bien para encontrar momentos graciosos de NPC, rehenes, testigos y conductores.
 - **Encontrar goles en grabaciones de Rocket sin voz (13 dic):** el volumen no sirve (audio plano). Recortar el marcador a 1 fps (`crop=340:80:790:0`), agrupar los dígitos en plantillas y sacar cuándo cambia el marcador (`configs/vod13/marcador2.py` y `goles.py`); el cartel central "¡ANOTÓ X!"/"SALVADA ÉPICA" con tesseract (`OMP_THREAD_LIMIT=1`, `--psm 11`, 4 en paralelo; sin el límite de hilos va 30 veces más lento). Mosaicos de 9 fotogramas antes de cada gol (`tiras.py`). Scribe con solo juego de GTA: `language_code=eng` (el audio va en inglés con subtítulos en castellano en pantalla).
 
 ### Clips (`compilacion.py`)
@@ -445,14 +507,18 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Arranque de títulos (vidIQ, 8 dic): "Cuando te desahogas con los CICLISTAS en GTA 6 🚲💀", **110 visitas/hora en las primeras 3 h**, el mejor de siempre; "Todo el mundo… VS lo que yo hago" 1.161. Seguir con "Cuando…" + situación + "en GTA 6" + 💀.
 
 ## 11. Pendiente
-- **(17 dic) TRABAJO A MEDIAS PARA LA SESIÓN SIGUIENTE (grabaciones del 16-17 dic, carpeta Drive "13 diciembre" `1P5W_gJUTRN07F4Vg_BupY_xsD6VdW2qW`: `2026-12-16 21-29-20.mkv` = h0, 2 h 54 min, id `12CHBd5wKsPCUw-kWn-ndFFwFPkL94ZPv`; `2026-12-17 01-51-09.mkv` = h1, 12,5 min, id `1K6RqGlibSScV6tnD-4ywKAQ-1RUidb7G`; las del 11-12 dic: g2 `1ehl-2G1xhzSqvMoz5qx3zMcXBYoa9B6B`, g3 `1Rke2YwwtGf3YDNhoqT6EfBt2Wy87uz6g`). Los vídeos hechos se quedan en el chat de la sesión anterior (Albert los tiene); el scratchpad se pierde: para rehacer algo, bajar los mkv (sin token: `drive.usercontent.google.com/download?id=ID&confirm=t`) y usar `configs/vod17/clips.json` / `lucia.json` (cambiar RAW17/RAW13 por la ruta) con `python3 albertesonrrei/configs/vod13/crudo.py`.
-  - **Entregados (borrador, en crudo, vertical, SIN textos):** e1-e5 épicos y g1-g4 graciosos (le gustaron: "me gusta"). Los bugs/WTF, descartados.
-  - **Recopilación de Lucía: NO le convenció.** Le gustan **los dos de los perros** (h0 684,5-700 tráiler: el perro ataca a Jason y Lucía lo mata; h1 375-392 perro en el jardín + pelea). Hay que REHACERLA con:
-    1. los dos de los perros;
-    2. **el puñetazo de Lucía junto a una valla que tumba a 2 personas a la vez**: Albert va a subir un clip de ~3 min donde sale (no lo encontré en h1: junto a la valla, h1 231-240, solo tumba al de amarillo);
-    3. **el taxista que atropella gente con la cámara en modo cinemática**: Albert dice que está "en la corta" (h1). En h1 0-72 hay un viaje con conductor y cámaras cinemáticas (cenital 32-45, plano interior), pero a 1-3 fps NO vi atropellos; mirar a más fps h1 0-72 y también los viajes con conductora de h0 (~5895-6045 y ~6620-6770, etiqueta "CONDUCTORA") y preguntarle el minuto si no aparece.
-  - **Nuevo encargo: tramos de CONDUCCIÓN épicos/graciosos** ("el típico tramo en el que no me choco con nada o me quedo muy justo"). Hecho: perfil de movimiento a 10 fps (desplazamiento horizontal y diferencia entre fotogramas, `giros.py`) de h0, g2 y g3 (se pierde con el scratchpad: rehacerlo). Pendiente: sacar los tramos largos de conducción rápida (persecuciones con estrellas) y revisarlos a ojo buscando esquives por los pelos entre coches. Los avisos de Scribe ("[car horn]", "[car crashing]") son alucinaciones en bucle: no sirven para localizar nada.
-  - Ofrecido y sin respuesta: `PUBLICAR_vod17.md` con los textos.
+- **(17 dic, 2.ª sesión) Recopilaciones de Lucía y de conducción: borradores entregados por el chat, esperando su revisión.** Fuentes en la carpeta de Drive "13 diciembre" (`1P5W_gJUTRN07F4Vg_BupY_xsD6VdW2qW`): h0 = `2026-12-16 21-29-20.mkv` (`12CHBd5wKsPCUw-kWn-ndFFwFPkL94ZPv`, 16,5 GB, baja en ~4 min), h1 = `2026-12-17 01-51-09.mkv` (`1K6RqGlibSScV6tnD-4ywKAQ-1RUidb7G`) y 5 capturas de la PS5 que subió el 17 dic (1080p60, ≤3 min): **c1** `16dnajAC4-gOUln69w_nBG3IiITlkU3Bw` (escena del piso: Jason y la ropa rosa rota, 30 s), **c2** `1LVLP2PvCAZ2nHN6g2-cWymEHVfJ0FT9u` (3 min conduciendo el coche negro de llantas amarillas: misión con Lucía), **c3** `1TENKY13bUFiHZzSXBqjlyA_GLgCBCEXF` (Lucía de blanco en el centro comercial: **doble puñetazo a los dos de la pared en 36,6-38 s**), **c4** `1TLXx_fgdMlyvzqcnRQfxeSgqIHU7rVig` (Jason saca a alguien de un coche), **c5** `1koSJCfYag_rgDcErR9iRpX90lBSYjjEl` (**Ferrari rojo de noche que atropella a un policía**, 13,5-15 s). Bajar con `drive.usercontent.google.com/download?id=ID&confirm=t` a una carpeta, con los nombres h0.mkv, h1.mkv y c1-c5.mp4, y renderizar con `CRUDO_RAIZ=carpeta python3 albertesonrrei/configs/vod13/crudo.py albertesonrrei/configs/vod17/recop_v2.json` (ahora `crudo.py` admite trozos de varios vídeos).
+  - **v2 en crudo, sin memes: NO le gustó ("le faltan memes que representen lo que pasa y alguna música de fondo bajita").** Boceto aprobado y hecho (`configs/vod17/preparar_memes.py`; `crudo.py` admite ahora congelados con zoom, cámara lenta, textos PNG y música): **Lucía v3 (44,4 s):** perro del tráiler → congelado en el perro muerto + vine boom + "JOHN WICK VIENDO ESTO: 💀" → doble puñetazo a cámara lenta + "DOUBLE K.O.!" con voz de anunciador → Ferrari: congelado en blanco y negro con zoom al poli + sonido de trauma + "EL POLI EN 0,1 SEGUNDOS:" → perro del jardín con disco rayado + "OTRA VEZ NO…" y vine boom + 💀 al tumbar al de verde; phonk oscuro de fondo. **Conducción v2 (19,9 s):** "MI SEGURO VIENDO ESTO:" + bruh en el roce con chispas → cámara lenta "POR LOS PELOS 😳" junto al camión → congelado + vine boom en el poste → "EL TAXISTA CUANDO LE DICES QUE LLEGAS TARDE:" → cámara lenta "AURA +1000" entre la furgoneta y el autobús; drift phonk. Juego a -16 LUFS y música a -29 (bajita). Entregados por el chat, esperando su revisión.
+  - **Lección (17 dic):** en las recopilaciones para TikTok ya no las quiere en crudo del todo: **memes que cuenten lo que pasa (texto meme + sonido famoso + congelado o cámara lenta) y música de fondo bajita**.
+  - **Corrección (17 dic, tras verlas): "No me gusta que tengan textos ni los emojis".** Le sobran los textos meme y los emojis encima; de lo que se probó, lo que sí encaja es la música de fondo bajita (y los efectos de imagen y sonido, sin texto). **El clip de la moto: "está perfecto, ya lo cortaré yo y le pondré un audio".** Próximas recopilaciones: sin textos ni emojis.
+  - **Clip de la MOTO (petición del 17 dic, "el mejor momento conduciendo en moto, 15-20 s"):** la huida con la caja fuerte al atardecer (h0 10039-10052) entre una furgoneta, un autobús y un taxi, con el golpe de antes como gancho (h0 10028,8-10030,6). `configs/vod17/preparar_moto.py`, 15,8 s, borrador entregado. Los otros tramos en moto (de noche con Lucía, h0 9514-9600; paseo al atardecer, h0 10095-10110) son flojos.
+  - **Taxi con cámara de cine jugando con Lucía:** el único viaje de Lucía en taxi con la cámara de cine (planos del conductor, cenital, Lucía con gorra y gafas dentro) es **h1 0-75** (llega en 73,5 y se baja). **No se ve que atropelle a nadie.** Los dos viajes en taxi de h0 (5913-5956 con "darse prisa": derrapa y casi se come una furgoneta amarilla; 6620-6770 en un SUV) van con la cámara normal y tampoco atropellan (lo de 5934 es un peatón al que no toca). Se le mandó h1 0-75 en crudo para que confirme si es ese.
+  - Sin hacer aún: `PUBLICAR_vod17.md` con los textos.
+- **(19 dic) Recopilación "Los NPC más random de GTA 6" (petición de Albert: "sin texto ni memes, solo zooms a los subtítulos para que se lea lo que digan"): borrador entregado por el chat, en 2 partes (81 y 89 s, 18 momentos).** `configs/vod17/preparar_npc.py` (tiempos de cada trozo con h0, h1, g2 y g3) + `crudo.py`; textos en `PUBLICAR_vod17_npc.md`.
+  - **Zoom a los subtítulos:** salen abajo en el centro, blancos, como mucho ~750 px de ancho y hasta 3 líneas (y≈880-990 en el 1080p). Con `"zoom": [1.75, 960, 1005-540/1.75]` en el trozo caben enteros y se leen en el móvil. Los planos de acción (choques, derrapes) van sin zoom.
+  - Por si quiere más: quedan sin usar, p. ej., "¡Le voy a pasar por encima y fijo que hasta te mola!" (h0 8547), "Lo tuyo es morder almohadas" (h0 5332), "Uf, soy como un imán para anormales" (h0 5171), "Necesitas que alguien te enseñe modales a sopapos" (h0 5813), "Uno de mis mantenidos te va a dar de hostias" y "No te pongas en plan guay, que no molas, cagado" (h1 271-274), "Nena, bájate un puntito" (h1 588), "¿Te han meado en el café o qué?" (h1 587), la última comida con Lucía ("un perrito de gasolinera… rosquillas con restos de arsénico", h0 3537-3583, diálogo de misión).
+  - **No se pudieron mirar** `2026-12-12 00-29-53.mkv` (g4) ni `2026-12-09 22-16-12.mkv`: Drive daba "Quota exceeded" en la descarga pública (pasa con archivos de varios GB bajados muchas veces; dice que hasta 24 h). Reintentar otro día o con el token de Drive (formulario).
+
 - (14 dic) **Grabaciones de la carpeta "13 diciembre"**: 9 clips de GTA y 8 de Rocket entregados por el chat (borrador, esperando su revisión). Textos en `PUBLICAR_vod13.md`; para rehacerlos, bajar los 5 mkv del Drive (carpeta `1P5W_gJUTRN07F4Vg_BupY_xsD6VdW2qW`), cambiar `RAW/` en `configs/vod13/gta.json`/`rl.json` y `python3 configs/vod13/crudo.py gta.json`.
 - (9 dic) Clips de las grabaciones de solo gameplay del 9 dic: boceto enviado; él empezó por el avión ("¿ROCKSTAR?" v5: dijo "Perfecto"; falta el sonido original de Expediente X si lo sube al Drive y marcarlo ✅) y "Cuando Lucía acepta cualquier plan para una cita" (v3 de 36,7 s: ✅ VERSIÓN FINAL, 10 dic); Reel 4 "Creyéndome Top Gun" (v3) y Reel 6 bachata (v1): ✅ VERSIÓN FINAL, 10 dic; el resto del boceto sigue esperando su "sí" (notas de momentos en el scratchpad `vod9/notas_momentos.md`).
 - Confirmar con Albert si la obra v4 y Rápidos v2 son ✅ VERSIÓN FINAL (el de los ciclistas ya lo es).
