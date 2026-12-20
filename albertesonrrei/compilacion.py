@@ -125,7 +125,8 @@ def efecto_cara(img, t, efecto=None, centro=(0.5, 0.45), radio=0.5):
     """Deforma su cara; t = intensidad 0-1 (sube y baja con la frase grave). Efectos:
     vortice (espiral en el centro) · vortice_lado (espiral descentrada: se retuerce media cara) ·
     aplastar (cara aplastada de arriba abajo y ensanchada) · bulto (cara hinchada, ojo de pez) ·
-    chupar (cara chupada hacia dentro) · ondas (cara ondulando como en un espejo de feria)."""
+    chupar (cara chupada hacia dentro) · ondas (cara ondulando como en un espejo de feria) ·
+    temblor (golpe de zoom girado y movido). Albert (20 dic): vortice/aplastar/bulto de normal; temblor solo si se enfada."""
     efecto = efecto or EFECTO
     if t <= 0.01:
         return img
@@ -135,6 +136,18 @@ def efecto_cara(img, t, efecto=None, centro=(0.5, 0.45), radio=0.5):
         return vortice(img, 0.36 * t, (centro[0] - 0.15, centro[1] + 0.05), radio * 0.75)
     if efecto == "bulto":
         return deformar(img, 0.6 * t, centro)
+    if efecto == "temblor":   # zoom con temblor (Albert, 20 dic): solo cuando se enfada / "me cago en la puta"
+        import random, cv2
+        w, h = img.size
+        z = 1 + 0.45 * t
+        cw, ch = w / z, h / z
+        cx = min(max(w * centro[0] + random.uniform(-0.03, 0.03) * w * t, cw / 2), w - cw / 2)
+        cy = min(max(h * centro[1] + random.uniform(-0.03, 0.03) * h * t, ch / 2), h - ch / 2)
+        out = img.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((w, h), Image.LANCZOS)
+        out = out.rotate(random.uniform(-4, 4) * t, resample=Image.BICUBIC, fillcolor=(0, 0, 0))
+        a = np.asarray(out, np.float32)
+        k = np.full((1, 21), 1 / 21, np.float32)
+        return Image.fromarray(np.clip(a * (1 - 0.4 * t) + cv2.filter2D(a, -1, k) * 0.4 * t, 0, 255).astype(np.uint8))
     import cv2
     a = np.asarray(img)
     h, w = a.shape[:2]
