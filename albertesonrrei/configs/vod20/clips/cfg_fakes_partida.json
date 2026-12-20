@@ -1,0 +1,423 @@
+{
+ "efecto": "vortice",
+ "titulos": [],
+ "cam": [
+  32,
+  235,
+  287,
+  377
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.34
+ ],
+ "formato": "partida",
+ "momentos": [
+  {
+   "id": "fk00",
+   "frames": "p_fk00",
+   "s_frames": 390.1,
+   "wav": "w_fk00.wav",
+   "wav_inicio": 389.1,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 390.4,
+   "s1": 394.0,
+   "graves": [
+    [
+     391.47,
+     392.2
+    ],
+    [
+     392.77,
+     393.26
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "vortice",
+    "aplastar"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk01",
+   "frames": "p_fk01",
+   "s_frames": 395.5,
+   "wav": "w_fk01.wav",
+   "wav_inicio": 394.5,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 395.8,
+   "s1": 399.2,
+   "graves": [
+    [
+     397.29,
+     398.14
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "bulto"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk02",
+   "frames": "p_fk02",
+   "s_frames": 1007.5,
+   "wav": "w_fk02.wav",
+   "wav_inicio": 1006.5,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1007.8,
+   "s1": 1010.1,
+   "graves": [
+    [
+     1009.34,
+     1009.95
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "vortice"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk03",
+   "frames": "p_fk03",
+   "s_frames": 1114.7,
+   "wav": "w_fk03.wav",
+   "wav_inicio": 1113.7,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1115.0,
+   "s1": 1117.4,
+   "graves": [
+    [
+     1116.22,
+     1116.81
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "aplastar"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk04",
+   "frames": "p_fk04",
+   "s_frames": 1547.5,
+   "wav": "w_fk04.wav",
+   "wav_inicio": 1546.5,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1547.8,
+   "s1": 1550.1,
+   "graves": [
+    [
+     1549.13,
+     1549.94
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "bulto"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk05",
+   "frames": "p_fk05",
+   "s_frames": 1554.2,
+   "wav": "w_fk05.wav",
+   "wav_inicio": 1553.2,
+   "palabras": "completo/c0.json",
+   "stt": 0.0,
+   "s0": 1554.5,
+   "s1": 1556.7,
+   "graves": [
+    [
+     1556.03,
+     1556.46
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "vortice"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk06",
+   "frames": "p_fk06",
+   "s_frames": 2129.5,
+   "wav": "w_fk06.wav",
+   "wav_inicio": 2128.5,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2129.8,
+   "s1": 2132.1,
+   "graves": [
+    [
+     2131.29,
+     2131.88
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "aplastar"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk07",
+   "frames": "p_fk07",
+   "s_frames": 2136.0,
+   "wav": "w_fk07.wav",
+   "wav_inicio": 2135.0,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2136.3,
+   "s1": 2138.8,
+   "graves": [
+    [
+     2137.81,
+     2138.48
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "bulto"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk08",
+   "frames": "p_fk08",
+   "s_frames": 2785.0,
+   "wav": "w_fk08.wav",
+   "wav_inicio": 2784.0,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2785.3,
+   "s1": 2787.6,
+   "graves": [
+    [
+     2786.76,
+     2787.35
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "vortice"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk09",
+   "frames": "p_fk09",
+   "s_frames": 2855.2,
+   "wav": "w_fk09.wav",
+   "wav_inicio": 2854.2,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2855.5,
+   "s1": 2857.9,
+   "graves": [
+    [
+     2857.0,
+     2857.63
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "aplastar"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk10",
+   "frames": "p_fk10",
+   "s_frames": 2965.1,
+   "wav": "w_fk10.wav",
+   "wav_inicio": 2964.1,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2965.4,
+   "s1": 2968.0,
+   "graves": [
+    [
+     2966.78,
+     2967.63
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "bulto"
+   ],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  },
+  {
+   "id": "fk11",
+   "frames": "p_fk11",
+   "s_frames": 2970.0,
+   "wav": "w_fk11.wav",
+   "wav_inicio": 2969.0,
+   "palabras": "completo/c1.json",
+   "stt": 1800.0,
+   "s0": 2970.3,
+   "s1": 2973.0,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "box_partida": [
+    335,
+    80,
+    915,
+    608
+   ],
+   "box": [
+    413.8,
+    80,
+    836.2,
+    608
+   ]
+  }
+ ]
+}

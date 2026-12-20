@@ -1,0 +1,203 @@
+{
+ "efecto": "bulto",
+ "titulos": [],
+ "cam": [
+  32,
+  235,
+  287,
+  377
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.34
+ ],
+ "formato": "juego",
+ "momentos": [
+  {
+   "id": "pv0",
+   "frames": "p_pv0",
+   "s_frames": 6581.8,
+   "wav": "w_pv0.wav",
+   "wav_inicio": 6580.8,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 6582.1,
+   "s1": 6589.0,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "box_partida": [
+    335,
+    90,
+    945,
+    646
+   ],
+   "box": [
+    417.6,
+    90,
+    862.4,
+    646
+   ]
+  },
+  {
+   "id": "pv1",
+   "frames": "p_pv1",
+   "s_frames": 6592.1,
+   "wav": "w_pv1.wav",
+   "wav_inicio": 6591.1,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 6592.4,
+   "s1": 6594.4,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "box_partida": [
+    335,
+    90,
+    945,
+    646
+   ],
+   "box": [
+    417.6,
+    90,
+    862.4,
+    646
+   ]
+  },
+  {
+   "id": "pv2",
+   "frames": "p_pv2",
+   "s_frames": 6640.4,
+   "wav": "w_pv2.wav",
+   "wav_inicio": 6639.4,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 6640.7,
+   "s1": 6644.4,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "box_partida": [
+    335,
+    90,
+    945,
+    646
+   ],
+   "box": [
+    417.6,
+    90,
+    862.4,
+    646
+   ]
+  },
+  {
+   "id": "pv3",
+   "frames": "p_pv3",
+   "s_frames": 6646.1,
+   "wav": "w_pv3.wav",
+   "wav_inicio": 6645.1,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 6646.4,
+   "s1": 6656.7,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "box_partida": [
+    335,
+    90,
+    945,
+    646
+   ],
+   "box": [
+    417.6,
+    90,
+    862.4,
+    646
+   ],
+   "zoom_chat": [
+    {
+     "s": 6646.5,
+     "hasta": 6651.4,
+     "box": [
+      0,
+      600,
+      347,
+      700
+     ],
+     "nitidos": [
+      [
+       28,
+       647,
+       312,
+       686
+      ]
+     ],
+     "hd": "p_pv3_chat"
+    }
+   ]
+  },
+  {
+   "id": "pv4",
+   "frames": "p_pv4",
+   "s_frames": 6718.7,
+   "wav": "w_pv4.wav",
+   "wav_inicio": 6717.7,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 6719.0,
+   "s1": 6732.6,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "box_partida": [
+    335,
+    90,
+    945,
+    646
+   ],
+   "box": [
+    417.6,
+    90,
+    862.4,
+    646
+   ]
+  },
+  {
+   "id": "pv5",
+   "frames": "p_pv5",
+   "s_frames": 6739.1,
+   "wav": "w_pv5.wav",
+   "wav_inicio": 6738.1,
+   "palabras": "completo/c3.json",
+   "stt": 5400.0,
+   "s0": 6739.4,
+   "s1": 6744.6,
+   "graves": [
+    [
+     6741.5,
+     6744.25
+    ]
+   ],
+   "stickers": [],
+   "zooms": [],
+   "efectos": [
+    "bulto"
+   ],
+   "box_partida": [
+    335,
+    90,
+    945,
+    646
+   ],
+   "box": [
+    417.6,
+    90,
+    862.4,
+    646
+   ]
+  }
+ ]
+}

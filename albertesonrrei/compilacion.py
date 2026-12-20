@@ -225,6 +225,30 @@ def zoom_sigue(box, m, s):
     return box
 
 
+def panel_chat(src, hd, zc, wp, hp):
+    """"zoom_chat": [{"s", "hasta", "box": [x0, y0, x1, y1] (1280x720), "nitidos": [[x0, y0, x1, y1], ...], "hd": dir}]:
+    la partida se cambia por el chat de la pantalla en grande; solo se leen las líneas "nitidos", el resto desenfocado
+    (Albert, 20 dic). "hd": recortes del chat a 1080p (f_00001.jpg… con la misma numeración que los fotogramas)."""
+    x0, y0, x1, y1 = zc["box"]
+    reg = Image.open(hd).convert("RGB") if hd and os.path.exists(hd) else src.crop((int(x0), int(y0), int(x1), int(y1)))
+    wr = wp - 60
+    hr = int(round(reg.height * wr / reg.width))
+    big = reg.resize((wr, hr), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2))
+    mask = Image.new("L", (wr, hr), 0)
+    d = ImageDraw.Draw(mask)
+    kx, ky = wr / (x1 - x0), hr / (y1 - y0)
+    for a, b, c, e in zc.get("nitidos", []):
+        d.rectangle(((a - x0) * kx, (b - y0) * ky, (c - x0) * kx, (e - y0) * ky), fill=255)
+    borroso = Image.eval(big.filter(ImageFilter.GaussianBlur(11)), lambda v: int(v * 0.55))
+    comp = Image.composite(big, borroso, mask.filter(ImageFilter.GaussianBlur(3)))
+    fondo = src.resize((wp, hp), Image.BILINEAR, box=JUEGO_P).filter(ImageFilter.GaussianBlur(28))
+    fondo = Image.eval(fondo, lambda v: int(v * 0.4))
+    marco = Image.new("RGB", (wr + 12, hr + 12), ROSA)
+    marco.paste(comp, (6, 6))
+    fondo.paste(marco, ((wp - marco.width) // 2, (hp - marco.height) // 2))
+    return fondo
+
+
 def caja_juego(m, s):
     """Recorte de la partida en el formato "juego" antes de "alejar": "box", "crop_x" y "zoom_sigue"."""
     box = tuple(m["box"]) if "box" in m else JUEGO2  # recorte fijo (x0, y0, x1, y1) en 1280x720
@@ -547,6 +571,9 @@ class Editor:
                 g = float(m["brillo"])
                 lut = [min(255, int(round(255 * (v / 255) ** (1 / g)))) for v in range(256)]
                 juego = ImageEnhance.Color(juego.point(lut * 3)).enhance(1.15)
+            for zc in m.get("zoom_chat", []):
+                if zc["s"] <= s < zc["hasta"]:
+                    juego = panel_chat(src, os.path.join(self.dir, zc["hd"], f"f_{i:05d}.jpg") if zc.get("hd") else None, zc, W, H_J2)
             frame.paste(juego.filter(ImageFilter.UnsharpMask(radius=1.6, percent=60, threshold=2)), (0, Y_J2))
         if FORMATO == "juego" and not m.get("sin_cam"):
             # cámara en miniatura; crece un poco en las reacciones (voz grave / zoom)
@@ -597,6 +624,9 @@ class Editor:
                 g = float(m["brillo"])
                 lut = [min(255, int(round(255 * (v / 255) ** (1 / g)))) for v in range(256)]
                 juego = ImageEnhance.Color(juego.point(lut * 3)).enhance(1.15)
+            for zc in m.get("zoom_chat", []):
+                if zc["s"] <= s < zc["hasta"]:
+                    juego = panel_chat(src, os.path.join(self.dir, zc["hd"], f"f_{i:05d}.jpg") if zc.get("hd") else None, zc, W, H_PJ)
             frame.paste(juego.filter(ImageFilter.UnsharpMask(radius=1.6, percent=60, threshold=2)), (0, Y_PJ))
         elif FORMATO != "juego":
             frame.paste(cam.filter(ImageFilter.UnsharpMask(radius=2.2, percent=90, threshold=2)), (0, Y_CAM))
