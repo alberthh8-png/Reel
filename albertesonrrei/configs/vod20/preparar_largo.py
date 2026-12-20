@@ -27,12 +27,16 @@ segs = [
     ("", 1541.0, 1562.0),                                            # "vuelvo a mi portería y mato a alguien"
     ("Intento aprender a volar", 1618.0, 1660.0),                    # el modo nuevo de los aros
     ("", 1668.0, 1700.0),
-    ("", 1715.0, 1800.0),                                            # "récord del mapa: dos… el creador de esta mierda"
+    # los tramos largos con graves se parten (con la fuente en 1080p, uno de 88-114 s se come la memoria al renderizar)
+    ("", 1715.0, 1747.6),                                            # "récord del mapa: dos… déjame un momentito"
+    ("", 1752.5, 1800.0),                                            # "el creador de esta mierda"
     ("Gol en propia", 1976.0, 2000.0),                               # "mi coche es rojo, puedo ir con los dos equipos"
     ("Rocket con perreo", 2060.0, 2135.0),                           # pelo en pecho, el cocoteo, "yo pido perreo", el fake
     ("", 2200.0, 2232.0),                                            # "mi más sincero pésame… hemos ganado ya"
     ("Drop shot", 2420.0, 2460.0),                                   # "parece que es un gol, pero es una alto salvada"
-    ("", 2487.0, 2600.0),                                            # Hugo eyectado, "¿por qué tu coche corre más, brujo?", el golazo de Omar
+    ("", 2487.0, 2523.5),                                            # Hugo eyectado, "me estoy poniendo nervioso, Hugo"
+    ("", 2526.7, 2566.0),                                            # "¿por qué tu coche corre más, brujo?", el balón en el cielo
+    ("", 2570.5, 2600.0),                                            # el golazo de Omar
     ("", 2702.0, 2760.0),                                            # "una patada al diccionario"
     ("Nos meten 200 goles", 3372.0, 3410.0),
     ("", 3439.0, 3500.0),                                            # "la salvo con el tornado, me teleporta"

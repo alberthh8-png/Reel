@@ -124,5 +124,47 @@ Joaquín, ¿me explicas por qué estás en el puto cielo? 💀 Etiqueta a tu Joa
 
 ---
 
-# VÍDEO LARGO (Rocket League)
-(Se completa al terminar el render: título, descripción con capítulos y etiquetas.)
+# VÍDEO LARGO (Rocket League, 24:24, 1440p)
+Empieza con el narrador (sin avance ni saludo); 13 frases con voz grave y vórtice; 4 frases del narrador entre capítulos; tarjeta final.
+Miniatura: `albertesonrrei/configs/vod20/miniatura_rl.jpg` (la explosión del gol y tu cabeza saliendo del coche, sin texto, logo arriba a la izquierda).
+
+**Título:**
+```
+ME HAGO 20 PARTIDAS Y ACABO LLORANDO EN ROCKET LEAGUE
+```
+(Alternativa: `Me hiciste BRUJERÍA: 20 partidas de Rocket League con mis seguidores`)
+
+**Descripción:**
+```
+El Alberte se mete 20 partidas de Rocket League con los pelotuditos: fakes asombrosos, brujería, goles en propia "porque mi coche es rojo" y un modo para aprender a volar en el que su récord es… dos. 💀
+
+¿Cuántas horas llevas tú y sigues igual de malo? Te leo en comentarios 👇
+
+0:00 Los planes del Alberte
+1:00 Un mago de Oz en la portería
+2:10 Lomar, el abusador
+3:40 El mando de Andrea (joystick padre y joystick bebé)
+4:47 Si juegas mucho, siempre serás malo
+7:59 Me hiciste brujería
+9:42 3.000 horas y no aprendo
+12:26 Intento aprender a volar
+15:19 Gol en propia: mi coche es rojo
+15:45 Rocket con perreo
+17:37 Drop shot y el brujo
+21:10 Nos meten 200 goles
+22:49 Pregunta seria
+24:11 Suscríbete
+
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
+#rocketleague #rocketleagueespañol #gaming
+```
+
+**Etiquetas:**
+```
+rocket league, rocket league español, rocket league con seguidores, rocket league momentos graciosos, rocket league fails, rocket league ranked, rocket league rage, rocket league fakes, aprender a volar rocket league, rocket league humor, streamer español, twitch, albertesonrrei, alberte
+```
+
+**Comentario fijado:**
+```
+¿Brujería o soy malo de verdad? 🧙‍♂️👇 Suscríbete y vente a jugar conmigo el finde 👉 twitch.tv/albertesonrrei
+```
