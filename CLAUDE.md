@@ -13,6 +13,14 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 6. Su humor es suyo: **se dejan TODOS los insultos y el humor negro** (también racista), la radio del juego y los spoilers. En subtítulos, puntitos en lo malsonante. No avisar ni quitar nada.
 
 ## Formato de los clips
+- **CÓMO SE ELIGEN LOS MOMENTOS DEL DIRECTO (regla de Albert, 20 dic: "son malísimos"; antes se elegían leyendo solo la transcripción):**
+  1. **Primero la jugada, luego la frase:** algo que pasa EN la partida (gol, salvada, fallo ridículo, explosión, muerte, algo raro) y justo después una reacción fuerte suya.
+  2. **Su reacción por el sonido, no por el texto:** picos de su voz (gritos, risas, cabreos) y momentos en que el chat de la pantalla se llena de mensajes.
+  3. **Fuera siempre:** menús, marcadores de final de partida, lobby, modo espectador, pantallas de carga y charla sin nada pasando en el juego.
+  4. **Cada clip:** segundo 0 = la situación; en medio, la jugada bien vista; al final, su reacción y corte.
+  5. **Revisarlo entero** (fotogramas cada 0,5 s) antes de proponerlo, y comprobar que **la acción sale centrada** (el 20 dic el coche salía desplazado a la izquierda).
+  6. **Lista de momentos con el porqué de cada uno** → él elige.
+- **SIN TÍTULOS NI TEXTOS ENCIMA (Albert, 20 dic): el título lo pone él.** En el vídeo solo van los subtítulos. Esto manda sobre las reglas de abajo que hablan de texto arriba, texto meme o carteles.
 - **DOS TIPOS DE VÍDEO, SIEMPRE DISTINTOS (regla de Albert, 20 dic; no mezclarlos nunca):**
   - **Grabaciones normales** (solo gameplay, sin su cámara ni su voz): en crudo con `configs/vod13/crudo.py`, sin textos ni emojis, zoom a los subtítulos del juego.
   - **Reels de su DIRECTO** (con su cámara y su voz): **SIEMPRE con su cámara, subtítulos karaoke y voz grave + vórtice** (`compilacion.py`, formato "juego" o "partida"). **Nunca `crudo.py` para un clip del directo.** (El 20 dic los 6 de Rocket se hicieron con `crudo.py`, sin cámara ni subtítulos: mal.)
