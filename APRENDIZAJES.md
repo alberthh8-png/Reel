@@ -455,6 +455,7 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 
 ### Entregar
 - Por el chat: ≤400 MB (los clips). Más grande: **Google Drive**, original sin comprimir (Albert no quiere versiones comprimidas).
+- **Tutorial del token de Drive para Albert (19 dic, lo pidió):** developers.google.com/oauthplayground → en "Input your own scopes" poner `https://www.googleapis.com/auth/drive.file` → "Authorize APIs" con su cuenta → "Exchange authorization code for tokens" → copiar el **Access token** (empieza por `ya29.`, dura ~1 h) → pegarlo SOLO en el formulario seguro que abre Claude (`request_credential`, host www.googleapis.com, Bearer), nunca en el chat.
 - Drive: credencial por el formulario seguro (`request_credential` para www.googleapis.com; dura ~1 h; nunca en el chat). Comprobar con `curl .../drive/v3/about -H "Authorization: Bearer proxy-injected"`. Subida reanudable con `curl -T` en streaming (`--data-binary @` falla con >1 GB). **Carpeta de los vídeos: `1BinSfc4TvhRceJXA-ADpIf5tEcM-JKOb`.**
 - Si Albert rechaza el formulario, se entregan los clips por el chat y el largo queda pendiente hasta que lo pida.
 - Carpetas de entrega en el repo (`entrega_clips_*/`) están en `.gitignore`: los vídeos no van a GitHub.
