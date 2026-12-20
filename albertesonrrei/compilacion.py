@@ -234,6 +234,9 @@ def panel_chat(src, hd, zc, wp, hp):
     wr = wp - 60
     hr = int(round(reg.height * wr / reg.width))
     big = reg.resize((wr, hr), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=80, threshold=2))
+    if zc.get("realce", True):   # el HUD del juego (barras verdes) tapa el texto blanco: menos color y algo más oscuro
+        big = ImageEnhance.Brightness(ImageEnhance.Color(big).enhance(0.35)).enhance(0.85)
+        big = ImageEnhance.Contrast(big).enhance(1.35)
     mask = Image.new("L", (wr, hr), 0)
     d = ImageDraw.Draw(mask)
     kx, ky = wr / (x1 - x0), hr / (y1 - y0)

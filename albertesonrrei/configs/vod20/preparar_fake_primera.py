@@ -95,7 +95,7 @@ json.dump(dict(base, formato="partida", momentos=moms), open(os.path.join(CFG, "
 print("fakes", round(sum(m["s1"] - m["s0"] for m in moms), 1), "s,", n, "graves")
 
 # (2) PRIMERA VEZ (solo Omar y Albert)
-CHAT = [0, 600, 347, 700]                      # chat de la pantalla (1280x720)
+CHAT = [55, 640, 320, 692]                      # chat de la pantalla (1280x720)
 OMAR = [[28, 647, 312, 686]]                    # sus dos líneas: "la mía fue como un minuto" / "y el segundo round como 20"
 pv = [M("pv0", 6582.1, 6589.0, box=BOX_FN),                       # "Yo recuerdo que mi primera vez fueron… treinta segundos."
       M("pv1", 6592.4, 6594.4, box=BOX_FN),                       # "No sé si llegué a los treinta segundos."
