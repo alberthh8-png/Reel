@@ -1,0 +1,40 @@
+{
+ "efecto": "aplastar",
+ "titulos": [
+  "CUANDO BUSCAS UN MAPA EN FORTNITE",
+  "Y TE SALE EL GTA 6:"
+ ],
+ "formato": "juego",
+ "cam": [
+  32,
+  235,
+  287,
+  377
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.34
+ ],
+ "momentos": [
+  {
+   "id": "f20_gta",
+   "frames": "p_f20_gta",
+   "s_frames": 4130.67,
+   "wav": "w_f20_gta.wav",
+   "wav_inicio": 4129.67,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 4130.97,
+   "s1": 4152.6,
+   "graves": [
+    [
+     4138.82,
+     4140.44
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

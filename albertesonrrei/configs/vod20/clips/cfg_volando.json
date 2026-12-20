@@ -1,0 +1,40 @@
+{
+ "efecto": "vortice_lado",
+ "titulos": [
+  "CUANDO LE PIDES A TU COLEGA",
+  "QUE TE REVIVA EN FORTNITE:"
+ ],
+ "formato": "juego",
+ "cam": [
+  32,
+  235,
+  287,
+  377
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.34
+ ],
+ "momentos": [
+  {
+   "id": "f20_vol",
+   "frames": "p_f20_vol",
+   "s_frames": 4763.4,
+   "wav": "w_f20_vol.wav",
+   "wav_inicio": 4762.4,
+   "palabras": "completo/c2.json",
+   "stt": 3600.0,
+   "s0": 4763.7,
+   "s1": 4790.4,
+   "graves": [
+    [
+     4783.89,
+     4786.37
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ]
+}

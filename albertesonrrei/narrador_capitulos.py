@@ -29,7 +29,7 @@ def insertos(dir_, vod, marco, frases, sal):
         out = os.path.join(sal, f"ins_{n}.mp4")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a + 0.3:.2f}", "-i", vod, "-i", marco, "-i", mp3,
                         "-i", fondo, "-filter_complex",
-                        f"[0:v]trim=end_frame=1,scale={W}:{H}:flags=lanczos[f];[f][1:v]overlay=37:300,"
+                        f"[0:v]trim=end_frame=1,scale={W}:{H}:flags=lanczos[f];[f][1:v]overlay={os.environ.get("MARCO_XY", "37:300")},"
                         f"loop=loop=-1:size=1,trim=duration={d:.2f},setpts=PTS-STARTPTS,"
                         f"scale=3840:2160,zoompan=z='1+0.0009*on':d=1:fps={FPS}:s={W}x{H}:"
                         f"x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2',eq=brightness=-0.06:saturation=0.8,"

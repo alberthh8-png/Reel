@@ -1,0 +1,41 @@
+{
+ "efecto": "vortice",
+ "titulos": [
+  "CUANDO TU COLEGA TE PASA",
+  "UNA FOTO DE SU ORDENADOR:"
+ ],
+ "formato": "partida",
+ "cam": [
+  32,
+  235,
+  287,
+  377
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.34
+ ],
+ "momentos": [
+  {
+   "id": "f20_pes",
+   "frames": "p_f20_pes",
+   "s_frames": 9141.34,
+   "wav": "w_f20_pes.wav",
+   "wav_inicio": 9140.34,
+   "palabras": "completo/c5.json",
+   "stt": 9000.0,
+   "s0": 9141.64,
+   "s1": 9178.0,
+   "graves": [
+    [
+     9175.29,
+     9176.83
+    ]
+   ],
+   "stickers": [],
+   "zooms": []
+  }
+ ],
+ "efecto_fijo": 1.0
+}

@@ -24,6 +24,7 @@ ENC = ["-c:v", "libx264", "-preset", "fast", "-crf", "15", "-pix_fmt", "yuv420p"
        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
 AMARILLO, ROSA, BLANCO = (255, 210, 63), (255, 61, 139), (255, 255, 255)
 RAIZ = os.path.dirname(os.path.abspath(__file__))
+MARCO_XY = os.environ.get("MARCO_XY", "37:300")   # posición del marco de la cámara (cada escena de OBS la tiene en un sitio)
 
 
 def tts(texto, mp3):
@@ -80,7 +81,7 @@ def main(cfg_ruta, vod, marco, sal):
             pad = max(0, cada - d)
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{a:.3f}", "-i", vod, "-i", marco, "-t", f"{d:.3f}",
                             "-filter_complex",
-                            f"[0:v]scale={W}:{H}:flags=lanczos,fps={FPS}[v0];[v0][1:v]overlay=37:300[v1];"
+                            f"[0:v]scale={W}:{H}:flags=lanczos,fps={FPS}[v0];[v0][1:v]overlay={MARCO_XY}[v1];"
                             f"[v1]tpad=stop_mode=clone:stop_duration={pad:.3f},unsharp=5:5:0.5,format=yuv420p[v];"
                             f"[0:a]aresample=48000,apad=pad_dur={pad:.3f}[a]",
                             "-map", "[v]", "-map", "[a]", "-t", f"{cada:.3f}"] + ENC + [out], check=True)
