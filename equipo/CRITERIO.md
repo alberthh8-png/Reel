@@ -14,6 +14,8 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 10 dic | Lucía acepta cualquier plan | Diálogo tranquilo → corte en seco → caos con desenlace |
 | 17 dic | Huida en moto con la caja fuerte | "Está perfecto, ya lo cortaré yo y le pondré un audio" |
 | 20 dic | Rocket: el del joystick | "Medio se salva": el mejor de los 6 |
+| 28 dic | GTA en crudo: taxi que atropella (1), vuelta de campana (2), tigre (3), "cinco segundos y se larga" (4) | "Me gustan mucho", sobre todo el 4: "quiero que se vea bien la hostia, como queda el coche doblado" |
+| 28 dic | El coche que no se muere (12), unido al 4 | Quiere ver la historia: conduzco bien → acabo horrible → cómo llega el coche al mecánico |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
@@ -25,6 +27,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 17 dic | Recopilaciones con textos y emojis | "No me gusta que tengan textos ni los emojis" |
 | 20 dic | 5 de los 6 de Rocket del directo | "Están todos fatal": sin nada épico, coche descentrado, sin cámara ni subtítulos, títulos inventados |
 | 20 dic | Los 4 de Fortnite | "Horribles todos" |
+| 28 dic | Repartidor atropellado (7), avioneta con cocaína (8), Lucía en el gimnasio (11), dron (16), tigre largo (20 y 31), Omar (26) | "No me gusta" (sin motivo; ojo: 7 y 8 el crítico los daba por buenos) |
 
 ## Lo que se repite
 - **Quiere acción con planteamiento y desenlace**; la charla, solo si en el juego está pasando algo.
