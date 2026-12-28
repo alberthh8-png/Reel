@@ -1,13 +1,16 @@
 """Voces de la historia "La vuelta": Dan narra, Leónidas grita y fragmentos de Albert con voz grave."""
 import base64, json, os, subprocess, sys
 import numpy as np, requests
-sys.path.insert(0, "/home/user/Reel/largo"); sys.path.insert(0, "/home/user/Reel/albertesonrrei")
+RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+sys.path.insert(0, os.path.join(RAIZ, "gnews", "largo")); sys.path.insert(0, os.path.join(RAIZ, "albertesonrrei"))
+from clave_eleven import clave as clave_api
 from recortar_finales import recortar
 from efectos import voz_grave
-OUT = "/home/user/Reel/voz/vuelta"; os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(RAIZ, "voz", "vuelta"); os.makedirs(OUT, exist_ok=True)
 TW = "/tmp/claude-0/-home-user-Reel/3efe04a8-bc52-519f-9bff-2b639dd9ba8e/scratchpad/twitch/"
 DAN, LEO = "9F4C8ztpNUmXkdDDbz3J", "OLmSqlYzB06EIKJRy5b0"   # LEO = Murdock (villano), elegido por Albert
-S = requests.Session(); S.verify = "/root/.ccr/ca-bundle.crt"
+S = requests.Session()
+if os.path.exists("/root/.ccr/ca-bundle.crt"): S.verify = "/root/.ccr/ca-bundle.crt"   # solo en la nube
 LINEAS = [
  ("l0", LEO, "¡¡Eeeh, TÚ!!"),
  ("l1", LEO, "Hace tiempo, un viejo amigo desapareció sin avisar."),
@@ -28,7 +31,7 @@ def tts(clave, voz, txt):
     PRE = "... "
     grito = txt.startswith("¡¡")
     vs = {"stability": 0.3 if grito else 0.4, "similarity_boost": 0.85, "style": 0.8 if grito else 0.6, "use_speaker_boost": True}
-    r = S.post(f"https://api.elevenlabs.io/v1/text-to-speech/{voz}/with-timestamps", headers={"xi-api-key": "proxy-injected"},
+    r = S.post(f"https://api.elevenlabs.io/v1/text-to-speech/{voz}/with-timestamps", headers={"xi-api-key": clave_api()},
                json={"text": PRE + txt, "model_id": "eleven_v3" if "[" in txt else "eleven_multilingual_v2", "voice_settings": vs if "[" not in txt else {"stability": 0.5, "similarity_boost": 0.85, "style": 0.8, "use_speaker_boost": True}}, timeout=120)
     r.raise_for_status(); d = r.json(); al = d["alignment"]
     crudo = out + "_crudo.mp3"; open(crudo, "wb").write(base64.b64decode(d["audio_base64"]))

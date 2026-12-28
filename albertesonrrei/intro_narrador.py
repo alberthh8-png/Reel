@@ -16,6 +16,7 @@ import base64, json, os, subprocess, sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from PIL import Image, ImageDraw, ImageFilter  # noqa: E402
+from albertesonrrei.clave_eleven import cabecera  # noqa: E402
 from reel import fuente, pegar_centrado, texto_con_estilo  # noqa: E402
 
 W, H, FPS = 1920, 1080, 60
@@ -32,10 +33,12 @@ def tts(texto, mp3):
         return
     body = json.dumps({"text": texto, "model_id": "eleven_multilingual_v2",
                        "voice_settings": {"stability": 0.35, "similarity_boost": 0.8, "style": 0.55,
-                                          "use_speaker_boost": True, "speed": 1.12}}).encode()
+                                          "use_speaker_boost": True, "speed": 1.12}})
     r = subprocess.run(["curl", "-s", "-X", "POST", f"https://api.elevenlabs.io/v1/text-to-speech/{VOZ}?output_format=mp3_44100_128",
-                        "-H", "xi-api-key: proxy-injected", "-H", "Content-Type: application/json", "--data-binary", "@-"],
-                       input=body, capture_output=True)
+                        "-H", "@-", "-H", "Content-Type: application/json", "-d", body],
+                       input=cabecera().encode(), capture_output=True)
+    if r.returncode or not r.stdout or r.stdout[:1] == b"{":   # error de ElevenLabs, no un audio
+        sys.exit(f"ElevenLabs no ha hecho la voz: {r.stdout[:300].decode(errors='replace')}")
     open(mp3, "wb").write(r.stdout)
 
 
@@ -43,9 +46,9 @@ def musica(prompt, seg, mp3):
     if os.path.exists(mp3):
         return
     body = json.dumps({"prompt": prompt, "music_length_ms": int(seg * 1000)})
-    subprocess.run(["curl", "-s", "-X", "POST", "https://api.elevenlabs.io/v1/music?output_format=mp3_44100_128",
-                    "-H", "xi-api-key: proxy-injected", "-H", "Content-Type: application/json", "-d", body, "-o", mp3],
-                   check=True)
+    subprocess.run(["curl", "-sS", "-f", "-X", "POST", "https://api.elevenlabs.io/v1/music?output_format=mp3_44100_128",
+                    "-H", "@-", "-H", "Content-Type: application/json", "-d", body, "-o", mp3],
+                   input=cabecera().encode(), check=True)
 
 
 def dur(f):

@@ -428,6 +428,12 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Calidad antes de entregar:** mirar fotogramas de cada momento (mosaico + varios seguidos, para detectar congelados), el primer segundo, el desenlace y el brillo. Marcar "✅ VERSIÓN FINAL" solo lo terminado. Albert lo ve en el móvil a pantalla completa antes de subirlo.
 
 ## 8. Recetas técnicas
+### Trabajar en un ordenador con Windows (28 dic)
+- **Programas:** Python 3.12, ffmpeg (winget `Gyan.FFmpeg`) y con pip: `numpy pillow opencv-python ai-edge-litert requests yt-dlp`.
+- **`PYTHONUTF8=1`** en las variables de entorno del usuario: sin eso, 79 de los 130 configs salen con las tildes mal o no se abren.
+- **Clave de ElevenLabs:** variable de usuario `ELEVENLABS_API_KEY`, que lee `albertesonrrei/clave_eleven.py` (en la nube no hace falta: la pone el proxy). La guarda Albert a mano; nunca en el chat ni en el código.
+- Tras cambiar variables, cerrar Claude del todo y volver a abrirlo. Probado: voz de Leónidas y Scribe. **Sin probar en Windows:** un montaje completo, `/v1/music`, `/v1/sound-generation` y `recortar_cabeza.py`.
+
 ### Descargar y transcribir un directo
 - **Para un clip suelto, bajar solo el trozo** (7 dic): `yt-dlp -N 6 -f 720p60-1 --download-sections "*INI-FIN" -o video.mp4 https://www.twitch.tv/videos/ID` (200 s en ~1 min) y `transcribir.py video.mp4 tr`. En el preparar, `OFF = INI` y `D(t) = t - OFF` para escribir los tiempos del directo. **Ojo: Twitch ya no da `720p60`**: los formatos son `720p60-0` (3,4 Mbps) y **`720p60-1` (Source, 6 Mbps)**; mirar con `--list-formats` si falla.
 - **Webs bloqueadas en el entorno:** knowyourmeme, meming.world, imgflip, wikimedia (tampoco con WebFetch). Si hace falta una imagen de meme, **pedírsela a Albert por el chat** (la manda y llega como archivo).

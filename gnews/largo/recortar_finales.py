@@ -1,5 +1,5 @@
 """Quita el arranque de la frase siguiente que ElevenLabs cuela al final de cada audio."""
-import json, subprocess, sys, glob
+import json, os, subprocess, sys, glob
 import numpy as np
 SR = 44100
 
@@ -29,7 +29,7 @@ def recortar(base):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", base + ".mp3", "-af",
                     f"atrim=end={fin:.3f},areverse,afade=t=in:d=0.04,areverse", "-ar", str(SR), "-ac", "1", tmp], check=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-b:a", "192k", base + ".mp3"], check=True)
-    subprocess.run(["mv", tmp, base + ".wav"])
+    os.replace(tmp, base + ".wav")
     return round(len(x) / SR - fin, 3)
 
 
