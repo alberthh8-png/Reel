@@ -1,0 +1,928 @@
+[
+ {
+  "orden": 1,
+  "id": "b01_falla_a_puerta_vacia",
+  "video": "rl28/video.mp4",
+  "nombre": "Falla a puerta vacía",
+  "monton": "si",
+  "trozos": [
+   [
+    5583.5,
+    5597.7
+   ],
+   [
+    5600.2,
+    5605.6
+   ]
+  ],
+  "duracion": 19.6,
+  "motivo": "Falla solo delante de la portería, se levanta de la silla y se condena a muerte él mismo; se entiende sin saber jugar.",
+  "frase_grave": {
+   "texto": "Alberte, mereces la muerte",
+   "inicio": 5591.4,
+   "fin": 5592.9
+  },
+  "centro_accion": [
+   620,
+   370
+  ],
+  "riesgo": "Hugo sale solo como jugador (marca y le da las gracias): limpio. Mapa algo oscuro.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre. El buscador oyó reguetón de fondo"
+ },
+ {
+  "orden": 2,
+  "id": "C04_futuro_negro",
+  "video": "rl28/video.mp4",
+  "nombre": "He visto tu futuro... y BOOM",
+  "monton": "si",
+  "trozos": [
+   [
+    7716.4,
+    7734.9
+   ]
+  ],
+  "duracion": 18.5,
+  "motivo": "Le augura un futuro muy negro a Andrea y es ella quien lo revienta: explosión enorme, centrada, y él se parte.",
+  "frase_grave": {
+   "texto": "yo he visto tu futuro y es muy negro",
+   "inicio": 7719.9,
+   "fin": 7722.3
+  },
+  "centro_accion": [
+   640,
+   340
+  ],
+  "riesgo": "«Aparta de aquí, Hugo» es un golpe de coche: limpio.",
+  "musica": "Canta justo antes (7695-7710); dentro del trozo Scribe no marca nada"
+ },
+ {
+  "orden": 3,
+  "id": "C06_pase_al_rival",
+  "video": "rl28/video.mp4",
+  "nombre": "Se la paso al rival",
+  "monton": "si",
+  "trozos": [
+   [
+    7287.0,
+    7306.6
+   ]
+  ],
+  "duracion": 19.6,
+  "motivo": "Se cree un héroe y cinco segundos después le regala el gol al rival; repite la frase tres veces, cada vez más hundido.",
+  "frase_grave": {
+   "texto": "Y se la puto paso a Hugo, pero por favor, ¿esto qué es?",
+   "inicio": 7303.3,
+   "fin": 7306.4
+  },
+  "centro_accion": [
+   640,
+   330
+  ],
+  "riesgo": "Hugo solo como rival: limpio. La repetición entra en 7303: taparla con su cara en grande durante la voz grave.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 4,
+  "id": "C01_var",
+  "video": "rl28/video.mp4",
+  "nombre": "El VAR soy yo",
+  "monton": "si",
+  "trozos": [
+   [
+    7784.6,
+    7793.9
+   ],
+   [
+    7795.1,
+    7801.3
+   ],
+   [
+    7806.5,
+    7810.8
+   ]
+  ],
+  "duracion": 19.8,
+  "motivo": "Le marcan, abre el menú y borra el gol del marcador: 3 pasa a 2 y dice que era fuera de juego. El más original.",
+  "frase_grave": {
+   "texto": "Fuera de juego, clarísimo",
+   "inicio": 7799.5,
+   "fin": 7801.2
+  },
+  "centro_accion": [
+   640,
+   360
+  ],
+  "riesgo": "Se ve un menú unos 4 s, pero es el chiste. Letra pequeña: zoom a [640,260] y al marcador.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 5,
+  "id": "A2_lo_tenemos",
+  "video": "rl28/video.mp4",
+  "nombre": "Este partido lo tenemos",
+  "monton": "si",
+  "trozos": [
+   [
+    2879.6,
+    2893.5
+   ]
+  ],
+  "duracion": 13.9,
+  "motivo": "Lo dice dos veces y a los tres segundos pasa volando sin tocar el balón y le marcan. El mejor de los de «lo dice y le marcan».",
+  "frase_grave": {
+   "texto": "o llego tarde o llego demasiado deprisa",
+   "inicio": 2891.4,
+   "fin": 2893.2
+  },
+  "centro_accion": [
+   640,
+   400
+  ],
+  "riesgo": "Doble sentido suave sobre sí mismo; no sale ningún menor. Repetición desde 2889: su cara en grande. Igual que b07.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre (reguetón marcado desde 2897)"
+ },
+ {
+  "orden": 6,
+  "id": "b03_heroe_a_villano",
+  "video": "rl28/video.mp4",
+  "nombre": "De héroe a villano",
+  "monton": "si",
+  "trozos": [
+   [
+    3063.0,
+    3078.6
+   ]
+  ],
+  "duracion": 15.6,
+  "motivo": "Paradón, «fuera de aquí, culeros», y cuatro segundos después le quita el balón a su compañera y es gol en contra. Muy luminoso.",
+  "frase_grave": {
+   "texto": "¿Por qué siempre soy yo el problemático, tío?",
+   "inicio": 3075.1,
+   "fin": 3077.0
+  },
+  "centro_accion": [
+   620,
+   400
+  ],
+  "riesgo": "El gol se ve algo lejos: zoom a [500,380] en 3072,5-3074.",
+  "musica": "Reguetón marcado justo antes (3052-3062): puede seguir sonando de fondo"
+ },
+ {
+  "orden": 7,
+  "id": "C02_empate_0_00",
+  "video": "rl28/video.mp4",
+  "nombre": "Empate a 0:00",
+  "monton": "si",
+  "trozos": [
+   [
+    6855.8,
+    6864.4
+   ],
+   [
+    6866.0,
+    6872.9
+   ]
+  ],
+  "duracion": 15.5,
+  "motivo": "Cuenta atrás en pantalla, balón de fuego y empate 4-4 con el reloj a cero: la tendencia más fuerte de Rocket.",
+  "frase_grave": {
+   "texto": "Al menos la ha regalado Hugo",
+   "inicio": 6870.1,
+   "fin": 6871.2
+  },
+  "centro_accion": [
+   620,
+   330
+  ],
+  "riesgo": "LÍMITE: quitados 6864,4-6866,0 («...el pito...», pegado al nombre de Hugo) y todo desde 6872,9 («nalga»). El gol es de Andrea, no suyo, y el partido lo acaban perdiendo. Cierra pronto, su reacción es suave.",
+  "musica": "Tararea en 6866-6870: escuchar"
+ },
+ {
+  "orden": 8,
+  "id": "b02_tekashi_deja_el_mando",
+  "video": "rl28/video.mp4",
+  "nombre": "El colega deja el mando y él mete un golazo",
+  "monton": "si",
+  "trozos": [
+   [
+    3214.9,
+    3222.5
+   ],
+   [
+    3228.6,
+    3232.7
+   ],
+   [
+    3258.9,
+    3266.3
+   ]
+  ],
+  "duracion": 19.1,
+  "motivo": "Les marcan en dos segundos, el compañero desaparece y Albert mete un gol con explosión nuclear. El gol suyo más vistoso.",
+  "frase_grave": {
+   "texto": "Pero Tekashi, ¿qué coño te pasa?",
+   "inicio": 3220.1,
+   "fin": 3222.5
+  },
+  "centro_accion": [
+   640,
+   400
+  ],
+  "riesgo": "MEDIO: el rival «HEIL MOSES» (nombre nazi) no solo sale arriba a la izquierda: su etiqueta flota EN EL CENTRO durante el gol (3259-3266) y en el marcador (hasta 3211,6 y 3241; por eso empieza en 3214,9). Hay que difuminarla o no se publica. Cortado antes de «pero estás buena» (3266,5).",
+  "musica": "SÍ: canta encima de una bachata con letra (3216-3219 y 3261-3264, justo en el gol). Riesgo de derechos"
+ },
+ {
+  "orden": 9,
+  "id": "A5_quiero_irme",
+  "video": "rl28/video.mp4",
+  "nombre": "Quiero irme de este partido",
+  "monton": "si",
+  "trozos": [
+   [
+    1591.8,
+    1600.7
+   ],
+   [
+    1617.7,
+    1627.6
+   ],
+   [
+    1642.6,
+    1651.6
+   ]
+  ],
+  "duracion": 27.8,
+  "motivo": "Tres goles en contra, cada uno más bestia, y acaba suplicando que lo dejen irse. Explosiones cercanas y a plena luz.",
+  "frase_grave": {
+   "texto": "me están dando por culo y no puedo hacer nada para remediarlo",
+   "inicio": 1623.1,
+   "fin": 1626.8
+  },
+  "centro_accion": [
+   640,
+   400
+  ],
+  "riesgo": "Dos cortes. Dice «me mide entre tres y cuatro» de broma, respondiendo a Felpide; Hugo no aparece. No sé la edad de Tekashi: confirmarla. Se ve un segundo el marcador y el menú de pausa.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 10,
+  "id": "C07_senor_jesucristo",
+  "video": "rl28/video.mp4",
+  "nombre": "Le reza a Jesucristo y le marcan",
+  "monton": "duda",
+  "trozos": [
+   [
+    7752.9,
+    7755.5
+   ],
+   [
+    7759.2,
+    7768.2
+   ]
+  ],
+  "duracion": 11.6,
+  "motivo": "Reza para que fallen todos los balones y el gol entra al segundo: muy bueno, pero es el mismo chiste que el 5.",
+  "frase_grave": {
+   "texto": "Le pido al Señor Jesucristo que todos los balones acaben así",
+   "inicio": 7760.7,
+   "fin": 7765.2
+  },
+  "centro_accion": [
+   600,
+   350
+  ],
+  "riesgo": "LÍMITE: justo después dice «De cuatro, babies» (7766,5-7768,3) con Hugo recién nombrado. OBLIGATORIO quitar el sonido de 7766,45 a 7768,2 (solo imagen, con una explosión de efecto): el gol entra hacia 7766,6 y sin esa imagen no se vería. Si no se puede silenciar, a la basura.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 11,
+  "id": "A6_algoritmo",
+  "video": "rl28/video.mp4",
+  "nombre": "El algoritmo está cabrón",
+  "monton": "duda",
+  "trozos": [
+   [
+    778.8,
+    787.4
+   ]
+  ],
+  "duracion": 8.6,
+  "motivo": "El gol le corta la frase y él la termina con el gol. Claro y de cerca, pero mismo chiste que el 5 y se ríe más que grita.",
+  "frase_grave": {
+   "texto": "Está cabrón como el hijo de puta que me la metió",
+   "inicio": 785.3,
+   "fin": 787.1
+  },
+  "centro_accion": [
+   640,
+   400
+  ],
+  "riesgo": "Doble sentido; no sale ningún menor.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre (él mismo habla del temazo que suena)"
+ },
+ {
+  "orden": 12,
+  "id": "C03_deja_el_mando",
+  "video": "rl28/video.mp4",
+  "nombre": "Hugo, deja el mando ya",
+  "monton": "duda",
+  "trozos": [
+   [
+    8187.2,
+    8189.3
+   ],
+   [
+    8192.6,
+    8210.5
+   ]
+  ],
+  "duracion": 20.0,
+  "motivo": "Le pregunta por su regalo de Navidad para que deje de jugar y le marcan igual. Buen remate, pero 15 s son casi solo charla.",
+  "frase_grave": {
+   "texto": "deja el mando ya, tío",
+   "inicio": 8205.5,
+   "fin": 8207.2
+  },
+  "centro_accion": [
+   640,
+   340
+  ],
+  "riesgo": "LÍMITE: el trozo está limpio, pero hay que acabar SIEMPRE antes de 8210,9; después vienen bromas sexuales sobre el regalo de Hugo (16). Navidad caduca.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 13,
+  "id": "b09_demuestralo_andrea",
+  "video": "rl28/video.mp4",
+  "nombre": "Soy el mejor del mundo... gol",
+  "monton": "duda",
+  "trozos": [
+   [
+    4405.3,
+    4409.1
+   ],
+   [
+    4413.0,
+    4419.6
+   ]
+  ],
+  "duracion": 10.4,
+  "motivo": "Deja la portería vacía, dice «soy el mejor del mundo» y BOOM. Microclip de 10 s; otra vez el chiste del 5.",
+  "frase_grave": {
+   "texto": "soy el mejor del mundo",
+   "inicio": 4415.3,
+   "fin": 4416.8
+  },
+  "centro_accion": [
+   640,
+   400
+  ],
+  "riesgo": "Oscuro (mapa submarino). Hugo solo nombrado en lo que se quita.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 14,
+  "id": "A1_venganza",
+  "video": "rl28/video.mp4",
+  "nombre": "Venganza por Andrea",
+  "monton": "duda",
+  "trozos": [
+   [
+    2437.4,
+    2458.0
+   ]
+  ],
+  "duracion": 20.6,
+  "motivo": "Revientan a Andrea, pide venganza y le da el pase del gol. La mejor historia, pero la explosión y el gol se ven muy lejos.",
+  "frase_grave": {
+   "texto": "Aparta de aquí, culero asqueroso",
+   "inicio": 2452.2,
+   "fin": 2454.2
+  },
+  "centro_accion": [
+   640,
+   330
+  ],
+  "riesgo": "Necesita zoom fuerte a [640,250] en 2438,5-2440 y 2454-2457.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 15,
+  "id": "C10_quiero_llorar",
+  "video": "rl28/video.mp4",
+  "nombre": "Quiero llorar",
+  "monton": "duda",
+  "trozos": [
+   [
+    7884.9,
+    7890.0
+   ],
+   [
+    7891.6,
+    7900.8
+   ]
+  ],
+  "duracion": 14.3,
+  "motivo": "Cuenta atrás, gol en contra a 0:02 con explosión en la cara y se tapa los ojos. Pero ya perdían y no decide nada.",
+  "frase_grave": {
+   "texto": "Quiero llorar, quiero llorar",
+   "inicio": 7899.0,
+   "fin": 7900.7
+  },
+  "centro_accion": [
+   680,
+   370
+  ],
+  "riesgo": "Hugo solo marca: limpio. La frase cae sobre la repetición.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 16,
+  "id": "A4_gol_dedicado",
+  "video": "rl28/video.mp4",
+  "nombre": "Golazo desde la pared",
+  "monton": "duda",
+  "trozos": [
+   [
+    563.9,
+    572.1
+   ]
+  ],
+  "duracion": 8.2,
+  "motivo": "Gol suyo desde lejos, a plena luz y con baile. La duda es la frase, no la jugada.",
+  "frase_grave": {
+   "texto": "y te dedico eso",
+   "inicio": 571.1,
+   "fin": 572.0
+  },
+  "centro_accion": [
+   640,
+   350
+  ],
+  "riesgo": "A CONFIRMAR: «he estado cogiéndome a esta gente» viene tras hablar de su madre, su hermano, la familia y los panas; si incluye a un menor, fuera. No ponerle voz grave; alternativa: silenciar 568,4-570,8.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 17,
+  "id": "b06_cigarro_en_el_saque",
+  "video": "rl28/video.mp4",
+  "nombre": "El cigarro en el saque",
+  "monton": "duda",
+  "trozos": [
+   [
+    5048.0,
+    5050.4
+   ],
+   [
+    5065.4,
+    5077.0
+   ]
+  ],
+  "duracion": 14.0,
+  "motivo": "Gol en contra, su coche clavado en el saque y se contesta solo: gran frase, pero el cigarro no se ve y es sobre todo charla.",
+  "frase_grave": {
+   "texto": "¿tú eres imbécil o disocias de la realidad?",
+   "inicio": 5072.6,
+   "fin": 5074.8
+  },
+  "centro_accion": [
+   640,
+   430
+  ],
+  "riesgo": "Tabaco nombrado.",
+  "musica": "Reguetón marcado desde 5078,5, justo después"
+ },
+ {
+  "orden": 18,
+  "id": "b04_cerramos_el_pico",
+  "video": "rl28/video.mp4",
+  "nombre": "Presume y lo revientan",
+  "monton": "duda",
+  "trozos": [
+   [
+    5408.2,
+    5427.0
+   ]
+  ],
+  "duracion": 18.8,
+  "motivo": "Doce segundos presumiendo y explosión a pantalla completa a mitad de frase. El final es muy bueno; lo de antes cuesta seguirlo.",
+  "frase_grave": {
+   "texto": "cerramos el pico, ¿eh?",
+   "inicio": 5416.6,
+   "fin": 5417.8
+  },
+  "centro_accion": [
+   640,
+   390
+  ],
+  "riesgo": "Nombra a Hugo al final hablando del balón: limpio. Mapa oscuro.",
+  "musica": "Electrónica marcada en 5400"
+ },
+ {
+  "orden": 19,
+  "id": "b08_se_ha_comido_un_fake",
+  "video": "rl28/video.mp4",
+  "nombre": "Se ha comido un fake",
+  "monton": "duda",
+  "trozos": [
+   [
+    5011.6,
+    5020.6
+   ]
+  ],
+  "duracion": 9.0,
+  "motivo": "Se salva de chiripa, el rival acaba dentro de la portería y él lo celebra a gritos. Buena risa, jugada pequeña.",
+  "frase_grave": {
+   "texto": "Yo soy el más malo de España, te lo juro",
+   "inicio": 5011.8,
+   "fin": 5013.7
+  },
+  "centro_accion": [
+   640,
+   390
+  ],
+  "riesgo": "El rival en la red se sale del encuadre: zoom a [900,370] en 5012,5-5014. Mapa oscuro.",
+  "musica": "Sigue la letra de una canción justo antes (5003-5009): probable canción de fondo"
+ },
+ {
+  "orden": 20,
+  "id": "A3_remontada",
+  "video": "rl28/video.mp4",
+  "nombre": "Prórroga y gol de oro",
+  "monton": "duda",
+  "trozos": [
+   [
+    1217.6,
+    1233.6
+   ],
+   [
+    1263.7,
+    1270.8
+   ],
+   [
+    1281.9,
+    1290.8
+   ]
+  ],
+  "duracion": 32.0,
+  "motivo": "Empate a falta de 18 s, prórroga y gol de oro. Buen partido, pero los dos goles son de Felpide y el último se ve lejísimos.",
+  "frase_grave": {
+   "texto": "Cómo te sobra la pinga y te falta el ano",
+   "inicio": 1284.3,
+   "fin": 1286.4
+  },
+  "centro_accion": [
+   640,
+   360
+  ],
+  "riesgo": "LÍMITE: fuera TODO 1234-1263 (la broma sexual sobre Hugo va de 1242,8 a 1247): se pierde también la parada de Albert. Lo que queda está limpio; la frase va a Felpide (en el chat dijo 23 años, según el buscador).",
+  "musica": "SÍ: canta entre 1215 y 1223"
+ },
+ {
+  "orden": 21,
+  "id": "C05_santa_quita_regalo",
+  "video": "rl28/video.mp4",
+  "nombre": "Santa te quita el regalo",
+  "monton": "duda",
+  "trozos": [
+   [
+    8086.5,
+    8103.4
+   ]
+  ],
+  "duracion": 16.9,
+  "motivo": "Lee un chiste muy negro del chat y hace una SALVADA ÉPICA mientras le quita el regalo. La mitad es él leyendo.",
+  "frase_grave": {
+   "texto": "te quito el regalo",
+   "inicio": 8099.7,
+   "fin": 8101.0
+  },
+  "centro_accion": [
+   640,
+   400
+  ],
+  "riesgo": "ALTO de alcance: chiste sobre niños africanos que no comen; el propio Albert lo llama «comentario racista». Las redes lo pueden frenar o retirar. Navidad caduca.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 22,
+  "id": "b05_comienzo_de_un_pro",
+  "video": "rl28/video.mp4",
+  "nombre": "Nace un jugador profesional",
+  "monton": "duda",
+  "trozos": [
+   [
+    4542.6,
+    4552.0
+   ]
+  ],
+  "duracion": 9.4,
+  "motivo": "Se proclama profesional y falla dos veces seguidas. La frase es buena, pero el fallo casi no se nota: es más charla que jugada.",
+  "frase_grave": {
+   "texto": "jugador pro player profesional de Rocket League",
+   "inicio": 4544.0,
+   "fin": 4546.9
+  },
+  "centro_accion": [
+   620,
+   390
+  ],
+  "riesgo": "Oscuro (mapa submarino). Hugo solo nombrado, limpio.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 23,
+  "id": "A10_controlador",
+  "video": "rl28/video.mp4",
+  "nombre": "El controlador aéreo",
+  "monton": "quitar",
+  "trozos": [
+   [
+    2221.0,
+    2233.0
+   ],
+   [
+    2244.0,
+    2249.4
+   ]
+  ],
+  "duracion": 17.4,
+  "motivo": "Risa de verdad, pero es charla con el chat y el gol va a su espalda. Mejor para el largo.",
+  "frase_grave": null,
+  "centro_accion": [
+   640,
+   400
+  ],
+  "riesgo": "Ninguno especial.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 24,
+  "id": "A11_aviones",
+  "video": "rl28/video.mp4",
+  "nombre": "Los aviones y el 11-S",
+  "monton": "quitar",
+  "trozos": [
+   [
+    2292.3,
+    2324.3
+   ]
+  ],
+  "duracion": 32.0,
+  "motivo": "Medio minuto hablando; el gol no es suyo y casi ni se ve.",
+  "frase_grave": null,
+  "centro_accion": [
+   640,
+   400
+  ],
+  "riesgo": "ALTO de alcance: chiste del 11-S. YouTube y TikTok pueden limitarlo.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 25,
+  "id": "A7_neuronas",
+  "video": "rl28/video.mp4",
+  "nombre": "Las neuronas en modo avión",
+  "monton": "quitar",
+  "trozos": [
+   [
+    913.2,
+    933.3
+   ]
+  ],
+  "duracion": 20.1,
+  "motivo": "La explosión no se ve (salta a la pantalla de reaparecer) y está oscuro.",
+  "frase_grave": null,
+  "centro_accion": [
+   640,
+   410
+  ],
+  "riesgo": "Ninguno especial.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 26,
+  "id": "A8_salvada_y_regalo",
+  "video": "rl28/video.mp4",
+  "nombre": "Salvada y regalo",
+  "monton": "quitar",
+  "trozos": [
+   [
+    2653.3,
+    2657.4
+   ],
+   [
+    2662.8,
+    2675.1
+   ]
+  ],
+  "duracion": 16.4,
+  "motivo": "Su error y el gol se ven lejísimos: no se entiende. El 6 cuenta lo mismo mucho mejor.",
+  "frase_grave": null,
+  "centro_accion": [
+   640,
+   400
+  ],
+  "riesgo": "Ninguno especial.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 27,
+  "id": "A9_fakear",
+  "video": "rl28/video.mp4",
+  "nombre": "¿Por qué he fakeado?",
+  "monton": "quitar",
+  "trozos": [
+   [
+    2253.8,
+    2264.0
+   ]
+  ],
+  "duracion": 10.2,
+  "motivo": "Vuelo bonito y gol en contra, pero su reacción se queda floja.",
+  "frase_grave": null,
+  "centro_accion": [
+   640,
+   370
+  ],
+  "riesgo": "Ninguno especial.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 28,
+  "id": "b10_campeando_la_porteria",
+  "video": "rl28/video.mp4",
+  "nombre": "Campeando la portería",
+  "monton": "quitar",
+  "trozos": [
+   [
+    3548.6,
+    3563.2
+   ]
+  ],
+  "duracion": 14.6,
+  "motivo": "Una parada sencilla sin grito ni risa.",
+  "frase_grave": null,
+  "centro_accion": [
+   620,
+   420
+  ],
+  "riesgo": "Ninguno especial.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 29,
+  "id": "C08_si_tienen_que_matarlos",
+  "video": "rl28/video.mp4",
+  "nombre": "Mátenlos si hace falta",
+  "monton": "quitar",
+  "trozos": [
+   [
+    7229.5,
+    7247.6
+   ]
+  ],
+  "duracion": 18.1,
+  "motivo": "Discurso gracioso con el coche parado; la parada es normal.",
+  "frase_grave": null,
+  "centro_accion": [
+   640,
+   350
+  ],
+  "riesgo": "Hugo solo nombrado: limpio.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 30,
+  "id": "C09_me_detona",
+  "video": "rl28/video.mp4",
+  "nombre": "Me detona",
+  "monton": "quitar",
+  "trozos": [
+   [
+    7657.5,
+    7668.5
+   ]
+  ],
+  "duracion": 11.0,
+  "motivo": "Explosión que casi no se ve y reacción apagada; el 2 hace lo mismo a lo grande.",
+  "frase_grave": null,
+  "centro_accion": [
+   640,
+   350
+  ],
+  "riesgo": "Ninguno especial.",
+  "musica": "SÍ: canta en 7652-7662"
+ },
+ {
+  "orden": 31,
+  "id": "C11_no_va_adentro",
+  "video": "rl28/video.mp4",
+  "nombre": "Eso no va adentro",
+  "monton": "quitar",
+  "trozos": [
+   [
+    6692.2,
+    6703.4
+   ]
+  ],
+  "duracion": 11.2,
+  "motivo": "Oscuro, gol pequeño y otra vez el chiste del 5.",
+  "frase_grave": null,
+  "centro_accion": [
+   600,
+   250
+  ],
+  "riesgo": "Ninguno especial.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 32,
+  "id": "C12_salvada_y_gol_0_00",
+  "video": "rl28/video.mp4",
+  "nombre": "Gol en contra a 0:00",
+  "monton": "quitar",
+  "trozos": [
+   [
+    8332.0,
+    8355.3
+   ]
+  ],
+  "duracion": 23.3,
+  "motivo": "Ya perdían 0-3 y el gol no cambia nada: 25 s para poca reacción.",
+  "frase_grave": null,
+  "centro_accion": [
+   640,
+   330
+  ],
+  "riesgo": "Acabar antes de 8355,5 («cortarme el pito»), porque Hugo juega la partida.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 33,
+  "id": "b11_ese_gol_iba_a_salvarlo",
+  "video": "rl28/video.mp4",
+  "nombre": "Yo la iba a salvar",
+  "monton": "quitar",
+  "trozos": [
+   [
+    4214.8,
+    4233.8
+   ]
+  ],
+  "duracion": 19.0,
+  "motivo": "Oscuro y lejos; el chiste no se pilla mirando.",
+  "frase_grave": null,
+  "centro_accion": [
+   620,
+   400
+  ],
+  "riesgo": "Ninguno especial.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 34,
+  "id": "b12_gol_de_la_decepcion",
+  "video": "rl28/video.mp4",
+  "nombre": "El gol de la decepción",
+  "monton": "quitar",
+  "trozos": [
+   [
+    4602.0,
+    4615.9
+   ]
+  ],
+  "duracion": 13.9,
+  "motivo": "No llega a pasar nada: el balón cae y se acaba.",
+  "frase_grave": null,
+  "centro_accion": [
+   620,
+   380
+  ],
+  "riesgo": "Ninguno especial.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ },
+ {
+  "orden": 35,
+  "id": "b13_yo_se_lo_que_me_va_a_hacer",
+  "video": "rl28/video.mp4",
+  "nombre": "Yo sé lo que me va a hacer",
+  "monton": "quitar",
+  "trozos": [
+   [
+    4576.0,
+    4589.0
+   ]
+  ],
+  "duracion": 13.0,
+  "motivo": "Fuera por el límite: la frase sobre Hugo (16 años) suena sexual sacada de contexto y sin ella no queda clip.",
+  "frase_grave": null,
+  "centro_accion": [
+   640,
+   350
+  ],
+  "riesgo": "LÍMITE: no usar, tampoco en el largo.",
+  "musica": "Scribe no marca canción en el trozo; escuchar antes de publicar, en el directo suena música casi siempre"
+ }
+]
