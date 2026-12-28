@@ -7,7 +7,7 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 ## Equipo de agentes (decisión de Albert, 28 dic)
 Albert quiere especialistas coordinados (`.claude/agents/`, resumen en `equipo/README.md`). **La sesión principal es el coordinador:** habla con Albert, reparte, junta y entrega. Los agentes leen solo las partes de `APRENDIZAJES.md` que dice su ficha, no el archivo entero.
 
-**Una vez por semana, o si Albert lo pide:** `explorador` busca herramientas y habilidades nuevas y propone 3 como mucho (`equipo/NOVEDADES.md`). No instala nada.
+**Una vez por semana, o si Albert lo pide:** `explorador` busca herramientas y habilidades nuevas y propone todas las que valgan la pena, **sin límite de número** (`equipo/NOVEDADES.md`). **No se instala nada sin el sí de Albert, herramienta por herramienta.**
 
 **Con cada directo nuevo:**
 1. `tendencias` renueva `equipo/TENDENCIAS.md` (si tiene más de 4 días) mientras se baja y transcribe el vídeo.
