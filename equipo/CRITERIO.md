@@ -1,0 +1,40 @@
+# El criterio de Albert
+Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agentes y lo actualiza el crítico después de cada respuesta suya. **Si dos cosas chocan, manda la más nueva.** Las reglas fijas están en `CLAUDE.md`.
+
+## Límites de contenido (no se negocian)
+- **freesavage37 (Free Savage) y Hugo tienen 16 años.** Nada sexual en lo que salgan ellos o se hable de ellos. En general, nada de contenido sexual con menores, tampoco como chiste.
+
+## ✅ Le gustó
+| Fecha | Qué | Por qué |
+|---|---|---|
+| 7 dic | Ciclistas (caja fuerte encima) | "Perfecto" |
+| 10 dic | "Creyéndome Top Gun" | "Perfecto". El tramo entero sin cortes, luego a cámara lenta |
+| 10 dic | Bachata en GTA 6 | "Perfecto" tal cual |
+| 10 dic | Avión que desaparece ("¿ROCKSTAR?") | "Perfecto". La historia entera, con trozos largos |
+| 10 dic | Lucía acepta cualquier plan | Diálogo tranquilo → corte en seco → caos con desenlace |
+| 17 dic | Huida en moto con la caja fuerte | "Está perfecto, ya lo cortaré yo y le pondré un audio" |
+| 20 dic | Rocket: el del joystick | "Medio se salva": el mejor de los 6 |
+
+## ❌ No le gustó
+| Fecha | Qué | Por qué |
+|---|---|---|
+| 6 dic | Alarma, "la señora del culo", el "ñoche" | Flojos, demasiado simples |
+| 6 dic | Clips de charla o muy simples | "Se quedan flojos y no los acabo subiendo" |
+| 14 dic | Los 9 de GTA en crudo | "Búscame otro tipo de momentos" |
+| 17 dic | Bugs del juego (la cámara que sale al cielo) | No le gustaron |
+| 17 dic | Recopilaciones con textos y emojis | "No me gusta que tengan textos ni los emojis" |
+| 20 dic | 5 de los 6 de Rocket del directo | "Están todos fatal": sin nada épico, coche descentrado, sin cámara ni subtítulos, títulos inventados |
+| 20 dic | Los 4 de Fortnite | "Horribles todos" |
+
+## Lo que se repite
+- **Quiere acción con planteamiento y desenlace**; la charla, solo si en el juego está pasando algo.
+- Prefiere trozos largos que cuenten la historia a muchos cortes rápidos.
+- Final perdiendo: en Lucía quitó el «ELIMINADA»; en Top Gun, que le revienten el caza le pareció perfecto porque es el remate del chiste. Si se acaba perdiendo, que sea el chiste.
+
+## Esperando su opinión
+- Recopilación de fakes (33 s) y "la primera vez" con Omar (42 s), del 20 dic.
+- Los 7 clips de GTA de las grabaciones del 19 dic.
+
+## Lo que dicen los datos
+- "Se quedaron a verlo": Diamante 71 % (32 K visitas), avión 66,8 %, válvula 66,4 %; los de menos del 55 % no despegan.
+- "Si Rocket League solo fuera un juego": 48 K en Instagram y 1,5 K en YouTube.

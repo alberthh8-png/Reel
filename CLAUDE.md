@@ -4,6 +4,20 @@ Este repositorio es el taller de edición de **Albert** ("Albertesonrrei" / @Alb
 
 **Al empezar cualquier sesión, lee `APRENDIZAJES.md` entero** (métricas, decisiones y recetas, ordenado por temas). La antigua cuenta GNews está aparcada: todo lo suyo está en `gnews/` (solo referencia).
 
+## Equipo de agentes (decisión de Albert, 28 dic)
+Albert quiere especialistas coordinados (`.claude/agents/`, resumen en `equipo/README.md`). **La sesión principal es el coordinador:** habla con Albert, reparte, junta y entrega. Los agentes leen solo las partes de `APRENDIZAJES.md` que dice su ficha, no el archivo entero.
+
+**Con cada directo nuevo:**
+1. `tendencias` renueva `equipo/TENDENCIAS.md` (si tiene más de 4 días) mientras se baja y transcribe el vídeo.
+2. `buscador` saca los candidatos con esas pistas (en un directo largo, varios a la vez, un tramo cada uno).
+3. `critico` los reparte en ✅ / 🤔 / ❌ con el motivo. Puede pedirle a `tendencias` o `buscador` una comprobación a través del coordinador.
+4. **PARADA 1: Albert decide.** Se le enseñan los TRES montones, también lo que el crítico quitaría, con imágenes. Es un filtro suave: nada se descarta sin que él lo vea. Sus respuestas van a `equipo/CRITERIO.md`.
+5. `montador-clips` y, después, `montador-largo` (**nunca los dos renderizando a la vez**: falta memoria). `miniaturas` y `publicacion` pueden ir en paralelo.
+6. `critico` revisa cada vídeo terminado; si dice ARREGLAR, vuelve al montador (máximo 2 vueltas; luego se le cuenta a Albert).
+7. **PARADA 2: Albert lo ve** y dice si es ✅ VERSIÓN FINAL. No se publica nada sin su sí.
+
+**Al encargar algo a un agente** (empieza de cero, no ve la conversación): ruta del vídeo, carpeta de trabajo, si es directo o grabación normal, qué aprobó Albert con sus palabras y qué tiene que entregar. Solo el coordinador hace commit y push. Para cosas pequeñas (un texto, cambiar un corte) no hace falta montar todo el equipo: gasta más.
+
 ## Reglas fijas (no negociables)
 1. **Habla SOLO en español** con Albert (mensajes, avisos y explicaciones). Trato cercano.
 2. **Enséñale el boceto antes de producir** (momentos elegidos, textos, frase con voz grave) y espera su "sí".
