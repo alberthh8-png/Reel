@@ -434,6 +434,9 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
 - **Clave de ElevenLabs:** variable de usuario `ELEVENLABS_API_KEY`, que lee `albertesonrrei/clave_eleven.py` (en la nube no hace falta: la pone el proxy). La guarda Albert a mano; nunca en el chat ni en el código.
 - Tras cambiar variables, cerrar Claude del todo y volver a abrirlo. Probado: voz de Leónidas y Scribe. **Sin probar en Windows:** un montaje completo, `/v1/music`, `/v1/sound-generation` y `recortar_cabeza.py`.
 
+- **Leer subtítulos del juego sin instalar nada (28 dic):** el OCR de Windows en español (`configs/vod24/ocr.ps1`) sustituye a tesseract. `configs/vod24/mapa.py n3` saca de una grabación los subtítulos con su segundo, hojas de imágenes cada 4 s y el volumen (34 min en 32 s). `drawtext` cierra ffmpeg en este ordenador: poner la hora con PIL.
+- **Comprobar siempre el tamaño de lo bajado de Drive:** si está bloqueado ("Quota exceeded"), curl acaba "bien" con una página de 2 KB.
+
 ### Descargar y transcribir un directo
 - **Para un clip suelto, bajar solo el trozo** (7 dic): `yt-dlp -N 6 -f 720p60-1 --download-sections "*INI-FIN" -o video.mp4 https://www.twitch.tv/videos/ID` (200 s en ~1 min) y `transcribir.py video.mp4 tr`. En el preparar, `OFF = INI` y `D(t) = t - OFF` para escribir los tiempos del directo. **Ojo: Twitch ya no da `720p60`**: los formatos son `720p60-0` (3,4 Mbps) y **`720p60-1` (Source, 6 Mbps)**; mirar con `--list-formats` si falla.
 - **Webs bloqueadas en el entorno:** knowyourmeme, meming.world, imgflip, wikimedia (tampoco con WebFetch). Si hace falta una imagen de meme, **pedírsela a Albert por el chat** (la manda y llega como archivo).
@@ -515,6 +518,10 @@ Ordenado por temas (5 dic). Lo de la antigua cuenta **GNews** (aparcada desde el
   - Arranque de títulos (vidIQ, 8 dic): "Cuando te desahogas con los CICLISTAS en GTA 6 🚲💀", **110 visitas/hora en las primeras 3 h**, el mejor de siempre; "Todo el mundo… VS lo que yo hago" 1.161. Seguir con "Cuando…" + situación + "en GTA 6" + 💀.
 
 ## 11. Pendiente
+- **(28 dic) Grabaciones de GTA 6 del 20 y 23 dic (solo juego, en crudo): 31 candidatos repartidos en 8 sí / 11 duda / 12 quitar, ESPERANDO QUE ALBERT ELIJA.** Tiempos y motivos en `configs/vod24/veredicto.json` (número = `orden`). Fuentes en "Grabaciones para Claude": n2 = `2026-12-23 21-35-03.mkv` (`1Y5jJU4acxOM4RYAnzAqr8fotmsKVD4Kq`), n3 = `2026-12-23 19-17-08.mkv` (`1bVc0xuKvi9FsYYYR0AaOASKWF7hQsvr-`), n4 = `2026-12-20 12-42-54.mkv` (`1Rut8zWb-aWsudQvwGOXwCeoEFwoDZZGh`; solo hay juego hasta 7815 s, el resto negro).
+  - Sin mirar: `2026-12-24 00-01-43.mkv` (`1081o0wuvkVACyLE9HknJRkijOc4yBfdl`, 5 h 13 min, 29 GB): Drive da "Quota exceeded".
+  - Después: directo del 28 dic a las 00:12 "1000hrs en Rocket League" (Twitch `v2970693230`, 2 h 24 min). Albert: "primero lo del Drive".
+  - Carpeta "STREAMS ANTIGUOS" (`1B1fP6Wyi_AE7_upIWudL8QKuTOiy687Y`, ~82 GB): privada, falta que la comparta. "CAPITULO 1 PARTE 1" y "CAPITULO 2 PARTE 2" pesan lo mismo: posible repetido.
 - **(20 dic) Directo de la noche del 19 al 20 dic (`2026-12-20 01-09-05.mkv`, Drive `1mTn7a2Nbvhf01mFhRXF3_iYvDuhpj6pw`, 2 h 34 min: Rocket 0-63 min con seguidores, Fortnite 64-154 min con Joaquín, Omar, Alo Pro…). Albert dijo "haz los vídeos sin esperar mi aprobación": todo hecho sin boceto y entregado como BORRADOR, esperando su opinión.**
   - **ERROR (Albert, 20 dic: "están todos fatal"):** los 6 clips de Rocket del directo se hicieron con `crudo.py` (sin su cámara ni subtítulos, como si fueran grabaciones normales). Se rehacen con `compilacion.py`. Regla nueva en `CLAUDE.md`: grabaciones normales y reels del directo SIEMPRE distintos; la fórmula de IG de Rocket solo si él la pide, y también con cámara y subtítulos. El Discord (pista 5) estaba casi en silencio (-62 dB).
   - **Fortnite** (`configs/vod20/preparar_clips.py`, `compilacion.py`): infinito, GTA 6 dentro de Fortnite, Joaquín volando y las 200 pestañas de Alo Pro, con voz grave + vórtice; infinito y pestañas también en pantalla partida.

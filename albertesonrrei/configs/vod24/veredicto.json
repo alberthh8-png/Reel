@@ -1,0 +1,721 @@
+[
+ {
+  "orden": 1,
+  "id": "n3_01_taxi_atropella",
+  "video": "vod24/n3.mkv",
+  "nombre": "Pides un taxi y te atropella",
+  "monton": "si",
+  "trozos": [
+   [
+    1549.3,
+    1550.8
+   ],
+   [
+    1555.5,
+    1567
+   ]
+  ],
+  "duracion": 13.0,
+  "motivo": "Un solo chiste en 13 s que se entiende sin sonido: pide un taxi y el taxi lo atropella.",
+  "riesgo": "Algo oscuro; el aviso de la app queda cortado si se recorta",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 2,
+  "id": "n3_02_vuelta_de_campana",
+  "video": "vod24/n3.mkv",
+  "nombre": "Vuelta de campana y cae de pie",
+  "monton": "si",
+  "trozos": [
+   [
+    84.3,
+    99.4
+   ]
+  ],
+  "duracion": 15.1,
+  "motivo": "Golpe entero en una toma, de día, y remate perfecto: cae de pie y «Guau. Qué intenso».",
+  "riesgo": "Que a Albert le parezca un bug; el golpe con el poste se ve",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 3,
+  "id": "gta_tigre_gatito",
+  "video": "vod24/n4.mkv",
+  "nombre": "Muy bien, gatito (el tigre)",
+  "monton": "si",
+  "trozos": [
+   [
+    3838,
+    3850.4
+   ]
+  ],
+  "duracion": 12.4,
+  "motivo": "«Muy bien, gatito» y el tigre se lo come: tensión y remate en 12 s.",
+  "riesgo": "Oscuro: probar brillo antes. Termina antes del ELIMINADO",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 4,
+  "id": "n2_03_cinco_segundos",
+  "video": "vod24/n2.mkv",
+  "nombre": "Cinco segundos y se larga",
+  "monton": "si",
+  "trozos": [
+   [
+    89.5,
+    109
+   ]
+  ],
+  "duracion": 19.5,
+  "motivo": "Choque, amenaza del policía y huida en 20 s sin un corte.",
+  "riesgo": "3 s flojos parado (99,5-102,5). La frase del policía solo está comprobada en el subtítulo",
+  "musica": "Scribe marca \"música de fondo\" en una pasada y no en la otra: escuchar"
+ },
+ {
+  "orden": 5,
+  "id": "huida_azotea",
+  "video": "vod24/n4.mkv",
+  "nombre": "Huye, toma el sol y se mata",
+  "monton": "si",
+  "trozos": [
+   [
+    7168,
+    7174
+   ],
+   [
+    7217,
+    7223.2
+   ],
+   [
+    7224.4,
+    7227
+   ],
+   [
+    7336.5,
+    7345.2
+   ],
+   [
+    7486.5,
+    7491.5
+   ],
+   [
+    7524,
+    7530.5
+   ],
+   [
+    7610,
+    7617.3
+   ]
+  ],
+  "duracion": 42.3,
+  "motivo": "Se escapa de toda la policía, se tumba a tomar el sol y se mata él solo: historia con remate.",
+  "riesgo": "7 trozos: los cortes se notarán en la música. Corta antes del ELIMINADO",
+  "musica": "SÍ: radio del juego (Cocoteo FM) con reguetón cantado en 7217-7227, 7486-7491, 7524-7530 y 7610-7617; locutor en 7168-7174. Riesgo de derechos"
+ },
+ {
+  "orden": 6,
+  "id": "n3_05_golpe_y_pelea",
+  "video": "vod24/n3.mkv",
+  "nombre": "Le da al coche y salen a hostias",
+  "monton": "si",
+  "trozos": [
+   [
+    1003.5,
+    1008
+   ],
+   [
+    1018,
+    1022.3
+   ],
+   [
+    1023.5,
+    1037.4
+   ]
+  ],
+  "duracion": 22.7,
+  "motivo": "Le destroza el coche a uno, el tío lo sigue y se le echa encima aunque lleva pistola: causa y consecuencia.",
+  "riesgo": "Se mezclan subtítulos de otra conversación. Salta la rueda de armas",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 7,
+  "id": "gta_bici_repartidor",
+  "video": "vod24/n4.mkv",
+  "nombre": "Atropellan al repartidor",
+  "monton": "si",
+  "trozos": [
+   [
+    1127,
+    1140.5
+   ]
+  ],
+  "duracion": 13.5,
+  "motivo": "Atropello limpio de frente y sigue la llamada: «¡No jodas! Oye, ya casi he llegado».",
+  "riesgo": "El primer subtítulo empieza a mitad de frase",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 8,
+  "id": "n2_02_cocaina_copiloto",
+  "video": "vod24/n2.mkv",
+  "nombre": "Avioneta con cocaína",
+  "monton": "si",
+  "trozos": [
+   [
+    1608.3,
+    1634.8
+   ]
+  ],
+  "duracion": 26.5,
+  "motivo": "Le avisan de que no pruebe la cocaína y a los 10 s se estrella: perder es el chiste, como en Top Gun.",
+  "riesgo": "16 s de vuelo tranquilo: depende de leer el subtítulo. Habla de droga",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 9,
+  "id": "n2_04_cara_de_pasa",
+  "video": "vod24/n2.mkv",
+  "nombre": "Bronca con el viejo",
+  "monton": "duda",
+  "trozos": [
+   [
+    540.5,
+    574
+   ]
+  ],
+  "duracion": 33.5,
+  "motivo": "Los mejores insultos de todo, y pasa algo en pantalla, pero está oscuro y la cámara va loca.",
+  "riesgo": "Pega dos veces a un señor mayor negro: leve riesgo de comentarios",
+  "musica": "Scribe no detecta música; se oyen sirenas"
+ },
+ {
+  "orden": 10,
+  "id": "bronca_playa",
+  "video": "vod24/n4.mkv",
+  "nombre": "Uno contra todos en la playa",
+  "monton": "duda",
+  "trozos": [
+   [
+    6944.5,
+    6962.5
+   ],
+   [
+    6968,
+    6984
+   ],
+   [
+    6999.5,
+    7010
+   ],
+   [
+    7012,
+    7017
+   ],
+   [
+    7030,
+    7037.5
+   ],
+   [
+    7046.5,
+    7050
+   ],
+   [
+    7059,
+    7066
+   ]
+  ],
+  "duracion": 67.5,
+  "motivo": "Uno contra seis, a plena luz y con final claro; la duda es la imagen: un blanco provoca y pega a un grupo casi todo negro.",
+  "riesgo": "MEDIO-ALTO: en los subtítulos vistos no hay insulto racial, pero sin contexto se puede leer como racista y traer denuncias o menos alcance. 68 s y golpes repetidos",
+  "musica": "SÍ: música y locutor en español (6945, 6975-6984, 7003, 7033). Scribe no saca las frases de la pelea"
+ },
+ {
+  "orden": 11,
+  "id": "gta_gimnasio",
+  "video": "vod24/n4.mkv",
+  "nombre": "Lucía y el chulo del gimnasio",
+  "monton": "duda",
+  "trozos": [
+   [
+    55.5,
+    76
+   ]
+  ],
+  "duracion": 20.5,
+  "motivo": "El tema que más sube (gimnasio) y un chulo que se raja, pero el remate se lee y no se ve.",
+  "riesgo": "Hasta «día de pecho»; el tío ya no sale en plano",
+  "musica": "Scribe no detecta música; audio bajo (-35 dB)"
+ },
+ {
+  "orden": 12,
+  "id": "n2_01_coche_inmortal",
+  "video": "vod24/n2.mkv",
+  "nombre": "El coche que no se muere",
+  "monton": "duda",
+  "trozos": [
+   [
+    285,
+    292.5
+   ],
+   [
+    451.5,
+    460.8
+   ],
+   [
+    478,
+    484
+   ],
+   [
+    588.5,
+    593
+   ],
+   [
+    601,
+    604.8
+   ],
+   [
+    611.5,
+    615
+   ],
+   [
+    922.5,
+    928.4
+   ],
+   [
+    939,
+    944.5
+   ]
+  ],
+  "duracion": 46.0,
+  "motivo": "Buena historia (cada arreglo lo deja peor y acaba nuevo), pero son 8 cortes y el centro es oscuro y lioso.",
+  "riesgo": "Demasiados cortes para su gusto",
+  "musica": "Locutor de radio al principio (285-292); no se identifica canción"
+ },
+ {
+  "orden": 13,
+  "id": "laboratorio",
+  "video": "vod24/n4.mkv",
+  "nombre": "Revienta el laboratorio",
+  "monton": "duda",
+  "trozos": [
+   [
+    5249,
+    5250.3
+   ],
+   [
+    5252,
+    5267.3
+   ],
+   [
+    5268.6,
+    5278.5
+   ]
+  ],
+  "duracion": 26.5,
+  "motivo": "Tumba al guardia, vuela el laboratorio y se va andando, pero la explosión se queda pequeña.",
+  "riesgo": "Violencia y droga del juego",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 14,
+  "id": "altavoz",
+  "video": "vod24/n4.mkv",
+  "nombre": "Le roba el altavoz",
+  "monton": "duda",
+  "trozos": [
+   [
+    6735,
+    6750.3
+   ],
+   [
+    6754.6,
+    6783
+   ]
+  ],
+  "duracion": 43.7,
+  "motivo": "Bronca muy graciosa y con causa, pero son 44 s casi solo de charla.",
+  "riesgo": "Lenguaje sexual fuerte",
+  "musica": "Scribe no detecta canción, pero hay un altavoz en escena: escuchar"
+ },
+ {
+  "orden": 15,
+  "id": "n3_04_recepcionista_motel",
+  "video": "vod24/n3.mkv",
+  "nombre": "El recepcionista del motel",
+  "monton": "duda",
+  "trozos": [
+   [
+    500.4,
+    533.2
+   ]
+  ],
+  "duracion": 32.8,
+  "motivo": "Diálogo con insultos, tiro y final claro, pero todo de espaldas en una oficina gris.",
+  "riesgo": "Escena de amenaza con pistola",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 16,
+  "id": "gta_dron_huida",
+  "video": "vod24/n4.mkv",
+  "nombre": "Pillan al dron espía",
+  "monton": "duda",
+  "trozos": [
+   [
+    2776,
+    2807.5
+   ]
+  ],
+  "duracion": 31.5,
+  "motivo": "Se burlan, los pillan y el dron sale por el balcón, pero lleva muchos mandos en pantalla y nadie lo persigue fuera.",
+  "riesgo": "Omar casi desnudo, medio tapado",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 17,
+  "id": "n3_03_carrera_ultimo_a_segundo",
+  "video": "vod24/n3.mkv",
+  "nombre": "Carrera: de último a segundo",
+  "monton": "duda",
+  "trozos": [
+   [
+    1217,
+    1233.5
+   ],
+   [
+    1244.5,
+    1254
+   ],
+   [
+    1261.5,
+    1267
+   ],
+   [
+    1274.5,
+    1280
+   ],
+   [
+    1301.5,
+    1312.5
+   ],
+   [
+    1323.3,
+    1328.5
+   ],
+   [
+    1334.5,
+    1341
+   ]
+  ],
+  "duracion": 59.7,
+  "motivo": "Piques graciosos y remontada, pero oscura, con 6 cortes y acaba segundo.",
+  "riesgo": "60 s; el recorte vertical quita parte del marcador",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 18,
+  "id": "n3_06_rocky_tunel_explosion",
+  "video": "vod24/n3.mkv",
+  "nombre": "La explosión del túnel",
+  "monton": "duda",
+  "trozos": [
+   [
+    720.8,
+    739.2
+   ]
+  ],
+  "duracion": 18.4,
+  "motivo": "La explosión más bestia, pero es una escena del juego y el resto va casi a negro.",
+  "riesgo": "Muy oscuro; spoiler",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 19,
+  "id": "n2_05_atraco_a_la_bolsa",
+  "video": "vod24/n2.mkv",
+  "nombre": "Le quieren robar la bolsa",
+  "monton": "duda",
+  "trozos": [
+   [
+    4301,
+    4319.8
+   ],
+   [
+    4325.5,
+    4336.7
+   ],
+   [
+    4338.4,
+    4345.9
+   ]
+  ],
+  "duracion": 37.5,
+  "motivo": "Llega en paracaídas y rechaza dar la bolsa a tiros, pero es de noche y la pelea apenas se ve.",
+  "riesgo": "Muy oscuro",
+  "musica": "Scribe no detecta música"
+ },
+ {
+  "orden": 20,
+  "id": "gta_tigre_historia",
+  "video": "vod24/n4.mkv",
+  "nombre": "Tigre, versión larga",
+  "monton": "quitar",
+  "trozos": [
+   [
+    3761.5,
+    3777
+   ],
+   [
+    3833.5,
+    3850.7
+   ],
+   [
+    3883,
+    3889
+   ],
+   [
+    3897.5,
+    3910.5
+   ]
+  ],
+  "duracion": 51.7,
+  "motivo": "Repite el 3 y lo que añade es casi negro.",
+  "riesgo": "Repetido",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 21,
+  "id": "patinete",
+  "video": "vod24/n4.mkv",
+  "nombre": "Porrazo en patinete",
+  "monton": "quitar",
+  "trozos": [
+   [
+    7217,
+    7228
+   ]
+  ],
+  "duracion": 11,
+  "motivo": "Buen porrazo, pero ya va dentro del 5; reserva por si el 5 no sale.",
+  "riesgo": "Repetido",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 22,
+  "id": "n3_07_autopista_kamikaze",
+  "video": "vod24/n3.mkv",
+  "nombre": "Kamikaze en la autopista",
+  "monton": "quitar",
+  "trozos": [
+   [
+    108.5,
+    128.5
+   ],
+   [
+    141.5,
+    147.0
+   ],
+   [
+    151.5,
+    154.7
+   ]
+  ],
+  "duracion": 28.7,
+  "motivo": "Golpes sin historia y coches que salen volando, que parecen un bug.",
+  "riesgo": "Parece bug",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 23,
+  "id": "n2_06_todos_los_coches",
+  "video": "vod24/n2.mkv",
+  "nombre": "Montaje de choques",
+  "monton": "quitar",
+  "trozos": [
+   [
+    90.5,
+    95.5
+   ],
+   [
+    145,
+    148.7
+   ],
+   [
+    163,
+    167.3
+   ],
+   [
+    173.5,
+    176.8
+   ],
+   [
+    245.5,
+    248.3
+   ],
+   [
+    252.5,
+    256
+   ],
+   [
+    285.5,
+    292.5
+   ]
+  ],
+  "duracion": 29.6,
+  "motivo": "Montaje de golpes que repite el 4 y el 12.",
+  "riesgo": "Repetido",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 24,
+  "id": "gta_puerta",
+  "video": "vod24/n4.mkv",
+  "nombre": "El insulto tras la puerta",
+  "monton": "quitar",
+  "trozos": [
+   [
+    1589.5,
+    1600.0
+   ]
+  ],
+  "duracion": 10.5,
+  "motivo": "Un insulto detrás de una puerta: demasiado simple.",
+  "riesgo": "ninguno especial",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 25,
+  "id": "n2_07_ultima_oportunidad",
+  "video": "vod24/n2.mkv",
+  "nombre": "Control policial de noche",
+  "monton": "quitar",
+  "trozos": [
+   [
+    3904,
+    3924
+   ],
+   [
+    3941,
+    3950
+   ]
+  ],
+  "duracion": 29,
+  "motivo": "Tan oscuro que no se entiende qué pasa.",
+  "riesgo": "Muy oscuro",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 26,
+  "id": "gta_omar_esteroides",
+  "video": "vod24/n4.mkv",
+  "nombre": "Omar y los esteroides",
+  "monton": "quitar",
+  "trozos": [
+   [
+    2665.0,
+    2698.5
+   ]
+  ],
+  "duracion": 33.5,
+  "motivo": "Sale desnudo, se ve lejos y borroso.",
+  "riesgo": "Restricción de edad o menos alcance por desnudo",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 27,
+  "id": "puzle_mansion",
+  "video": "vod24/n4.mkv",
+  "nombre": "El puzle de los consoladores",
+  "monton": "quitar",
+  "trozos": [
+   [
+    4008.5,
+    4020.8
+   ],
+   [
+    4022.5,
+    4033.5
+   ],
+   [
+    4182,
+    4198
+   ],
+   [
+    4362,
+    4372
+   ]
+  ],
+  "duracion": 49.3,
+  "motivo": "Muy oscuro y la gracia es sexual.",
+  "riesgo": "ALTO: juguetes sexuales y mural con desnudos; restricción o retirada",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 28,
+  "id": "bailarina",
+  "video": "vod24/n4.mkv",
+  "nombre": "La bailarina de la pasarela",
+  "monton": "quitar",
+  "trozos": [
+   [
+    6466,
+    6509.5
+   ]
+  ],
+  "duracion": 43.5,
+  "motivo": "Solo charla y sin final.",
+  "riesgo": "ninguno especial",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 29,
+  "id": "n3_08_manos_pistolas",
+  "video": "vod24/n3.mkv",
+  "nombre": "Historia de Manos Pistolas",
+  "monton": "quitar",
+  "trozos": [
+   [
+    1858.3,
+    1885.4
+   ]
+  ],
+  "duracion": 27.1,
+  "motivo": "Solo hablan; en el juego no pasa nada.",
+  "riesgo": "ninguno especial",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 30,
+  "id": "gta_camion",
+  "video": "vod24/n4.mkv",
+  "nombre": "El hueco del camión",
+  "monton": "quitar",
+  "trozos": [
+   [
+    3203.0,
+    3216.5
+   ]
+  ],
+  "duracion": 13.5,
+  "motivo": "Adelanta un camión a oscuras, sin golpe gordo ni frase.",
+  "riesgo": "ninguno especial",
+  "musica": "no comprobada"
+ },
+ {
+  "orden": 31,
+  "id": "tigre",
+  "video": "vod24/n4.mkv",
+  "nombre": "Tigre corto (repetido)",
+  "monton": "quitar",
+  "trozos": [
+   [
+    3838,
+    3851.5
+   ]
+  ],
+  "duracion": 13.5,
+  "motivo": "Es el mismo momento que el 3.",
+  "riesgo": "Repetido",
+  "musica": "no comprobada"
+ }
+]
