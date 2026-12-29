@@ -29,6 +29,7 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: agranda la imagen antes de decir quién sale (una peatona no era Lucía). El juego a veces monta él mismo la comparación: el billar de Lucía y la detención de Jason van en paralelo.
 - 🌱 29 dic · de `critico`: lee la transcripción entera del trozo buscando bromas con menores o edad dudosa, no solo la frase clave (F27, 3831).
 - 🌱 29 dic · tuya: los largos de su YouTube se bajan a 1080p/1440p y sirven de copia. Twitch borra los directos viejos.
 - 🌱 29 dic · tuya: el menú de pausa y la pantalla de guardar dicen capítulo, misión y porcentaje. Con `-skip_frame nokey` salen hojas de 160 s en unos 4 s. Mira siempre el último fotograma de cada corte: ahí se cuela la rueda de armas.

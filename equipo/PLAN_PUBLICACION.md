@@ -68,3 +68,6 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 2. Mide lo que cumpla 24 h, 3 días o 7 días (tope 25 créditos).
 3. Prepara los borradores del día siguiente y se los enseña a Albert. **Sin su sí no sale nada.** Puede aprobar varios días de una vez.
 4. Avisa si quedan menos de 6 vídeos.
+
+## Historias (29 dic)
+**Las pone Albert a mano** ("yo me ocupo"). Consejo dado: en Instagram, compartir el reel desde el propio reel con una encuesta, 1-2 al día, de 19:00 a 23:00; en TikTok, no repetir el vídeo. Días de directo: historia con enlace a Twitch. Mirar en una semana (5 ene) si los reels compartidos van mejor.
