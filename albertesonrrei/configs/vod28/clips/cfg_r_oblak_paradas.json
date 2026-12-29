@@ -1,0 +1,132 @@
+{
+ "formato": "juego",
+ "titulos": [],
+ "cam_entera": true,
+ "cam": [
+  46,
+  230,
+  314,
+  380
+ ],
+ "cara": [
+  0.52,
+  0.53
+ ],
+ "momentos": [
+  {
+   "id": "r_oblak_paradas0",
+   "frames": "p_r_oblak_paradas0",
+   "s_frames": 4555.8,
+   "s0": 4555.8,
+   "s1": 4559.7,
+   "wav": "w_r_oblak_paradas.wav",
+   "wav_inicio": 4555.8,
+   "palabras": "pal_r_oblak_paradas.json",
+   "stt": 4555.8,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "suave": true,
+   "crop_x": [
+    [
+     4555.8,
+     640
+    ]
+   ]
+  },
+  {
+   "id": "r_oblak_paradas1",
+   "frames": "p_r_oblak_paradas1",
+   "s_frames": 4563.4,
+   "s0": 4563.4,
+   "s1": 4564.9,
+   "wav": "w_r_oblak_paradas.wav",
+   "wav_inicio": 4559.5,
+   "palabras": "pal_r_oblak_paradas.json",
+   "stt": 4559.5,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "suave": true,
+   "crop_x": [
+    [
+     4563.4,
+     640
+    ]
+   ]
+  },
+  {
+   "id": "r_oblak_paradas2",
+   "frames": "p_r_oblak_paradas2",
+   "s_frames": 4568.0,
+   "s0": 4568.0,
+   "s1": 4569.95,
+   "wav": "w_r_oblak_paradas.wav",
+   "wav_inicio": 4562.6,
+   "palabras": "pal_r_oblak_paradas.json",
+   "stt": 4562.6,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "suave": true,
+   "crop_x": [
+    [
+     4568.9,
+     650
+    ],
+    [
+     4569.25,
+     760
+    ],
+    [
+     4569.95,
+     720
+    ]
+   ]
+  },
+  {
+   "id": "r_oblak_paradas3",
+   "frames": "p_r_oblak_paradas3",
+   "s_frames": 4571.39,
+   "s0": 4571.39,
+   "s1": 4575.5,
+   "wav": "w_r_oblak_paradas.wav",
+   "wav_inicio": 4564.040000000001,
+   "palabras": "pal_r_oblak_paradas.json",
+   "stt": 4564.040000000001,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "suave": true,
+   "crop_x": [
+    [
+     4571.39,
+     640
+    ],
+    [
+     4572.6,
+     640
+    ],
+    [
+     4573.3,
+     740
+    ],
+    [
+     4573.75,
+     740
+    ],
+    [
+     4574.3,
+     640
+    ]
+   ],
+   "reacciones": [
+    [
+     4574.5,
+     1.1,
+     0
+    ]
+   ]
+  }
+ ]
+}

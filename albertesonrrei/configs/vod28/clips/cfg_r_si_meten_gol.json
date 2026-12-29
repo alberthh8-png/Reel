@@ -1,0 +1,77 @@
+{
+ "formato": "juego",
+ "titulos": [],
+ "cam_entera": true,
+ "cam": [
+  33,
+  235,
+  287,
+  377
+ ],
+ "cara": [
+  0.52,
+  0.45
+ ],
+ "momentos": [
+  {
+   "id": "r_si_meten_gol0",
+   "frames": "p_r_si_meten_gol0",
+   "s_frames": 179.6,
+   "s0": 179.6,
+   "s1": 193.6,
+   "wav": "w_r_si_meten_gol.wav",
+   "wav_inicio": 179.6,
+   "palabras": "pal_r_si_meten_gol.json",
+   "stt": 179.6,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "suave": true,
+   "crop_x": [
+    [
+     179.6,
+     770
+    ],
+    [
+     180.29999999999998,
+     800
+    ],
+    [
+     181.6,
+     790
+    ],
+    [
+     182.5,
+     680
+    ],
+    [
+     184.6,
+     640
+    ],
+    [
+     187.6,
+     640
+    ],
+    [
+     187.76999999999998,
+     800
+    ],
+    [
+     187.88,
+     800
+    ],
+    [
+     188.4,
+     650
+    ]
+   ],
+   "reacciones": [
+    [
+     192.72,
+     1.0,
+     0
+    ]
+   ]
+  }
+ ]
+}

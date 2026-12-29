@@ -26,6 +26,7 @@ Los números de cada vídeo van en `equipo/RESULTADOS.md`; las horas, en `equipo
 - **2.000 créditos al mes**, se renuevan el 7. Di siempre lo gastado.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · del director: si a Albert le caduca el enlace de YouTube, `vidiq_authorize_with_youtube` da uno nuevo sin tocar el borrador. Pídelo solo con él delante.
 - 🌱 29 dic · tuya: YouTube puede pedir a Albert que se verifique (`verification_required`). Hazlo con horas de margen y prueba con un solo vídeo: si vuelve el mismo enlace, sigue pendiente aunque él diga que ya está.
 - 🌱 29 dic · tuya: esa verificación no frena Instagram ni TikTok si publicas solo sus `publicationIds`.
 - 🌱 29 dic · tuya: TikTok no se guarda en un borrador sin privacidad. Pide antes a Albert los tres ajustes (quién lo ve, comentarios, normas de música).

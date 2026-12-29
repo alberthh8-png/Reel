@@ -1,0 +1,96 @@
+{
+ "formato": "juego",
+ "titulos": [],
+ "cam_entera": true,
+ "cam": [
+  46,
+  230,
+  314,
+  379
+ ],
+ "cara": [
+  0.545,
+  0.45
+ ],
+ "momentos": [
+  {
+   "id": "r_calma_prorroga0",
+   "frames": "p_r_calma_prorroga0",
+   "s_frames": 140.0,
+   "s0": 140.0,
+   "s1": 145.17,
+   "wav": "w_r_calma_prorroga.wav",
+   "wav_inicio": 140.0,
+   "palabras": "pal_r_calma_prorroga.json",
+   "stt": 140.0,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "suave": true,
+   "crop_x": [
+    [
+     140.0,
+     775
+    ],
+    [
+     142.8,
+     775
+    ],
+    [
+     143.5,
+     660
+    ]
+   ],
+   "brillo": 1.25
+  },
+  {
+   "id": "r_calma_prorroga1",
+   "frames": "p_r_calma_prorroga1",
+   "s_frames": 148.95,
+   "s0": 148.95,
+   "s1": 153.6,
+   "wav": "w_r_calma_prorroga.wav",
+   "wav_inicio": 143.78,
+   "palabras": "pal_r_calma_prorroga.json",
+   "stt": 143.78,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "suave": true,
+   "crop_x": [
+    [
+     149.35,
+     625
+    ],
+    [
+     149.75,
+     740
+    ],
+    [
+     150.2,
+     740
+    ],
+    [
+     150.5,
+     640
+    ],
+    [
+     152.2,
+     640
+    ],
+    [
+     152.45,
+     615
+    ]
+   ],
+   "reacciones": [
+    [
+     152.95,
+     0.7,
+     0
+    ]
+   ],
+   "brillo": 1.25
+  }
+ ]
+}

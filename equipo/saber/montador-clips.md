@@ -57,6 +57,11 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: antes de empalmar un audio, mira el espectrograma (`showspectrumpic`); si queda un hueco, rellénalo con público limpio del mismo audio y fundidos de 20-40 ms. Después, pasa Scribe al vídeo terminado.
+- 🌱 29 dic · de `critico`: la franja del cartel del gol, de lado a lado (hasta x=1280): entra más ancho en los primeros fotogramas. Tapa el nombre también fuera del encuadre, por si se mueve el recorte.
+- 🌱 29 dic · de `critico`: si Scribe duda de un nombre propio, no se escribe ("Fran").
+- 🌱 29 dic · tuya: para seguir una etiqueta, posiciones a mano cada 0,25 s y afinar con `cv2.matchTemplate`; en los giros bruscos, a mano fotograma a fotograma.
+- 🌱 29 dic · tuya: para quitar tiempo muerto con un audio seguido, quita lo mismo de imagen y de audio, cada uno en su sitio: la imagen donde no pasa nada y el audio en un silencio.
 - 🌱 29 dic · de `buscador`: el OCR no basta para tapar un nombre. Franja fija en el cartel del gol (x 330-940, y 200-260 en 1280x720) y en los avisos, y la etiqueta a mano.
 - 🌱 29 dic · de `buscador`: el nombre de un jugador sale en cuatro sitios: aviso de arriba a la derecha, chat del juego arriba a la izquierda, cartel del gol y etiqueta del coche.
 - 🌱 29 dic · tuya: tapa el nombre hasta que sale de la pantalla, no hasta el gol. Para arreglar un clip ya aprobado, trabaja en copia y compara el md5 del audio.
