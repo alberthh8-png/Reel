@@ -2,7 +2,9 @@
 Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo/APRENDIZAJES_hasta_29dic.md`, sección 11.
 
 ## Esperando a Albert
-- **LARGO DE GTA 6 (pedido el 29 dic):** "recopilación y funny moments… con todo el material… hasta spoilers". Guion en `configs/largo_gta/guion.md` (18:55, hilo "No sé por qué los NPC de GTA 6 me odian tanto"). Falta que elija: hilo, tigre dentro o fuera, y si los capítulos sin su voz los comenta Leónidas o él. Boceto barato en marcha. Drive bloqueado el 29 dic: reintentar el 30, una petición por archivo.
+- **LARGO DE GTA 6 · ⏸️ PARADO por Albert (29 dic) hasta ver los vídeos bloqueados.** Quiere "una mezcla con lo mejor de todos los estilos: muertes, choques, cosas graciosas con los npc, comparaciones de lucia vida tranquila vs la vida de jason toda loca". Con spoilers, **sin el tigre**. Propuesta: Lucía y Jason como hilo entre bloques.
+  - **Faltan** (los copia él a `C:\Albert\Grabaciones`, o se reintenta Drive el 30 dic con UNA petición por archivo): `2026-12-24 00-01-43`, `2026-12-19 15-36-09`, `13-30-03`, `12-44-27` y `2026-12-17 01-51-09`. Preguntado si conserva las del 9, 11, 12 y 16 dic, que ya no están en Drive.
+  - **Al retomar:** `buscador` ve lo nuevo y busca Lucía tranquila con pareja de Jason, muertes y choques; `critico` rehace el guion (base: `configs/largo_gta/`); `montador-largo` hace el boceto barato. Los dos se pararon a medias (`scratchpad/largo_gta/mezcla` y `boceto`).
 - **14 vídeos con su sí, programados hasta el 4 ene:** `equipo/PLAN_PUBLICACION.md`. Comentarios fijados: los pone Albert a mano.
 - **Directo de Rocket "1000hrs" (28 dic, Twitch `v2970693230`):** eligió **R1 y R4** (29 dic); el resto, sin respuesta. Tiempos en `configs/vod28/veredicto.json`.
   - Fuera siempre por el límite de contenido (Hugo, 16 años): 6864,4-6866,0, 7766,45-7768,2, desde 8210,9 y 1234-1263, y el nº 35.
