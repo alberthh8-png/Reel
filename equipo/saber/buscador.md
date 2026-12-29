@@ -29,6 +29,7 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: las muertes se buscan por color: una pantalla muy roja delata casi todos los ELIMINADO (falla en los directos lavados). En 1080p con `eq`, pon `format=yuv420p` al principio del filtro.
 - 🌱 29 dic · tuya: agranda la imagen antes de decir quién sale (una peatona no era Lucía). El juego a veces monta él mismo la comparación: el billar de Lucía y la detención de Jason van en paralelo.
 - 🌱 29 dic · de `critico`: lee la transcripción entera del trozo buscando bromas con menores o edad dudosa, no solo la frase clave (F27, 3831).
 - 🌱 29 dic · tuya: los largos de su YouTube se bajan a 1080p/1440p y sirven de copia. Twitch borra los directos viejos.

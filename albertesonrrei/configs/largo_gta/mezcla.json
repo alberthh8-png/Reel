@@ -1,0 +1,2098 @@
+[
+ {
+  "id": "L1_movil_sofa",
+  "grupo": "A",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 8805.5,
+    "fin": 8812.5
+   }
+  ],
+  "duracion": 7.0,
+  "que_pasa": "Lucía mira el móvil sentada en el sofá de la terraza; Jason juega con una pelota al lado.",
+  "pareja": "J1_banco_pelea",
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "J1_banco_pelea",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_3795-4175.mp4",
+  "trozos": [
+   {
+    "inicio": 168,
+    "fin": 171
+   },
+   {
+    "inicio": 177,
+    "fin": 183
+   }
+  ],
+  "duracion": 9,
+  "que_pasa": "Jason se sienta en un banco con dos desconocidos y acaba a hostias.",
+  "pareja": "L1_movil_sofa",
+  "musica": "Scribe marca algo de música al final",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "720p, lavado. Es parte de F13: no repetir en ese capítulo.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "L2_conduce",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+  "trozos": [
+   {
+    "inicio": 160.5,
+    "fin": 167.5
+   }
+  ],
+  "duracion": 7.0,
+  "que_pasa": "Lucía conduce despacio por la ciudad, por su carril. Va ella: se sube tras el gimnasio.",
+  "pareja": "J2_arbol",
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "No se le ve la cara. Sale un mensaje con su nombre: «Qué haces guapo?»",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "J2_arbol",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/ROv_ldf1esk.mkv",
+  "trozos": [
+   {
+    "inicio": 373.5,
+    "fin": 380.4
+   }
+  ],
+  "duracion": 6.9,
+  "que_pasa": "Jason sube a la acera, se come un árbol a cámara lenta y vuelca.",
+  "pareja": "L2_conduce",
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "Voz de Albert encima.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "L3_gimnasio",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+  "trozos": [
+   {
+    "inicio": 57.8,
+    "fin": 61.5
+   }
+  ],
+  "duracion": 3.7,
+  "que_pasa": "Lucía deja la barra y un mazado le dice que le va a enseñar.",
+  "pareja": "J3_levanta_persona",
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "Ropa de deporte, casi todo de espaldas. Recortar de hombros para arriba. No empezar antes de 57,8 (plano de cuerpo).",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "J3_levanta_persona",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_3795-4175.mp4",
+  "trozos": [
+   {
+    "inicio": 205.5,
+    "fin": 213.5
+   }
+  ],
+  "duracion": 8.0,
+  "que_pasa": "Jason levanta a un tío inconsciente al hombro: «Me lo llevo, como en el Fortnite».",
+  "pareja": "L3_gimnasio",
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "720p, lavado. Es parte de F13.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "L4_paseo_terraza",
+  "grupo": "A",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 8862,
+    "fin": 8867.5
+   }
+  ],
+  "duracion": 5.5,
+  "que_pasa": "Lucía anda por la terraza del ático con vistas a la ciudad.",
+  "pareja": "J4_atropello_playa",
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "algo",
+  "dudas": "Pantalón corto, plano lejano.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "J4_atropello_playa",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+  "trozos": [
+   {
+    "inicio": 7168.5,
+    "fin": 7173.5
+   }
+  ],
+  "duracion": 5.0,
+  "que_pasa": "Jason va por la playa y un coche de policía lo manda volando.",
+  "pareja": "L4_paseo_terraza",
+  "musica": "locutor de radio en inglés",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "Sale en gta6_huye_sol_azotea.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "L5_llega_al_bar",
+  "grupo": "A",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 5321,
+    "fin": 5327
+   }
+  ],
+  "duracion": 6,
+  "que_pasa": "Lucía llega a un bar de azotea y la camarera la acompaña.",
+  "pareja": "J5_llega_en_helicoptero",
+  "musica": "música ambiente del bar",
+  "nota": 7,
+  "oscuro": "algo",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "J5_llega_en_helicoptero",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/-81vZQQgtig.mkv",
+  "trozos": [
+   {
+    "inicio": 699.5,
+    "fin": 706
+   }
+  ],
+  "duracion": 6.5,
+  "que_pasa": "Jason llega a la terraza estrellando el helicóptero.",
+  "pareja": "L5_llega_al_bar",
+  "musica": "no detectada",
+  "nota": 6,
+  "oscuro": "sí",
+  "dudas": "Noche cerrada: casi solo se ven chispas y la cola del helicóptero.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "L6_copa",
+  "grupo": "A",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 3366.5,
+    "fin": 3373.5
+   }
+  ],
+  "duracion": 7.0,
+  "que_pasa": "Jason le lleva una copa a Lucía en el bar del hotel y se dan un beso.",
+  "pareja": "J6_cerveza_huyendo",
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "Top corto y pantalón. Una frase de fondo de un personaje es grosera: quitar el sonido.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "J6_cerveza_huyendo",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/-81vZQQgtig.mkv",
+  "trozos": [
+   {
+    "inicio": 219,
+    "fin": 222
+   },
+   {
+    "inicio": 285,
+    "fin": 289.5
+   }
+  ],
+  "duracion": 7.5,
+  "que_pasa": "Jason huye de la policía bebiendo: «¿Qué hay más rápido que un borracho con cervezas?»",
+  "pareja": "L6_copa",
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "Es de F18.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "L7_mira_el_mar",
+  "grupo": "A",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 4946,
+    "fin": 4951.8
+   }
+  ],
+  "duracion": 5.8,
+  "que_pasa": "Lucía y Jason miran el mar apoyados en la barandilla.",
+  "pareja": "J7_cae_azotea",
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "Plano precioso. De espaldas, casi a contraluz.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "J7_cae_azotea",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+  "trozos": [
+   {
+    "inicio": 7612.5,
+    "fin": 7617.4
+   }
+  ],
+  "duracion": 4.9,
+  "que_pasa": "Jason, en una azotea con vistas, se cae él solo. ELIMINADO.",
+  "pareja": "L7_mira_el_mar",
+  "musica": "cantada/radio: QUITAR el sonido",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "Es el mismo golpe que M01 y el remate que propuse: usarlo UNA vez.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "L8_cocina",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+  "trozos": [
+   {
+    "inicio": 919,
+    "fin": 922.5
+   },
+   {
+    "inicio": 925.5,
+    "fin": 929.5
+   }
+  ],
+  "duracion": 7.5,
+  "que_pasa": "Lucía en la cocina de su casa, colocando la decoración.",
+  "pareja": "J8_cocina_ajena",
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "Con cámara de Albert y chat difuminado. Él dice «eso no es legal, Lucía».",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "J8_cocina_ajena",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/-81vZQQgtig.mkv",
+  "trozos": [
+   {
+    "inicio": 210,
+    "fin": 216.5
+   }
+  ],
+  "duracion": 6.5,
+  "que_pasa": "Jason registra la cocina de un desconocido buscando cervezas.",
+  "pareja": "L8_cocina",
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "Contraste suave: no hay golpe.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "L9_paseo_zoo",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+  "trozos": [
+   {
+    "inicio": 1103.5,
+    "fin": 1108.5
+   }
+  ],
+  "duracion": 5.0,
+  "que_pasa": "Lucía pasea por el zoo.",
+  "pareja": "J9_caza_pavo",
+  "musica": "no detectada",
+  "nota": 5,
+  "oscuro": "no",
+  "dudas": "Mal ejemplo de calma: acaba de patear a un flamenco y Albert dice «que me disparan táser». Solo sin voz. De espaldas.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "J9_caza_pavo",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/7NlS1OekxQs.mkv",
+  "trozos": [
+   {
+    "inicio": 1489.5,
+    "fin": 1499.5
+   }
+  ],
+  "duracion": 10.0,
+  "que_pasa": "Jason corre detrás de un pavo por el campo: «He chutado al puto pavo».",
+  "pareja": "L9_paseo_zoo",
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "Es de F03. La captura no se ve bien.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "L10_hall_hotel",
+  "grupo": "A",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 5256,
+    "fin": 5262
+   }
+  ],
+  "duracion": 6,
+  "que_pasa": "Lucía cruza el vestíbulo de un hotel con Jason.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 6,
+  "oscuro": "no",
+  "dudas": "Reserva, sin pareja. Pareja posible: N1_banco.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "L11_movil_gimnasio",
+  "grupo": "A",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 8008.2,
+    "fin": 8011.3
+   }
+  ],
+  "duracion": 3.1,
+  "que_pasa": "Lucía mira el móvil en el gimnasio: «¿Has visto el mensaje de Vinny?»",
+  "pareja": null,
+  "musica": "algo de música al final",
+  "nota": 6,
+  "oscuro": "algo",
+  "dudas": "Reserva. Top deportivo.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "L12_conduce_2",
+  "grupo": "A",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+  "trozos": [
+   {
+    "inicio": 180,
+    "fin": 184
+   }
+  ],
+  "duracion": 4,
+  "que_pasa": "Lucía conduce tranquila, segundo tramo.",
+  "pareja": "C04_porsche_vuela",
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "Reserva. Cortar en 184: a los 3 s se come una señal (187,5), que sirve de broma.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/A_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "A1L",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 14637.5,
+    "fin": 14641.5
+   }
+  ],
+  "duracion": 4.0,
+  "que_pasa": "LUCÍA TRANQUILA: coge el taco y se prepara para jugar al billar en el ático.",
+  "pareja": "A1J",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 9,
+  "oscuro": "algo",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A1J",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 14845,
+    "fin": 14851
+   }
+  ],
+  "duracion": 6,
+  "que_pasa": "JASON: a la misma hora, en la entrega, manos arriba y rodeado de policías con linternas.",
+  "pareja": "A1L",
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego",
+  "nota": 9,
+  "oscuro": "sí",
+  "por_que": "Es la misma noche: el juego lo monta en paralelo.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A2L",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 12110,
+    "fin": 12113
+   }
+  ],
+  "duracion": 3,
+  "que_pasa": "LUCÍA TRANQUILA: pasea por la terraza del ático, de día, con la piscina detrás.",
+  "pareja": "A2J",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 8,
+  "oscuro": "no",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A2J",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 17399,
+    "fin": 17406
+   }
+  ],
+  "duracion": 7,
+  "que_pasa": "JASON: tiroteo en la terraza del ático de Giorgio en llamas.",
+  "pareja": "A2L",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 9,
+  "oscuro": "no",
+  "por_que": "Parece el mismo ático antes y después; el sitio exacto no lo he confirmado.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A3L",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 15649,
+    "fin": 15655
+   }
+  ],
+  "duracion": 6,
+  "que_pasa": "LUCÍA TRANQUILA AL VOLANTE: en moto por la autopista vacía, sin chocar con nada.",
+  "pareja": "A3J",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 7,
+  "oscuro": "sí",
+  "dudas": "De noche. OJO: la chica del patinete de 18690 NO es Lucía, es una peatona.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A3J",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 18080.5,
+    "fin": 18090.5
+   }
+  ],
+  "duracion": 10.0,
+  "que_pasa": "JASON AL VOLANTE: ella le pide que mire a la carretera y al segundo se estampa y el coche sale por los aires.",
+  "pareja": "A3L",
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego. Desde ~18090 suena una canción en la radio",
+  "nota": 10,
+  "oscuro": "no",
+  "dudas": "Lucía va de copiloto.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A4L",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 12146,
+    "fin": 12151
+   }
+  ],
+  "duracion": 5,
+  "que_pasa": "LUCÍA TRANQUILA: sentada viendo dibujos en la tele.",
+  "pareja": "A4J",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 7.5,
+  "oscuro": "algo",
+  "dudas": "Vista desde detrás; botones en pantalla abajo a la derecha.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A4J",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 17204,
+    "fin": 17210
+   },
+   {
+    "inicio": 17228,
+    "fin": 17242
+   }
+  ],
+  "duracion": 20,
+  "que_pasa": "JASON: sentado delante de otra pantalla, hasta que un helicóptero ametralla el despacho.",
+  "pareja": "A4L",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 9,
+  "oscuro": "algo",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A5L",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 12692,
+    "fin": 12697
+   }
+  ],
+  "duracion": 5,
+  "que_pasa": "TRANQUILOS: Lucía y Jason esperan el ascensor.",
+  "pareja": "A5J",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 6.5,
+  "oscuro": "algo",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A5J",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 17527,
+    "fin": 17536
+   }
+  ],
+  "duracion": 9,
+  "que_pasa": "JASON: trepa por el hueco del ascensor, colgado sobre la ciudad.",
+  "pareja": "A5L",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 8,
+  "oscuro": "sí",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A6L",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 15488,
+    "fin": 15492
+   }
+  ],
+  "duracion": 4,
+  "que_pasa": "LUCÍA: habla por teléfono andando por la calle, de noche.",
+  "pareja": "A6J",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 6,
+  "oscuro": "sí",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "A6J",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "A",
+  "trozos": [
+   {
+    "inicio": 16193,
+    "fin": 16198
+   }
+  ],
+  "duracion": 5,
+  "que_pasa": "JASON: habla por teléfono con el fusil en la mano en mitad de una batalla.",
+  "pareja": "A6L",
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 7,
+  "oscuro": "sí",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "M02_cisterna",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_5585-5960.mp4",
+  "trozos": [
+   {
+    "inicio": 340,
+    "fin": 345.5
+   }
+  ],
+  "duracion": 5.5,
+  "que_pasa": "Dispara a un camión cisterna pegado a él: «Quiero probar una cosa».",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 10,
+  "oscuro": "algo",
+  "dudas": "Es de F16.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M01_azotea",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+  "trozos": [
+   {
+    "inicio": 7613.5,
+    "fin": 7618
+   }
+  ],
+  "duracion": 4.5,
+  "que_pasa": "Salta mal en la cornisa y se mata. ELIMINADO.",
+  "pareja": null,
+  "musica": "cantada/radio: QUITAR el sonido",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "Igual que J7. Ya en gta6_huye_sol_azotea.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M03_excavadora_explota",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/7NlS1OekxQs.mkv",
+  "trozos": [
+   {
+    "inicio": 1055,
+    "fin": 1060.5
+   }
+  ],
+  "duracion": 5.5,
+  "que_pasa": "La excavadora explota en la autopista.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "algo",
+  "dudas": "Es el final de F06, aquí en 1080p.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M05_edificio",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/-81vZQQgtig.mkv",
+  "trozos": [
+   {
+    "inicio": 542.5,
+    "fin": 546.5
+   }
+  ],
+  "duracion": 4.0,
+  "que_pasa": "Avión contra el suelo de la ciudad: «Qué voy a levantar el morro».",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "algo",
+  "dudas": "No empezar antes de 542,5: hay un rótulo quemado.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M06_swat",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+  "trozos": [
+   {
+    "inicio": 391,
+    "fin": 396
+   }
+  ],
+  "duracion": 5,
+  "que_pasa": "Sale del parking y lo fríe el SWAT.",
+  "pareja": null,
+  "musica": "disparos",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "Es de F11.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M10_bomba_en_la_pared",
+  "grupo": "B",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 9296.8,
+    "fin": 9301.2
+   }
+  ],
+  "duracion": 4.4,
+  "que_pasa": "Dispara a la bomba que acaba de pegar en la pared y vuela por los aires. HAS FALLADO.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "sí",
+  "dudas": "Juega con Lucía. Arranque muy oscuro, la explosión se ve de lujo.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "B1",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "B",
+  "trozos": [
+   {
+    "inicio": 17771,
+    "fin": 17779.5
+   }
+  ],
+  "duracion": 8.5,
+  "que_pasa": "Huyen en deportivo por un piso alto, el helicóptero los cose a tiros y el coche revienta. ELIMINADA.",
+  "pareja": null,
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego",
+  "nota": 9,
+  "oscuro": "algo",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "B2",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "B",
+  "trozos": [
+   {
+    "inicio": 15430,
+    "fin": 15435
+   }
+  ],
+  "duracion": 5,
+  "que_pasa": "Lucía sale del río a rastras y un poli la espera en la orilla. ELIMINADA.",
+  "pareja": null,
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 8.5,
+  "oscuro": "sí",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "M07_avion_al_mar",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+  "trozos": [
+   {
+    "inicio": 418.5,
+    "fin": 421.9
+   },
+   {
+    "inicio": 16.2,
+    "fin": 18.6
+   }
+  ],
+  "duracion": 5.8,
+  "que_pasa": "El avión ardiendo cae al mar.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "Dos trozos: el segundo sale del avance del principio del mismo largo y encaja por imagen, pero no puedo asegurar que sea la misma toma.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M09_avioneta",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+  "trozos": [
+   {
+    "inicio": 1630.5,
+    "fin": 1636
+   }
+  ],
+  "duracion": 5.5,
+  "que_pasa": "La avioneta se queda en los árboles. HAS FALLADO.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "Suelta la rechazó el 28 dic; aquí son 5 s.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M11_coche_volcado",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/ROv_ldf1esk.mkv",
+  "trozos": [
+   {
+    "inicio": 394,
+    "fin": 399.6
+   }
+  ],
+  "duracion": 5.6,
+  "que_pasa": "Intenta salir del coche volcado: «Por favor, no me seas culero». ELIMINADO.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M12_descapotable",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/ROv_ldf1esk.mkv",
+  "trozos": [
+   {
+    "inicio": 689.8,
+    "fin": 693.8
+   }
+  ],
+  "duracion": 4.0,
+  "que_pasa": "Le explota el coche en plena huida: «Dispara como si no hubiera un mañana».",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "Es el final de F07.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M04_moto_reventado",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_6000-6080.mp4",
+  "trozos": [
+   {
+    "inicio": 54,
+    "fin": 59.5
+   }
+  ],
+  "duracion": 5.5,
+  "que_pasa": "Va en moto medio muerto y lo revientan contra un árbol.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "sí",
+  "dudas": "Es de F15.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M08_en_el_agua",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+  "trozos": [
+   {
+    "inicio": 551,
+    "fin": 555.1
+   }
+  ],
+  "duracion": 4.1,
+  "que_pasa": "Lo acribillan nadando: «Si me están dando por el culo ya».",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "sí",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M13_camioneta",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_1510-1610.mp4",
+  "trozos": [
+   {
+    "inicio": 79,
+    "fin": 83.6
+   }
+  ],
+  "duracion": 4.6,
+  "que_pasa": "Coge un coche y lo matan al arrancar: «¿Qué me estás contando, tío?»",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "Es de F24.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "M15_detenido",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_5585-5960.mp4",
+  "trozos": [
+   {
+    "inicio": 268.5,
+    "fin": 272.5
+   }
+  ],
+  "duracion": 4.0,
+  "que_pasa": "DETENIDO en la excavadora: «Que lo paro, que lo paro».",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "No es muerte; respiro gracioso. Es de F05.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "B3",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "B",
+  "trozos": [
+   {
+    "inicio": 15913,
+    "fin": 15918
+   }
+  ],
+  "duracion": 5,
+  "que_pasa": "Jason, junto al fuego de la comisaría, cae de golpe. ELIMINADO.",
+  "pareja": null,
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 6.5,
+  "oscuro": "sí",
+  "dudas": "No se ve bien qué lo mata.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "B4",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "B",
+  "trozos": [
+   {
+    "inicio": 10135.5,
+    "fin": 10140
+   }
+  ],
+  "duracion": 4.5,
+  "que_pasa": "Jason cae a tiros en el carguero. ELIMINADO.",
+  "pareja": null,
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 6.5,
+  "oscuro": "sí",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "M14_tiro_noche",
+  "grupo": "B",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+  "trozos": [
+   {
+    "inicio": 2758,
+    "fin": 2762.5
+   }
+  ],
+  "duracion": 4.5,
+  "que_pasa": "Lo tumban de un tiro en el campamento.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 5,
+  "oscuro": "sí",
+  "dudas": "Relleno.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/B_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C04_porsche_vuela",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/zB5-oCr5kMQ.mkv",
+  "trozos": [
+   {
+    "inicio": 1371,
+    "fin": 1376
+   }
+  ],
+  "duracion": 5,
+  "que_pasa": "El Porsche rojo sale volando a cámara lenta.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 10,
+  "oscuro": "algo",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C08_amarillo",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+  "trozos": [
+   {
+    "inicio": 139,
+    "fin": 144.6
+   }
+  ],
+  "duracion": 5.6,
+  "que_pasa": "Presume de «maestro conductor» y choca a cámara lenta.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 10,
+  "oscuro": "no",
+  "dudas": "La frase cae justo antes del golpe.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C1",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "C",
+  "trozos": [
+   {
+    "inicio": 18080.5,
+    "fin": 18090.5
+   }
+  ],
+  "duracion": 10.0,
+  "que_pasa": "El descapotable choca y da un salto tras \"¿quieres mirar a la carretera, por favor?\".",
+  "pareja": null,
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego. Desde ~18090 suena una canción en la radio",
+  "nota": 10,
+  "oscuro": "no",
+  "dudas": "Es el mismo que A3J: usar solo una vez.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "C2",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "C",
+  "trozos": [
+   {
+    "inicio": 17466,
+    "fin": 17477
+   }
+  ],
+  "duracion": 11,
+  "que_pasa": "El helicóptero explota y la grúa donde está Lucía se parte y cae.",
+  "pareja": null,
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego",
+  "nota": 9.5,
+  "oscuro": "algo",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "C01_rival_encima",
+  "grupo": "C",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 552.3,
+    "fin": 556.6
+   }
+  ],
+  "duracion": 4.3,
+  "que_pasa": "Un rival le cae encima en la carrera y dan vueltas de campana.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "algo",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "C02_frontal_coche_vuela",
+  "grupo": "C",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 712.8,
+    "fin": 716
+   }
+  ],
+  "duracion": 3.2,
+  "que_pasa": "Choque de frente; el otro coche pasa volando por encima.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "algo",
+  "dudas": "Vuela alto: que Albert no lo vea como bug.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "C06_escaparate",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/W93YYRBoFZ4.mkv",
+  "trozos": [
+   {
+    "inicio": 199.5,
+    "fin": 204.6
+   }
+  ],
+  "duracion": 5.1,
+  "que_pasa": "El coche vuela y se estampa contra una tienda de surf: «Rápidos y Furiosos».",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "sí",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C11_peaje",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_6565-6770.mp4",
+  "trozos": [
+   {
+    "inicio": 151.5,
+    "fin": 156
+   }
+  ],
+  "duracion": 4.5,
+  "que_pasa": "Revienta la barrera del peaje y se queda empotrado.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "Inédito. 720p, lavado.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C15_patinete",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+  "trozos": [
+   {
+    "inicio": 7242.7,
+    "fin": 7246.2
+   }
+  ],
+  "duracion": 3.5,
+  "que_pasa": "En patinete se lleva por delante a un grupo en la acera.",
+  "pareja": null,
+  "musica": "radio policial",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "Está en la parte del patinete de huida_patinete_azotea.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C3",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "C",
+  "trozos": [
+   {
+    "inicio": 17845,
+    "fin": 17862
+   }
+  ],
+  "duracion": 17,
+  "que_pasa": "Jason le vacía el cargador al helicóptero, que cae y explota entre los edificios.",
+  "pareja": null,
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego",
+  "nota": 9,
+  "oscuro": "algo",
+  "corto": [
+   17850,
+   17861
+  ],
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "C12_canal",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/7NlS1OekxQs.mkv",
+  "trozos": [
+   {
+    "inicio": 691.8,
+    "fin": 695.5
+   }
+  ],
+  "duracion": 3.7,
+  "que_pasa": "Vuelca en el canal: «Hostias, tío, no, no, no».",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "Es el golpe de F14.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C16_salta_en_marcha",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+  "trozos": [
+   {
+    "inicio": 6352.8,
+    "fin": 6355.6
+   }
+  ],
+  "duracion": 2.8,
+  "que_pasa": "Se tira del coche en marcha y rueda por el asfalto.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C19_lucia_autobus",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+  "trozos": [
+   {
+    "inicio": 1066.5,
+    "fin": 1070.5
+   }
+  ],
+  "duracion": 4.0,
+  "que_pasa": "Lucía contra un coche verde, visto desde arriba.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "Conduce ella: buena broma para romper lo de «tranquila».",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C5",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "C",
+  "trozos": [
+   {
+    "inicio": 11618.5,
+    "fin": 11624
+   }
+  ],
+  "duracion": 5.5,
+  "que_pasa": "La carga se lleva por delante varios vehículos en la autopista: \"¡Hostia puta!\".",
+  "pareja": null,
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 8,
+  "oscuro": "sí",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "C4",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "C",
+  "trozos": [
+   {
+    "inicio": 11608.5,
+    "fin": 11613
+   }
+  ],
+  "duracion": 4.5,
+  "que_pasa": "Colgados del helicóptero con la red de cocaína, el tren les pasa rozando.",
+  "pareja": null,
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 7.5,
+  "oscuro": "sí",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "C6",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "C",
+  "trozos": [
+   {
+    "inicio": 17802,
+    "fin": 17808.5
+   }
+  ],
+  "duracion": 6.5,
+  "que_pasa": "El deportivo acaba empotrado entre los escombros.",
+  "pareja": null,
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego",
+  "nota": 7.5,
+  "oscuro": "algo",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "C03_quitamiedos",
+  "grupo": "C",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 820.8,
+    "fin": 825.5
+   }
+  ],
+  "duracion": 4.7,
+  "que_pasa": "Se come el quitamiedos y salta al otro lado mientras el copiloto sigue hablando.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "sí",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "C09_deportivo_patrulla",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+  "trozos": [
+   {
+    "inicio": 286.5,
+    "fin": 290
+   }
+  ],
+  "duracion": 3.5,
+  "que_pasa": "El deportivo azul contra un todoterreno junto a una patrulla.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "Es de F11.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C10_ranchera_cruce",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/-81vZQQgtig.mkv",
+  "trozos": [
+   {
+    "inicio": 72.2,
+    "fin": 76
+   }
+  ],
+  "duracion": 3.8,
+  "que_pasa": "La ranchera militar provoca un atasco de golpes en el cruce.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C14_moto_poste",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_6000-6080.mp4",
+  "trozos": [
+   {
+    "inicio": 31.8,
+    "fin": 36
+   }
+  ],
+  "duracion": 4.2,
+  "que_pasa": "Moto contra un poste.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "sí",
+  "dudas": "Es de F15.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C17_vespa_muro",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_5465-5560.mp4",
+  "trozos": [
+   {
+    "inicio": 71.8,
+    "fin": 75
+   }
+  ],
+  "duracion": 3.2,
+  "que_pasa": "Con la Vespa atraviesa un muro.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "Inédito. 720p, lavado.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C18_choca_peaton",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+  "trozos": [
+   {
+    "inicio": 236,
+    "fin": 239
+   }
+  ],
+  "duracion": 3,
+  "que_pasa": "Choca corriendo con un peatón y los dos al suelo: «Hala, chaval».",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C05_esquina",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/zB5-oCr5kMQ.mkv",
+  "trozos": [
+   {
+    "inicio": 1250,
+    "fin": 1253.8
+   }
+  ],
+  "duracion": 3.8,
+  "que_pasa": "Se estampa en una esquina y se lleva el mobiliario.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 6,
+  "oscuro": "no",
+  "dudas": "Es de F09.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C07_palmeras",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/W93YYRBoFZ4.mkv",
+  "trozos": [
+   {
+    "inicio": 433,
+    "fin": 435.2
+   }
+  ],
+  "duracion": 2.2,
+  "que_pasa": "Coche de policía contra las palmeras.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 6,
+  "oscuro": "no",
+  "dudas": "Muy corto: cortar en 435,2.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C13_excavadora_camion",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_5585-5960.mp4",
+  "trozos": [
+   {
+    "inicio": 171.3,
+    "fin": 174.2
+   }
+  ],
+  "duracion": 2.9,
+  "que_pasa": "La excavadora aparta un camión como si nada.",
+  "pareja": null,
+  "musica": "Scribe marca algo de música",
+  "nota": 6,
+  "oscuro": "no",
+  "dudas": "Es de F05.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "C20_camion_rojo",
+  "grupo": "C",
+  "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+  "trozos": [
+   {
+    "inicio": 117.8,
+    "fin": 121
+   }
+  ],
+  "duracion": 3.2,
+  "que_pasa": "Roza un camión en la autopista y da un trompo.",
+  "pareja": null,
+  "musica": "radio de fondo",
+  "nota": 6,
+  "oscuro": "no",
+  "dudas": "",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/C_*.jpg",
+  "origen": "n2-n3-n4 y fuera"
+ },
+ {
+  "id": "N2_mattia_salta",
+  "grupo": "D",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 8196.5,
+    "fin": 8216.5
+   },
+   {
+    "inicio": 8230,
+    "fin": 8284
+   }
+  ],
+  "duracion": 74.0,
+  "que_pasa": "Mattia suplica que lo lleven con su mujer de parto; Jason se niega y él se tira por la terraza. Se rompe la pierna: «¡Ahora tienes que llevarme al hospital!»",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 10,
+  "oscuro": "no",
+  "dudas": "Lo mejor del tramo para reírse. Si se quiere corto, desde 8230 (54 s).",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/D_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "D1",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "D",
+  "trozos": [
+   {
+    "inicio": 14198,
+    "fin": 14217
+   },
+   {
+    "inicio": 14234,
+    "fin": 14256
+   },
+   {
+    "inicio": 14269,
+    "fin": 14296
+   }
+  ],
+  "duracion": 68,
+  "que_pasa": "Declaración ante el becario: tienen que apuntar TODOS sus delitos (\"otra, otra, en defensa propia\", alienígenas, guardia costera) y el abogado: \"¿Qué estabas escribiendo ahí, la puta Biblia?\".",
+  "pareja": null,
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego",
+  "nota": 9.5,
+  "oscuro": "no",
+  "por_que": "Gracioso y resume toda la historia.",
+  "dudas": "Se menciona de palabra a \"una tía en bolas\"; en imagen, nada.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "D3",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "D",
+  "trozos": [
+   {
+    "inicio": 18614,
+    "fin": 18645
+   }
+  ],
+  "duracion": 31,
+  "que_pasa": "Escena tras los créditos: Cal intenta abrir los archivos; se le hace de noche, se duerme y por fin: \"No me jodas\".",
+  "pareja": null,
+  "musica": "música de los créditos hasta ~18600; en el trozo, solo ambiente",
+  "nota": 9,
+  "oscuro": "no",
+  "por_que": "Remate perfecto después del final.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "D2",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "D",
+  "trozos": [
+   {
+    "inicio": 12948,
+    "fin": 12988
+   }
+  ],
+  "duracion": 40,
+  "que_pasa": "El abogado Abe, con la nariz rota, se mira al espejo: \"No me peleaba desde que iba a quinto. Me devuelve la mirada un puto mutante\".",
+  "pareja": null,
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego",
+  "nota": 8.5,
+  "oscuro": "no",
+  "dudas": "12976-12984 presume del culo de su mujer: se puede cortar en 12975.",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "N1_banco",
+  "grupo": "D",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 1613,
+    "fin": 1618.8
+   },
+   {
+    "inicio": 1626,
+    "fin": 1636.5
+   },
+   {
+    "inicio": 1639.5,
+    "fin": 1650.5
+   },
+   {
+    "inicio": 1655.5,
+    "fin": 1669.5
+   },
+   {
+    "inicio": 1674,
+    "fin": 1677.5
+   }
+  ],
+  "duracion": 44.8,
+  "que_pasa": "Atraca un banco de noche. Uno pide seguridad, un guardia le dice que ya no tiene edad para el escondite y otro suplica: «Aún podemos ser panas».",
+  "pareja": null,
+  "musica": "alarma, sin canción",
+  "nota": 8,
+  "oscuro": "no",
+  "dudas": "Hay sangre en el suelo y en la mesa (1630-1669). Quién dice cada frase lo deduzco del subtítulo.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/D_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "D4",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "D",
+  "trozos": [
+   {
+    "inicio": 10050,
+    "fin": 10076
+   }
+  ],
+  "duracion": 26,
+  "que_pasa": "Un tío le estrangula en el carguero y le salva el perro: \"Uf, el perro te ha salvado la puta vida\".",
+  "pareja": null,
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 7.5,
+  "oscuro": "sí",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "N3_abogado",
+  "grupo": "D",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 4704.5,
+    "fin": 4757
+   }
+  ],
+  "duracion": 52.5,
+  "que_pasa": "El abogado les grita por teléfono: «Coged vuestras armas y pegaos un tiro. No, mejor dos».",
+  "pareja": null,
+  "musica": "empieza con algo de rock del juego",
+  "nota": 7,
+  "oscuro": "no",
+  "dudas": "Solo conducen mientras se oye la llamada. Va bien pegado a H5.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/D_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "N4_perdon_coche",
+  "grupo": "D",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 2224.5,
+    "fin": 2245.5
+   }
+  ],
+  "duracion": 21.0,
+  "que_pasa": "Abre un coche con gente dentro: «No sé muy bien qué he hecho, pero lo siento. ¿Podemos irnos, por favor?»",
+  "pareja": null,
+  "musica": "música del juego y sirenas",
+  "nota": 6,
+  "oscuro": "algo",
+  "dudas": "Al que habla casi no se le ve.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/D_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "H3_niko",
+  "grupo": "E",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 7794,
+    "fin": 7804.2
+   },
+   {
+    "inicio": 7820,
+    "fin": 7831.5
+   },
+   {
+    "inicio": 7844,
+    "fin": 7850
+   },
+   {
+    "inicio": 7866.5,
+    "fin": 7873.5
+   },
+   {
+    "inicio": 7882,
+    "fin": 7888
+   },
+   {
+    "inicio": 7925,
+    "fin": 7945
+   }
+  ],
+  "duracion": 60.7,
+  "que_pasa": "Aparece Niko Bellic: «No he matado a nadie desde 2012». Encañona a Giorgio y le da una última oportunidad.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 10,
+  "oscuro": "algo",
+  "dudas": "PROHIBIDO 7805-7819: Giorgio sale desnudo. Vigilar también el cuadro de la pared (7871-7873), con figuras desnudas: desenfocar o recortar. Capítulo 5.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/E_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "E5",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "E",
+  "trozos": [
+   {
+    "inicio": 14104,
+    "fin": 14119
+   },
+   {
+    "inicio": 18220,
+    "fin": 18232
+   },
+   {
+    "inicio": 18235,
+    "fin": 18247
+   },
+   {
+    "inicio": 18284,
+    "fin": 18336
+   },
+   {
+    "inicio": 18403,
+    "fin": 18411
+   },
+   {
+    "inicio": 18560,
+    "fin": 18563
+   }
+  ],
+  "duracion": 102,
+  "que_pasa": "EL FINAL, versión corta para el último capítulo.",
+  "pareja": null,
+  "musica": "Hasta 18336 sin canción. Desde ~18338 empieza la canción de los créditos (parece \"Dogs on the Run\"): SILENCIAR los dos últimos trozos y poner música libre",
+  "nota": 10,
+  "oscuro": "no",
+  "mision": "Guardada como \"El final del camino (74 %)\"; la anterior, \"Abe el Honesto (99 %)\"",
+  "orden": [
+   "14104-14119 la promesa: se acabó la vida criminal, ahora béisbol y deberes del niño",
+   "18220-18232 rodeados en el puente: el trato era solo para ella",
+   "18235-18247 \"Somos un equipo hasta el final\"",
+   "18284-18336 \"Solos tú y yo\", Jason sale con las manos en alto y una pistola en la mano, la policía dispara y mueren los dos",
+   "18403-18411 (sin sonido) una mujer abraza al niño",
+   "18560-18563 (sin sonido) la foto de Jason y Lucía en la casa nueva"
+  ],
+  "dudas": "Lucía se ve ensangrentada en 18315-18326: se puede cortar a 18328 (plano abierto). En 18342 ya salen nombres de créditos.",
+  "mas_corta": [
+   [
+    18235,
+    18247
+   ],
+   [
+    18284,
+    18336
+   ]
+  ],
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "E1",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "E",
+  "trozos": [
+   {
+    "inicio": 14816,
+    "fin": 14856
+   },
+   {
+    "inicio": 14878,
+    "fin": 14893
+   },
+   {
+    "inicio": 14903,
+    "fin": 14922
+   }
+  ],
+  "duracion": 74,
+  "que_pasa": "LA TRAICIÓN. Mientras Lucía juega al billar con Giorgio, a Jason lo detienen y a ella la reducen: \"Alguien tiene que pagar\". El indulto era \"una farsa\".",
+  "pareja": null,
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego",
+  "nota": 9.5,
+  "oscuro": "sí",
+  "planteamiento": "Creen que van a firmar el indulto",
+  "desenlace": "Los dos detenidos",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "H1_muerte_raul",
+  "grupo": "E",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 3849.5,
+    "fin": 3864.5
+   },
+   {
+    "inicio": 3871,
+    "fin": 3877.1
+   },
+   {
+    "inicio": 3884,
+    "fin": 3892.2
+   },
+   {
+    "inicio": 3901,
+    "fin": 3925.5
+   }
+  ],
+  "duracion": 53.8,
+  "que_pasa": "Encuentran a Raúl torturado en su barco. Cuenta quién los ha vendido y les pide que acaben con él. Jason dispara y llega la policía.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "sí",
+  "dudas": "Mucha sangre: riesgo de límite de edad. Misión sin nombre visible, final del capítulo 4.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/E_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "H2_camara_frigorifica",
+  "grupo": "E",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 5596.5,
+    "fin": 5616.5
+   },
+   {
+    "inicio": 5636.5,
+    "fin": 5650
+   },
+   {
+    "inicio": 5672,
+    "fin": 5696
+   },
+   {
+    "inicio": 5702,
+    "fin": 5727.5
+   }
+  ],
+  "duracion": 83.0,
+  "que_pasa": "Giorgio los tiene en una cámara frigorífica, amenaza a Mattia con un cuchillo de carnicero y le da a Jason una pistola. Jason aprieta el gatillo: estaba descargada.",
+  "pareja": null,
+  "musica": "no detectada",
+  "nota": 9,
+  "oscuro": "algo",
+  "dudas": "El gatillo lo aprieta quien juega. Final del capítulo 4.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/E_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "H4_perro_rocco",
+  "grupo": "E",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 8376,
+    "fin": 8383.5
+   },
+   {
+    "inicio": 8426,
+    "fin": 8431.8
+   },
+   {
+    "inicio": 8684.5,
+    "fin": 8702.5
+   },
+   {
+    "inicio": 8744,
+    "fin": 8766
+   }
+  ],
+  "duracion": 53.3,
+  "que_pasa": "Hay que secuestrar al perro antidroga famoso de un crucero. Lucía lo duerme, se lo echa al hombro entre tiros y lo sube al helicóptero.",
+  "pareja": null,
+  "musica": "música de tensión del juego",
+  "nota": 9,
+  "oscuro": "no",
+  "dudas": "De día. En 8382-8383 Lucía va con top deportivo, plano medio. Capítulo 5.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/E_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "E3",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "E",
+  "trozos": [
+   {
+    "inicio": 16962,
+    "fin": 16996
+   },
+   {
+    "inicio": 17228,
+    "fin": 17258
+   },
+   {
+    "inicio": 17452,
+    "fin": 17498
+   }
+  ],
+  "duracion": 110,
+  "que_pasa": "LA VENGANZA. Asaltan en helicóptero el ático de Giorgio; a Jason lo ametrallan en el despacho y Lucía cae con la grúa.",
+  "pareja": null,
+  "musica": "17440-17500 sin canción reconocible en la transcripción; banda sonora del juego; el resto, sin transcribir",
+  "nota": 9,
+  "oscuro": "algo",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "E4",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "E",
+  "trozos": [
+   {
+    "inicio": 17752,
+    "fin": 17770
+   },
+   {
+    "inicio": 17800,
+    "fin": 17814
+   },
+   {
+    "inicio": 17829,
+    "fin": 17862
+   }
+  ],
+  "duracion": 65,
+  "que_pasa": "LA HUIDA. Escapan en deportivo por el edificio en obras y Jason derriba el helicóptero.",
+  "pareja": null,
+  "musica": "sin canción reconocible en la transcripción; banda sonora del juego",
+  "nota": 9,
+  "oscuro": "algo",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "E2",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "grupo": "E",
+  "trozos": [
+   {
+    "inicio": 11210,
+    "fin": 11220
+   },
+   {
+    "inicio": 11232,
+    "fin": 11256
+   },
+   {
+    "inicio": 11266,
+    "fin": 11296
+   }
+  ],
+  "duracion": 64,
+  "que_pasa": "OPERACIÓN BESTIA GLORIOSA. Roban la cocaína a la guardia costera; Vinny, herido, se queda disparando para cubrirles y muere.",
+  "pareja": null,
+  "musica": "no transcrito; no he comprobado la música",
+  "nota": 8.5,
+  "oscuro": "sí",
+  "mision": "Operación Bestia Gloriosa",
+  "origen": "v24_b (otro buscador)"
+ },
+ {
+  "id": "H5_huida_yate",
+  "grupo": "E",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 4062.5,
+    "fin": 4066
+   },
+   {
+    "inicio": 4207,
+    "fin": 4221
+   },
+   {
+    "inicio": 4304,
+    "fin": 4316.5
+   },
+   {
+    "inicio": 4358,
+    "fin": 4391
+   },
+   {
+    "inicio": 4394,
+    "fin": 4403.5
+   }
+  ],
+  "duracion": 72.5,
+  "que_pasa": "Huyen en yate con helicópteros y lanchas detrás, ponen el piloto automático, saltan a una barcaza de basura y la policía persigue el yate vacío.",
+  "pareja": null,
+  "musica": "música de tensión del juego",
+  "nota": 8,
+  "oscuro": "algo",
+  "dudas": "La primera mitad es de noche. Fuera 4391-4394 (plano de cuerpo). Final del capítulo 4.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/E_*.jpg",
+  "origen": "v24_a"
+ },
+ {
+  "id": "H6_cazas",
+  "grupo": "E",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 7484,
+    "fin": 7491.5
+   },
+   {
+    "inicio": 7526,
+    "fin": 7533.5
+   },
+   {
+    "inicio": 7540,
+    "fin": 7571
+   }
+  ],
+  "duracion": 46.0,
+  "que_pasa": "Vuelan la base y derriban dos cazas con un lanzacohetes desde el helicóptero.",
+  "pareja": null,
+  "musica": "música de tensión del juego",
+  "nota": 6,
+  "oscuro": "sí",
+  "dudas": "Muy oscuro y los cazas son puntos: solo si hace falta acción. Capítulo 5.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/mezcla/hojas/E_*.jpg",
+  "origen": "v24_a"
+ }
+]
