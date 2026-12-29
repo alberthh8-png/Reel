@@ -2,6 +2,7 @@
 Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo/APRENDIZAJES_hasta_29dic.md`, sección 11.
 
 ## Esperando a Albert
+- **LARGO DE GTA 6 (pedido el 29 dic):** "recopilación y funny moments… con todo el material… hasta spoilers". Guion en `configs/largo_gta/guion.md` (18:55, hilo "No sé por qué los NPC de GTA 6 me odian tanto"). Falta que elija: hilo, tigre dentro o fuera, y si los capítulos sin su voz los comenta Leónidas o él. Boceto barato en marcha. Drive bloqueado el 29 dic: reintentar el 30, una petición por archivo.
 - **14 vídeos con su sí, programados hasta el 4 ene:** `equipo/PLAN_PUBLICACION.md`. Comentarios fijados: los pone Albert a mano.
 - **Directo de Rocket "1000hrs" (28 dic, Twitch `v2970693230`):** eligió **R1 y R4** (29 dic); el resto, sin respuesta. Tiempos en `configs/vod28/veredicto.json`.
   - Fuera siempre por el límite de contenido (Hugo, 16 años): 6864,4-6866,0, 7766,45-7768,2, desde 8210,9 y 1234-1263, y el nº 35.

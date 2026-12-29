@@ -1,0 +1,1232 @@
+[
+ {
+  "orden": 1,
+  "id": "tigre_dos_intentos",
+  "titulo_trabajo": "El tigre de Dante, dos intentos",
+  "nota": 9,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia/gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 3670.8,
+    "fin": 3684.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 3763.0,
+    "fin": 3777.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 3825.5,
+    "fin": 3853.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 3870.0,
+    "fin": 3877.4
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 3883.5,
+    "fin": 3912.0
+   }
+  ],
+  "duracion": 91.3,
+  "que_pasa": "Se cuelan en la mansión del rapero Dante, ven un tigre suelto y su colega se burla de él. El tigre se come a Jason (ELIMINADO). Segundo intento: le tira comida, corre al ascensor y las puertas se cierran con el tigre viniendo.",
+  "frase_clave": "«Muy bien, gatito…» / «¡Atrás, atrás, atrás!»",
+  "punto_historia": "Capítulo 4 (hacia el 83 % de la partida). Robo de las cintas en la mansión de Dante con Dre'Quan. El nombre de la misión no sale en lo grabado.",
+  "musica": "No",
+  "ya_en_short": "Un corto parecido (tigre «gatito») se montó y Albert lo descartó el 29 dic",
+  "visto_por_albert": "Descartado como clip suelto; aquí va como parte de la misión",
+  "motivo": "Lo mejor de la misión: burla, muerte y desquite.",
+  "dudas": "Oscuro: subir brillo. 3825-3850: Albert ya dijo que no al tigre como clip suelto; preguntarle si lo quiere dentro de la misión.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/tigre_dos_intentos.jpg"
+ },
+ {
+  "orden": 2,
+  "id": "rocky_chavez",
+  "titulo_trabajo": "La caza de Rocky Chávez",
+  "nota": 9,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 662.3,
+    "fin": 673.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 686.0,
+    "fin": 703.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 720.5,
+    "fin": 744.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 747.5,
+    "fin": 755.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 761.0,
+    "fin": 769.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 786.8,
+    "fin": 790.7
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 792.4,
+    "fin": 806.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 810.0,
+    "fin": 827.2
+   }
+  ],
+  "duracion": 102.6,
+  "que_pasa": "Ponen bombas en el laboratorio, Rocky Chávez los tirotea y huye por un túnel, el laboratorio revienta y salen volando al río. Jason lo mata a golpes en el agua y su colega se queda triste porque era su ídolo de los anuncios.",
+  "frase_clave": "«Nunca conozcas a tus ídolos, chaval» / «¿Es que está igual que en los anuncios!»",
+  "punto_historia": "Misión «Spin on This» (nombre leído en la partida guardada, 91 %). Va DESPUÉS del robo del aeropuerto.",
+  "musica": "810-814 tarareo del anuncio (unos 5 s, del propio juego); música de tensión 699-762",
+  "ya_en_short": "No",
+  "visto_por_albert": "Dudoso el 28 dic (solo la explosión)",
+  "motivo": "La mejor misión con desenlace: explosión, muerte y remate cómico.",
+  "dudas": "Muy oscuro en el río (740-806). El túnel negro (703-720) y la rueda de armas ya están fuera.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/rocky_chavez.jpg",
+  "final_de_la_historia": "El mejor cierre del capítulo de historia."
+ },
+ {
+  "orden": 3,
+  "id": "coche_inmortal",
+  "titulo_trabajo": "El coche que no se muere",
+  "nota": 9,
+  "encaja": "npc",
+  "capitulo_sugerido": "Choques",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 84.5,
+    "fin": 109.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 284.8,
+    "fin": 294.4
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 451.5,
+    "fin": 460.8
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 478.7,
+    "fin": 483.4
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 541.0,
+    "fin": 574.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 588.0,
+    "fin": 593.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 624.5,
+    "fin": 631.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 922.4,
+    "fin": 930.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 939.6,
+    "fin": 943.0
+   }
+  ],
+  "duracion": 104.3,
+  "que_pasa": "Va bien por la autopista, se estampa, el policía le da cinco segundos y se larga. Se cae de un puente, lo endereza con una furgoneta, vuelca otra vez, discute con un señor mayor y acaba en el taller.",
+  "frase_clave": "«¡Tienes cinco putos segundos antes de que te espose!» / «¡Joder, le has hecho mierda el coche!»",
+  "punto_historia": "No comprobado en qué misión cae (mundo abierto)",
+  "musica": "535-541 y 581-637: canciones cantadas en la radio, más de 5 s. RIESGO de derechos; 280-300 es locutor",
+  "ya_en_short": "SI: choque (88-95) y taller (923,6-930,9) en gta6_choque_y_garaje; caída (287-292) en gta6_npc_me_odian",
+  "visto_por_albert": "SÍ (4+12, 28 y 29 dic)",
+  "motivo": "Su favorito («me gustan mucho»), aquí entero.",
+  "dudas": "El 28 dic avisamos de 8 cortes. Le pega a un señor mayor negro (565-570). En 929,4-930 empieza a salir el menú del taller: recortar o cortar en 929,3.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/coche_inmortal.jpg",
+  "arranque_mas_bestia": {
+   "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+   "inicio": 91.5,
+   "fin": 98.5,
+   "duracion": 7.0,
+   "por_que": "Va tranquilo, se salta la mediana él solo y se come un coche de frente, con la cámara lenta del juego. Prueba en 7 s que la culpa es suya.",
+   "ojo": "El choque ya sale en gta6_choque_y_garaje. Si se usa al principio, no repetirlo entero en su capítulo."
+  }
+ },
+ {
+  "orden": 4,
+  "id": "carrera",
+  "titulo_trabajo": "Mi carrera promedio, entera",
+  "nota": 9,
+  "encaja": "npc",
+  "capitulo_sugerido": "Choques",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1179.0,
+    "fin": 1187.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1193.7,
+    "fin": 1200.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1217.1,
+    "fin": 1233.9
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1244.5,
+    "fin": 1256.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1261.5,
+    "fin": 1267.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1296.0,
+    "fin": 1312.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1323.3,
+    "fin": 1328.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1331.5,
+    "fin": 1344.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1365.0,
+    "fin": 1373.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1393.5,
+    "fin": 1406.9
+   }
+  ],
+  "duracion": 104.4,
+  "que_pasa": "Se apunta a una carrera, los rivales se ríen de él, vuelca, pasa por encima de uno, queda 2.º y Yago mira el coche destrozado.",
+  "frase_clave": "«Tiene pinta de que chocaste bastante antes, tío»",
+  "punto_historia": "Carrera urbana con Yago (prueba secundaria, cartel «SHORELINE»)",
+  "musica": "No detectada",
+  "ya_en_short": "SI: 1217-1341 en gta6_carrera_subtitulos",
+  "visto_por_albert": "SÍ («está perfecto», 29 dic)",
+  "motivo": "Al corto le faltaban el planteamiento y el remate; aquí están.",
+  "dudas": "1193,7-1199,9 lleva la ficha del coche en pantalla. El cartel «2.ª posición» (1342-1343,5) es el desenlace.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/carrera.jpg"
+ },
+ {
+  "orden": 5,
+  "id": "huida_patinete_azotea",
+  "titulo_trabajo": "Huye en patinete, toma el sol y se mata",
+  "nota": 9,
+  "encaja": "npc",
+  "capitulo_sugerido": "Policía",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7164.0,
+    "fin": 7183.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7208.7,
+    "fin": 7212.95
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7214.0,
+    "fin": 7223.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7224.5,
+    "fin": 7231.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7242.5,
+    "fin": 7250.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7312.0,
+    "fin": 7320.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7336.5,
+    "fin": 7345.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7486.5,
+    "fin": 7491.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7524.0,
+    "fin": 7530.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7610.0,
+    "fin": 7618.0
+   }
+  ],
+  "duracion": 82.8,
+  "que_pasa": "La policía lo tira en la playa, huye en patinete llevándose a media acera, desarma a un agente, se tumba al sol en una azotea y se cae él solo.",
+  "frase_clave": "Radio: «una polla de ballena en un mar de pollas de gamba» (7172-7182, en inglés)",
+  "punto_historia": "No comprobado en qué misión cae (mundo abierto)",
+  "musica": "SÍ: 7486-7618 reguetón cantado, más de 5 s. QUITAR ESE SONIDO: letra sexual y derechos. El estribillo «desde los dieciséis, desde chamaquita» (límite de menores) cae en 7508-7524 y 7587-7602, justo FUERA de los trozos: no alargarlos con ese sonido. 7164-7231 es locutor",
+  "ya_en_short": "SI: patinete (7208,7-7230,4) y azotea (7168-7617) en gta6_porrazo_patinete y gta6_huye_sol_azotea",
+  "visto_por_albert": "SÍ (azotea, 28 dic; patinete, 29 dic)",
+  "motivo": "Historia con remate, de día y con color.",
+  "dudas": "La letra la da Scribe, no la he oído. Menú (7213) y hojas (7223,4-7224,4) ya fuera.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/huida_patinete_azotea.jpg",
+  "arranque_alternativo": {
+   "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+   "inicio": 7168.5,
+   "fin": 7173.5,
+   "duracion": 5.0,
+   "por_que": "Un coche de policía sale de la nada y lo atropella en la playa."
+  },
+  "mejor_final": {
+   "trozos": [
+    {
+     "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+     "inicio": 7524.0,
+     "fin": 7530.5
+    },
+    {
+     "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+     "inicio": 7610.0,
+     "fin": 7618.0
+    }
+   ],
+   "duracion": 14.5,
+   "por_que": "Después de toda la gente que le odia, el que lo mata es él mismo. ELIMINADO sale en 7617,5.",
+   "ojo": "Va como remate después de la historia, sin la música de la radio (letra sexual y derechos). Entonces hay que quitarlo de su capítulo."
+  }
+ },
+ {
+  "orden": 6,
+  "id": "motel_recepcionista",
+  "titulo_trabajo": "El recepcionista del motel",
+  "nota": 8,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia/gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 336.0,
+    "fin": 343.8
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 353.5,
+    "fin": 360.6
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 366.0,
+    "fin": 386.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 408.9,
+    "fin": 426.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 500.2,
+    "fin": 533.6
+   }
+  ],
+  "duracion": 85.7,
+  "que_pasa": "Jason busca el laboratorio mientras oye por teléfono cómo su colega Tyrone marea al recepcionista de un motel falso. Entra, dispara al lado y suelta la llave.",
+  "frase_clave": "«¿A quién? ¿A un bigfoot?»",
+  "punto_historia": "Misión «Spin on This» (nombre leído en la partida guardada, 91 %). Va DESPUÉS del robo del aeropuerto.",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "Dudoso el 28 dic",
+  "motivo": "Insultos seguidos, tiro y final claro; planteamiento de la caza de Rocky.",
+  "dudas": "Va justo antes de rocky_chavez. 366-426 es Jason andando a oscuras: aguanta por el diálogo.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/motel_recepcionista.jpg"
+ },
+ {
+  "orden": 7,
+  "id": "huida_mansion",
+  "titulo_trabajo": "A tiros por la mansión hasta la lancha",
+  "nota": 8,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4562.0,
+    "fin": 4588.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4596.5,
+    "fin": 4606.9
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4612.5,
+    "fin": 4622.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4628.5,
+    "fin": 4642.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4655.5,
+    "fin": 4676.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4688.0,
+    "fin": 4700.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4721.0,
+    "fin": 4724.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4729.0,
+    "fin": 4744.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4746.0,
+    "fin": 4751.5
+   }
+  ],
+  "duracion": 117.2,
+  "que_pasa": "Llega la seguridad, salen a tiros por la casa, los guardias los persiguen, saltan al agua y huyen en la lancha con helicóptero detrás.",
+  "frase_clave": "«¡Recuerda: eres un puto tigre!» / «El puto Dante tiene en su casa todo un ejército»",
+  "punto_historia": "Capítulo 4 (hacia el 83 % de la partida). Robo de las cintas en la mansión de Dante con Dre'Quan. El nombre de la misión no sale en lo grabado.",
+  "musica": "Música de tensión del juego, sin letra",
+  "ya_en_short": "No",
+  "visto_por_albert": "No visto por Albert",
+  "motivo": "La acción más larga de lo grabado.",
+  "dudas": "Oscuro. 119 s: se puede bajar a 80 quitando 4596,5-4622,5. No se ve cómo pierden a la policía (acaba bajo el agua).",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/huida_mansion.jpg"
+ },
+ {
+  "orden": 8,
+  "id": "piedra_papel_tijera",
+  "titulo_trabajo": "La misión más rara: piedra, papel o tijera",
+  "nota": 8,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4008.7,
+    "fin": 4021.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4022.4,
+    "fin": 4024.4
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4030.6,
+    "fin": 4033.6
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4368.3,
+    "fin": 4371.9
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4381.2,
+    "fin": 4386.4
+   }
+  ],
+  "duracion": 26.4,
+  "que_pasa": "Hay que meter una llave muy rara en la pared y se la juegan a piedra, papel o tijera. Se abre la sala secreta.",
+  "frase_clave": "«Mira, tío, ¿a suertes? Venga, piedra, papel o tijera»",
+  "punto_historia": "Capítulo 4 (hacia el 83 % de la partida). Robo de las cintas en la mansión de Dante con Dre'Quan. El nombre de la misión no sale en lo grabado.",
+  "musica": "No",
+  "ya_en_short": "SI: gta6_mision_mas_rara",
+  "visto_por_albert": "SÍ (29 dic)",
+  "motivo": "Ya aprobado y con título suyo.",
+  "dudas": "OBLIGATORIO desenfocar mural (desnudos) y estantería (juguetes) como en preparar_mision_rara.py. 4381,2-4386,4 es nuevo y limpio.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/piedra_papel_tijera.jpg"
+ },
+ {
+  "orden": 9,
+  "id": "cintas_de_dante",
+  "titulo_trabajo": "Las cintas secretas de Dante",
+  "nota": 8,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4388.0,
+    "fin": 4393.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4453.0,
+    "fin": 4534.8
+   }
+  ],
+  "duracion": 87.0,
+  "que_pasa": "Encuentran los vídeos: otro artista le planta cara a Dante, él cuenta seis coches de policía en su casa y los agentes lo saludan como si nada. En las cámaras aparece más seguridad.",
+  "frase_clave": "«Seis coches de polis en mi puta casa» / «Tiene a policías untados»",
+  "punto_historia": "Capítulo 4 (hacia el 83 % de la partida). Robo de las cintas en la mansión de Dante con Dre'Quan. El nombre de la misión no sale en lo grabado.",
+  "musica": "Voces de fiesta; no detectada",
+  "ya_en_short": "No",
+  "visto_por_albert": "No visto por Albert",
+  "motivo": "Explica por qué era importante el robo y deja el peligro servido.",
+  "dudas": "Se nombran «orgías» (adultos, solo hablado). La primera cinta (4394-4452, insinuaciones a otro hombre) la dejo fuera.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/cintas_de_dante.jpg"
+ },
+ {
+  "orden": 10,
+  "id": "hijo_de_raul",
+  "titulo_trabajo": "Raúl habla de su hijo",
+  "nota": 8,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5765.9,
+    "fin": 5779.8
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5782.4,
+    "fin": 5799.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5801.5,
+    "fin": 5838.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5840.8,
+    "fin": 5863.0
+   }
+  ],
+  "duracion": 89.4,
+  "que_pasa": "Mientras llenan bolsas de dinero falso, Raúl cuenta que su hijo robó una bici con nueve años y que prefirió apartarse de su vida.",
+  "frase_clave": "«Si eres como yo y quieres a alguien de verdad, te mantienes al margen»",
+  "punto_historia": "Capítulo 4, preparativos del robo del aeropuerto, después de la mansión de Dante. El nombre de la misión no sale en lo grabado.",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "No visto por Albert",
+  "motivo": "El momento más serio; da peso entre tanta locura.",
+  "dudas": "Casi todo es charla llenando bolsas. Mejor pegado a lucia_manana, que lo contesta.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/hijo_de_raul.jpg"
+ },
+ {
+  "orden": 11,
+  "id": "oficina_repartidor",
+  "titulo_trabajo": "El repartidor que se cuela en la oficina",
+  "nota": 8,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia/gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 1127.0,
+    "fin": 1140.6
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 1198.8,
+    "fin": 1231.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 1235.2,
+    "fin": 1240.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 1250.0,
+    "fin": 1258.7
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 1262.7,
+    "fin": 1269.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 1271.0,
+    "fin": 1309.5
+   }
+  ],
+  "duracion": 104.9,
+  "que_pasa": "Lo atropellan yendo en bici, entra con un pedido falso, el pendrive falla, salta la alarma y el jefe sermonea a los empleados.",
+  "frase_clave": "«¡No jodas! Oye, ya casi he llegado» / «Desde allí os veré escribir correos mientras pongo mis pies en alto»",
+  "punto_historia": "Capítulo 4, misión «Método de entrega» (nombre leído en el menú de pausa). Prepara el robo del aeropuerto.",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "El atropello suelto se rechazó el 28 dic (repartidor)",
+  "motivo": "Objetivo claro, todo de día y con diálogos absurdos.",
+  "dudas": "105 s. Si se quita 1127-1140,6 quedan 91. No se ve el pendrive terminando (1339-1346).",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/oficina_repartidor.jpg"
+ },
+ {
+  "orden": 12,
+  "id": "playa_cocoteo",
+  "titulo_trabajo": "Cascos, playa y pelea contra todos",
+  "nota": 8,
+  "encaja": "npc",
+  "capitulo_sugerido": "Peleas",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6804.95,
+    "fin": 6807.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6816.9,
+    "fin": 6821.4
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6940.5,
+    "fin": 6962.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6972.35,
+    "fin": 6984.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6999.5,
+    "fin": 7010.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7012.0,
+    "fin": 7017.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7030.0,
+    "fin": 7037.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7046.3,
+    "fin": 7050.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 7059.0,
+    "fin": 7066.0
+   }
+  ],
+  "duracion": 74.2,
+  "que_pasa": "Se pone Cocoteo FM, llega a un grupo que está tan tranquilo y acaba a puñetazos con todos.",
+  "frase_clave": "«Dais mucha pena, ¿lo sabíais?»",
+  "punto_historia": "No comprobado en qué misión cae (mundo abierto)",
+  "musica": "SÍ: Cocoteo FM cantada 6972-7066 casi seguida. RIESGO de derechos",
+  "ya_en_short": "SI: gta6_playa_cocoteo",
+  "visto_por_albert": "SÍ (G10, 29 dic)",
+  "motivo": "Aprobado; aquí con el final de la pelea (7059-7066).",
+  "dudas": "6804,9-6806 y 6816,9-6819 son menús a pantalla completa: en el corto iban con zoom. Un blanco contra un grupo casi todo negro.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/playa_cocoteo.jpg"
+ },
+ {
+  "orden": 13,
+  "id": "senadora",
+  "titulo_trabajo": "La senadora Camila Fuentes",
+  "nota": 7,
+  "encaja": "lucia",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 2838.5,
+    "fin": 2883.9
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 2885.2,
+    "fin": 2897.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 2940.6,
+    "fin": 2972.0
+   }
+  ],
+  "duracion": 88.9,
+  "que_pasa": "Abren el disco duro robado: es un vídeo comprometedor de una senadora. Raúl quiere subastarlo y Jason la confundía con la cantante.",
+  "frase_clave": "«Pensé que te referías a la cantante, no a la política.» «Son la misma persona.»",
+  "punto_historia": "Capítulo 4, misión «Monitoreo» (nombre leído en el menú de pausa). Prepara el robo del aeropuerto.",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "No visto por Albert",
+  "motivo": "Giro grande de la historia con un chiste que lo remata.",
+  "dudas": "El vídeo es insinuante pero va vestida (mirado a tamaño grande en 2854 y 2866,5).",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/senadora.jpg"
+ },
+ {
+  "orden": 14,
+  "id": "omar_topo_dron",
+  "titulo_trabajo": "El topo del aeropuerto y el dron",
+  "nota": 7,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia/gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 2726.6,
+    "fin": 2769.9
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 2776.0,
+    "fin": 2799.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 2809.5,
+    "fin": 2816.5
+   }
+  ],
+  "duracion": 73.3,
+  "que_pasa": "Por cámaras ocultas ven cómo obligan a Omar, jefe de equipajes, a ser su topo. Se ríen de los matones, los pillan y sacan el dron por el balcón.",
+  "frase_clave": "«¿Quién mejor que yo, no? Seré vuestro… topo» / «¿Qué coño hace un dron aquí dentro?»",
+  "punto_historia": "Capítulo 4, misión «Monitoreo» (nombre leído en el menú de pausa). Prepara el robo del aeropuerto.",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "El dron suelto se rechazó el 28 dic",
+  "motivo": "Con el contexto delante, la huida del dron ya se entiende.",
+  "dudas": "Imagen de cámara espía borrosa. Omar sin camiseta y sentado; su desnudo (2676-2692 y 2712) está FUERA. 43 s de plano casi fijo.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/omar_topo_dron.jpg"
+ },
+ {
+  "orden": 15,
+  "id": "historias_de_pete",
+  "titulo_trabajo": "Las batallitas de Pete",
+  "nota": 7,
+  "encaja": "caos",
+  "capitulo_sugerido": "Libre",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1746.6,
+    "fin": 1777.8
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 1873.5,
+    "fin": 1906.8
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 1607.2,
+    "fin": 1634.8
+   }
+  ],
+  "duracion": 92.1,
+  "que_pasa": "Por radio, Pete cuenta lo de Rusty, que fumigaba desnudo, y lo de salir en pelotas de una redada; después avisa de no probar la mercancía y la avioneta se estrella.",
+  "frase_clave": "«Murió igual que vivió: encocado, en bolas, echando pesticida por las casas»",
+  "punto_historia": "Encargos de avioneta con Pete (secundarios)",
+  "musica": "No detectada",
+  "ya_en_short": "No",
+  "visto_por_albert": "La avioneta suelta se rechazó el 28 dic",
+  "motivo": "Tres chistes y un porrazo final.",
+  "dudas": "Mezcla dos vuelos (n3 y n2): cambia el avión y la luz. Scribe falló en 1873-1906; ahí la frase sale del subtítulo del juego.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/historias_de_pete.jpg"
+ },
+ {
+  "orden": 16,
+  "id": "altavoz",
+  "titulo_trabajo": "Le roba el altavoz",
+  "nota": 7,
+  "encaja": "npc",
+  "capitulo_sugerido": "Peleas",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6735.0,
+    "fin": 6750.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6754.6,
+    "fin": 6783.2
+   }
+  ],
+  "duracion": 43.9,
+  "que_pasa": "Le quita el altavoz a uno que toma el sol y este le monta una bronca enorme. Jason ni se inmuta.",
+  "frase_clave": "«¿Cuál es el tuyo? ¡Porque parece que es reventarme el día!» / «Me resbala»",
+  "punto_historia": "No comprobado en qué misión cae (mundo abierto)",
+  "musica": "Suena algo de fondo del altavoz; Scribe no detecta canción: escuchar",
+  "ya_en_short": "No",
+  "visto_por_albert": "Dudoso el 28 dic",
+  "motivo": "Causa, bronca y remate en 44 s, a plena luz.",
+  "dudas": "Charla con lenguaje sexual fuerte (adultos).",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/altavoz.jpg"
+ },
+ {
+  "orden": 17,
+  "id": "pelea_familia_playa",
+  "titulo_trabajo": "Otro día de mierda en la playa",
+  "nota": 7,
+  "encaja": "npc",
+  "capitulo_sugerido": "Peleas",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6624.0,
+    "fin": 6648.2
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6651.5,
+    "fin": 6658.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6662.0,
+    "fin": 6667.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6690.8,
+    "fin": 6711.5
+   }
+  ],
+  "duracion": 56.7,
+  "que_pasa": "Saluda a un grupo de cuatro, lo mandan a paseo, pelea con todos y la que queda llama a la policía.",
+  "frase_clave": "«Anda, ahí estáis, con todo listo para vivir otro día de mierda»",
+  "punto_historia": "No comprobado en qué misión cae (mundo abierto)",
+  "musica": "No detectada",
+  "ya_en_short": "No",
+  "visto_por_albert": "Nuevo",
+  "motivo": "Provocación, pelea y consecuencia.",
+  "dudas": "Pega también a una mujer (6698-6706): que lo vea Albert. Fuera el tramo con «suicídate» (hacia 6680-6686).",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/pelea_familia_playa.jpg"
+ },
+ {
+  "orden": 18,
+  "id": "becario",
+  "titulo_trabajo": "El becario de Dante",
+  "nota": 7,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia/gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 3327.8,
+    "fin": 3350.7
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 3405.0,
+    "fin": 3412.4
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 3445.0,
+    "fin": 3483.0
+   }
+  ],
+  "duracion": 68.3,
+  "que_pasa": "Se burlan de Dre'Quan porque fue becario de Dante; en el coche Jason le tira de la lengua y acaba confesando qué le dijo.",
+  "frase_clave": "«Sí, de becario. ¡Un becario hace muchas cosas!» / «Pues suerte»",
+  "punto_historia": "Capítulo 4 (hacia el 83 % de la partida). Robo de las cintas en la mansión de Dante con Dre'Quan. El nombre de la misión no sale en lo grabado.",
+  "musica": "3327-3350 música de discoteca de fondo; escuchar",
+  "ya_en_short": "No",
+  "visto_por_albert": "No visto por Albert",
+  "motivo": "Presenta a Dante y al colega antes del robo.",
+  "dudas": "45 s son coche de noche con charla. Chistes sexuales hablados (adultos). Fondo con bailarinas con poca ropa.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/becario.jpg"
+ },
+ {
+  "orden": 19,
+  "id": "pasaportes_plan",
+  "titulo_trabajo": "Los pasaportes y el plan del aeropuerto",
+  "nota": 7,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5629.8,
+    "fin": 5682.4
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5727.2,
+    "fin": 5765.9
+   }
+  ],
+  "duracion": 91.3,
+  "que_pasa": "Raúl le da a Jason pasaportes falsos para empezar de cero y le explica el cambiazo de bolsas con dinero falso.",
+  "frase_clave": "«Va a saber perfectamente quién se la ha colado y no va a poder hacer nada. Jaque mate»",
+  "punto_historia": "Capítulo 4, preparativos del robo del aeropuerto, después de la mansión de Dante. El nombre de la misión no sale en lo grabado.",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "No visto por Albert",
+  "motivo": "Hace falta para entender hijo_de_raul y lucia_manana.",
+  "dudas": "91 s; se puede bajar a 60 dejando solo 5629,8-5658,8 y 5727,2-5758,4.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/pasaportes_plan.jpg"
+ },
+ {
+  "orden": 20,
+  "id": "lucia_manana",
+  "titulo_trabajo": "Lucía no se fía de Raúl",
+  "nota": 7,
+  "encaja": "lucia",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5897.5,
+    "fin": 5909.8
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5911.3,
+    "fin": 5972.5
+   }
+  ],
+  "duracion": 73.5,
+  "que_pasa": "Lucía ve los pasaportes, Jason le cuenta lo del hijo de Raúl y ella lo desmonta.",
+  "frase_clave": "«Es un manipulador, Jay» / «Vas a ser un gran padre»",
+  "punto_historia": "Capítulo 4, preparativos del robo del aeropuerto, después de la mansión de Dante. El nombre de la misión no sale en lo grabado.",
+  "musica": "5971-5980 empieza música: cortar en 5972,5",
+  "ya_en_short": "No",
+  "visto_por_albert": "No visto por Albert",
+  "motivo": "Contesta a hijo_de_raul y deja la duda sobre Raúl.",
+  "dudas": "Lucía en ropa interior. He sacado el plano de espaldas en tanga (5909,8-5911,3): dejar su sonido seguido. Aun así, que lo mire el crítico.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/lucia_manana.jpg"
+ },
+ {
+  "orden": 21,
+  "id": "npc_me_odian",
+  "titulo_trabajo": "Yo conduciendo",
+  "nota": 7,
+  "encaja": "npc",
+  "capitulo_sugerido": "Choques",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 110.2,
+    "fin": 112.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 124.1,
+    "fin": 126.9
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 141.9,
+    "fin": 143.9
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 146.1,
+    "fin": 148.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 164.7,
+    "fin": 167.1
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+    "inicio": 253.4,
+    "fin": 256.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 1699.5,
+    "fin": 1705.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 6418.5,
+    "fin": 6428.0
+   }
+  ],
+  "duracion": 29.5,
+  "que_pasa": "Seguidilla de golpes con el tráfico, con dos nuevos.",
+  "frase_clave": "«¡Ay, Dios! ¿Por qué me haces esto?»",
+  "punto_historia": "No comprobado en qué misión cae (mundo abierto)",
+  "musica": "No detectada",
+  "ya_en_short": "SI: los seis primeros trozos en gta6_npc_me_odian",
+  "visto_por_albert": "SÍ los seis primeros (29 dic); los dos últimos, nuevos",
+  "motivo": "Sirve de arranque o de transición.",
+  "dudas": "No tiene planteamiento: es montaje. Los coches que vuelan (125-127 y 143) pueden parecer un bug.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/npc_me_odian.jpg"
+ },
+ {
+  "orden": 22,
+  "id": "entrega_cintas",
+  "titulo_trabajo": "¿Qué cintas?",
+  "nota": 6,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "historia",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4812.0,
+    "fin": 4839.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4840.0,
+    "fin": 4859.5
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 4863.5,
+    "fin": 4869.5
+   }
+  ],
+  "duracion": 52.5,
+  "que_pasa": "Entregan lo robado y la chica finge no saber de qué cintas hablan; les paga y Dre'Quan lo celebra.",
+  "frase_clave": "«¿Qué cintas? Demos de las Dimez, ¿no?»",
+  "punto_historia": "Capítulo 4 (hacia el 83 % de la partida). Robo de las cintas en la mansión de Dante con Dre'Quan. El nombre de la misión no sale en lo grabado.",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "No visto por Albert",
+  "motivo": "Cierra la misión de la mansión, de día.",
+  "dudas": "Sin la misión delante no se entiende.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/entrega_cintas.jpg"
+ },
+ {
+  "orden": 23,
+  "id": "esconder_cuerpo",
+  "titulo_trabajo": "Escondiendo al guardia",
+  "nota": 6,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 3605.5,
+    "fin": 3635.0
+   }
+  ],
+  "duracion": 29.5,
+  "que_pasa": "Tumban a un guardia, lo cargan y discuten sobre cómo esconderlo.",
+  "frase_clave": "«Tu puto cadáver voy a esconder. Ponla en el armario, cojones»",
+  "punto_historia": "Capítulo 4 (hacia el 83 % de la partida). Robo de las cintas en la mansión de Dante con Dre'Quan. El nombre de la misión no sale en lo grabado.",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "Nuevo",
+  "motivo": "Chiste corto con remate para arrancar la mansión.",
+  "dudas": "Oscuro y con tinte verde.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/esconder_cuerpo.jpg"
+ },
+ {
+  "orden": 24,
+  "id": "robo_camion",
+  "titulo_trabajo": "Roba el camión del catering",
+  "nota": 6,
+  "encaja": "npc",
+  "capitulo_sugerido": "Choques",
+  "tipo": "historia",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5402.0,
+    "fin": 5419.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5421.5,
+    "fin": 5434.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5445.5,
+    "fin": 5463.0
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5474.0,
+    "fin": 5480.0
+   }
+  ],
+  "duracion": 53.0,
+  "que_pasa": "Aterriza en helicóptero, salta la valla, tumba a un trabajador y se lleva el camión chocando con todo.",
+  "frase_clave": "«A ver, anormal, ¿llamo a seguridad?»",
+  "punto_historia": "Capítulo 4, preparativos del robo del aeropuerto, después de la mansión de Dante. El nombre de la misión no sale en lo grabado.",
+  "musica": "No detectada (Scribe apenas da nada)",
+  "ya_en_short": "No",
+  "visto_por_albert": "Nuevo",
+  "motivo": "Es el camión del plan del aeropuerto.",
+  "dudas": "No se ve la entrega. Golpes flojos.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/robo_camion.jpg"
+ },
+ {
+  "orden": 25,
+  "id": "cisco_ligando",
+  "titulo_trabajo": "Cisco ligando desde el coche",
+  "nota": 5,
+  "encaja": "caos",
+  "capitulo_sugerido": "Historia (último capítulo)",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 2159.6,
+    "fin": 2219.0
+   }
+  ],
+  "duracion": 59.4,
+  "que_pasa": "Siguen con el dron a Cisco, que intenta ligar en plena calle y se lleva un corte.",
+  "frase_clave": "«Así hablo, así como, así bailo y así follo»",
+  "punto_historia": "Capítulo 4, misión «Monitoreo» (nombre leído en el menú de pausa). Prepara el robo del aeropuerto.",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "Nuevo",
+  "motivo": "Los diálogos son buenos.",
+  "dudas": "La imagen es floja: dron lejos y a la gente no se la ve. Solo con subtítulos grandes.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/cisco_ligando.jpg"
+ },
+ {
+  "orden": 26,
+  "id": "manos_pistolas",
+  "titulo_trabajo": "Manos Pistolas",
+  "nota": 5,
+  "encaja": "caos",
+  "capitulo_sugerido": "Libre",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+    "inicio": 1861.4,
+    "fin": 1885.4
+   }
+  ],
+  "duracion": 24.0,
+  "que_pasa": "Pete cuenta por qué a un piloto le llamaban Manos Pistolas.",
+  "frase_clave": "«A él no le parecía gracioso, pero, macho, lo era»",
+  "punto_historia": "Encargos de avioneta con Pete (secundarios)",
+  "musica": "No detectada",
+  "ya_en_short": "No",
+  "visto_por_albert": "«Quitar» el 28 dic",
+  "motivo": "De repuesto para historias_de_pete.",
+  "dudas": "Solo hablan.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/manos_pistolas.jpg"
+ },
+ {
+  "orden": 27,
+  "id": "laboratorio",
+  "titulo_trabajo": "Revienta el laboratorio",
+  "nota": 4,
+  "encaja": "npc",
+  "capitulo_sugerido": "Peleas",
+  "tipo": "gracioso",
+  "trozos": [
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5245.0,
+    "fin": 5250.3
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5252.0,
+    "fin": 5267.1
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5268.6,
+    "fin": 5273.8
+   },
+   {
+    "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+    "inicio": 5275.4,
+    "fin": 5278.5
+   }
+  ],
+  "duracion": 28.7,
+  "que_pasa": "Un guardia lo echa, lo tumba, abre la persiana, dispara y se va mientras arde.",
+  "frase_clave": "«Pero ¿qué coño intentas? ¿Entrar hasta el fondo? Lárgate»",
+  "punto_historia": "No comprobado en qué misión cae (secundario)",
+  "musica": "No",
+  "ya_en_short": "No",
+  "visto_por_albert": "Dudoso el 28 dic",
+  "motivo": "Relleno corto con principio y fin.",
+  "dudas": "La explosión casi no se ve: solo fuego dentro.",
+  "hoja": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/local/hojas/laboratorio.jpg"
+ }
+]

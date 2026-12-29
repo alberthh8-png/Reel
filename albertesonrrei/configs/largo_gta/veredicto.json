@@ -1,0 +1,987 @@
+{
+ "candidatos": {
+  "F01": {
+   "titulo": "La caja fuerte y los ciclistas",
+   "monton": "si",
+   "motivo": "Aprobado por él (\"Perfecto\"). Culpa suya clarísima y remate del ciclista a remolque. Oscuro y con carteles quemados del montaje viejo",
+   "uso": [
+    "12. Los ciclistas",
+    "12. Los ciclistas",
+    "12. Los ciclistas"
+   ]
+  },
+  "F02": {
+   "titulo": "Jason es inmortal",
+   "monton": "si",
+   "motivo": "Sorpresa de verdad y él riéndose. Hay que quitar el paseo del medio",
+   "uso": [
+    "13. Lucía está soltera",
+    "13. Lucía está soltera"
+   ]
+  },
+  "F05": {
+   "titulo": "Robo una excavadora",
+   "monton": "si",
+   "motivo": "Su oficio y su cara de felicidad. De día, claro, y acaba detenido",
+   "uso": [
+    "4. Un fontanero con una excavadora",
+    "4. Un fontanero con una excavadora",
+    "4. Un fontanero con una excavadora"
+   ]
+  },
+  "F07": {
+   "titulo": "Atraco con lanzagranadas y viene el ejercito",
+   "monton": "si",
+   "motivo": "Sube sin parar: banco, cinco estrellas, ejército y explosión. Se ve bien",
+   "uso": [
+    "9. Atraco un banco con un lanzagranadas",
+    "9. Atraco un banco con un lanzagranadas",
+    "9. Atraco un banco con un lanzagranadas",
+    "9. Atraco un banco con un lanzagranadas"
+   ]
+  },
+  "F08": {
+   "titulo": "El abogado del contenedor",
+   "monton": "si",
+   "motivo": "El único NPC que le quiere: el contraste del hilo. Muy oscuro, así que corto",
+   "uso": [
+    "7. El único que me quiere vive en un contenedor",
+    "7. El único que me quiere vive en un contenedor"
+   ]
+  },
+  "F10": {
+   "titulo": "Asi se paran las obras",
+   "monton": "si",
+   "motivo": "Remate redondo (\"así se paran las obras\") y se entiende en 2 segundos",
+   "uso": [
+    "11. Así se paran las obras"
+   ]
+  },
+  "F11": {
+   "titulo": "El coche que no dura nada",
+   "monton": "si",
+   "motivo": "El SWAT al abrirse el ascensor es muy bueno. Suplente: ya hay dos capítulos de coches"
+  },
+  "F13": {
+   "titulo": "Me siento a su lado y se lia",
+   "monton": "si",
+   "motivo": "Inédito, de día y es el hilo en estado puro",
+   "uso": [
+    "1. Aún no he hecho nada",
+    "1. Aún no he hecho nada",
+    "1. Aún no he hecho nada"
+   ]
+  },
+  "F14": {
+   "titulo": "No me dejan robarle el coche al vecino",
+   "monton": "si",
+   "motivo": "Inédito casi entero: idea, golpe y vecino mirándole mal",
+   "uso": [
+    "2. El coche del vecino",
+    "2. El coche del vecino",
+    "2. El coche del vecino"
+   ]
+  },
+  "F19": {
+   "titulo": "Abandono a Lucia en la azotea",
+   "monton": "si",
+   "motivo": "Planteamiento necesario de F02. Recortado",
+   "uso": [
+    "13. Lucía está soltera",
+    "13. Lucía está soltera",
+    "13. Lucía está soltera"
+   ]
+  },
+  "F28": {
+   "titulo": "Tiro a la señora por la barandilla",
+   "monton": "si",
+   "motivo": "Inédito, corto, bestia y con risa de verdad. Cortar antes de 4159",
+   "uso": [
+    "6. Perdón, señora"
+   ]
+  },
+  "F27": {
+   "titulo": "Me rechazan en un videojuego",
+   "monton": "si",
+   "motivo": "\"Me acaban de rechazar en un juego\": presenta el hilo. SOLO con el corte: fuera 3828-3843 (chiste de Tekashi ligando con las chicas)",
+   "uso": [
+    "1. Aún no he hecho nada",
+    "1. Aún no he hecho nada"
+   ]
+  },
+  "F03": {
+   "titulo": "Cazo un pavo huyendo de la policia",
+   "monton": "si",
+   "motivo": "Claro, absurdo y con remate. Suplente"
+  },
+  "F23": {
+   "titulo": "Largo de aqui o llamo a la poli",
+   "monton": "si",
+   "motivo": "El operario tiene razón y él se pasa. De día. Suplente (los subtítulos del juego son pequeños)"
+  },
+  "F16": {
+   "titulo": "Quiero comprobar una cosita (la cisterna)",
+   "monton": "si",
+   "motivo": "Causa y efecto en 20 segundos. Suplente: de noche; cortar en 5936"
+  },
+  "coche_inmortal": {
+   "titulo": "El coche que no se muere",
+   "monton": "si",
+   "motivo": "Su favorito. El choque abre el vídeo y el resto es capítulo",
+   "uso": [
+    "Arranque",
+    "10. El coche del principio",
+    "10. El coche del principio",
+    "10. El coche del principio",
+    "10. El coche del principio",
+    "10. El coche del principio",
+    "10. El coche del principio",
+    "10. El coche del principio"
+   ]
+  },
+  "carrera": {
+   "titulo": "Mi carrera promedio, entera",
+   "monton": "si",
+   "motivo": "\"Está perfecto\". Aquí con planteamiento y remate",
+   "uso": [
+    "5. Mi carrera promedio",
+    "5. Mi carrera promedio",
+    "5. Mi carrera promedio",
+    "5. Mi carrera promedio",
+    "5. Mi carrera promedio",
+    "5. Mi carrera promedio",
+    "5. Mi carrera promedio"
+   ]
+  },
+  "huida_patinete_azotea": {
+   "titulo": "Huye en patinete, toma el sol y se mata",
+   "monton": "si",
+   "motivo": "De día, con color y aprobado. Partido en dos: huida y remate final. Fuera la música",
+   "uso": [
+    "8. La policía contra un patinete",
+    "8. La policía contra un patinete",
+    "8. La policía contra un patinete",
+    "8. La policía contra un patinete",
+    "8. La policía contra un patinete",
+    "8. La policía contra un patinete",
+    "8. La policía contra un patinete",
+    "Remate. El que más me odia soy yo",
+    "Remate. El que más me odia soy yo"
+   ]
+  },
+  "altavoz": {
+   "titulo": "Le roba el altavoz",
+   "monton": "si",
+   "motivo": "De día, causa y bronca en 44 segundos. Inédito",
+   "uso": [
+    "3. Le robo el altavoz",
+    "3. Le robo el altavoz"
+   ]
+  },
+  "piedra_papel_tijera": {
+   "titulo": "La misión más rara: piedra, papel o tijera",
+   "monton": "si",
+   "motivo": "Aprobado, con título suyo. Desenfocar mural y estantería",
+   "uso": [
+    "14. La misión más rara que he hecho (SPOILERS)",
+    "14. La misión más rara que he hecho (SPOILERS)",
+    "14. La misión más rara que he hecho (SPOILERS)",
+    "14. La misión más rara que he hecho (SPOILERS)",
+    "14. La misión más rara que he hecho (SPOILERS)"
+   ]
+  },
+  "huida_mansion": {
+   "titulo": "A tiros por la mansión hasta la lancha",
+   "monton": "si",
+   "motivo": "La acción más larga y sin publicar. Oscura: subir brillo y bajar a 75 segundos",
+   "uso": [
+    "14. La misión más rara que he hecho (SPOILERS)",
+    "14. La misión más rara que he hecho (SPOILERS)",
+    "14. La misión más rara que he hecho (SPOILERS)",
+    "14. La misión más rara que he hecho (SPOILERS)",
+    "14. La misión más rara que he hecho (SPOILERS)",
+    "14. La misión más rara que he hecho (SPOILERS)"
+   ]
+  },
+  "rocky_chavez": {
+   "titulo": "La caza de Rocky Chávez",
+   "monton": "si",
+   "motivo": "La mejor misión con desenlace. Muy oscura en el río: recortada",
+   "uso": [
+    "15. Nunca conozcas a tus ídolos (SPOILERS)",
+    "15. Nunca conozcas a tus ídolos (SPOILERS)",
+    "15. Nunca conozcas a tus ídolos (SPOILERS)",
+    "15. Nunca conozcas a tus ídolos (SPOILERS)",
+    "15. Nunca conozcas a tus ídolos (SPOILERS)",
+    "15. Nunca conozcas a tus ídolos (SPOILERS)"
+   ]
+  },
+  "motel_recepcionista": {
+   "titulo": "El recepcionista del motel",
+   "monton": "si",
+   "motivo": "Solo 500,2-533,6 (tiro y llave): plantea a Rocky. El resto es andar a oscuras",
+   "uso": [
+    "15. Nunca conozcas a tus ídolos (SPOILERS)"
+   ]
+  },
+  "tigre_dos_intentos": {
+   "titulo": "El tigre de Dante, dos intentos",
+   "monton": "duda",
+   "motivo": "Lo descartó suelto. Dentro de la mansión da muerte y desquite, pero decide él. Oscuro"
+  },
+  "F04": {
+   "titulo": "Robo el Fenix y gran fuga",
+   "monton": "duda",
+   "motivo": "Bien hilada, pero dos calidades mezcladas y mucho andar"
+  },
+  "F06": {
+   "titulo": "Me llevo un vater con la excavadora",
+   "monton": "duda",
+   "motivo": "El váter hace gracia, pero es de noche y se ve pequeño. Repite excavadora"
+  },
+  "F09": {
+   "titulo": "La persecucion de los Porsche",
+   "monton": "duda",
+   "motivo": "Historia completa, pero es sobre todo conducir y ya está muy vista"
+  },
+  "F12": {
+   "titulo": "El caza derribado",
+   "monton": "duda",
+   "motivo": "El zoom al chat tapa el golpe"
+  },
+  "F15": {
+   "titulo": "La moto contra el poste",
+   "monton": "duda",
+   "motivo": "Golpe seco e inédito, pero de noche. Otra muerte más"
+  },
+  "F17": {
+   "titulo": "Me cuelo en una fiesta en helicoptero",
+   "monton": "duda",
+   "motivo": "Muy oscuro: casi no se ve la terraza"
+  },
+  "F18": {
+   "titulo": "El borracho con cervezas",
+   "monton": "duda",
+   "motivo": "\"No he hecho nada\" encaja, pero es correr por la calle y sin remate"
+  },
+  "F21": {
+   "titulo": "La piramide de coches",
+   "monton": "duda",
+   "motivo": "Buena venganza, pero lenta y repite excavadora"
+  },
+  "F22": {
+   "titulo": "Me encuentro a Bigfoot",
+   "monton": "duda",
+   "motivo": "A Bigfoot casi no se le ve y el final es flojo"
+  },
+  "F24": {
+   "titulo": "No me dan si salto",
+   "monton": "duda",
+   "motivo": "Chulería y castigo, pero oscuro y rojo"
+  },
+  "F25": {
+   "titulo": "El prologo: Lucia atraca",
+   "monton": "duda",
+   "motivo": "Presenta a Lucía, pero es casi todo cinemática"
+  },
+  "F26": {
+   "titulo": "He matado a tu perro",
+   "monton": "duda",
+   "motivo": "Humor negro del hilo, pero muy oscuro y es un perro"
+  },
+  "F29": {
+   "titulo": "¿Tú quién eres, Mike Tyson?",
+   "monton": "duda",
+   "motivo": "Corta y clara, pero es otra pelea en un pasillo oscuro"
+  },
+  "playa_cocoteo": {
+   "titulo": "Cascos, playa y pelea contra todos",
+   "monton": "duda",
+   "motivo": "Aprobado, pero la canción suena casi todo el rato y repite pelea y playa"
+  },
+  "pelea_familia_playa": {
+   "titulo": "Otro día de mierda en la playa",
+   "monton": "duda",
+   "motivo": "Encaja y es de día; pega también a una mujer. Tercera pelea si entra"
+  },
+  "npc_me_odian": {
+   "titulo": "Yo conduciendo",
+   "monton": "duda",
+   "motivo": "Montaje sin historia: útil para el narrador del principio"
+  },
+  "oficina_repartidor": {
+   "titulo": "El repartidor que se cuela en la oficina",
+   "monton": "duda",
+   "motivo": "De día y con objetivo, pero largo y dialogado. Ya rechazó el atropello"
+  },
+  "cintas_de_dante": {
+   "titulo": "Las cintas secretas de Dante",
+   "monton": "duda",
+   "motivo": "Explica el robo, pero son 80 segundos mirando una pantalla"
+  },
+  "historias_de_pete": {
+   "titulo": "Las batallitas de Pete",
+   "monton": "duda",
+   "motivo": "Los chistes son buenos; la imagen es volar recto. Ya rechazó la avioneta"
+  },
+  "F20": {
+   "titulo": "Voy a comerme esa nube",
+   "monton": "quitaria",
+   "motivo": "Bonito, pero no tiene gracia ni pega con la idea"
+  },
+  "F30": {
+   "titulo": "Le tiro una cerveza a un desconocido",
+   "monton": "quitaria",
+   "motivo": "Casi negro: el lanzamiento no se ve"
+  },
+  "hijo_de_raul": {
+   "titulo": "Raúl habla de su hijo",
+   "monton": "quitaria",
+   "motivo": "Llenar bolsas hablando. Serio y sin gracia"
+  },
+  "pasaportes_plan": {
+   "titulo": "Los pasaportes y el plan del aeropuerto",
+   "monton": "quitaria",
+   "motivo": "Explicación de un plan que luego no enseñamos"
+  },
+  "lucia_manana": {
+   "titulo": "Lucía no se fía de Raúl",
+   "monton": "quitaria",
+   "motivo": "Lucía en ropa interior casi todo el rato, con un primer plano de cadera (5965-5967). Solo diálogo"
+  },
+  "senadora": {
+   "titulo": "La senadora Camila Fuentes",
+   "monton": "quitaria",
+   "motivo": "Vídeo insinuante en pantalla y luego conducir hablando"
+  },
+  "omar_topo_dron": {
+   "titulo": "El topo del aeropuerto y el dron",
+   "monton": "quitaria",
+   "motivo": "43 segundos de cámara fija borrosa. Ya rechazó el dron y a Omar"
+  },
+  "becario": {
+   "titulo": "El becario de Dante",
+   "monton": "quitaria",
+   "motivo": "Coche de noche y charla con chistes sexuales; fondo con bailarinas"
+  },
+  "entrega_cintas": {
+   "titulo": "¿Qué cintas?",
+   "monton": "quitaria",
+   "motivo": "No se entiende sin la misión entera"
+  },
+  "esconder_cuerpo": {
+   "titulo": "Escondiendo al guardia",
+   "monton": "quitaria",
+   "motivo": "Muy oscuro y verde; el chiste se oye, no se ve"
+  },
+  "robo_camion": {
+   "titulo": "Roba el camión del catering",
+   "monton": "quitaria",
+   "motivo": "Golpes flojos y sin entrega"
+  },
+  "cisco_ligando": {
+   "titulo": "Cisco ligando desde el coche",
+   "monton": "quitaria",
+   "motivo": "No se ve a la gente: dron lejos"
+  },
+  "manos_pistolas": {
+   "titulo": "Manos Pistolas",
+   "monton": "quitaria",
+   "motivo": "Solo hablan, y ya era \"quitar\""
+  },
+  "laboratorio": {
+   "titulo": "Revienta el laboratorio",
+   "monton": "quitaria",
+   "motivo": "La explosión casi no se ve"
+  }
+ },
+ "guion": [
+  {
+   "orden": 0,
+   "capitulo": "Arranque",
+   "tipo": "—",
+   "inicio": 0,
+   "material_s": 7.0,
+   "extra_s": 15,
+   "total_s": 22.0,
+   "trozos": [
+    {
+     "id": "coche_inmortal",
+     "desde": 91.5,
+     "hasta": 98.5
+    }
+   ],
+   "por_que": "Choque de frente que se busca él solo (7 s). Después, narrador con la idea antes del segundo 15, sobre golpes rápidos de npc_me_odian"
+  },
+  {
+   "orden": 1,
+   "capitulo": "1. Aún no he hecho nada",
+   "tipo": "voz",
+   "inicio": 22.0,
+   "material_s": 102.5,
+   "extra_s": 2,
+   "total_s": 104.5,
+   "trozos": [
+    {
+     "id": "F27",
+     "desde": 3816,
+     "hasta": 3828
+    },
+    {
+     "id": "F27",
+     "desde": 3843,
+     "hasta": 3861.5
+    },
+    {
+     "id": "F13",
+     "desde": 3947,
+     "hasta": 3985
+    },
+    {
+     "id": "F13",
+     "desde": 4000,
+     "hasta": 4024
+    },
+    {
+     "id": "F13",
+     "desde": 4041,
+     "hasta": 4051
+    }
+   ],
+   "por_que": "Dice la idea con su voz: lo rechazan solo por estar ahí. A continuación se la gana"
+  },
+  {
+   "orden": 2,
+   "capitulo": "2. El coche del vecino",
+   "tipo": "voz",
+   "inicio": 126.5,
+   "material_s": 62,
+   "extra_s": 2,
+   "total_s": 64,
+   "trozos": [
+    {
+     "id": "F14",
+     "desde": 3247,
+     "hasta": 3261
+    },
+    {
+     "id": "F14",
+     "desde": 3302,
+     "hasta": 3319
+    },
+    {
+     "id": "F14",
+     "desde": 3326,
+     "hasta": 3357
+    }
+   ],
+   "por_que": "Primera prueba clara: culpa suya y vecino mirándole mal"
+  },
+  {
+   "orden": 3,
+   "capitulo": "3. Le robo el altavoz",
+   "tipo": "grabacion",
+   "inicio": 190.5,
+   "material_s": 43.9,
+   "extra_s": 6,
+   "total_s": 49.9,
+   "trozos": [
+    {
+     "id": "altavoz",
+     "desde": 6735,
+     "hasta": 6750.3
+    },
+    {
+     "id": "altavoz",
+     "desde": 6754.6,
+     "hasta": 6783.2
+    }
+   ],
+   "por_que": "Primera sin voz: corta, de día y la bronca la pone el NPC"
+  },
+  {
+   "orden": 4,
+   "capitulo": "4. Un fontanero con una excavadora",
+   "tipo": "voz",
+   "inicio": 240.4,
+   "material_s": 79,
+   "extra_s": 2,
+   "total_s": 81,
+   "trozos": [
+    {
+     "id": "F05",
+     "desde": 5606,
+     "hasta": 5645
+    },
+    {
+     "id": "F05",
+     "desde": 5754,
+     "hasta": 5782
+    },
+    {
+     "id": "F05",
+     "desde": 5849,
+     "hasta": 5861
+    }
+   ],
+   "por_que": "Sube la escala: de molestar a uno a aplastar patrullas"
+  },
+  {
+   "orden": 5,
+   "capitulo": "5. Mi carrera promedio",
+   "tipo": "grabacion",
+   "inicio": 321.4,
+   "material_s": 71.8,
+   "extra_s": 6,
+   "total_s": 77.8,
+   "trozos": [
+    {
+     "id": "carrera",
+     "desde": 1179,
+     "hasta": 1187.2
+    },
+    {
+     "id": "carrera",
+     "desde": 1217.1,
+     "hasta": 1233.9
+    },
+    {
+     "id": "carrera",
+     "desde": 1244.5,
+     "hasta": 1256.3
+    },
+    {
+     "id": "carrera",
+     "desde": 1261.5,
+     "hasta": 1267
+    },
+    {
+     "id": "carrera",
+     "desde": 1305,
+     "hasta": 1312.5
+    },
+    {
+     "id": "carrera",
+     "desde": 1331.5,
+     "hasta": 1344
+    },
+    {
+     "id": "carrera",
+     "desde": 1393.5,
+     "hasta": 1403
+    }
+   ],
+   "por_que": "Cambio total de ritmo. Título suyo"
+  },
+  {
+   "orden": 6,
+   "capitulo": "6. Perdón, señora",
+   "tipo": "voz",
+   "inicio": 399.2,
+   "material_s": 31,
+   "extra_s": 2,
+   "total_s": 33,
+   "trozos": [
+    {
+     "id": "F28",
+     "desde": 4127,
+     "hasta": 4158
+    }
+   ],
+   "por_que": "Golpe corto para despertar a los seis minutos"
+  },
+  {
+   "orden": 7,
+   "capitulo": "7. El único que me quiere vive en un contenedor",
+   "tipo": "voz",
+   "inicio": 432.2,
+   "material_s": 42,
+   "extra_s": 2,
+   "total_s": 44,
+   "trozos": [
+    {
+     "id": "F08",
+     "desde": 854,
+     "hasta": 884
+    },
+    {
+     "id": "F08",
+     "desde": 907,
+     "hasta": 919
+    }
+   ],
+   "por_que": "Respiro y contraste: el único NPC que le ayuda"
+  },
+  {
+   "orden": 8,
+   "capitulo": "8. La policía contra un patinete",
+   "tipo": "grabacion",
+   "inicio": 476.2,
+   "material_s": 60.2,
+   "extra_s": 6,
+   "total_s": 66.2,
+   "trozos": [
+    {
+     "id": "huida_patinete_azotea",
+     "desde": 7164,
+     "hasta": 7183
+    },
+    {
+     "id": "huida_patinete_azotea",
+     "desde": 7208.7,
+     "hasta": 7212.95
+    },
+    {
+     "id": "huida_patinete_azotea",
+     "desde": 7214,
+     "hasta": 7223.3
+    },
+    {
+     "id": "huida_patinete_azotea",
+     "desde": 7224.5,
+     "hasta": 7231
+    },
+    {
+     "id": "huida_patinete_azotea",
+     "desde": 7242.5,
+     "hasta": 7250
+    },
+    {
+     "id": "huida_patinete_azotea",
+     "desde": 7336.5,
+     "hasta": 7345.2
+    },
+    {
+     "id": "huida_patinete_azotea",
+     "desde": 7486.5,
+     "hasta": 7491.5
+    }
+   ],
+   "por_que": "Se va a tomar el sol tan tranquilo: deja plantado el final del vídeo"
+  },
+  {
+   "orden": 9,
+   "capitulo": "9. Atraco un banco con un lanzagranadas",
+   "tipo": "voz",
+   "inicio": 542.4,
+   "material_s": 70.8,
+   "extra_s": 2,
+   "total_s": 72.8,
+   "trozos": [
+    {
+     "id": "F07",
+     "desde": 581,
+     "hasta": 600
+    },
+    {
+     "id": "F07",
+     "desde": 606,
+     "hasta": 618
+    },
+    {
+     "id": "F07",
+     "desde": 626,
+     "hasta": 641
+    },
+    {
+     "id": "F07",
+     "desde": 672,
+     "hasta": 696.8
+    }
+   ],
+   "por_que": "Mitad del vídeo: lo más bestia con su voz"
+  },
+  {
+   "orden": 10,
+   "capitulo": "10. El coche del principio",
+   "tipo": "grabacion",
+   "inicio": 615.2,
+   "material_s": 68.8,
+   "extra_s": 6,
+   "total_s": 74.8,
+   "trozos": [
+    {
+     "id": "coche_inmortal",
+     "desde": 98.5,
+     "hasta": 109.2
+    },
+    {
+     "id": "coche_inmortal",
+     "desde": 284.8,
+     "hasta": 294.4
+    },
+    {
+     "id": "coche_inmortal",
+     "desde": 478.7,
+     "hasta": 483.4
+    },
+    {
+     "id": "coche_inmortal",
+     "desde": 541,
+     "hasta": 551
+    },
+    {
+     "id": "coche_inmortal",
+     "desde": 551,
+     "hasta": 574.5
+    },
+    {
+     "id": "coche_inmortal",
+     "desde": 922.4,
+     "hasta": 929.3
+    },
+    {
+     "id": "coche_inmortal",
+     "desde": 939.6,
+     "hasta": 943
+    }
+   ],
+   "por_que": "Continúa el choque del arranque: no se repite, se retoma"
+  },
+  {
+   "orden": 11,
+   "capitulo": "11. Así se paran las obras",
+   "tipo": "voz",
+   "inicio": 690.0,
+   "material_s": 33,
+   "extra_s": 2,
+   "total_s": 35,
+   "trozos": [
+    {
+     "id": "F10",
+     "desde": 1510,
+     "hasta": 1543
+    }
+   ],
+   "por_que": "Corto y con remate antes del tramo gordo"
+  },
+  {
+   "orden": 12,
+   "capitulo": "12. Los ciclistas",
+   "tipo": "voz",
+   "inicio": 725.0,
+   "material_s": 64,
+   "extra_s": 2,
+   "total_s": 66,
+   "trozos": [
+    {
+     "id": "F01",
+     "desde": 704,
+     "hasta": 722
+    },
+    {
+     "id": "F01",
+     "desde": 738,
+     "hasta": 756
+    },
+    {
+     "id": "F01",
+     "desde": 778,
+     "hasta": 806
+    }
+   ],
+   "por_que": "Su mejor prueba en contra"
+  },
+  {
+   "orden": 13,
+   "capitulo": "13. Lucía está soltera",
+   "tipo": "voz",
+   "inicio": 791.0,
+   "material_s": 101.5,
+   "extra_s": 2,
+   "total_s": 103.5,
+   "trozos": [
+    {
+     "id": "F19",
+     "desde": 1354,
+     "hasta": 1362
+    },
+    {
+     "id": "F19",
+     "desde": 1370,
+     "hasta": 1388
+    },
+    {
+     "id": "F19",
+     "desde": 1399,
+     "hasta": 1424
+    },
+    {
+     "id": "F02",
+     "desde": 1431,
+     "hasta": 1436
+    },
+    {
+     "id": "F02",
+     "desde": 1450,
+     "hasta": 1495.5
+    }
+   ],
+   "por_que": "La abandona, Jason muere y resucita. Presenta a los dos antes de la historia"
+  },
+  {
+   "orden": 14,
+   "capitulo": "14. La misión más rara que he hecho (SPOILERS)",
+   "tipo": "grabacion",
+   "inicio": 894.5,
+   "material_s": 101.2,
+   "extra_s": 6,
+   "total_s": 107.2,
+   "trozos": [
+    {
+     "id": "piedra_papel_tijera",
+     "desde": 4008.7,
+     "hasta": 4021.3
+    },
+    {
+     "id": "piedra_papel_tijera",
+     "desde": 4022.4,
+     "hasta": 4024.4
+    },
+    {
+     "id": "piedra_papel_tijera",
+     "desde": 4030.6,
+     "hasta": 4033.6
+    },
+    {
+     "id": "piedra_papel_tijera",
+     "desde": 4368.3,
+     "hasta": 4371.9
+    },
+    {
+     "id": "piedra_papel_tijera",
+     "desde": 4381.2,
+     "hasta": 4386.4
+    },
+    {
+     "id": "huida_mansion",
+     "desde": 4570,
+     "hasta": 4588
+    },
+    {
+     "id": "huida_mansion",
+     "desde": 4628.5,
+     "hasta": 4642
+    },
+    {
+     "id": "huida_mansion",
+     "desde": 4664,
+     "hasta": 4676.5
+    },
+    {
+     "id": "huida_mansion",
+     "desde": 4688,
+     "hasta": 4700
+    },
+    {
+     "id": "huida_mansion",
+     "desde": 4721,
+     "hasta": 4724.5
+    },
+    {
+     "id": "huida_mansion",
+     "desde": 4729,
+     "hasta": 4744.3
+    }
+   ],
+   "por_que": "La mansión de Dante: risa y luego tiros. Aquí entraría el tigre"
+  },
+  {
+   "orden": 15,
+   "capitulo": "15. Nunca conozcas a tus ídolos (SPOILERS)",
+   "tipo": "grabacion",
+   "inicio": 1001.7,
+   "material_s": 102.9,
+   "extra_s": 6,
+   "total_s": 108.9,
+   "trozos": [
+    {
+     "id": "motel_recepcionista",
+     "desde": 500.2,
+     "hasta": 533.6
+    },
+    {
+     "id": "rocky_chavez",
+     "desde": 686,
+     "hasta": 703
+    },
+    {
+     "id": "rocky_chavez",
+     "desde": 720.5,
+     "hasta": 739
+    },
+    {
+     "id": "rocky_chavez",
+     "desde": 747.5,
+     "hasta": 755.2
+    },
+    {
+     "id": "rocky_chavez",
+     "desde": 761,
+     "hasta": 769.3
+    },
+    {
+     "id": "rocky_chavez",
+     "desde": 786.8,
+     "hasta": 790.7
+    },
+    {
+     "id": "rocky_chavez",
+     "desde": 792.4,
+     "hasta": 806.5
+    }
+   ],
+   "por_que": "Lo gordo de la historia: explosión, persecución y muerte de Rocky"
+  },
+  {
+   "orden": 16,
+   "capitulo": "Remate. El que más me odia soy yo",
+   "tipo": "grabacion",
+   "inicio": 1110.6,
+   "material_s": 14.5,
+   "extra_s": 2,
+   "total_s": 16.5,
+   "trozos": [
+    {
+     "id": "huida_patinete_azotea",
+     "desde": 7524,
+     "hasta": 7530.5
+    },
+    {
+     "id": "huida_patinete_azotea",
+     "desde": 7610,
+     "hasta": 7618
+    }
+   ],
+   "por_que": "Vuelve al sol del capítulo 8 y se cae él solo"
+  },
+  {
+   "orden": 17,
+   "capitulo": "Cierre",
+   "tipo": "—",
+   "inicio": 1127.1,
+   "material_s": 0,
+   "extra_s": 8,
+   "total_s": 8,
+   "trozos": [],
+   "por_que": "Tarjeta de suscripción y narrador"
+  }
+ ],
+ "total": "18:55",
+ "opcional": {
+  "id": "tigre_dos_intentos",
+  "va_en": "al empezar el 14",
+  "trozos": [
+   [
+    3825.5,
+    3853.5
+   ],
+   [
+    3883.5,
+    3912
+   ]
+  ],
+  "suma_s": 56.5,
+  "nota": "Solo si Albert dice que sí. Por orden de la misión va ANTES de piedra, papel o tijera"
+ }
+}

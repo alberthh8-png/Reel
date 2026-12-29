@@ -38,3 +38,4 @@ Lo leen los agentes que bajan, transcriben o renderizan. Lo propio de cada ofici
 
 ## Lecciones de los compañeros
 - 🌱 29 dic · de `buscador`: `--download-sections` puede empezar 10 s antes de lo pedido. Compara el reloj del partido antes de apuntar segundos.
+- 🌱 29 dic · de `buscador`: en Drive, una sola petición normal por archivo y, si responde, dejar que baje entero. Cortar muchas descargas los bloquea todos.

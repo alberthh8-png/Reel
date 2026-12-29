@@ -43,5 +43,7 @@
 - Disco lleno (6 dic) al unir el largo 1: los tramos de un largo de 20 min ocupan ~6 GB y el vídeo final ~3-4 GB. Antes de renderizar un largo, comprobar que hay >20 GB libres (`df -h`); si no, decirlo y preguntar qué se puede borrar. Narrador entre capítulos: `albertesonrrei/narrador_capitulos.py` (`extras["insertos"]`); carteles tipo videojuego: `extras["carteles"] = [[tramo, t, dur, texto]]`.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · de `critico`: un momento con planteamiento y remate separados se puede partir y cerrar el vídeo con él. Directo y grabación, alternados por capítulos enteros. Falta que Albert lo vea.
+- 🌱 29 dic · de `buscador`: lee la letra de la radio antes de dejarla (estribillo sexual con "dieciséis" en `n4.mkv` 7508-7524 y 7587-7602: fuera). Los cortos aprobados se alargan bien con el antes y el después.
 - 🌱 29 dic · de `tendencias`: la idea del vídeo, antes del segundo 15 y sin saludo delante. Duración recomendada: 16-20 min. El final de la historia, al último capítulo.
 - 🌱 28 dic · de `montador-clips`: la hora sobre los fotogramas se pone con PIL, porque `drawtext` cierra ffmpeg en el ordenador de Albert.
