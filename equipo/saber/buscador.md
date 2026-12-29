@@ -29,5 +29,7 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- ✅ 29 dic · de Albert: "solo con los fotogramas no te sé decir muy bien". Los candidatos se le enseñan **en vídeo**: cortes en bruto a 480p, con su número arriba y juntos por montones (51 momentos, ~2 min de máquina).
+- 🌱 29 dic · del coordinador: al sacar fotogramas con `fps=1/N`, la hora sale adelantada hasta N segundos. Usar `select` con `prev_selected_t`.
 - 🌱 28 dic · de `critico`: Albert eligió golpes e historias al volante, y tiró encargos y misiones sueltas (repartidor, avioneta, dron, Omar).
 - 🌱 29 dic · de `lanzador`: Rocket con el chat de voz (rabia y colega tranquilo) hizo 49,5 K y 12,9 K en Instagram. Busca esas charlas.

@@ -18,6 +18,8 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 28 dic | GTA en crudo: taxi que atropella (1), vuelta de campana (2), tigre (3), "cinco segundos y se larga" (4) | "Me gustan mucho", sobre todo el 4: "quiero que se vea bien la hostia, como queda el coche doblado" |
 | 28 dic | El coche que no se muere (12), unido al 4 | Quiere ver la historia: conduzco bien → acabo horrible → cómo llega el coche al mecánico |
 | 28 dic | Los 6 clips montados en crudo (taxi, vuelta, tigre, coche 4+12, azotea, pelea) | "Me gustan todos", a la primera. Encuadre que sigue la acción, zoom a la frase y cámara lenta solo en el golpe |
+| 29 dic | Eligió, viendo los cortes en movimiento: R1 y R4 (Rocket) y G10, G17, G19, G21, G22+G23 y G27 (GTA) | Del G17: "me gusta mucho". **Casi todos los de GTA estaban en "duda" o "quitar"**: el crítico fue demasiado duro |
+| 29 dic | Choque (4+12), versión corta | "5 segundos del coche conduciendo", el choque, su cámara lenta, corte y entrar al garaje reventado |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
