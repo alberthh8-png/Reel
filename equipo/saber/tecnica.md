@@ -39,3 +39,4 @@ Lo leen los agentes que bajan, transcriben o renderizan. Lo propio de cada ofici
 ## Lecciones de los compañeros
 - 🌱 29 dic · de `buscador`: `--download-sections` puede empezar 10 s antes de lo pedido. Compara el reloj del partido antes de apuntar segundos.
 - 🌱 29 dic · de `buscador`: en Drive, una sola petición normal por archivo y, si responde, dejar que baje entero. Cortar muchas descargas los bloquea todos.
+- 🌱 29 dic · del director: **música original con ElevenLabs** (plan Creator: uso en redes incluido y sin citar; no vale para cine, tele ni radio). `POST https://api.elevenlabs.io/v1/music` con `prompt`, `music_length_ms` (3000-600000), `model_id: music_v2_5` y `force_instrumental: true`; devuelve el mp3. ~900 créditos/min, tope 62 min al mes. En el texto, nunca nombres de artistas ni canciones.
