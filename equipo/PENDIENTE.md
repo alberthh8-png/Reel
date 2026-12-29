@@ -2,8 +2,8 @@
 Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo/APRENDIZAJES_hasta_29dic.md`, sección 11.
 
 ## Esperando a Albert
-- **LARGO DE GTA 6 · ⏸️ PARADO por Albert (29 dic) hasta ver los vídeos bloqueados.** Quiere "una mezcla con lo mejor de todos los estilos: muertes, choques, cosas graciosas con los npc, comparaciones de lucia vida tranquila vs la vida de jason toda loca". Con spoilers, **sin el tigre**. Propuesta: Lucía y Jason como hilo entre bloques.
-  - **Faltan** (los copia él a `C:\Albert\Grabaciones`, o se reintenta Drive el 30 dic con UNA petición por archivo): `2026-12-24 00-01-43`, `2026-12-19 15-36-09`, `13-30-03`, `12-44-27` y `2026-12-17 01-51-09`. Preguntado si conserva las del 9, 11, 12 y 16 dic, que ya no están en Drive.
+- **LARGO DE GTA 6 · ▶️ retomado el 29 dic.** Quiere "una mezcla con lo mejor de todos los estilos: muertes, choques, cosas graciosas con los npc, comparaciones de lucia vida tranquila vs la vida de jason toda loca". Con spoilers, **sin el tigre**. Propuesta: Lucía y Jason como hilo entre bloques.
+  - **Vídeos:** Albert bajó a su Escritorio (`C:\Users\katia\OneDrive\Escritorio`) `2026-12-24 00-01-43.mkv` (5 h 13 min, llega al final de la historia) y los dos del 23, que ya teníamos. Siguen en Drive, bloqueados: los tres del 19 (12-44-27, 13-30-03, 15-36-09) y `2026-12-17 01-51-09`. Las del 9, 11, 12 y 16 no aparecen en Drive.
   - **Al retomar:** `buscador` ve lo nuevo y busca Lucía tranquila con pareja de Jason, muertes y choques; `critico` rehace el guion (base: `configs/largo_gta/`); `montador-largo` hace el boceto barato. Los dos se pararon a medias (`scratchpad/largo_gta/mezcla` y `boceto`).
 - **14 vídeos con su sí, programados hasta el 4 ene:** `equipo/PLAN_PUBLICACION.md`. Comentarios fijados: los pone Albert a mano.
 - **Directo de Rocket "1000hrs" (28 dic, Twitch `v2970693230`):** eligió **R1 y R4** (29 dic); el resto, sin respuesta. Tiempos en `configs/vod28/veredicto.json`.
@@ -19,6 +19,5 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
 - **Subtítulos y TikTok:** Albert mira a Pepe en el móvil (29 dic, 16:30) y dice si la descripción tapa los subtítulos. Si es así, corregir los siguientes antes de que salgan.
 
 ## Por hacer
-- **Grabación `2026-12-24 00-01-43.mkv`** (`1081o0wuvkVACyLE9HknJRkijOc4yBfdl`, 29.417.861.182 bytes, 5 h 13 min): Drive la bloquea. Reintentar, o que la copie en un USB.
 - **Largo de Rocket del 20 dic** ("ME HAGO 20 PARTIDAS…"): el logo toca el marco, y la música, solo en algunos momentos y sin el anuncio del remix. El original no se subió a Drive. Se rehace con `configs/vod20/preparar_largo.py`.
 - **Faltan vídeos desde el 5 ene:** 16 para llegar al 12 ene (2 al día).
