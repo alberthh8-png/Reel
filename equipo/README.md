@@ -14,12 +14,14 @@ Los agentes están en `.claude/agents/`. Albert habla solo con Claude (el coordi
 | `supervisor` | Última revisión de todo antes de entregar |
 | `lanzador` | Comprobación final, subir a las redes y medir → `RESULTADOS.md` |
 
-`CRITERIO.md` es la memoria del equipo: cuanto más explique Albert por qué sí o por qué no, mejor eligen.
+`CRITERIO.md` guarda el gusto de Albert: cuanto más explique por qué sí o por qué no, mejor eligen.
+
+**Cada agente tiene su cuaderno en `saber/`** y, al acabar, deja lecciones para los demás. Las normas están en `../APRENDIZAJES.md` y si mejoran o no se ve en `PROGRESO.md`.
 
 ## El bucle (Albert, 29 dic)
 `tendencias` → `buscador` → `critico` → **Albert elige** → montadores → `critico` → `supervisor` → **Albert da el sí** → `lanzador` sube y mide (1 h, 24 h, 3 días, 7 días) → `RESULTADOS.md` → vuelta a `tendencias`.
 
-Un vídeo es una pista; tres parecidos, una lección, que pasa a `CRITERIO.md`. El gusto de Albert manda sobre los datos.
+Un vídeo es una pista; tres parecidos, una lección. El gusto de Albert manda sobre los datos.
 
 ## Qué le tienen que pedir a Albert
 | Agente | Necesita su sí para | Puede hacer solo |

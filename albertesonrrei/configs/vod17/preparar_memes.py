@@ -4,7 +4,7 @@ congelados con golpe de zoom, cámara lenta y sonidos famosos (vine boom, bruh, 
 todo generado (ElevenLabs sound-generation y /v1/music; las webs de memes están bloqueadas en el entorno).
 
 Uso:  CRUDO_RAIZ=carpeta_con_h0.mkv_h1.mkv_c1-c5.mp4  python3 preparar_memes.py SFX_DIR [lucia|cond]
-SFX_DIR: boom, bruh, scratch, trauma, ko, lento, aura (.mp3) y musica_lucia.mp3 / musica_cond.mp3 (ver APRENDIZAJES.md).
+SFX_DIR: boom, bruh, scratch, trauma, ko, lento, aura (.mp3) y musica_lucia.mp3 / musica_cond.mp3 (ver equipo/archivo/APRENDIZAJES_hasta_29dic.md).
 Prompts (ElevenLabs /v1/sound-generation, prompt_influence 0.8): boom "Vine boom meme sound effect: a single very deep
 heavy bass thud with a short reverb tail" 1,5 s · bruh "A man saying the word 'bruh' in a low, flat, disappointed voice,
 internet meme sound" 1,2 s · scratch "Vinyl record scratch, abrupt rewind scratch meme sound" 1 s · trauma "Sudden heavy

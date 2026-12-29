@@ -1,0 +1,46 @@
+# Cuaderno de `montador-largo`
+
+## Reglas vigentes
+- **Un solo largo por directo**, de un juego, de **20-25 min con lo mejor de todo el directo**.
+- **Empieza el NARRADOR** (Leónidas, `YKrm0N1EAM9Bw27j8kuD`, con insultos) contando "los planes del Alberte" sobre cortes rápidos, con el juego sin la voz de Albert, y la portada al final. Sin avance suelto ni saludo delante: el saludo va después del primer capítulo.
+- **Final:** tarjeta "SUSCRÍBETE · DALE LIKE · PÁSASELO A TUS AMIGOS" con logo, música y narrador.
+- **Cada capítulo: planteamiento → momento → desenlace.** Ningún tramo suelto. Un capítulo por contexto.
+- **12-13 frases en voz grave**, con vórtice a la vez.
+- **Música solo en algunos momentos**, sin locuciones dentro de la canción.
+- Título = UNA historia concreta. Título y miniatura cuentan lo mismo.
+- Logo oficial del juego en el marco, sin tocarlo.
+- Si él pone el título de un capítulo, se usa tal cual.
+
+## Cómo funciona de verdad
+- Casi sin alcance: 2-114 visitas, y la mitad se va en el primer minuto. El que mejor retuvo (~60 %) duraba 16 min y contaba una historia. Por eso los clips van primero.
+- Las visitas que le llegan vienen de los Shorts con "vídeo relacionado". YouTube aún no se lo deja poner (13 dic).
+- El 23 % lo ve en la TV: textos grandes.
+
+## Capítulos y zooms
+- **Cada capítulo: planteamiento → momento → desenlace** (queja principal del 4 dic). Si el contexto está lejos: trozo de contexto + corte + momento. Ejemplos: la señora que llora antes de pegarle, "nos tapamos la carita, entramos aquí" antes de la joyería, ver el atropello, entrar al banco con el lanzagranadas, "¿escuchan un pedazo de rugido?" antes de Bigfoot.
+- **Un capítulo por contexto (Albert, 6 dic):** si algo pasa dentro del mismo atraco o la misma huida (el gato dentro del banco del puro), va en el MISMO capítulo con un corte, sin rótulo nuevo.
+- **Zoom al chat** cuando un mensaje le hace reír, máximo 2 por tramo (con 3, `zoompan` falla).
+- **Zoom al gameplay** cuando pasa algo lejos o pequeño o cuando él señala algo: `zoom_juego=[(t, dur, cx, cy, zoom)]` (centro en 1280x720, zoom ~1.8-1.9, ~3 s).
+- **Marco de la cámara:** neón de azul eléctrico a morado, esquinas redondeadas, píldora con Twitch + "albertesonrrei" (`marco_cam.py`). **Logo OFICIAL del juego** (el wordmark "GTA 6" hecho a mano le pareció horrible): `logos/gta6_oficial.png` (de raw.githubusercontent.com, homarr-labs/dashboard-icons; jsdelivr está bloqueado), `--logo_alto 0.42` para logos cuadrados. Si un tramo es de otro juego (el saludo), `marco_tramos` con marco sin logo.
+- **El chat se queda visible** (decisión del 30 nov); de la referencia de Auron solo se toma la cámara pequeña a la izquierda con marco.
+- **Música en el directo:** no se quita; solo se evitan tramos de más de ~3-5 s con solo música. Si una reclamación de Content ID bloquea un vídeo, separar la música con `separate_stems`.
+- **Capítulos en la descripción:** calcularlos con la duración real de cada tramo (avance primero, luego s00, s01…).
+
+## Narrador
+- Nueva regla: el largo empieza con el narrador (Leónidas) contando los planes/capítulos sobre cortes rápidos; nada del audio del directo, solo el juego sin su voz. Al final, tarjeta de suscripción con música y narrador. Script: `albertesonrrei/intro_narrador.py CONFIG.json VOD MARCO SALIDA` (config ejemplo `configs/vod8/intro1.json`).
+- Quitar su voz del audio del juego: subir mp3 a Higgsfield → `separate_stems` (htdemucs, gratis/barato) → en el sandbox pasar `no_vocals.flac` a mp3 y PUT a un `media_upload` → bajar de cloudfront. Comprobado con Scribe: solo queda "[sonido de videojuego]".
+- **Narrador con más gracia** (7 dic): más despectivo y con chistes, no solo resumen. Empieza "Bienvenidos a… Al verte sonreí" (escrito así para que Leónidas lo pronuncie bien; "Alberte Sonreí" lo leía raro). Tildes en los nombres para la voz: "Leónida" con tilde. Comprobar siempre con Scribe cómo suena.
+- Cortes: `corte()` ya no acaba con la primera palabra de la frase siguiente ("…me haga caso. Ahí, vale. Nos"); vuelve al último punto si lo que sobra es ≤3 s. Un 4.º valor en el tramo = margen final (p. ej. 0.6 para no meter lo que lee del chat). Antes de renderizar, listar inicio y final de cada tramo y revisarlos.
+
+## Render
+- Preparación en `configs/vodN/preparar_*.py` con `preparar()` de `configs/vod6/comun.py`: `corte()` ajusta a palabras; `frase(t, p1, p2)` localiza la frase grave por su primera y última palabra; el avance usa `corte(t0, t1, 0.15, 0.4)` y un 3.er valor `False` deja el trozo tal cual (sin palabras).
+- Acepta el VOD entero (salta con `-ss` al tramo). Marco en (37, 300) con hueco de 324x245 para la cámara de vod4-vod8: **`marco_cam.py 324 245 marco.png --escala 1 --logo logos/gta6_oficial.png --logo_alto 0.42`** (con la escala por defecto, 4, sale 4 veces más grande y tapa media pantalla: pasó en el 8.º directo y hubo que rehacer los tramos).
+- **Escena nueva de OBS (desde el 20 dic):** `marco_cam.py 383 213 --escala 1` en (18, 322), `MARCO_XY=18:322`.
+- **Final a 1440p** (YouTube da VP9 y más bitrate), tramos a crf 15, unión `fast` crf 17, -14 LUFS. Pesa ~2,4 GB para 16 min.
+- **Renders largos en segundo plano con timeout de 2 h** (el límite por defecto es 30 min). Si se corta la unión, los tramos suelen estar bien: `--unir`. `largo_directo.py` comprueba con ffprobe los tramos y rehace los rotos. **Comprobar siempre la duración final.**
+- Si el entorno se reinicia a mitad de render, el archivo queda corrupto ("moov atom not found"): comprobar con ffprobe y volver a renderizar.
+- **Render con fuente 1080p:** un tramo largo (88-114 s) con voces graves se come la memoria (ffmpeg guarda los fotogramas de las ramas de `trim`). Tramos de ≤60 s y `--procesos 2`; el vídeo final pesa ~8,7 GB (dejar >20 GB libres).
+- Disco lleno (6 dic) al unir el largo 1: los tramos de un largo de 20 min ocupan ~6 GB y el vídeo final ~3-4 GB. Antes de renderizar un largo, comprobar que hay >20 GB libres (`df -h`); si no, decirlo y preguntar qué se puede borrar. Narrador entre capítulos: `albertesonrrei/narrador_capitulos.py` (`extras["insertos"]`); carteles tipo videojuego: `extras["carteles"] = [[tramo, t, dur, texto]]`.
+
+## Lecciones de los compañeros
+- 🌱 28 dic · de `montador-clips`: la hora sobre los fotogramas se pone con PIL, porque `drawtext` cierra ffmpeg en el ordenador de Albert.

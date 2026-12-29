@@ -1,0 +1,29 @@
+# Cuaderno de `lanzador`
+Los números de cada vídeo van en `equipo/RESULTADOS.md`; las horas, en `equipo/PLAN_PUBLICACION.md`.
+
+## Su media, para comparar (29 dic, últimos 50 de cada red)
+| Red | Mediana de visitas | Los mejores |
+|---|---|---|
+| YouTube Shorts | 1.220 | Diamante, 32 K |
+| Instagram | 549 (desde el 23 nov, casi todos entre 1,3 y 2 K) | "Si Rocket League solo fuera un juego", 49,5 K |
+| TikTok | 357 (los de diciembre, 400-900) | Boda, 7,8 K |
+
+- "Se quedaron a verlo" en YouTube: media de 47,5 %; listón, 70 %.
+- Seguidores el 29 dic: YouTube 66, Instagram 2.047.
+
+## Cómo leer los datos
+- Orden: cuántos se quedan, retención (más del 60 %), compartidos y guardados (más del 1 %) y seguidores nuevos.
+- YouTube cuenta la visita desde el primer fotograma: mira las **visitas con interacción** (30-57 % en los suyos). Sus datos van 2-3 días por detrás.
+- YouTube enseña cada Short a unas 1.200 personas y solo lo amplía si se quedan. Un día sin Short, casi 0 visitas.
+- El mismo vídeo puede hacer 48 K en Instagram y 1,5 K en YouTube: no compares redes.
+
+## Trampas de vidIQ
+- `channel_mismatch`: el navegador tiene YouTube Studio abierto con otra cuenta. `extension_not_connected`: hay que abrir el navegador con la extensión.
+- Al cambiar o releer un borrador, la hora de YouTube puede salir vacía: se envía otra vez antes de publicar.
+- El enlace para conectar una cuenta caduca enseguida: se pide y se abre al momento.
+- Desde Git Bash, el comando de subida de vidIQ se puede sustituir por `curl`: POST a `startUrl` con `x-goog-resumable: start` y PUT del archivo a la dirección que devuelve.
+- Los "seguidores conectados" de Instagram vienen en hora del Pacífico: +9 h para España.
+- **2.000 créditos al mes**, se renuevan el 7. Di siempre lo gastado.
+
+## Lecciones de los compañeros
+(Aún ninguna.)

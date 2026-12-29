@@ -17,6 +17,7 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 - **Ojo:** son pocos vídeos por franja y de temas distintos. Son pistas, no pruebas.
 
 ## Calendario (pendiente del sí de Albert)
+**29 dic: Albert dijo que todavía no.** Nada programado. Si no da el sí a tiempo, las fechas se corren; el orden se mantiene.
 | Día | Vídeo A | Vídeo B |
 |---|---|---|
 | mié 30 dic | 1 Taxi | 3 Tigre |

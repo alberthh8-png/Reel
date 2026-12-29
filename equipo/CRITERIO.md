@@ -3,6 +3,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 
 ## Límites de contenido (no se negocian)
 - **freesavage37 (Free Savage) y Hugo tienen 16 años.** Nada sexual en lo que salgan ellos o se hable de ellos. En general, nada de contenido sexual con menores, tampoco como chiste.
+- **No se usa en ninguna red ni en el largo:** el chiste de Ceuta y la charla de la "primera vez" en la que sale Savage (directo del 20 dic), y la frase sobre Hugo (nº 35 del directo del 28 dic).
 
 ## ✅ Le gustó
 | Fecha | Qué | Por qué |

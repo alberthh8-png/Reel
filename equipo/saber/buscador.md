@@ -1,0 +1,33 @@
+# Cuaderno de `buscador`
+
+## Cómo se elige (regla de Albert, 20 dic: "son malísimos" los elegidos leyendo la transcripción)
+1. **Primero la jugada, luego la frase:** algo que pasa EN la partida (gol, salvada, fallo ridículo, explosión, muerte, algo raro) y después una reacción fuerte suya.
+2. **Su reacción por el sonido, no por el texto:** picos de su voz y el chat llenándose.
+3. **Fuera:** menús, marcador final, lobby, modo espectador, cargas y charla sin nada en el juego.
+4. **Cada clip:** segundo 0 = la situación; en medio, la jugada; al final, su reacción y corte.
+5. **Mirarlo entero** (fotogramas cada 0,5 s) y comprobar dónde queda la acción para centrarla.
+6. Lista con el porqué de cada uno: elige él.
+
+## Qué le gusta
+- **Locuras con acción:** persecuciones, tiroteos, barcos, helicópteros, con planteamiento y desenlace aunque duren 40-70 s. "Muchos clips se quedan flojos y no los acabo subiendo porque me parecen muy simples."
+- Si el chiste depende de algo de antes o de después, se incluye: la explosión, cómo reaparece Jason.
+- En una pelea, "cuando acabe la pelea, ahí se acaba el clip".
+- Si pregunta algo a alguien (la IA, un colega), **siempre la respuesta**, y solo si se oye bien.
+- No le gustan los bugs del juego.
+- En GTA 6: radio, realismo, animales, Lucía, NPC. En Rocket: frustración, goles, el compañero.
+- Si dice "¡CLIP!", mirar ahí siempre. Si pide un momento concreto, va el primero (OCR del chat y transcripción).
+
+## Recetas para encontrar
+- **Leer subtítulos del juego sin instalar nada (28 dic):** el OCR de Windows en español (`configs/vod24/ocr.ps1`) sustituye a tesseract. `configs/vod24/mapa.py n3` saca de una grabación los subtítulos con su segundo, hojas de imágenes cada 4 s y el volumen (34 min en 32 s). `drawtext` cierra ffmpeg en este ordenador: poner la hora con PIL.
+- **Rocket del directo:** `configs/vod28/mapa_rl.py` saca marcador, carteles y chat con el OCR de Windows.
+- **Encontrar goles en grabaciones de Rocket sin voz (13 dic):** el volumen no sirve (audio plano). Recortar el marcador a 1 fps (`crop=340:80:790:0`), agrupar los dígitos en plantillas y sacar cuándo cambia el marcador (`configs/vod13/marcador2.py` y `goles.py`); el cartel central "¡ANOTÓ X!"/"SALVADA ÉPICA" con tesseract (`OMP_THREAD_LIMIT=1`, `--psm 11`, 4 en paralelo; sin el límite de hilos va 30 veces más lento). Mosaicos de 9 fotogramas antes de cada gol (`tiras.py`). Scribe con solo juego de GTA: `language_code=eng` (el audio va en inglés con subtítulos en castellano en pantalla).
+- **Encontrar lo que dicen los NPC en grabaciones sin voz (19 dic): OCR de los subtítulos del juego.** `ocr2.py` (scratchpad; se rehace en 5 min): ffmpeg a 1 fps → `crop=1160:100:380:910,format=gray,lutyuv=y='if(gt(val,228),0,255)'` (texto negro sobre blanco) → solo los fotogramas con texto centrado (150-25.000 píxeles y centro de masa a ±260 px del centro) → ×3 y `tesseract -l spa --psm 6` con 4 procesos. Luego filtrar las líneas con palabras reales (≥70 % de palabras limpias y ≥2 de 3+ letras) y agrupar las repetidas seguidas. Va a ~4-5 veces la velocidad real (2 h 54 min en ~45 min; el cuello de botella es decodificar el 1080p60). Saca también los diálogos de misión: los NPC se reconocen por ser frases sueltas de insulto o reacción. Funciona muy bien para encontrar momentos graciosos de NPC, rehenes, testigos y conductores.
+- **OCR rápido:** leer solo los fotogramas clave (`-skip_frame nokey -fps_mode passthrough`; OBS pone uno cada 2 s): ~60 veces tiempo real. Sin `passthrough`, los tiempos salen mal.
+- **Explosiones en Rocket:** icono de bomba en los avisos de arriba a la derecha (`configs/vod13/bomba_feed.png`, umbral 0,9; con 0,72 sale ruido). "DISPARO" solo sale para SUS tiros. Muchas demoliciones pasan fuera de cámara: comprobarlo.
+- **De qué equipo es:** el color del medidor de turbo (rojo = naranja, azul = azul) contra el lado del marcador que sube. El marcador puede ir hasta 8 s tarde.
+- **Fakes:** el juego no los marca. `giros.py` ayuda (giro brusco de cámara).
+- **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
+
+## Lecciones de los compañeros
+- 🌱 28 dic · de `critico`: Albert eligió golpes e historias al volante, y tiró encargos y misiones sueltas (repartidor, avioneta, dron, Omar).
+- 🌱 29 dic · de `lanzador`: Rocket con el chat de voz (rabia y colega tranquilo) hizo 49,5 K y 12,9 K en Instagram. Busca esas charlas.

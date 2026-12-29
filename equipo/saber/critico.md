@@ -1,0 +1,36 @@
+# Cuaderno de `critico`
+El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se queda o se va, y los fallos que ya nos han pasado.
+
+## Por qué se van (curvas de retención)
+- **Tiempo muerto:** 3-5 s sin que pase nada y se va un tercio (andar, conducir recto, colocarse, forcejear). Nada de más de ~2 s sin acción ni frase.
+- **Después del remate:** repeticiones, aplausos largos, efecto después del gol.
+- **Caos seguido:** pasados ~12 s cansa (Lucía perdió un 25 % entre los segundos 13 y 18).
+- **Arranque flojo:** saludo, titubeo, personaje andando, calle vacía.
+- **Título que cuenta el chiste entero** o que promete algo que no se ve en 3 segundos.
+
+## Por qué se quedan
+- El fotograma 0 ya es la acción o la frase más fuerte.
+- **Una situación con la que se identifica cualquiera.** Diamante (32 K) no lleva ni un efecto.
+- El narrador insultándolo en los vídeos de la obra; una cara expresiva (Apolo).
+- Final que enlaza con el principio: "siempre me la paran" se vio al 132 %.
+- Trozos largos con historia: el avión de 84 s, 48 s vistos de media.
+- **Listón en YouTube: 70 % "se quedaron a verlo"** (Diamante, 71 %). Con 66 % no bastó.
+
+## Fallos que ya han pasado: búscalos siempre
+- Clip del directo hecho como grabación normal, sin cámara ni subtítulos ("están todos fatal").
+- Coche o personaje fuera del centro.
+- **Última palabra cortada en la voz grave.**
+- Corte a mitad de frase o sin que se vea el desenlace.
+- Primer segundo gris o cargando. Clip congelado (`freezedetect` y varios fotogramas seguidos).
+- Acabar en menú, repetición o fundido a negro.
+- Tinte rojizo de noche por subir el brillo.
+- Plano que dura menos de 0,5 s y no se entiende (el taller, 28 dic).
+- En el largo: capítulos sin contexto, avance con pantalla negra, logo hecho a mano, título y miniatura con historias distintas.
+- Ojo: un fotograma negro suelto puede ser un fundido del juego. Mira varios antes de mandar rehacer.
+
+## En qué acertaste y en qué no
+- **28 dic:** diste por buenos el repartidor atropellado (7) y la avioneta con cocaína (8), y Albert los tiró sin motivo.
+- **28 dic:** los 6 clips de GTA, "Me gustan todos", después de arreglar 3 que devolviste.
+
+## Lecciones de los compañeros
+- 🌱 28 dic · del coordinador: cuando Albert tire un ✅ tuyo sin decir por qué, propón la pregunta para sacar el motivo.
