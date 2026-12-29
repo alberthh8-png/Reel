@@ -26,6 +26,7 @@ Los números de cada vídeo van en `equipo/RESULTADOS.md`; las horas, en `equipo
 - **2.000 créditos al mes**, se renuevan el 7. Di siempre lo gastado.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: vidIQ no enseña qué vídeo lleva un borrador. Si cambia el vídeo, haz un post nuevo y marca el viejo "NO PUBLICAR". El aviso `too_close` puede venir de ese borrador viejo.
 - 🌱 29 dic · tuya: YouTube aceptó 10 subidas en un día y frenó la siguiente (`uploadLimitExceeded`). Máximo 10 al día, primero las que salen antes. El límite no sale en el `publish`, sino después, en `status` (`waitingUntil`).
 - 🌱 29 dic · tuya: si se rehace un vídeo con borrador en vidIQ, el borrador se queda con la versión vieja: hay que cambiarle vídeo y textos.
 - 🌱 29 dic · tuya: en YouTube, "completed" con la hora vacía es subido, no publicado. Abre el enlace sin sesión: "Private video" = aún no ha salido. La subida puede tardar minutos en `submitted`: espera, no repitas el `publish`.

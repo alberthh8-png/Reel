@@ -1,6 +1,6 @@
 # Rocket League con audio viral · 29 dic
 
-**1, 2, 3, 5, 6 y 7: ✅ VERSIÓN FINAL (29 dic) · 4 (`r4_var_real`): 🕓 VERSIÓN NUEVA, PENDIENTE DEL SÍ DE ALBERT**, sin programar.
+**1 a 7: ✅ VERSIÓN FINAL (29 dic).**
 
 Del directo de Rocket, con su cámara y subtítulos; el sonido es un audio viral de TikTok, **menos en el 4, que lleva su voz real**. Vídeos en `entrega_clips_29dic/`. **Orden y horas:** `equipo/PLAN_PUBLICACION.md` (Instagram, primero). Lo programado está ahí.
 
@@ -97,8 +97,8 @@ Portería vacía, la pelota botando delante y el narrador ya gritando… 💀 ¿
 
 ---
 
-## 4 · r4_var_real (unos 15-20 s)
-**🕓 PENDIENTE DEL SÍ DE ALBERT** · previsto: 1 ene (Instagram 10:00, TikTok 12:00, YouTube 12:30). El título es de Albert. Con su voz real del directo, sin audio viral.
+## 4 · r4_var_real (17 s)
+**✅ VERSIÓN FINAL (29 dic)** · 1 ene (Instagram 10:00, TikTok 12:00, YouTube 12:30). El título es de Albert. Con su voz real del directo, sin audio viral.
 
 ### Instagram
 ```

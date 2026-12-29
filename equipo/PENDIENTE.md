@@ -2,7 +2,7 @@
 Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo/APRENDIZAJES_hasta_29dic.md`, sección 11.
 
 ## Esperando a Albert
-- **13 vídeos con su sí, programados hasta el 4 ene:** `equipo/PLAN_PUBLICACION.md`. Comentarios fijados: los pone Albert a mano.
+- **14 vídeos con su sí, programados hasta el 4 ene:** `equipo/PLAN_PUBLICACION.md`. Comentarios fijados: los pone Albert a mano.
 - **Directo de Rocket "1000hrs" (28 dic, Twitch `v2970693230`):** eligió **R1 y R4** (29 dic); el resto, sin respuesta. Tiempos en `configs/vod28/veredicto.json`.
   - Fuera siempre por el límite de contenido (Hugo, 16 años): 6864,4-6866,0, 7766,45-7768,2, desde 8210,9 y 1234-1263, y el nº 35.
   - En el nº 8 hay que difuminar la etiqueta de un rival ("HEIL MOSES").
@@ -12,8 +12,8 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
 - **Terminados que el 13 dic seguían sin publicar:** Top Gun, bachata, porro con Lucía, Jason inmortal y Rápidos (YouTube e Instagram), ciclistas (Instagram y TikTok). Se entregaron por el chat: preguntar si los guarda.
 - **Canal:** handle sin tilde, descripción sin erratas, enlaces, tráiler y listas, si quiere.
 
-- **Clip del VAR:** Albert no quiere el audio viral, sino su voz del directo ("fuera de juego, clarísimo… el VAR ha hablado"), con su título arriba y subtítulos. En marcha: `r4_var_real`. Con su sí, 1 ene. El borrador de vidIQ `f6be2061…` tiene la versión vieja: cambiar vídeo y textos.
-- **30 dic, 13:00:** mirar que han entrado en YouTube `r_calma_prorroga`, `r_oblak_paradas` y `r_si_meten_gol` (en espera por el límite diario; vidIQ lo reintenta a las 12:44). No subir nada más a YouTube antes.
+- **30 dic, 13:00:** mirar que han entrado en YouTube, por este orden, `r4_var_real` (sale el 1 ene 12:30), `r_calma_prorroga`, `r_oblak_paradas` y `r_si_meten_gol` (en espera por el límite diario; vidIQ lo reintenta a las 12:44). No subir nada más a YouTube antes.
+- **Subtítulos y TikTok:** Albert mira a Pepe en el móvil (29 dic, 16:30) y dice si la descripción tapa los subtítulos. Si es así, corregir los siguientes antes de que salgan.
 
 ## Por hacer
 - **Grabación `2026-12-24 00-01-43.mkv`** (`1081o0wuvkVACyLE9HknJRkijOc4yBfdl`, 29.417.861.182 bytes, 5 h 13 min): Drive la bloquea. Reintentar, o que la copie en un USB.

@@ -27,7 +27,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | Rocket con audio viral: Pepe (salvada en la línea), Malísimo (regala el balón y gol) y Alexis (fallo a puerta vacía) ✅ | "Me gustan todos, menos el de calma" |
 | 29 dic | De seis brutos de Rocket con audio, eligió C2 (prórroga, tres intentos de sacarla y gol de oro), O1 (tres paradas con "Oblak") y M1 (gol de oro con "los amo, padres") | Jaleo seguido y golpe final. No eligió C1, C3 ni C4 |
 | 29 dic | C2, Oblak y "Si meten gol" montados con audio viral | Sí a los tres, a la primera |
-| 29 dic | El del VAR, por lo que dice él ("está chulo por lo que digo") | Si su frase tiene gracia, se deja SU audio; el viral, solo cuando no dice nada |
+| 29 dic | El del VAR (`r4_var_real`), ✅ final, por lo que dice él ("está chulo por lo que digo") | Si su frase tiene gracia, se deja SU audio; el viral, solo cuando no dice nada |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
