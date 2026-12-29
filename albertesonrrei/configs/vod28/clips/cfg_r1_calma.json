@@ -1,0 +1,55 @@
+{
+ "formato": "juego",
+ "titulos": [],
+ "cam": [
+  32,
+  235,
+  287,
+  377
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.34
+ ],
+ "efecto": "vortice",
+ "momentos": [
+  {
+   "id": "r1_calma0",
+   "frames": "p_r1_calma0",
+   "s_frames": 5583.8,
+   "wav": "w_r1_calma.wav",
+   "wav_inicio": 5584.1,
+   "palabras": "pal_r1_calma.json",
+   "stt": 5584.1,
+   "s0": 5584.1,
+   "s1": 5593.9,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "reacciones": [
+    [
+     5589.05,
+     1.9,
+     0
+    ]
+   ],
+   "suave": true
+  },
+  {
+   "id": "r1_calma1",
+   "frames": "p_r1_calma1",
+   "s_frames": 5600.7,
+   "wav": "w_r1_calma.wav",
+   "wav_inicio": 5591.200000000001,
+   "palabras": "pal_r1_calma.json",
+   "stt": 5591.200000000001,
+   "s0": 5601.0,
+   "s1": 5604.8,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "suave": true
+  }
+ ]
+}

@@ -14,6 +14,7 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Efectos de cara:** vórtice, aplastada e hinchada, cambiando de un clip a otro, a la vez que la voz grave. `temblor` solo cuando se enfada. Ningún otro.
 - **Insultos y humor negro, todos.** En los subtítulos, puntitos en lo malsonante.
 - **Rocket del directo:** como cualquier clip del directo. La fórmula de Instagram (13-21 s, rabia o charla con el colega, corte en seco en el grito) solo si la pide.
+- **Rocket con audio viral (29 dic, lo pidió él):** fuera el sonido del directo y encima un audio de TikTok de peleas, gritos o insultos que case con la jugada, con su cara y el audio subtitulado. Plantilla: `configs/vod28/preparar_audio_viral.py` (cada frase cae en su segundo).
 - **Rocket "en crudo" para TikTok:** jugadas casi sin editar, con su sonido. El audio viral lo pone él.
 - **Excepciones que pidió él (29 dic):** en GTA con diálogo, **subtítulos grandes con un emoji al final** según lo que digan; y una **frase suya escrita arriba** cuando él la da ("No sé por qué los NPC me odian tanto… / Yo conduciendo:", "La misión más rara que he hecho"). Plantilla: `configs/vod24/preparar_clips2.py`.
 - **Zoom a los textos de abajo cada vez que habla alguien** (29 dic), si no van ya en grande.

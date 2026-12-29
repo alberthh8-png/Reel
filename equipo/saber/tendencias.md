@@ -10,6 +10,12 @@ Lo que está de moda HOY va en `equipo/TENDENCIAS.md`. Aquí, lo que se mantiene
 - **Se fija uno en canales pequeños ×10 o más**, no en los famosos.
 - Las series ("parte 2/3") hacen volver: el 99 % de su público es nuevo.
 
+## Audios de Rocket en TikTok (29 dic)
+- **"¡Bro! Calma, coño… calma, calma":** el más repetido, 4 clips (2,9 M, 1,7 M, 1,5 M y 0,9 M). Para jugadas frenéticas o fallos. **Usado en R1.**
+- **"Como no la pares, te apuñalo… Voy ganando… solo es un gol, cállate ya":** 621 K. Trae frases sexuales: cortarlas. **Usado en R4.**
+- **"Qué paradón de Oblak":** 705 K, para salvadas. · **"Si meten gol, me mato… ¡los amo, padres!":** 660 K y 613 K, para rachas malas.
+- Cómo buscarlos: `vidiq_instagram_tiktok_outlier_search` ordenado por visitas (5 créditos), y mirar qué audio se repite entre cuentas distintas.
+
 ## Cómo gastar menos créditos
 - Una búsqueda, 5 créditos; las fallidas no gastan. Ver un vídeo segundo a segundo, 10: es lo más útil, pero solo para 2-3.
 - Lo que sale gratis: cuentas, estado de las publicaciones y mejores horas.
