@@ -23,5 +23,6 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
 - **30 dic, 13:00:** mirar que han entrado en YouTube, por este orden, `r4_var_real` (sale el 1 ene 12:30), `r_calma_prorroga`, `r_oblak_paradas` y `r_si_meten_gol` (en espera por el límite diario; vidIQ lo reintenta a las 12:44). No subir nada más a YouTube antes.
 
 ## Por hacer
+- **Gasto de tokens (29 dic):** medido antes de los cambios: 58 % de la semana gastado, con renovación el sábado 2 ene a las 22:00; director 29 %, `buscador` 21 %, `critico` 10 %. Mirar el 31 dic si ha bajado cerca de la mitad.
 - **Largo de Rocket del 20 dic** ("ME HAGO 20 PARTIDAS…"): el logo toca el marco, y la música, solo en algunos momentos y sin el anuncio del remix. El original no se subió a Drive. Se rehace con `configs/vod20/preparar_largo.py`.
 - **Faltan vídeos desde el 5 ene:** 16 para llegar al 12 ene (2 al día).

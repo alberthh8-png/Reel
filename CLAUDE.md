@@ -63,6 +63,15 @@ Taller de edición de **Albert** ("Albertesonrrei"): streamer de Twitch y fontan
 
 **Al encargar algo a un agente** (empieza de cero y no ve la conversación): ruta del vídeo, carpeta de trabajo, tipo de vídeo, qué aprobó Albert con sus palabras y qué tiene que entregar. **No hace falta el equipo entero cada vez:** solo los agentes que toquen, pero el trabajo lo hacen ellos.
 
+## Gastar menos sin trabajar peor (Albert, 29 dic)
+El 91 % del gasto es releer conversaciones largas, no trabajar.
+1. **Agente nuevo para cada encargo**, con lo necesario en el mensaje: rutas, palabras de Albert y qué es "bien hecho". Solo se retoma al mismo si es para corregir lo que acaba de entregar (menos de 1 hora y sin haber cargado mucho).
+2. **Un chat por tema:** clips, largo y publicaciones. Al cerrar un tema se deja todo en `equipo/PENDIENTE.md` y se le propone a Albert abrir otro.
+3. **Modelo según la tarea:** `lanzador`, `publicacion`, `supervisor` y `tendencias`, en Sonnet (puesto en su ficha). `buscador`, `critico`, montadores y `miniaturas`, en el bueno.
+4. **Pocas imágenes:** primero mapa por sonido, texto y color con scripts; fotogramas grandes solo de lo elegido. El director mira UNA hoja por entrega, a 1.200 px de ancho como mucho.
+5. **Muestra antes que búsqueda a fondo:** en un vídeo largo o un formato nuevo, primero 2 minutos con lo que ya hay; con su sí al estilo, se busca lo demás.
+6. **Respuestas cortas** entre agentes y varios comandos en una sola llamada. El `supervisor`, en entregas grandes, no en cada clip.
+
 ## Dónde está cada cosa
 | Archivo | Qué hay | Quién lo escribe |
 |---|---|---|
