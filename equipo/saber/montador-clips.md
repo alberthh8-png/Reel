@@ -57,6 +57,7 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: tapa el nombre hasta que sale de la pantalla, no hasta el gol. Para arreglar un clip ya aprobado, trabaja en copia y compara el md5 del audio.
 - 🌱 29 dic · de `critico`: en una salvada **la portería tiene que verse** en el vertical; el recorte fijo la dejó fuera (`r_calma_salvada`).
 - 🌱 29 dic · de `critico`: el subtítulo no enseña el remate antes de que suene, y no se cambia el orden de una narración (`r_alexis_fallo`).
 - 🌱 29 dic · tuya: Scribe coloca mal los gritos (en `pepe.wav`, 0,6 en vez de 2,4). Mide el volumen cada 0,05 s antes de sincronizar.

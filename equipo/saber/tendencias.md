@@ -61,5 +61,6 @@ Lo que está de moda HOY va en `equipo/TENDENCIAS.md`. Aquí, lo que se mantiene
 **Ojo con el banco:** las ideas de texto arriba o carteles son para el TÍTULO de la publicación; en el vídeo no va texto.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · de `publicacion`: guarda siempre el enlace exacto de cada audio usado; faltaba el de "te apuñalo" (tiktok.com/@luuciidrl/video/7714228878901824790).
 - 🌱 29 dic · tuya: el título del clip no dice qué audio lleva ni qué jugada es. Transcribe y mira fotogramas antes de recomendarlo ("le pegooo", 1,3 M: el balón no entra).
 - 🌱 29 dic · de `lanzador`: "Si Rocket League solo fuera un juego" hizo 49,5 K en Instagram y 1,5 K en YouTube. Mira cada tema red por red.

@@ -12,7 +12,7 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
 - **Terminados que el 13 dic seguían sin publicar:** Top Gun, bachata, porro con Lucía, Jason inmortal y Rápidos (YouTube e Instagram), ciclistas (Instagram y TikTok). Se entregaron por el chat: preguntar si los guarda.
 - **Canal:** handle sin tilde, descripción sin erratas, enlaces, tráiler y listas, si quiere.
 
-- **7 de GTA del 29 dic: ✅ versión final** (`PUBLICAR_29dic.md`), sin programar. **Rocket con audio viral:** `r4_calladito` le gusta "bastante"; `r1_calma` descartado (el audio no cuadraba). Cuatro nuevos **esperando su visto bueno**: `r_calma_salvada`, `r_pepe_salvada`, `r_malisimo` y `r_alexis_fallo` (extra del director). Cuando los apruebe, `publicacion` escribe los textos de Rocket. Vídeos en `entrega_clips_29dic/`.
+- **7 de GTA del 29 dic: ✅ versión final** (`PUBLICAR_29dic.md`), sin programar. **Rocket con audio viral:** `r4_calladito` le gusta "bastante"; `r1_calma` descartado (el audio no cuadraba). ✅ **Versión final** (29 dic): `r_pepe_salvada`, `r_malisimo`, `r_alexis_fallo` y `r4_calladito`; textos en `PUBLICAR_29dic_rocket.md`. `r_calma_salvada`, descartado por simple: buscar otro momento para el audio "Calma, coño", con agobio seguido en la portería. Vídeos en `entrega_clips_29dic/`.
 
 ## Por hacer
 - **Grabación `2026-12-24 00-01-43.mkv`** (`1081o0wuvkVACyLE9HknJRkijOc4yBfdl`, 29.417.861.182 bytes, 5 h 13 min): Drive la bloquea. Reintentar, o que la copie en un USB.

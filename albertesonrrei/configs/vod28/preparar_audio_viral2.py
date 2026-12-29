@@ -4,7 +4,7 @@ Cada trozo de audio va colocado en segundos del DIRECTO; las palabras de los sub
 Cada caja tapa el nombre de un menor (Hugo, 16 años): seguimiento [segundo, x, y, medio ancho, medio alto] en clips/tapar_hugo.json.
 Ejecutar en la carpeta del directo: python RUTA/preparar_audio_viral2.py CARPETA_AUDIOS (bro, pepe, malisimo y lepego .wav)
 """
-import glob, hashlib, json, os, sys, wave
+import glob, hashlib, json, os, shutil, sys, wave
 import numpy as np
 from PIL import Image, ImageFilter
 from preparar_clips import BASE, CFG, M
@@ -113,3 +113,9 @@ clip("r_alexis_fallo", [(5581.96, 5587.75, {}), (5588.85, 5590.95, {"reacciones"
     ("lepego", 4.74, 5.84, 5586.68, 1, 0.03, []),
     ("lepego", 2.68, 4.78, 5588.85, 1, 0.1, [("Alexis", 2.76, 3.4), ("y", 3.44, 3.5), ("la", 3.54, 3.62), ("Copa", 3.7, 4.0),
                                              ("América.", 4.04, 4.7)])], HUGO["alexis"])
+# r4_calladito (aprobado; lo monta preparar_audio_viral.py): lo mismo, solo con el nombre tapado sobre una copia de los fotogramas
+if os.path.isdir("p_r4_calladito0"):
+    c = json.load(open(os.path.join(CFG, "cfg_r4_calladito.json"), encoding="utf-8")); m = c["momentos"][0]
+    shutil.rmtree("p_r4_tapado0", ignore_errors=True); shutil.copytree("p_r4_calladito0", "p_r4_tapado0")
+    m["frames"] = "p_r4_tapado0"; tapar(m, HUGO["r4"], [])
+    json.dump(c, open(os.path.join(CFG, "cfg_r4_calladito_tapado.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

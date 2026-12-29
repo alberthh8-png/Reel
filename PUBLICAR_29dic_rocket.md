@@ -1,0 +1,123 @@
+# ✅ VERSIÓN FINAL · 4 clips de Rocket League con audio viral · 29 dic
+
+Del directo de Rocket, con su cámara y subtítulos; el sonido es un audio viral de TikTok. Vídeos en `entrega_clips_29dic/`. **Orden y horas:** `equipo/PLAN_PUBLICACION.md` (Instagram, primero). Nada está programado.
+
+**El audio es de otros:**
+- **TikTok:** al subirlo desde la app, añade también el sonido original (enlace en cada clip) y **ponlo a volumen 0**: el vídeo ya lo lleva. Así queda unido a ese sonido. No es un permiso del autor.
+- **YouTube e Instagram:** un audio ajeno puede dar reclamación, silenciar el vídeo o quitarle alcance. **El de más riesgo es `r_alexis_fallo`**, porque es una narración de un partido.
+
+---
+
+## 1 · r_pepe_salvada (6 s)
+**Sonido original:** [instagram.com/reel/DfA7NfqvyoF](https://www.instagram.com/reel/DfA7NfqvyoF). Es un reel de Instagram: en TikTok hay que buscar el sonido por la frase «Pepe, aquí no ha entrado ni Dios».
+### Instagram
+```
+Salvada en la línea en Rocket League y aquí no entra ni Dios 🧤😂 ¿Qué nota le pones, del 0 al 10? 👇
+#rocketleague #rocketleagueclips #salvada #humor #gaming
+```
+### TikTok
+```
+Aquí no entra ni Dios 🧤💀 Rocket League. ¿Del 0 al 10, qué nota le pones a la salvada? 👇 #rocketleague #rocketleagueespañol #salvada #humor #parati
+```
+### YouTube Shorts
+**Título (elige uno):**
+1. `Aquí no entra ni Dios 🧤💀`
+2. `Hoy de portero no me la mete nadie 😤`
+3. `Eso iba para adentro, te lo juro 😳`
+
+**Descripción:**
+```
+La pelota va a mi portería, yo estoy metido dentro y la saco en la línea 🧤 ¿Qué nota le pones, del 0 al 10? 👇
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
+#rocketleague #shorts #gaming
+```
+**Etiquetas:** `rocket league, rocket league español, rocket league momentos graciosos, rocket league clips, rocket league shorts, rocket league humor, rocket league salvada, rocket league salvada epica, rocket league portero, rocket league defensa, rocket league paradas, rocket league gameplay, humor gamer, streamer español, twitch clips, albertesonrrei`
+
+**Comentario fijado:** `Del 0 al 10, ¿qué nota le pones a la salvada? 🧤👇 Suscríbete y pásate por el directo 👉 twitch.tv/albertesonrrei`
+
+---
+
+## 2 · r_malisimo (8 s)
+**Sonido original:** [tiktok.com/@rl.cacahuete/video/7696146611507858710](https://www.tiktok.com/@rl.cacahuete/video/7696146611507858710)
+### Instagram
+```
+Cuando en Rocket League el peor de tu equipo eres tú 💀 Etiqueta al que siempre regala la pelota 👇
+#rocketleague #rocketleagueclips #fail #humor #gaming
+```
+### TikTok
+```
+No sé ni por qué la mandé para allá 💀 Rocket League. Etiqueta al que siempre la regala 👇 #rocketleague #rocketleagueespañol #fail #humor #parati
+```
+### YouTube Shorts
+**Título (elige uno):**
+1. `No sé ni por qué la mandé para allá 💀`
+2. `El peor de mi equipo soy yo 💀`
+3. `Tranquilos, que la despejo yo 🤦`
+
+**Descripción:**
+```
+Voy a despejar, la mando justo donde no era… y ya sabes cómo acaba 💀 ¿A quién de tu equipo le pasa siempre? 👇
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
+#rocketleague #shorts #gaming
+```
+**Etiquetas:** `rocket league, rocket league español, rocket league momentos graciosos, rocket league clips, rocket league shorts, rocket league humor, rocket league fail, rocket league fallo, rocket league despeje, rocket league gol, rocket league malo, rocket league compañero, humor gamer, streamer español, twitch clips, albertesonrrei`
+
+**Comentario fijado:** `¿Quién es el que siempre la regala en tu equipo? 💀👇 Suscríbete y pásate por el directo 👉 twitch.tv/albertesonrrei`
+
+---
+
+## 3 · r_alexis_fallo (8 s)
+**Sonido original:** [tiktok.com/@thelavin_96/video/7692520512819318038](https://www.tiktok.com/@thelavin_96/video/7692520512819318038)
+### Instagram
+```
+Rocket League, portería vacía, solo tenía que empujarla… 💀 Mira la cara del final 😂 ¿Tú la metías? 👇
+#rocketleague #rocketleagueclips #fail #humor #gaming
+```
+### TikTok
+```
+Era más fácil meterla que fallarla 💀 Rocket League. ¿Tú la metías? 👇 #rocketleague #rocketleagueespañol #fail #humor #parati
+```
+### YouTube Shorts
+**Título (elige uno):**
+1. `Era más fácil meterla que fallarla 💀`
+2. `Solo tenía que empujarla 💀`
+3. `Tranquilos, que esta la meto 😎`
+
+**Descripción:**
+```
+Portería vacía, la pelota botando delante y el narrador ya gritando… 💀 ¿Tú la metías? 👇
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
+#rocketleague #shorts #gaming
+```
+**Etiquetas:** `rocket league, rocket league español, rocket league momentos graciosos, rocket league clips, rocket league shorts, rocket league humor, rocket league fail, rocket league fallo, rocket league puerta vacia, rocket league porteria vacia, rocket league palo, rocket league narrador, humor gamer, streamer español, twitch clips, albertesonrrei`
+
+**Comentario fijado:** `Sé sincero: ¿tú la metías? 💀👇 Suscríbete y pásate por el directo 👉 twitch.tv/albertesonrrei`
+
+---
+
+## 4 · r4_calladito (8 s)
+**Sonido original:** [tiktok.com/@luuciidrl/video/7714228878901824790](https://www.tiktok.com/@luuciidrl/video/7714228878901824790)
+### Instagram
+```
+Me meten gol en Rocket League, pero la partida la creé yo 😎 ¿Trampa o justicia? 👇
+#rocketleague #rocketleagueclips #var #humor #gaming
+```
+### TikTok
+```
+Si no me gusta el marcador, lo cambio 😎 Rocket League. ¿Trampa o justicia? 👇 #rocketleague #rocketleagueespañol #var #humor #parati
+```
+### YouTube Shorts
+**Título (elige uno):**
+1. `Si no me gusta el marcador, lo cambio 😎`
+2. `Me meten gol, pero el VAR soy yo 😂`
+3. `Ese gol no vale porque lo digo yo 😎`
+
+**Descripción:**
+```
+Me meten gol en una partida privada… y el que manda en el marcador soy yo 😎 ¿Trampa o justicia? 👇
+🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
+#rocketleague #shorts #gaming
+```
+**Etiquetas:** `rocket league, rocket league español, rocket league momentos graciosos, rocket league clips, rocket league shorts, rocket league humor, rocket league var, rocket league gol anulado, rocket league partida privada, rocket league trampa, rocket league marcador, rocket league amigos, humor gamer, streamer español, twitch clips, albertesonrrei`
+
+**Comentario fijado:** `¿Trampa o justicia? 😎👇 Suscríbete y pásate por el directo 👉 twitch.tv/albertesonrrei`

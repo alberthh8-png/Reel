@@ -17,18 +17,27 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 - **Ojo:** son pocos vídeos por franja y de temas distintos. Son pistas, no pruebas.
 
 ## Calendario (pendiente del sí de Albert)
-**29 dic: Albert dijo que todavía no.** Nada programado. Si no da el sí a tiempo, las fechas se corren; el orden se mantiene.
+**29 dic: Albert dijo que todavía no.** Nada programado. Si no da el sí a tiempo, las fechas se corren; el orden se mantiene. Son 16 vídeos, 8 días.
 | Día | Vídeo A | Vídeo B |
 |---|---|---|
-| mié 30 dic | 1 Taxi | 3 Tigre |
-| jue 31 dic | 2 Coche y mecánico (música) | 6 Golpe y pelea |
-| vie 1 ene | 4 Vuelta de campana | 5 Sol en la azotea (música) |
-| **sáb 2 ene en adelante** | **faltan vídeos** | **faltan vídeos** |
+| mié 30 dic | Taxi (V) | Tigre (V) |
+| jue 31 dic, Nochevieja (más floja) | Golpe y pelea (V) | Misión más rara (G) |
+| vie 1 ene | **Rocket:** Pepe, salvada (R) | Choque y garaje (G) |
+| sáb 2 ene | Playa y Cocoteo FM (G) | Los NPC me odian (G) |
+| dom 3 ene | **Rocket:** Malísimo (R) | Mi carrera promedio (G) |
+| lun 4 ene | Porrazo en patinete (G) | Bolsa en directo (G) |
+| mar 5 ene | **Rocket:** Alexis, fallo (R) | Sol en la azotea (V) |
+| mié 6 ene | **Rocket:** Calladito (R) | Vuelta de campana (V) |
+| **jue 7 ene en adelante** | **faltan vídeos** | **faltan vídeos** |
 
-Textos en `PUBLICAR_vod24.md`. El 2 y el 5: Albert decide si van con la música de la radio o les pone él un audio.
+**Textos:** V = `PUBLICAR_vod24.md` · G = `PUBLICAR_29dic.md` · R = `PUBLICAR_29dic_rocket.md`.
+- **Rocket:** IG 10:00, TikTok 12:00, YouTube 12:30.
+- **Vídeo B en YouTube:** a las 02:00 del día siguiente (el del 30 sale el 31).
+- **Choque y garaje sustituye a `gta6_coche_bien_mal_mecanico`:** se parecen mucho, ese no se publica.
+- **Música:** azotea y playa llevan canciones de la radio; Albert decide si van así (la azotea tiene versión `_sin_audio`). Los 4 de Rocket llevan audio ajeno: avisos en su archivo.
 
 ## Cuántos vídeos hacen falta
-**14 a la semana** (los mismos para las tres redes). Los 6 de GTA dan para 3 días; los 9 "sí" del directo de Rocket (sin montar, falta que elija) darían para 4 y medio más. Con menos de 6 listos (3 días), el `lanzador` avisa.
+**14 a la semana** (los mismos para las tres redes). Los 16 que hay llegan hasta el 6 ene; para acabar la prueba el 12 ene faltan **12 más** (7 al 12 ene). Con menos de 6 listos (3 días), el `lanzador` avisa.
 
 ## Turno del `lanzador`: cada día a las 20:00
 1. Comprueba que ha salido lo del día y apunta los enlaces.

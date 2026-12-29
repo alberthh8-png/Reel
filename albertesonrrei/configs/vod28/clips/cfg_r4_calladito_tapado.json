@@ -1,0 +1,49 @@
+{
+ "formato": "juego",
+ "titulos": [],
+ "cam": [
+  32,
+  235,
+  287,
+  377
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.34
+ ],
+ "efecto": "vortice",
+ "momentos": [
+  {
+   "id": "r4_calladito0",
+   "frames": "p_r4_tapado0",
+   "s_frames": 7787.1,
+   "wav": "w_r4_calladito.wav",
+   "wav_inicio": 7787.4,
+   "palabras": "pal_r4_calladito.json",
+   "stt": 7787.4,
+   "s0": 7787.4,
+   "s1": 7795.45,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "zoom_punto": [
+    [
+     7790.35,
+     3.7,
+     650,
+     345,
+     1.75
+    ]
+   ],
+   "reacciones": [
+    [
+     7794.2,
+     1.25,
+     0
+    ]
+   ],
+   "suave": true
+  }
+ ]
+}

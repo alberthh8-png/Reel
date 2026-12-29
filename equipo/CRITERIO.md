@@ -23,6 +23,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | Carrera con subtítulos y emojis (G17), con el título "Mi carrera promedio:" | "Está perfecto" |
 | 29 dic | Cambios que pidió | Cortar el choque en el segundo 7 y saltar al mecánico: "así es la sorpresa de ver el coche al final". En el patinete, centrarse "en lo que dice la radio" |
 | 29 dic | Rocket con audio viral: el del VAR ("te apuñalo… solo es un gol, cállate ya") | "Me gusta bastante" |
+| 29 dic | Rocket con audio viral: Pepe (salvada en la línea), Malísimo (regala el balón y gol) y Alexis (fallo a puerta vacía) ✅ | "Me gustan todos, menos el de calma" |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
@@ -36,6 +37,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 20 dic | Los 4 de Fortnite | "Horribles todos" |
 | 28 dic | Repartidor atropellado (7), avioneta con cocaína (8), Lucía en el gimnasio (11), dron (16), tigre largo (20 y 31), Omar (26) | "No me gusta" (sin motivo; ojo: 7 y 8 el crítico los daba por buenos) |
 | 29 dic | Audio "Calma, coño" en el fallo a puerta vacía | "El audio es bueno, pero es más para salvadas, cuando se queda el balón ahí cerquita de la portería, intentando salvarlo" |
+| 29 dic | "Calma, coño" con una salvada de un solo susto | "Es muy simple, es salvado, básicamente". Quiere jaleo, no un toque y fuera |
 
 ## Lo que se repite
 - **Quiere acción con planteamiento y desenlace**; la charla, solo si en el juego está pasando algo.
