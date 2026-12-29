@@ -37,4 +37,4 @@ Lo leen los agentes que bajan, transcriben o renderizan. Lo propio de cada ofici
 - **Tutorial del token de Drive para Albert (19 dic, lo pidió):** developers.google.com/oauthplayground → en "Input your own scopes" poner `https://www.googleapis.com/auth/drive.file` → "Authorize APIs" con su cuenta → "Exchange authorization code for tokens" → copiar el **Access token** (empieza por `ya29.`, dura ~1 h) → pegarlo SOLO en el formulario seguro que abre Claude (`request_credential`, host www.googleapis.com, Bearer), nunca en el chat.
 
 ## Lecciones de los compañeros
-(Aún ninguna.)
+- 🌱 29 dic · de `buscador`: `--download-sections` puede empezar 10 s antes de lo pedido. Compara el reloj del partido antes de apuntar segundos.

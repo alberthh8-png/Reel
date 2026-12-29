@@ -1,0 +1,165 @@
+[
+ {
+  "id": "calma_1",
+  "trozos": [
+   [
+    7876.0,
+    7881.6
+   ],
+   [
+    7892.1,
+    7898.1
+   ]
+  ],
+  "dura": 11.6,
+  "corte": "salta 10,5 s (el balón se va al medio campo); el reloj pasa de 0:15 a 0:05",
+  "toques": [
+   [
+    7876.5,
+    "salvada épica suya"
+   ],
+   [
+    7879.2,
+    "rival y compañero lo disputan en el aire"
+   ],
+   [
+    7881.1,
+    "él y su compañero chocan contra el balón"
+   ],
+   [
+    7892.5,
+    "rival le pasa por encima"
+   ],
+   [
+    7894.3,
+    "lo toca él en la línea"
+   ],
+   [
+    7894.45,
+    "gol"
+   ]
+  ],
+  "porteria": [
+   1000,
+   270
+  ],
+  "recorte": "4:5 centrado en x=700: balón, coche y poste caben; la portería entera, no",
+  "final": "GOL en contra a 0:02 con explosión",
+  "cara": "mano a la cabeza 7895,2; cara tapada 7896,2-7898",
+  "sale_hugo": "sí, rival y goleador: 7881,3-7881,6 y 7892,1-7898,1. Tapado en el corte: chat del juego, avisos de arriba, cartel del gol y etiquetas",
+  "audio_empieza_en": 7876.0,
+  "sincronia": "Bro 0,1; salvada 0,5; choque 5,1 sobre calma-calma; gol 7,95 en la pausa; segunda tanda 8,4-11,6 con la cara tapada",
+  "por_que_no_es_simple": "salva, el balón sigue vivo, chocan entre compañeros, vuelve y entra a dos segundos del final",
+  "dudas": "es el único con un salto de tiempo",
+  "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/busca/rl_audios/calma2/calma_1.mp4",
+  "mosaico": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/busca/rl_audios/calma2/calma_1.jpg",
+  "audio": "Calma, coño (bro.wav)",
+  "sirve_para": "corto"
+ },
+ {
+  "id": "calma_2",
+  "trozos": [
+   [
+    1949.7,
+    1958.0
+   ]
+  ],
+  "dura": 8.3,
+  "corte": "ninguno",
+  "toques": [
+   [
+    1950.3,
+    "su primer toque: sube en vertical"
+   ],
+   [
+    1952.6,
+    "le cae encima junto a la portería"
+   ],
+   [
+    1953.9,
+    "lo lleva pegado al coche hasta aquí"
+   ],
+   [
+    1955.1,
+    "el balón vuelve a saltar hacia su portería (no se distingue quién toca)"
+   ],
+   [
+    1956.5,
+    "despeje bajo palos entre un compañero y un rival"
+   ]
+  ],
+  "porteria": [
+   960,
+   300
+  ],
+  "recorte": "4:5 centrado en x=780 en el tramo final",
+  "final": "salva su compañero TACO MASTER en la boca de gol",
+  "cara": "no reacciona",
+  "sale_hugo": "no",
+  "audio_empieza_en": 1949.7,
+  "sincronia": "Calma, coño 1951,4-1952,3 con el balón colgado; calma-calma 1953,5-1957,1; acaba en la pausa",
+  "por_que_no_es_simple": "es él quien mete el lío: su propio balón ronda la portería 6 s seguidos",
+  "dudas": "sin reacción ni golpe final",
+  "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/busca/rl_audios/calma2/calma_2.mp4",
+  "mosaico": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/busca/rl_audios/calma2/calma_2.jpg",
+  "audio": "Calma, coño (bro.wav)",
+  "sirve_para": "corto"
+ },
+ {
+  "id": "calma_3",
+  "trozos": [
+   [
+    8077.6,
+    8084.6
+   ]
+  ],
+  "dura": 7.0,
+  "corte": "ninguno",
+  "toques": [
+   [
+    8078.3,
+    "disputa con un rival"
+   ],
+   [
+    8079.1,
+    "su compañero lo embiste"
+   ],
+   [
+    8079.4,
+    "el rival la manda a puerta"
+   ],
+   [
+    8080.3,
+    "el balón, en la boca de la portería hasta 8081,1"
+   ],
+   [
+    8082.1,
+    "él, pegado al balón; un rival sale de la portería"
+   ],
+   [
+    8082.5,
+    "el rival cruza por delante"
+   ],
+   [
+    8082.9,
+    "despeje de un compañero"
+   ]
+  ],
+  "porteria": [
+   690,
+   290
+  ],
+  "recorte": "cabe casi entera en 4:5 centrado en x=690 (8080,2-8081,1)",
+  "final": "salva un compañero",
+  "cara": "casi no reacciona",
+  "sale_hugo": "juega de rival; no lo vi de cerca. Tapados avisos, chat del juego y etiquetas naranjas",
+  "audio_empieza_en": 8078.1,
+  "sincronia": "Bro 8078,2; Calma, coño 8079,8-8080,7 con el balón entrando en la boca de gol; calma-calma desde 8081,9",
+  "por_que_no_es_simple": "la portería se ve entera con el balón dentro del marco y cinco coches encima",
+  "dudas": "el agobio dura 5 s; desde 8083 el balón ya está lejos; mapa oscuro",
+  "video": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/busca/rl_audios/calma2/calma_3.mp4",
+  "mosaico": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/busca/rl_audios/calma2/calma_3.jpg",
+  "audio": "Calma, coño (bro.wav)",
+  "sirve_para": "corto"
+ }
+]

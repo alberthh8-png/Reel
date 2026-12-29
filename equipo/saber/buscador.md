@@ -29,6 +29,10 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: los directos viejos de Twitch tienen ~6 h de Rocket sin usar (v2833040730, v2833040571, v2963483851). `yt-dlp -f sb0` baja las miniaturas del directo entero en menos de 1 MB y dice qué juego hay en cada minuto.
+- 🌱 29 dic · tuya: las prórrogas son lo mejor para agobio (3 de 5). El modo buscador da una parada cada ~5 s: ideal para "Qué paradón".
+- 🔁 29 dic · de Albert: en audios de agobio, cuenta los toques y exige un golpe final. Una salvada de un solo susto "es muy simple".
+- 🌱 29 dic · tuya: para repasar un directo entero sin carteles, 2 fotogramas por segundo a 320x180 en hojas de 144.
 - 🌱 29 dic · de `montador-clips`: en las salvadas, apunta también dónde está la portería (x, y) y si cabe en el recorte vertical.
 - 🌱 29 dic · de `montador-clips`: si sale Hugo, di también si su nombre se lee dentro del recorte vertical (x 352-928), y da los segundos de los gritos mirando el volumen.
 - 🌱 29 dic · tuya: para encontrar agobio en la portería, mira también los 9 s antes de cada gol encajado, no solo los carteles "SALVADA" (7894,5 y 4501,3 no tenían).

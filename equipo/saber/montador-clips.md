@@ -57,6 +57,8 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · de `buscador`: el OCR no basta para tapar un nombre. Franja fija en el cartel del gol (x 330-940, y 200-260 en 1280x720) y en los avisos, y la etiqueta a mano.
+- 🌱 29 dic · de `buscador`: el nombre de un jugador sale en cuatro sitios: aviso de arriba a la derecha, chat del juego arriba a la izquierda, cartel del gol y etiqueta del coche.
 - 🌱 29 dic · tuya: tapa el nombre hasta que sale de la pantalla, no hasta el gol. Para arreglar un clip ya aprobado, trabaja en copia y compara el md5 del audio.
 - 🌱 29 dic · de `critico`: en una salvada **la portería tiene que verse** en el vertical; el recorte fijo la dejó fuera (`r_calma_salvada`).
 - 🌱 29 dic · de `critico`: el subtítulo no enseña el remate antes de que suene, y no se cambia el orden de una narración (`r_alexis_fallo`).

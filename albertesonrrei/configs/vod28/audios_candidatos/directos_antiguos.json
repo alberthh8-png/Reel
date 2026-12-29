@@ -1,0 +1,170 @@
+[
+ {
+  "id": "viejo_1",
+  "para": "A Calma, coño",
+  "vod": "2833040730",
+  "inicio": 7670.0,
+  "fin": 7683.6,
+  "local": "E1.mp4 140.0-153.6",
+  "audio": "bro.wav",
+  "juego": "Rocket League (directo CAPITULO 2 RETO DE 10 VIDAS, 720p)",
+  "que_pasa": "Prorroga 1-1 (+2:58 a +3:11), portero de su porteria naranja. Salvada, el rival la devuelve, rebota contra el frontal y se queda pegada al coche a dos metros de la linea; intenta sacarla tres veces y entra: gol de oro.",
+  "toques_s": [
+   4.0,
+   10.5,
+   11.0,
+   11.5,
+   12.1
+  ],
+  "desenlace": "Entra (gol de DUBAD4837) en 12.4",
+  "segundo_0": "Balon por el aire junto a su porteria",
+  "porteria": "Arriba dcha (1.0 a 3.0 poste en x 800-900), detras del coche de 10.0 a 12.4. Cabe el poste, no la porteria entera",
+  "centro_accion": [
+   640,
+   430
+  ],
+  "salva": "El en 4.0; al final nadie",
+  "reaccion": "Serio y al gol levanta el brazo (13.3). Sin camiseta",
+  "menores": "Hugo es rival: etiqueta pequena en la partida y aviso arriba a la dcha (fuera del recorte). Tapado",
+  "por_que": "Salvada + rebote + tres intentos con el balon encima + gol de oro",
+  "dudas": "De 5 a 9 s el balon se aleja al medio campo; oscuro",
+  "mosaico": "1_calma_prorroga_gol_de_oro.jpg",
+  "video": "1_calma_prorroga_gol_de_oro.mp4"
+ },
+ {
+  "id": "viejo_2",
+  "para": "A Calma, coño",
+  "vod": "2833040730",
+  "inicio": 9836.5,
+  "fin": 9850.4,
+  "local": "E2.mp4 246.5-260.4",
+  "audio": "bro.wav",
+  "juego": "Rocket League (mismo directo, 720p)",
+  "que_pasa": "Prorroga 2-2. Balon encajado en la esquina de su porteria, botando encima del coche; lo toca y lo suelta contra la pared, el rival chuta y lo saca sobre la linea.",
+  "toques_s": [
+   3.4,
+   4.6,
+   6.0,
+   7.9,
+   12.0
+  ],
+  "desenlace": "SALVADA EPICA en 12.0",
+  "segundo_0": "Balon cayendo hacia su esquina",
+  "porteria": "No se ve hasta 11.0; de 12.0 a 14.0 a la dcha (x 850-1280). Solo cabe el poste",
+  "centro_accion": [
+   640,
+   430
+  ],
+  "salva": "El",
+  "reaccion": "Concentrado, sin gesto. Sin camiseta",
+  "menores": "Ninguno visto",
+  "por_que": "Siete segundos con el balon encima y remate de salvada en la linea en prorroga",
+  "dudas": "Hasta 7 s el balon lo lleva el y quien le ronda es su companero, no un rival. De 9 a 11.5 el balon esta lejos",
+  "mosaico": "2_calma_salvada_en_la_linea.jpg",
+  "video": "2_calma_salvada_en_la_linea.mp4"
+ },
+ {
+  "id": "viejo_3",
+  "para": "A Calma, coño",
+  "vod": "2833040571",
+  "inicio": 8613.2,
+  "fin": 8623.0,
+  "local": "C.mp4 8323.2-8333.0",
+  "audio": "bro.wav",
+  "juego": "Rocket League (directo CAPITULO 1 EL REGRESO, 720p)",
+  "que_pasa": "La despeja contra la pared, le cae a los rivales, vuelve y se queda botando sola en la boca de su porteria; da la vuelta alrededor sin sacarla y se la clavan.",
+  "toques_s": [
+   1.2,
+   1.8,
+   2.3
+  ],
+  "desenlace": "Gol encajado en 7.5 (0-5)",
+  "segundo_0": "El volando hacia el balon con su porteria al lado",
+  "porteria": "0.0-1.0 a la dcha (x 700-1080); de 4.5 a 7.4 detras del balon, centrada en 5.8. Cabe",
+  "centro_accion": [
+   640,
+   400
+  ],
+  "salva": "Nadie",
+  "reaccion": "Se lleva la mano a la cabeza (8.5-9.5)",
+  "menores": "Hugo es companero: etiqueta legible DENTRO del recorte de 1.2 a 2.0. Tapado",
+  "por_que": "El balon muerto en la boca de gol tres segundos y el sin poder sacarlo",
+  "dudas": "Mapa oscuro; iban 0-4",
+  "mosaico": "3_calma_balon_en_la_boca.jpg",
+  "video": "3_calma_balon_en_la_boca.mp4"
+ },
+ {
+  "id": "viejo_4",
+  "para": "B Oblak x3",
+  "vod": "2833040571",
+  "inicio": 4845.8,
+  "fin": 4866.2,
+  "cortes": [
+   [
+    4845.8,
+    4849.7
+   ],
+   [
+    4853.4,
+    4854.9
+   ],
+   [
+    4858.0,
+    4866.2
+   ]
+  ],
+  "local": "C.mp4 4555.8-4559.7 + 4563.4-4564.9 + 4568.0-4576.2",
+  "audio": "oblak.wav",
+  "juego": "Rocket League, modo buscador (balon que vuela solo a porteria)",
+  "que_pasa": "Tres paradas suyas seguidas (salvada, salvada epica, salvada epica) y a la cuarta se la cuelan.",
+  "toques_s": [
+   2.95,
+   4.6,
+   6.65
+  ],
+  "desenlace": "Gol en 11.2, casi con 'no me lo puedo creer' (11.6)",
+  "segundo_0": "Bajo palos, el disparo viene",
+  "porteria": "Detras de la camara; en la 3a parada aparece a la dcha (x 940-1200). No cabe entera",
+  "centro_accion": [
+   640,
+   400
+  ],
+  "salva": "El las tres",
+  "reaccion": "Muy quieto",
+  "menores": "Hugo es el rival que marca: cartel del gol en el centro DEL RECORTE desde 11.2. Tapado",
+  "por_que": "Tres paradas de verdad, de la misma jugada",
+  "dudas": "Lleva 2 cortes: entre paradas hay ~5 s reales",
+  "mosaico": "4_oblak_tres_paradas.jpg",
+  "video": "4_oblak_tres_paradas.mp4"
+ },
+ {
+  "id": "viejo_5",
+  "para": "B Si meten gol, me mato",
+  "vod": "2963483851",
+  "inicio": 1069.6,
+  "fin": 1083.9,
+  "local": "A.mp4 179.6-193.9",
+  "audio": "losamo2.wav",
+  "juego": "Rocket League (directo del 20 dic, 720p)",
+  "que_pasa": "Prorroga 3-3 (+2:23 a +2:36). Balon colgado sobre su porteria, dos despejes por el aire, el rival se la gana y vuelve corriendo sin llegar: gol de oro.",
+  "toques_s": [
+   4.6,
+   5.5,
+   8.3
+  ],
+  "desenlace": "Gol de Hugo en 12.4 = 'los amo' (12.3)",
+  "segundo_0": "El en su area con la porteria al lado",
+  "porteria": "0.0-3.0 a la dcha (x 800-1100); de 11.0 a 12.5 centrada. Cabe al final",
+  "centro_accion": [
+   640,
+   400
+  ],
+  "salva": "Nadie",
+  "reaccion": "Risa y manos a la cara (13.0-14.0)",
+  "menores": "Hugo marca: cartel en el centro DEL RECORTE desde 12.4, etiquetas y chat. Tapado",
+  "por_que": "Dos despejes, carrera desesperada y gol en la prorroga justo en la frase",
+  "dudas": "Del audio (22,7 s) solo se usan 14,3 s",
+  "mosaico": "5_si_meten_gol_de_oro.jpg",
+  "video": "5_si_meten_gol_de_oro.mp4"
+ }
+]
