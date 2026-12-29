@@ -33,6 +33,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
 |---|---|---|
+| 29 dic | Boceto del largo de GTA que mezclaba directos, grabaciones e historia | Lo quiere "solo con fragmentos fuera de cámara", tipo funny moments: peleas, caídas, choques y carreras con zooms. Confirma la norma de no mezclar directo y grabación |
 | 29 dic | Golpe y pelea, bolsa en directo y vuelta de campana, ya montados | "No me gusta"; la vuelta, "tampoco me parece bueno". Se queda con los que tienen título suyo o un audio fuerte |
 | 29 dic | Taxi que atropella y tigre "gatito", ya montados | "No me gustan. Esos quítalos." Sin motivo; el 28 dic dijo que le gustaban todos |
 | 6 dic | Alarma, "la señora del culo", el "ñoche" | Flojos, demasiado simples |
