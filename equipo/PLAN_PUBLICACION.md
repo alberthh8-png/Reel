@@ -18,7 +18,7 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 
 ## Calendario (✅ sí de Albert el 29 dic)
 **Lo que dijo:** "el resto quiero que los programes para uno de Rocket y uno de GTA cada día de los que puedas siguientes, empezando por hoy". Textos, horas y ajustes, los de la página que vio; título 1 en los de Rocket. YouTube público y sin contenido alterado.
-**TikTok:** falta que acepte de forma expresa sus normas de música. Sin eso no se programa ahí.
+**TikTok:** "Sí, acepto las normas. Programo los 11 en TikTok, visibles para todos y con comentarios" (29 dic). Vale para estos 11; en los siguientes se vuelve a preguntar.
 **Descartados por él, no se vuelven a proponer:** taxi, tigre, golpe y pelea, bolsa en directo y vuelta de campana.
 | Día | Rocket (vídeo A) | GTA (vídeo B) |
 |---|---|---|
@@ -36,6 +36,23 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 - **Vídeo B en YouTube:** a las 02:00 del día siguiente (el del 30 sale el 31).
 - **Choque y garaje sustituye a `gta6_coche_bien_mal_mecanico`:** se parecen mucho, ese no se publica.
 - **Música:** azotea y playa llevan canciones de la radio; Albert decide si van así (la azotea tiene versión `_sin_audio`). Los 4 de Rocket llevan audio ajeno: avisos en su archivo.
+
+## Programado en vidIQ
+**29 dic: Instagram y TikTok, programados en 10 vídeos. YouTube, en borrador:** vidIQ volvió a pedir la verificación de Albert después de que la hiciera. Antes de publicarlo, reenviar el destino de YouTube con su hora.
+| Vídeo | postId | uploadId | publicationId de YouTube | YouTube (borrador) | Instagram ✅ | TikTok ✅ |
+|---|---|---|---|---|---|---|
+| r_pepe_salvada | `e2c01e2f-ef3f-4618-b9a2-672f84d72ba5` | `0166fa11-c93d-40b9-8ca1-7537afabbd21` | `4c3ad4bb-2c3f-4113-82a8-a7ab298d824b` | 29 dic 16:30 | 29 dic 16:30 | 29 dic 16:30 |
+| gta6_mision_mas_rara | `652fde8c-45ee-4f2c-8b32-57d02574b13c` | `e96ac066-52e9-4ce3-9c7d-526dd1c9fce0` | `3829c89e-4bd4-43ce-baf8-825637c4dec5` | 30 dic 02:00 | 29 dic 19:00 | 29 dic 18:00 |
+| r_malisimo | `181a69d6-19dc-4fe4-8ff8-2349abb9b542` | `2f032e66-3621-4375-9d75-7cbf259999c1` | `3510d554-c94f-4298-a55a-8456044b9bda` | 30 dic 12:30 | 30 dic 10:00 | 30 dic 12:00 |
+| gta6_choque_y_garaje | `19599aeb-212e-45a0-b2b0-4c5c3f0dad85` | `69737a7e-551e-4429-ba1e-57766ac5716d` | `df09c66d-d121-4fdd-b19e-9d0c48ad94ee` | 31 dic 02:00 | 30 dic 19:00 | 30 dic 18:00 |
+| r_alexis_fallo | `e4b193f6-d956-450e-983c-c4b693b809ed` | `41f9cc57-f688-42cb-9e50-288f1e874a26` | `4dd1cb5b-6216-4892-88e9-c00e7ee48e0d` | 31 dic 12:30 | 31 dic 10:00 | 31 dic 12:00 |
+| gta6_porrazo_patinete | `e40cbdf2-e538-4af9-a196-52175adfa189` | `2224885d-fb24-41a8-8255-aea1c8ee7297` | `cb595909-0218-4ac2-8209-d88c97edef9e` | 1 ene 02:00 | 31 dic 19:00 | 31 dic 18:00 |
+| gta6_npc_me_odian | `37c604d2-2f7a-47b8-9813-07fab7618d44` | `b1cba32e-bb8f-4c89-b427-7dccac59628c` | `dd6d6d22-9ba8-4eb6-afd3-47430df0e5fb` | 2 ene 02:00 | 1 ene 19:00 | 1 ene 18:00 |
+| gta6_playa_cocoteo | `a0910258-0b8b-4655-a114-13758543ec14` | `e544a054-ed03-4eaf-9c04-89c208f583e6` | `09f4fca8-f5a4-41ef-ba40-e80688abd141` | 3 ene 02:00 | 2 ene 19:00 | 2 ene 18:00 |
+| gta6_carrera_subtitulos | `0d5f92dd-c98d-4d9b-b6df-8b667e349107` | `60b07181-59b5-4224-89a3-0534fb6fd553` | `26a66775-11dc-4c1b-8ac5-07b37472a990` | 4 ene 02:00 | 3 ene 19:00 | 3 ene 18:00 |
+| gta6_huye_sol_azotea | `197e853b-e9ba-476f-9bd9-f61d58183816` | `c2c0bc4a-e2f3-44d9-ba83-354329d388da` | `60c95511-086e-4098-802d-fc0a16336760` | 5 ene 02:00 | 4 ene 19:00 | 4 ene 18:00 |
+
+**En pausa, sin programar en ninguna red:** `r4_calladito` (el del VAR), postId `f6be2061-6131-43fa-8297-ad057701999c`, uploadId `d3ac2bb0-8809-4c30-b53e-34b2f7a18969`, YouTube `56b825a9-b901-4aa8-b3bf-f1fd18cff9b9`. Previsto: 1 ene, IG 10:00, TikTok 12:00, YouTube 12:30.
 
 ## Cuántos vídeos hacen falta
 **14 a la semana** (los mismos para las tres redes). Hay 11 aprobados y 3 de Rocket montándose: llegan al 4 ene. Para acabar la prueba el 12 ene faltan **16 más** (5 al 12 ene). Con menos de 6 listos (3 días), el `lanzador` avisa.

@@ -2,7 +2,7 @@
 Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo/APRENDIZAJES_hasta_29dic.md`, sección 11.
 
 ## Esperando a Albert
-- **11 vídeos con su sí para programar (29 dic):** `equipo/PLAN_PUBLICACION.md`. Falta que acepte las normas de música de TikTok.
+- **11 vídeos con su sí para programar (29 dic):** `equipo/PLAN_PUBLICACION.md`. También en TikTok, con las normas aceptadas por él.
 - **Directo de Rocket "1000hrs" (28 dic, Twitch `v2970693230`):** eligió **R1 y R4** (29 dic); el resto, sin respuesta. Tiempos en `configs/vod28/veredicto.json`.
   - Fuera siempre por el límite de contenido (Hugo, 16 años): 6864,4-6866,0, 7766,45-7768,2, desde 8210,9 y 1234-1263, y el nº 35.
   - En el nº 8 hay que difuminar la etiqueta de un rival ("HEIL MOSES").
