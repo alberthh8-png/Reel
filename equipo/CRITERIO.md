@@ -20,6 +20,8 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 28 dic | Los 6 clips montados en crudo (taxi, vuelta, tigre, coche 4+12, azotea, pelea) | "Me gustan todos", a la primera. Encuadre que sigue la acción, zoom a la frase y cámara lenta solo en el golpe |
 | 29 dic | Eligió, viendo los cortes en movimiento: R1 y R4 (Rocket) y G10, G17, G19, G21, G22+G23 y G27 (GTA) | Del G17: "me gusta mucho". **Casi todos los de GTA estaban en "duda" o "quitar"**: el crítico fue demasiado duro |
 | 29 dic | Choque (4+12), versión corta | "5 segundos del coche conduciendo", el choque, su cámara lenta, corte y entrar al garaje reventado |
+| 29 dic | Carrera con subtítulos y emojis (G17), con el título "Mi carrera promedio:" | "Está perfecto" |
+| 29 dic | Cambios que pidió | Cortar el choque en el segundo 7 y saltar al mecánico: "así es la sorpresa de ver el coche al final". En el patinete, centrarse "en lo que dice la radio" |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |

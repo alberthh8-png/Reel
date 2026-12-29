@@ -4,7 +4,7 @@ playa → peleas), G17 (carrera) y G19 con SUBTÍTULOS GRANDES + EMOJI al final 
 G21, y montaje de choques G22+G23 con SU frase escrita arriba (excepción a "sin textos", solo en ese clip).
 Uso: CRUDO_RAIZ=carpeta_con_n2_n3_n4 python preparar_clips2.py SALIDA [nombre…] [--preview PASO | --mosaico]
 """
-import os, sys
+import os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -27,11 +27,26 @@ def fijo(a, z, x, y, *mas):
 GARAJE = [[923.6, 1.3, 980, 630], [924.0, 1.42, 970, 700], [924.4, 1.85, 965, 780], [928.6, 1.85, 975, 780],   # zoom a lo que le dicen
           [929.0, 1.6, 990, 740], [929.4, 1.6, 990, 565, C]]
 CAIDA = V1["gta6_coche_bien_mal_mecanico"][3]["camino"]
-AZ = V1["gta6_huye_sol_azotea"]
+RADIO0 = 7208.7
+
+
+def radio_seguida():
+    """El sonido va seguido; la imagen tapa el menú de armas (7213,03-7213,95) y las hojas (7223,35-7224,45) con lo de justo antes a cámara lenta."""
+    raiz = os.environ["CRUDO_RAIZ"]
+    out = os.path.join(raiz, "radio.mkv")
+    if os.path.exists(out):
+        return
+    pz = [(7208.7, 7211.0, 1), (7211.0, 7213.03, 2.03 / 2.95), (7213.95, 7221.9, 1), (7221.9, 7223.35, 1.45 / 2.55), (7224.45, 7230.4, 1)]
+    f = "".join(f"[0:v]trim={a - RADIO0:.3f}:{b - RADIO0:.3f},setpts=(PTS-STARTPTS)/{v:.4f}[p{i}];" for i, (a, b, v) in enumerate(pz))
+    f += "".join(f"[p{i}]" for i in range(len(pz))) + f"concat=n={len(pz)}:v=1:a=0,fps=60[v]"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(RADIO0), "-t", "21.8", "-i", os.path.join(raiz, "n4.mkv"), "-filter_complex", f,
+                    "-map", "[v]", "-map", "0:a:0", "-c:v", "libx264", "-preset", "veryfast", "-crf", "13", "-c:a", "pcm_s16le", out], check=True)
+
+
 
 CLIPS = {
     "gta6_choque_y_garaje": [
-        T("n2", 88.0, 97.25, HOSTIA), T("n2", 97.25, 98.7, HOSTIA, vel=0.5), T("n2", 98.7, 99.6, HOSTIA),
+        T("n2", 88.0, 95.0, HOSTIA),          # Albert: cortar justo en el segundo 7, para que el coche reventado sea la sorpresa
         T("n2", 923.6, 930.9, GARAJE)],
     "gta6_playa_cocoteo": [
         T("n4", 6804.95, 6807.3, fijo(6804.95, 1.75, 1080, 380, [6806.25, 1.75, 1080, 380], [6806.6, 1.15, 900, 560])),
@@ -55,7 +70,11 @@ CLIPS = {
         T("n2", 4311.4, 4319.8, fijo(4311.4, 1.15, 1010, 560, [4314, 1.15, 960, 600], [4315.5, 1.25, 900, 640], [4317, 1.25, 800, 640], [4319.8, 1.25, 830, 600]), filtro=NOCHE),
         T("n2", 4325.95, 4337.1, fijo(4325.95, 1.27, 900, 430, [4331, 1.27, 900, 430], [4333, 1.27, 970, 430], [4334.5, 1.27, 920, 430], [4337.1, 1.27, 900, 430]), filtro=NOCHE),
         T("n2", 4339.1, 4345.9, fijo(4339.1, 1.27, 880, 430, [4341, 1.27, 800, 430], [4343, 1.27, 740, 430], [4345.9, 1.27, 800, 430]), filtro=NOCHE)],
-    "gta6_porrazo_patinete": [AZ[1], AZ[2]],
+    "gta6_porrazo_patinete": [               # seguido, para no cortar la radio (es lo importante, Albert); ver radio_seguida()
+        T("radio", 0, 21.55, [[k[0] - RADIO0, *k[1:]] for k in [
+            [7208.7, 1.25, 960, 600], [7211, 1.3, 960, 600], [7216, 1.35, 950, 600], [7217, 1.35, 920, 600], [7218, 1.35, 900, 600], [7219.5, 1.35, 950, 610],
+            [7221.9, 1.35, 950, 610], [7222.6, 1.25, 930, 600], [7224.2, 1.2, 960, 620], [7224.45, 1.15, 740, 600, C], [7225.4, 1.2, 700, 610],
+            [7226.2, 1.25, 780, 620], [7227.2, 1.3, 860, 620], [7229.0, 1.35, 940, 620], [7230.25, 1.35, 950, 620]]])],
     "gta6_npc_me_odian": [
         T("n3", 110.2, 112.5, fijo(110.2, 1.15, 960, 600)),
         T("n3", 124.1, 126.9, fijo(124.1, 1.15, 980, 590, [125.2, 1.0, 1080, 540], [126.9, 1.0, 1160, 540])),
@@ -85,6 +104,17 @@ SUBS = {
         (4339.2, 4340.9, "¡Objetivo equivocado, imbécil!", "🤬"), (4343.3, 4343.95, "Deja de tocarme los coj•••s.", "😤"),
         (4343.95, 4345.9, "Paso. ¡A la mi•••a ya!", "🚶💨")],
 }
+SUBS["gta6_porrazo_patinete"] = [        # lo que dice la radio (Scribe, dos pasadas)
+    (7209.1, 7210.85, "Mambo, más hits.", "📻💃"), (7210.85, 7213.55, "Baila con un desconocido al ritmo de Cocoteo.", "🕺"),
+    (7213.55, 7215.1, "Cocoteo FM.", "🥥📻"), (7218.4, 7219.75, "Cocoteo FM.", "🥥📻"),
+    (7219.75, 7221.35, "Y yo tengo una pregunta para ti, Gata.", "🤔"), (7221.35, 7221.9, "Dime.", "👀"),
+    (7221.9, 7224.35, "Cuando tú estás sola en tu casa, ¿tú perreas?", "💃😏"), (7224.35, 7226.45, "Eh, en casa mismo y en todos lados,", "😌"),
+    (7226.45, 7228.5, "si ya nadie saca a uno a bailar, ¿eh?", "😩"), (7228.5, 7230.25, "No, eso está malo. Eso está malo.", "😂")]
+SUBS["gta6_porrazo_patinete"] = [(a - RADIO0, b - RADIO0, t, e) for a, b, t, e in SUBS["gta6_porrazo_patinete"]]
+# títulos de Albert (29 dic), fijos arriba
+ANCHO = {"gta6_playa_cocoteo": 880}
+TITULOS = {"gta6_playa_cocoteo": "A veces solo me apetece ponerme los cascos y dar un paseo",
+           "gta6_choque_y_garaje": "Cada vez que tengo que ir a cualquier sitio en GTA 6", "gta6_carrera_subtitulos": "Mi carrera promedio:"}
 SUBS["gta6_carrera_subtitulos"] = [(a, b, t.replace("Coño", "C•ño"), e) for a, b, t, e in SUBS["gta6_carrera_subtitulos"]]
 
 
@@ -126,6 +156,10 @@ def textos(k, tmp):
                 rotulo(txt, e, png)
                 sal.append([t + (i - tr["t0"]) / tr["vel"], t + (f - tr["t0"]) / tr["vel"] - 0.06, png, 1395])
         t += (tr["t1"] - tr["t0"]) / tr["vel"]
+    if k in TITULOS:
+        a = os.path.join(tmp, f"{k}_titulo.png")
+        h = rotulo(TITULOS[k], "", a, tam=70, color=(255, 210, 63), ancho=ANCHO.get(k, 980))
+        sal.append([0, t, a, 520 - h])
     if k == "gta6_npc_me_odian":        # la frase de Albert, fija arriba desde el primer fotograma
         a, b = os.path.join(tmp, "npc1.png"), os.path.join(tmp, "npc2.png")
         h = rotulo("No sé por qué los NPC me odian tanto en GTA 6", "", a, tam=70)
@@ -146,6 +180,8 @@ if __name__ == "__main__":
     sal = os.path.abspath(args[0])
     os.makedirs(sal, exist_ok=True)
     p1.CLIPS = CLIPS
+    if "gta6_porrazo_patinete" in (args[1:] or CLIPS):
+        radio_seguida()
     for k in args[1:] or list(CLIPS):
         print(k, round(sum((t["t1"] - t["t0"]) / t["vel"] for t in CLIPS[k]), 1), "s", flush=True)
         if paso:

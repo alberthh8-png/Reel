@@ -56,5 +56,8 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🔁 29 dic · de Albert: en GTA vuelve a querer **título escrito arriba**, siempre suyo y con situación ("Cada vez que…", "A veces solo me apetece…", "Mi carrera promedio:"). Pregúntaselo en cada boceto; no lo inventes.
+- 🌱 29 dic · de Albert: **guarda la sorpresa para el final**. No enseñes el coche destrozado antes del remate.
+- 🌱 29 dic · de Albert: si la radio dice algo gracioso, la radio es el chiste: subtitúlala y no la cortes. Lo que estorbe en la imagen (menús) se tapa con cámara lenta de lo de antes (`radio_seguida()` en `configs/vod24/preparar_clips2.py`).
 - 🌱 28 dic · de `critico`: un plano clave de menos de 0,5 s no se entiende (el taller). Déjalo respirar.
 - 🌱 28 dic · de `critico`: la cámara lenta, solo en el golpe; en el resto sobra (el taxi).
