@@ -47,6 +47,23 @@
 - **Se burlan de él y luego marca · PISTA (Instagram).** 75 K, ×4,4, cuenta de 24 K, 12 dic · instagram.com/reel/Dg2RDecgKjO
 - **Top 3 de momentos · PISTA (YouTube).** 1,4 M, ×227, canal de 843, 46 s, 10 dic · youtube.com/shorts/doJCGdzVSKA. Apoya su "Top 3 del directo".
 
+## Largos de GTA 6 (29 dic)
+**20 créditos.** ×N = veces la media del canal, según vidIQ. De 9 vídeos se han mirado los primeros 30 s; de ninguno se conoce la retención.
+- **Recopilación · TENDENCIA, pero casi siempre con clips de streamers famosos o de mucha gente.** Eso Albert no lo tiene.
+  - "TOP Momentos GRACIOSOS": 16:03, 419 K, ×1.978, canal de 162 · youtu.be/KQETGaIUVbY. Empieza en un clip, sin saludo; cartel en el 23. 27 capítulos
+  - "MEJORES MOMENTOS de ILLOJUAN, WILLYREX… #2": 20:57, 85 K, ×57, canal de 868 · youtu.be/orvoxPmWgXE. Avance de 56 s y 29 capítulos
+  - "TOP 100 WTF & FUNNY" (inglés): 21:17, 815 K, ×11, canal de 3 K · youtu.be/7iGxSKd7-o4. Clip, logo hacia el 9 y más clips
+  - "Best GTA 6 Clips of the Week" (inglés): 22:53, 393 K, ×279, canal de 2,2 K · youtu.be/LzQuFD2E1I0. Muerte en el 7 y otro clip enseguida
+  - **La misma idea también se hunde:** "Los 100 Momentos Más WTF", 1 K (youtu.be/V3u5fqTVKCc); "Los Momentos Más Locos", 2,5 K (youtu.be/UIKfhohOQwI)
+- **Una persona con UNA idea · TENDENCIA; es lo que Albert puede copiar.**
+  - "Robé bancos hasta ganar 1 MILLÓN": 39:59, 35 K, ×87, canal de 927 · youtu.be/KU27zEh5hB0. La pregunta en el segundo 0 y contador de dinero
+  - "Viví una vida REAL y ELEGÍ MAL": 9:47, 29 K, ×13, canal de 1,9 K · youtu.be/HPQfaBqJ3fk. Narrado; dice el reto en 10 s
+  - "¿CUANTO CAOS PUEDO CREAR?": 11:09, 16 K, ×6,3, canal de 3,4 K · youtu.be/VUE1mA01f1s. Empieza muriendo y luego saluda
+  - "Mi NOVIA JUEGA por PRIMERA VEZ": 16:34, 46 K, ×3,3, canal de 7 K · youtu.be/wabUKYW_I-g. 9 s de "más adelante"
+- **Spoilers.** Los vídeos de finales lo dicen en el título: "Todos Los Finales", 57:20, 273 K, ×10, canal de 142 K (youtu.be/tZpxzJBo2Nc); "La muerte de Jason y Lucía", 63 K, ×12, canal de 35 K (youtu.be/F_g0_T6X_yY). Las recopilaciones miradas no los enseñan en título ni miniatura.
+- **Duración:** las recopilaciones fuertes, 14-23 min; las de una idea, 10-17 (y una de 40). En su canal, el de 16 min retuvo ~60 % y los de 24-30, 3-16 %.
+- **Para Albert:** UN vídeo de 16-20 min, con una idea en el título, sin "recopilación" ni "funny moments", y 10-14 capítulos cortos.
+
 ## Baja o cansado
 - **Nada demostrado como caído desde el 17 dic.** Los clips de streamers en GTA 6 siguen pequeños en YouTube: Guarnizo, 13 K (youtube.com/shorts/ykGJhktKnQM); IlloJuan, 33 K (youtube.com/shorts/bR4ZFbCFc_Q).
 - **Descartado por criterio de Albert, aunque dé visitas:** bugs y coches que salen disparados, y clips que solo funcionan con texto encima.
