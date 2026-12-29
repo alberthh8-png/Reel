@@ -18,6 +18,8 @@ Albert quiere especialistas coordinados (`.claude/agents/`, resumen en `equipo/R
 6. `critico` revisa cada vídeo terminado; si dice ARREGLAR, vuelve al montador (máximo 2 vueltas; luego se le cuenta a Albert).
 7. `supervisor`, siempre el último: comprueba que está todo lo pedido y que cuadra (vídeos, textos, miniatura, permisos). Lo que falte vuelve a su agente antes de entregar.
 8. **PARADA 2: Albert lo ve** y dice si es ✅ VERSIÓN FINAL. No se publica nada sin su sí.
+9. `lanzador` (Albert, 29 dic): comprobaciones finales, borrador en sus redes, **su sí** y subir. Después mide a la **1 h, 24 h, 3 días y 7 días** y lo apunta en `equipo/RESULTADOS.md`.
+10. **El bucle se cierra:** `tendencias`, `buscador`, `critico`, `montador-clips` y `publicacion` leen `equipo/RESULTADOS.md` antes del siguiente vídeo. **Al empezar una sesión, el coordinador mira ahí si toca alguna revisión** y se la encarga a `lanzador`.
 
 **Al encargar algo a un agente** (empieza de cero, no ve la conversación): ruta del vídeo, carpeta de trabajo, si es directo o grabación normal, qué aprobó Albert con sus palabras y qué tiene que entregar. Solo el coordinador hace commit y push. Para cosas pequeñas (un texto, cambiar un corte) no hace falta montar todo el equipo: gasta más.
 
@@ -95,7 +97,7 @@ Plantilla: `albertesonrrei/edit_valvula.py` (✅ "El mejor fontanero de Andorra 
 - **Miniaturas SIN TEXTO**: el frame más épico y luminoso, muy revelado (nitidez, luz, color), y **su cara recortada de la cámara e integrada** en un personaje o dentro de un coche, **sin contorno blanco** (`albertesonrrei/recortar_cabeza.py`; ejemplo en `albertesonrrei/configs/vod4/miniatura_porsche_cabeza.py`).
 
 ## Publicación
-- **Subir los vídeos a sus redes (Albert, 29 dic):** quiere que los suba Claude **desde su ordenador, en una sesión local**. Se hace con vidIQ; pasos en `.claude/agents/publicacion.md` (encargo 3). Siempre: borrador → Albert lo ve → su sí → publicar. El 29 dic solo YouTube estaba lista; Instagram y TikTok, pendientes de que él las autorice.
+- **Subir los vídeos a sus redes (Albert, 29 dic):** quiere que los suba Claude **desde su ordenador, en una sesión local**. Se hace con vidIQ; lo hace el agente `lanzador` (`.claude/agents/lanzador.md`). Siempre: borrador → Albert lo ve → su sí → publicar. Las tres redes están conectadas desde el 29 dic.
 - **YouTube Shorts es su red principal**; luego Instagram; TikTok funciona mejor con su vida real (fontanero, Andorra, su perro Apolo).
 - **Rocket League se publica PRIMERO en Instagram** (17 dic: el mismo vídeo hizo 48 K en IG y 1,5 K en YouTube) y luego en YouTube y TikTok.
 - **2 Shorts al día** (cambio del 3 dic: casi cada Short da un suelo de ~1.000 visitas, así que más Shorts = más visitas). En prueba durante 2 semanas: uno a las **19:00** y otro a las **21:30 (España)**; luego se comparan con vidIQ. Público: España 25 %, México 21 %, Argentina 18 %; hombres de 25-44 años.

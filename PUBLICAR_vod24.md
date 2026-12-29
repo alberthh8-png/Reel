@@ -156,5 +156,5 @@ Le destroza el coche, el tío va a por él y se le echa encima aunque lleva una 
 
 - Cambia el orden de arriba para separar los dos de coches; Nochevieja, solo uno.
 - El 2 y el 5 llevan música de la radio: Albert decide si van con ella o sin audio.
-- **Borrador en vidIQ del clip 1 (solo YouTube, sin publicar):** `postId` acb76a7d-a41d-40ed-a336-b68f404185ba. Falta su sí, "público" y la respuesta de contenido alterado.
-- Instagram (enlazada sin permiso de publicar) y TikTok (sin conectar): esperan a que Albert las autorice.
+- **Borrador en vidIQ del clip 1 (YouTube e Instagram, sin publicar; falta añadir TikTok):** `postId` acb76a7d-a41d-40ed-a336-b68f404185ba. Falta su sí, "público" y la respuesta de contenido alterado.
+- Las tres redes están conectadas (29 dic). Para TikTok falta que Albert diga quién lo ve, si hay comentarios y si acepta sus normas de música.
