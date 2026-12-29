@@ -29,5 +29,6 @@ Horas y calendario: `equipo/PLAN_PUBLICACION.md`.
 - **Calidad antes de entregar:** mirar fotogramas de cada momento (mosaico + varios seguidos, para detectar congelados), el primer segundo, el desenlace y el brillo. Marcar "✅ VERSIÓN FINAL" solo lo terminado. Albert lo ve en el móvil a pantalla completa antes de subirlo.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: si el gancho es la espera, el título da el marcador y lo que está en juego, no el resultado. Por comprobar con `r_si_meten_gol`.
 - 🌱 28 dic · de `supervisor`: que el texto no prometa algo que no se ve. "Lo que le suelta el mecánico" no salía en el vídeo.
 - 🌱 29 dic · de `lanzador`: en sus 50 últimos Shorts, la hora casi no cambia las visitas; el vídeo y el título pesan más.
