@@ -3,6 +3,7 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
 
 ## Esperando a Albert
 - **LARGO DE GTA 6 · ▶️ retomado el 29 dic.** Quiere "una mezcla con lo mejor de todos los estilos: muertes, choques, cosas graciosas con los npc, comparaciones de lucia vida tranquila vs la vida de jason toda loca". Con spoilers, **sin el tigre**. Propuesta: Lucía y Jason como hilo entre bloques.
+  - **Narrador (decidido por Albert, 29 dic):** habla Leónidas, una frase al entrar en cada capítulo sin la voz de Albert. En los que lleva su voz, no habla. En el boceto, escrita en pantalla; la voz se genera cuando apruebe las frases.
   - **Vídeos:** Albert bajó y están en `C:\Albert\Grabaciones`: `2026-12-24 00-01-43.mkv` (5 h 13 min, llega al final de la historia) y los dos del 23, que ya teníamos. Siguen en Drive, bloqueados: los tres del 19 (12-44-27, 13-30-03, 15-36-09) y `2026-12-17 01-51-09`. Las del 9, 11, 12 y 16 no aparecen en Drive.
   - **Al retomar:** `buscador` ve lo nuevo y busca Lucía tranquila con pareja de Jason, muertes y choques; `critico` rehace el guion (base: `configs/largo_gta/`); `montador-largo` hace el boceto barato. Los dos se pararon a medias (`scratchpad/largo_gta/mezcla` y `boceto`).
 - **14 vídeos con su sí, programados hasta el 4 ene:** `equipo/PLAN_PUBLICACION.md`. Comentarios fijados: los pone Albert a mano.
