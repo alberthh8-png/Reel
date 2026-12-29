@@ -43,6 +43,8 @@
 - Disco lleno (6 dic) al unir el largo 1: los tramos de un largo de 20 min ocupan ~6 GB y el vídeo final ~3-4 GB. Antes de renderizar un largo, comprobar que hay >20 GB libres (`df -h`); si no, decirlo y preguntar qué se puede borrar. Narrador entre capítulos: `albertesonrrei/narrador_capitulos.py` (`extras["insertos"]`); carteles tipo videojuego: `extras["carteles"] = [[tramo, t, dur, texto]]`.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: boceto por piezas sueltas a 480p, 3 a la vez y unión sin recodificar: 96 piezas en unos 6 minutos (`configs/largo_gta/preparar_boceto.py --solo N` rehace solo uno).
+- 🌱 29 dic · tuya: en cinemáticas sin transcribir, ajusta los cortes con una tira de subtítulos del juego (cada 0,4 s, 1,6 s a cada lado del corte).
 - 🌱 29 dic · de `critico`: si gastas el golpe final de un momento en una ráfaga, ese momento se queda sin remate para otro vídeo.
 - 🌱 29 dic · de `critico`: una pareja "tranquila / loca" puede ser la entrada de un capítulo y no gasta tiempo aparte. Falta verlo montado.
 - 🌱 29 dic · de `buscador`: en el capítulo 5 de la historia hay desnudos dentro de escenas buenas (7808-7814 del vídeo del 24): mira cada segundo.

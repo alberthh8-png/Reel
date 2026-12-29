@@ -1,0 +1,1017 @@
+[
+ {
+  "orden": 1,
+  "bloque": "Arranque",
+  "cartel": "",
+  "inicio": "0:00",
+  "inicio_s": 0.0,
+  "dur_s": 5.83,
+  "guion_s": 5.6,
+  "piezas": [
+   {
+    "n": 1,
+    "en": 0.0,
+    "dur": 5.83,
+    "ganancia_db": -0.9
+   }
+  ]
+ },
+ {
+  "orden": 2,
+  "bloque": "Hilo · pareja 1",
+  "cartel": "",
+  "inicio": "0:05",
+  "inicio_s": 5.83,
+  "dur_s": 13.47,
+  "guion_s": 13.9,
+  "piezas": [
+   {
+    "n": 2,
+    "en": 5.83,
+    "dur": 7.0,
+    "ganancia_db": 9.6
+   },
+   {
+    "n": 3,
+    "en": 12.83,
+    "dur": 6.47,
+    "ganancia_db": -1.0
+   }
+  ]
+ },
+ {
+  "orden": 3,
+  "bloque": "NPC",
+  "cartel": "LOS NPC ME ODIAN",
+  "inicio": "0:19",
+  "inicio_s": 19.3,
+  "dur_s": 27.27,
+  "guion_s": 27.5,
+  "piezas": [
+   {
+    "n": null,
+    "en": 19.3,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 4,
+    "en": 21.3,
+    "dur": 7.0,
+    "ganancia_db": 14.7
+   },
+   {
+    "n": 5,
+    "en": 28.3,
+    "dur": 18.27,
+    "ganancia_db": 14.7
+   }
+  ]
+ },
+ {
+  "orden": 4,
+  "bloque": "Hilo · pareja 2 + NPC",
+  "cartel": "",
+  "inicio": "0:46",
+  "inicio_s": 46.57,
+  "dur_s": 38.13,
+  "guion_s": 39.0,
+  "piezas": [
+   {
+    "n": 6,
+    "en": 46.57,
+    "dur": 4.0,
+    "ganancia_db": 16
+   },
+   {
+    "n": 7,
+    "en": 50.57,
+    "dur": 34.13,
+    "ganancia_db": 15.2
+   }
+  ]
+ },
+ {
+  "orden": 5,
+  "bloque": "NPC",
+  "cartel": "¿ME PRESTAS EL ALTAVOZ?",
+  "inicio": "1:24",
+  "inicio_s": 84.7,
+  "dur_s": 46.43,
+  "guion_s": 45.9,
+  "piezas": [
+   {
+    "n": null,
+    "en": 84.7,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 8,
+    "en": 86.7,
+    "dur": 15.3,
+    "ganancia_db": 11.3
+   },
+   {
+    "n": 9,
+    "en": 102.0,
+    "dur": 29.13,
+    "ganancia_db": 11.3
+   }
+  ]
+ },
+ {
+  "orden": 6,
+  "bloque": "Hilo · pareja 3",
+  "cartel": "",
+  "inicio": "2:11",
+  "inicio_s": 131.13,
+  "dur_s": 8.0,
+  "guion_s": 8.0,
+  "piezas": [
+   {
+    "n": 10,
+    "en": 131.13,
+    "dur": 3.0,
+    "ganancia_db": 16
+   },
+   {
+    "n": 11,
+    "en": 134.13,
+    "dur": 5.0,
+    "ganancia_db": 10.5
+   }
+  ]
+ },
+ {
+  "orden": 7,
+  "bloque": "NPC",
+  "cartel": "EL COCHE DEL VECINO",
+  "inicio": "2:19",
+  "inicio_s": 139.13,
+  "dur_s": 69.3,
+  "guion_s": 64.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 139.13,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 12,
+    "en": 141.13,
+    "dur": 14.6,
+    "ganancia_db": 16
+   },
+   {
+    "n": 13,
+    "en": 155.73,
+    "dur": 16.63,
+    "ganancia_db": 16
+   },
+   {
+    "n": 14,
+    "en": 172.37,
+    "dur": 36.07,
+    "ganancia_db": 16
+   }
+  ]
+ },
+ {
+  "orden": 8,
+  "bloque": "NPC",
+  "cartel": "PERDÓN, SEÑORA",
+  "inicio": "3:28",
+  "inicio_s": 208.43,
+  "dur_s": 33.7,
+  "guion_s": 33.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 208.43,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 15,
+    "en": 210.43,
+    "dur": 31.7,
+    "ganancia_db": 13.6
+   }
+  ]
+ },
+ {
+  "orden": 9,
+  "bloque": "Hilo · pareja 4",
+  "cartel": "",
+  "inicio": "4:02",
+  "inicio_s": 242.13,
+  "dur_s": 14.6,
+  "guion_s": 12.0,
+  "piezas": [
+   {
+    "n": 16,
+    "en": 242.13,
+    "dur": 4.0,
+    "ganancia_db": 10.5
+   },
+   {
+    "n": 17,
+    "en": 246.13,
+    "dur": 10.6,
+    "ganancia_db": 9.9
+   }
+  ]
+ },
+ {
+  "orden": 10,
+  "bloque": "Ráfaga de choques",
+  "cartel": "MAESTRO CONDUCTOR",
+  "inicio": "4:16",
+  "inicio_s": 256.73,
+  "dur_s": 44.6,
+  "guion_s": 40.5,
+  "piezas": [
+   {
+    "n": null,
+    "en": 256.73,
+    "dur": 4.9,
+    "ganancia_db": 0
+   },
+   {
+    "n": 18,
+    "en": 261.63,
+    "dur": 2.8,
+    "ganancia_db": 10.3
+   },
+   {
+    "n": 19,
+    "en": 264.43,
+    "dur": 3.2,
+    "ganancia_db": -2.8
+   },
+   {
+    "n": 20,
+    "en": 267.63,
+    "dur": 3.5,
+    "ganancia_db": 14.2
+   },
+   {
+    "n": 21,
+    "en": 271.13,
+    "dur": 4.3,
+    "ganancia_db": -1.5
+   },
+   {
+    "n": 22,
+    "en": 275.44,
+    "dur": 4.07,
+    "ganancia_db": -2.8
+   },
+   {
+    "n": 23,
+    "en": 279.5,
+    "dur": 4.0,
+    "ganancia_db": 14.5
+   },
+   {
+    "n": 24,
+    "en": 283.5,
+    "dur": 3.2,
+    "ganancia_db": 5.0
+   },
+   {
+    "n": 25,
+    "en": 286.7,
+    "dur": 4.1,
+    "ganancia_db": -2.8
+   },
+   {
+    "n": 26,
+    "en": 290.81,
+    "dur": 4.0,
+    "ganancia_db": 5.0
+   },
+   {
+    "n": 27,
+    "en": 294.81,
+    "dur": 6.53,
+    "ganancia_db": -2.1
+   }
+  ]
+ },
+ {
+  "orden": 11,
+  "bloque": "Las gordas",
+  "cartel": "UN FONTANERO CON UNA EXCAVADORA",
+  "inicio": "5:01",
+  "inicio_s": 301.34,
+  "dur_s": 82.9,
+  "guion_s": 81.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 301.34,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 28,
+    "en": 303.34,
+    "dur": 40.7,
+    "ganancia_db": 13.5
+   },
+   {
+    "n": 29,
+    "en": 344.04,
+    "dur": 29.3,
+    "ganancia_db": 13.5
+   },
+   {
+    "n": 30,
+    "en": 373.34,
+    "dur": 10.9,
+    "ganancia_db": 13.5
+   }
+  ]
+ },
+ {
+  "orden": 12,
+  "bloque": "Hilo · pareja 5",
+  "cartel": "",
+  "inicio": "6:24",
+  "inicio_s": 384.24,
+  "dur_s": 26.6,
+  "guion_s": 27.7,
+  "piezas": [
+   {
+    "n": 31,
+    "en": 384.24,
+    "dur": 3.7,
+    "ganancia_db": 14.2
+   },
+   {
+    "n": 32,
+    "en": 387.94,
+    "dur": 22.9,
+    "ganancia_db": 15.4
+   }
+  ]
+ },
+ {
+  "orden": 13,
+  "bloque": "Las gordas",
+  "cartel": "LA POLICÍA CONTRA UN PATINETE",
+  "inicio": "6:50",
+  "inicio_s": 410.84,
+  "dur_s": 42.57,
+  "guion_s": 42.55,
+  "piezas": [
+   {
+    "n": null,
+    "en": 410.84,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 33,
+    "en": 412.84,
+    "dur": 8.0,
+    "ganancia_db": 10.4
+   },
+   {
+    "n": 34,
+    "en": 420.84,
+    "dur": 4.27,
+    "ganancia_db": 10.4
+   },
+   {
+    "n": 35,
+    "en": 425.11,
+    "dur": 9.3,
+    "ganancia_db": 10.4
+   },
+   {
+    "n": 36,
+    "en": 434.41,
+    "dur": 6.5,
+    "ganancia_db": 10.4
+   },
+   {
+    "n": 37,
+    "en": 440.91,
+    "dur": 7.5,
+    "ganancia_db": 10.4
+   },
+   {
+    "n": 38,
+    "en": 448.41,
+    "dur": 5.0,
+    "ganancia_db": 10.4
+   }
+  ]
+ },
+ {
+  "orden": 14,
+  "bloque": "Hilo · pareja 6 + gorda",
+  "cartel": "ATRACO CON LANZAGRANADAS",
+  "inicio": "7:33",
+  "inicio_s": 453.41,
+  "dur_s": 72.3,
+  "guion_s": 74.8,
+  "piezas": [
+   {
+    "n": 39,
+    "en": 453.41,
+    "dur": 4.0,
+    "ganancia_db": 16
+   },
+   {
+    "n": 40,
+    "en": 457.41,
+    "dur": 16.8,
+    "ganancia_db": -2.0
+   },
+   {
+    "n": 41,
+    "en": 474.21,
+    "dur": 11.9,
+    "ganancia_db": -2.0
+   },
+   {
+    "n": 42,
+    "en": 486.11,
+    "dur": 14.6,
+    "ganancia_db": -2.0
+   },
+   {
+    "n": 43,
+    "en": 500.71,
+    "dur": 25.0,
+    "ganancia_db": -2.0
+   }
+  ]
+ },
+ {
+  "orden": 15,
+  "bloque": "Hilo · pareja 7",
+  "cartel": "",
+  "inicio": "8:45",
+  "inicio_s": 525.71,
+  "dur_s": 12.5,
+  "guion_s": 11.5,
+  "piezas": [
+   {
+    "n": 44,
+    "en": 525.71,
+    "dur": 4.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 45,
+    "en": 529.71,
+    "dur": 4.1,
+    "ganancia_db": -1.2
+   },
+   {
+    "n": 46,
+    "en": 533.81,
+    "dur": 4.4,
+    "ganancia_db": -1.2
+   }
+  ]
+ },
+ {
+  "orden": 16,
+  "bloque": "Las gordas",
+  "cartel": "LOS CICLISTAS",
+  "inicio": "8:58",
+  "inicio_s": 538.21,
+  "dur_s": 68.63,
+  "guion_s": 66.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 538.21,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 47,
+    "en": 540.21,
+    "dur": 19.53,
+    "ganancia_db": 1.3
+   },
+   {
+    "n": 48,
+    "en": 559.75,
+    "dur": 20.5,
+    "ganancia_db": 1.3
+   },
+   {
+    "n": 49,
+    "en": 580.25,
+    "dur": 26.6,
+    "ganancia_db": 1.3
+   }
+  ]
+ },
+ {
+  "orden": 17,
+  "bloque": "Ráfaga de muertes",
+  "cartel": "TODAS LAS VECES QUE ME HE MUERTO",
+  "inicio": "10:06",
+  "inicio_s": 606.85,
+  "dur_s": 44.08,
+  "guion_s": 40.9,
+  "piezas": [
+   {
+    "n": null,
+    "en": 606.85,
+    "dur": 4.7,
+    "ganancia_db": 0
+   },
+   {
+    "n": 50,
+    "en": 611.55,
+    "dur": 3.5,
+    "ganancia_db": 13.1
+   },
+   {
+    "n": 51,
+    "en": 615.05,
+    "dur": 4.4,
+    "ganancia_db": 16
+   },
+   {
+    "n": 52,
+    "en": 619.45,
+    "dur": 4.17,
+    "ganancia_db": -2.0
+   },
+   {
+    "n": 53,
+    "en": 623.62,
+    "dur": 3.8,
+    "ganancia_db": 8.5
+   },
+   {
+    "n": 54,
+    "en": 627.42,
+    "dur": 1.87,
+    "ganancia_db": -3.6
+   },
+   {
+    "n": 55,
+    "en": 629.28,
+    "dur": 2.4,
+    "ganancia_db": -3.6
+   },
+   {
+    "n": 56,
+    "en": 631.69,
+    "dur": 4.57,
+    "ganancia_db": -0.7
+   },
+   {
+    "n": 57,
+    "en": 636.25,
+    "dur": 5.47,
+    "ganancia_db": 3.5
+   },
+   {
+    "n": 58,
+    "en": 641.72,
+    "dur": 3.7,
+    "ganancia_db": 8.5
+   },
+   {
+    "n": 59,
+    "en": 645.42,
+    "dur": 5.5,
+    "ganancia_db": 10.4
+   }
+  ]
+ },
+ {
+  "orden": 18,
+  "bloque": "Historia (SPOILERS)",
+  "cartel": "AVISO: SPOILERS DEL FINAL",
+  "inicio": "10:50",
+  "inicio_s": 650.92,
+  "dur_s": 7.0,
+  "guion_s": 7.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 650.92,
+    "dur": 7.0,
+    "ganancia_db": 0
+   }
+  ]
+ },
+ {
+  "orden": 19,
+  "bloque": "Historia (SPOILERS)",
+  "cartel": "LA MISIÓN MÁS RARA QUE HE HECHO",
+  "inicio": "10:57",
+  "inicio_s": 657.92,
+  "dur_s": 28.3,
+  "guion_s": 28.4,
+  "piezas": [
+   {
+    "n": null,
+    "en": 657.92,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 60,
+    "en": 659.92,
+    "dur": 12.6,
+    "ganancia_db": 16
+   },
+   {
+    "n": 61,
+    "en": 672.52,
+    "dur": 2.0,
+    "ganancia_db": 16
+   },
+   {
+    "n": 62,
+    "en": 674.52,
+    "dur": 3.0,
+    "ganancia_db": 16
+   },
+   {
+    "n": 63,
+    "en": 677.52,
+    "dur": 3.6,
+    "ganancia_db": 16
+   },
+   {
+    "n": 64,
+    "en": 681.12,
+    "dur": 5.1,
+    "ganancia_db": 16
+   }
+  ]
+ },
+ {
+  "orden": 20,
+  "bloque": "Historia (SPOILERS)",
+  "cartel": "HA VUELTO NIKO",
+  "inicio": "11:26",
+  "inicio_s": 686.22,
+  "dur_s": 50.93,
+  "guion_s": 47.7,
+  "piezas": [
+   {
+    "n": null,
+    "en": 686.22,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 65,
+    "en": 688.22,
+    "dur": 10.6,
+    "ganancia_db": 12.9
+   },
+   {
+    "n": 66,
+    "en": 698.82,
+    "dur": 12.9,
+    "ganancia_db": 12.9
+   },
+   {
+    "n": 67,
+    "en": 711.72,
+    "dur": 7.73,
+    "ganancia_db": 12.9
+   },
+   {
+    "n": 68,
+    "en": 719.45,
+    "dur": 6.7,
+    "ganancia_db": 12.9
+   },
+   {
+    "n": 69,
+    "en": 726.15,
+    "dur": 11.0,
+    "ganancia_db": 12.9
+   }
+  ]
+ },
+ {
+  "orden": 21,
+  "bloque": "Hilo · pareja 8",
+  "cartel": "",
+  "inicio": "12:17",
+  "inicio_s": 737.15,
+  "dur_s": 26.57,
+  "guion_s": 26.8,
+  "piezas": [
+   {
+    "n": 70,
+    "en": 737.15,
+    "dur": 5.0,
+    "ganancia_db": 16
+   },
+   {
+    "n": 71,
+    "en": 742.15,
+    "dur": 21.57,
+    "ganancia_db": -1.8
+   }
+  ]
+ },
+ {
+  "orden": 22,
+  "bloque": "Historia (SPOILERS)",
+  "cartel": "QUERÍA IR AL HOSPITAL",
+  "inicio": "12:43",
+  "inicio_s": 763.72,
+  "dur_s": 48.7,
+  "guion_s": 49.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 763.72,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 72,
+    "en": 765.72,
+    "dur": 46.7,
+    "ganancia_db": 11.6
+   }
+  ]
+ },
+ {
+  "orden": 23,
+  "bloque": "Historia (SPOILERS)",
+  "cartel": "TODOS SUS DELITOS",
+  "inicio": "13:32",
+  "inicio_s": 812.42,
+  "dur_s": 72.57,
+  "guion_s": 66.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 812.42,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 73,
+    "en": 814.42,
+    "dur": 16.3,
+    "ganancia_db": 12.1
+   },
+   {
+    "n": 74,
+    "en": 830.72,
+    "dur": 25.6,
+    "ganancia_db": 12.1
+   },
+   {
+    "n": 75,
+    "en": 856.32,
+    "dur": 28.67,
+    "ganancia_db": 12.1
+   }
+  ]
+ },
+ {
+  "orden": 24,
+  "bloque": "Hilo · pareja 9 + historia",
+  "cartel": "LA TRAICIÓN",
+  "inicio": "14:44",
+  "inicio_s": 884.99,
+  "dur_s": 45.43,
+  "guion_s": 44.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 884.99,
+    "dur": 3.9,
+    "ganancia_db": 0
+   },
+   {
+    "n": 76,
+    "en": 888.89,
+    "dur": 3.3,
+    "ganancia_db": 11.2
+   },
+   {
+    "n": 77,
+    "en": 892.19,
+    "dur": 6.6,
+    "ganancia_db": 11.2
+   },
+   {
+    "n": 78,
+    "en": 898.79,
+    "dur": 11.83,
+    "ganancia_db": 11.2
+   },
+   {
+    "n": 79,
+    "en": 910.62,
+    "dur": 19.8,
+    "ganancia_db": 11.2
+   }
+  ]
+ },
+ {
+  "orden": 25,
+  "bloque": "Historia (SPOILERS)",
+  "cartel": "LA VENGANZA",
+  "inicio": "15:30",
+  "inicio_s": 930.42,
+  "dur_s": 101.0,
+  "guion_s": 99.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 930.42,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 80,
+    "en": 932.42,
+    "dur": 8.0,
+    "ganancia_db": 3.8
+   },
+   {
+    "n": 81,
+    "en": 940.42,
+    "dur": 12.0,
+    "ganancia_db": 3.8
+   },
+   {
+    "n": 82,
+    "en": 952.42,
+    "dur": 18.1,
+    "ganancia_db": 3.8
+   },
+   {
+    "n": 83,
+    "en": 970.52,
+    "dur": 19.3,
+    "ganancia_db": 3.8
+   },
+   {
+    "n": 84,
+    "en": 989.82,
+    "dur": 14.9,
+    "ganancia_db": 3.8
+   },
+   {
+    "n": 85,
+    "en": 1004.72,
+    "dur": 8.8,
+    "ganancia_db": 3.8
+   },
+   {
+    "n": 86,
+    "en": 1013.52,
+    "dur": 17.9,
+    "ganancia_db": 3.8
+   }
+  ]
+ },
+ {
+  "orden": 26,
+  "bloque": "Las gordas",
+  "cartel": "JASON ES INMORTAL",
+  "inicio": "17:11",
+  "inicio_s": 1031.42,
+  "dur_s": 54.37,
+  "guion_s": 52.5,
+  "piezas": [
+   {
+    "n": null,
+    "en": 1031.42,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 87,
+    "en": 1033.42,
+    "dur": 4.9,
+    "ganancia_db": -0.1
+   },
+   {
+    "n": 88,
+    "en": 1038.32,
+    "dur": 47.47,
+    "ganancia_db": -0.1
+   }
+  ]
+ },
+ {
+  "orden": 27,
+  "bloque": "Final (SPOILERS)",
+  "cartel": "EL PUENTE",
+  "inicio": "18:05",
+  "inicio_s": 1085.79,
+  "dur_s": 80.47,
+  "guion_s": 75.5,
+  "piezas": [
+   {
+    "n": null,
+    "en": 1085.79,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 89,
+    "en": 1087.79,
+    "dur": 16.8,
+    "ganancia_db": 8.5
+   },
+   {
+    "n": 90,
+    "en": 1104.59,
+    "dur": 12.0,
+    "ganancia_db": 8.5
+   },
+   {
+    "n": 91,
+    "en": 1116.59,
+    "dur": 30.67,
+    "ganancia_db": 8.5
+   },
+   {
+    "n": 92,
+    "en": 1147.26,
+    "dur": 8.0,
+    "ganancia_db": 8.5
+   },
+   {
+    "n": 93,
+    "en": 1155.26,
+    "dur": 8.0,
+    "ganancia_db": 8.5
+   },
+   {
+    "n": 94,
+    "en": 1163.26,
+    "dur": 3.0,
+    "ganancia_db": 8.5
+   }
+  ]
+ },
+ {
+  "orden": 28,
+  "bloque": "Remate · pareja 10",
+  "cartel": "",
+  "inicio": "19:26",
+  "inicio_s": 1166.26,
+  "dur_s": 13.1,
+  "guion_s": 13.1,
+  "piezas": [
+   {
+    "n": null,
+    "en": 1166.26,
+    "dur": 2.0,
+    "ganancia_db": 0
+   },
+   {
+    "n": 95,
+    "en": 1168.26,
+    "dur": 5.8,
+    "ganancia_db": 14.3
+   },
+   {
+    "n": 96,
+    "en": 1174.06,
+    "dur": 5.3,
+    "ganancia_db": 0
+   }
+  ]
+ },
+ {
+  "orden": 29,
+  "bloque": "Cierre",
+  "cartel": "SUSCRÍBETE · DALE LIKE · PÁSASELO A TUS AMIGOS",
+  "inicio": "19:39",
+  "inicio_s": 1179.36,
+  "dur_s": 7.0,
+  "guion_s": 7.0,
+  "piezas": [
+   {
+    "n": null,
+    "en": 1179.36,
+    "dur": 7.0,
+    "ganancia_db": 0
+   }
+  ]
+ }
+]

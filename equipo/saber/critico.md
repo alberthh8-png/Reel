@@ -33,6 +33,8 @@ El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se qu
 - **28 dic:** los 6 clips de GTA, "Me gustan todos", después de arreglar 3 que devolviste.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · de `montador-largo`: en un largo, no más de unos 2 minutos seguidos sin la voz de Albert. Falta que él lo confirme.
+- 🌱 29 dic · de `montador-largo`: si hay que tapar un cuadro, búscalo en TODA la misión, no solo donde se vio.
 - 🌱 29 dic · tuya: los minutos sueltos engañan: cuenta los que caben en UNA idea (52 min sobrantes dieron un largo de 10:50 y otro de 9:44).
 - 🌱 29 dic · tuya: comprueba por programa los solapes y los segundos prohibidos antes de entregar un guion, y cruza a mano el mismo golpe en archivos distintos.
 - 🌱 29 dic · tuya: antes de proponer un largo, suma cuánto está ya publicado.
