@@ -11,7 +11,7 @@ Lo que está de moda HOY va en `equipo/TENDENCIAS.md`. Aquí, lo que se mantiene
 - Las series ("parte 2/3") hacen volver: el 99 % de su público es nuevo.
 
 ## Audios de Rocket en TikTok (29 dic)
-- **"¡Bro! Calma, coño… calma, calma":** el más repetido, 4 clips (2,9 M, 1,7 M, 1,5 M y 0,9 M). Para jugadas frenéticas o fallos. **Usado en R1.**
+- **"¡Bro! Calma, coño… calma, calma":** el más repetido, 4 clips (2,9 M, 1,7 M, 1,5 M y 0,9 M). **Solo para salvadas** (Albert, 29 dic): el balón cerquita de la portería y él intentando salvarlo. En un fallo no cuadró.
 - **"Como no la pares, te apuñalo… Voy ganando… solo es un gol, cállate ya":** 621 K. Trae frases sexuales: cortarlas. **Usado en R4.**
 - **"Qué paradón de Oblak":** 705 K, para salvadas. · **"Si meten gol, me mato… ¡los amo, padres!":** 660 K y 613 K, para rachas malas.
 - Cómo buscarlos: `vidiq_instagram_tiktok_outlier_search` ordenado por visitas (5 créditos), y mirar qué audio se repite entre cuentas distintas.
@@ -61,4 +61,5 @@ Lo que está de moda HOY va en `equipo/TENDENCIAS.md`. Aquí, lo que se mantiene
 **Ojo con el banco:** las ideas de texto arriba o carteles son para el TÍTULO de la publicación; en el vídeo no va texto.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: el título del clip no dice qué audio lleva ni qué jugada es. Transcribe y mira fotogramas antes de recomendarlo ("le pegooo", 1,3 M: el balón no entra).
 - 🌱 29 dic · de `lanzador`: "Si Rocket League solo fuera un juego" hizo 49,5 K en Instagram y 1,5 K en YouTube. Mira cada tema red por red.

@@ -1,5 +1,5 @@
 # El equipo de agentes
-Los agentes están en `.claude/agents/`. Albert habla solo con Claude (el coordinador), que reparte el trabajo.
+Los agentes están en `.claude/agents/`. Albert habla solo con Claude, que es **el director**: reparte, comprueba y devuelve lo que no esté bien, pero no hace el trabajo de los agentes.
 
 | Agente | Se encarga de |
 |---|---|

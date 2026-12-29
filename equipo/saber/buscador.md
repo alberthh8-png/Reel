@@ -29,6 +29,11 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · de `montador-clips`: en las salvadas, apunta también dónde está la portería (x, y) y si cabe en el recorte vertical.
+- 🌱 29 dic · de `montador-clips`: si sale Hugo, di también si su nombre se lee dentro del recorte vertical (x 352-928), y da los segundos de los gritos mirando el volumen.
+- 🌱 29 dic · tuya: para encontrar agobio en la portería, mira también los 9 s antes de cada gol encajado, no solo los carteles "SALVADA" (7894,5 y 4501,3 no tenían).
+- 🌱 29 dic · tuya: Hugo puede estar en la partida sin salir en el cartel del gol. Mira las etiquetas de los coches a tamaño grande.
+- 🌱 29 dic · de `tendencias`: busca salvadas con menos de 0:05 en el reloj y tandas de 2-3 paradas seguidas; ya tienen audio viral.
 - ✅ 29 dic · de Albert: "solo con los fotogramas no te sé decir muy bien". Los candidatos se le enseñan **en vídeo**: cortes en bruto a 480p, con su número arriba y juntos por montones (51 momentos, ~2 min de máquina).
 - 🌱 29 dic · del coordinador: al sacar fotogramas con `fps=1/N`, la hora sale adelantada hasta N segundos. Usar `select` con `prev_selected_t`.
 - 🌱 28 dic · de `critico`: Albert eligió golpes e historias al volante, y tiró encargos y misiones sueltas (repartidor, avioneta, dron, Omar).

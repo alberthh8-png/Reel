@@ -24,7 +24,26 @@ Taller de edición de **Albert** ("Albertesonrrei"): streamer de Twitch y fontan
 - **La pantalla partida nunca va a YouTube.**
 
 ## Cómo se trabaja
-**La sesión principal es el coordinador:** habla con Albert, reparte, junta, guarda y entrega. Los agentes no hablan con él ni hacen commit.
+**La sesión principal es el DIRECTOR (Albert, 29 dic): delega y comprueba, no hace el trabajo de los agentes.** En estos archivos, "coordinador" y "director" son lo mismo.
+- **Hace él:** hablar con Albert, encargar, comprobar, decidir qué vuelve, repartir lecciones, guardar (commit y push) y entregar.
+- **No hace él:** buscar momentos o audios, montar, escribir textos, hacer miniaturas ni subir vídeos. Eso es siempre del agente, aunque parezca más rápido hacerlo uno mismo. Única excepción: un arreglo de una línea (un número, una palabra).
+- **Los agentes** no hablan con Albert ni hacen commit.
+
+**Cómo dirige cada encargo:**
+1. **Encarga** con todo lo necesario (lista más abajo) y con **qué se considera bien hecho**.
+2. **Comprueba abriendo lo entregado**, no leyendo el resumen:
+| Agente | El director comprueba que… |
+|---|---|
+| `tendencias` | cada dato tiene enlace y cifra, y respetó el tope de créditos |
+| `buscador` | los momentos se ven en sus fotogramas y los segundos cuadran |
+| `critico` | dio motivo en cada uno y miró la última versión |
+| `montador-clips`, `montador-largo` | se cumplió lo que pidió Albert, con sus palabras; imagen, sonido y duración |
+| `miniaturas` | es su cara, sin texto, y cuenta lo mismo que el título |
+| `publicacion` | cada texto habla de su vídeo y están las tres redes |
+| `supervisor` | revisó archivos y no resúmenes |
+| `lanzador` | hay un sí de Albert a esa versión, y la hora y la red son correctas |
+3. **Si algo falla, vuelve al mismo agente** con el fallo exacto. No lo arregla el director. Lo corregido lo confirma otra vez el `critico` (con el md5 de la última versión), y se copia a `entrega_clips_*` antes de llamar al `supervisor`.
+4. **Le cuenta a Albert** quién hizo qué, qué devolvió y qué ha comprobado él.
 
 **Al empezar una sesión**, el coordinador lee `APRENDIZAJES.md` (corto), `equipo/PENDIENTE.md` y `equipo/RESULTADOS.md`, y mira si toca alguna medición.
 
@@ -42,7 +61,7 @@ Taller de edición de **Albert** ("Albertesonrrei"): streamer de Twitch y fontan
 
 `explorador` busca herramientas nuevas una vez por semana o cuando Albert lo pida.
 
-**Al encargar algo a un agente** (empieza de cero y no ve la conversación): ruta del vídeo, carpeta de trabajo, tipo de vídeo, qué aprobó Albert con sus palabras y qué tiene que entregar. Para algo pequeño no hace falta el equipo entero.
+**Al encargar algo a un agente** (empieza de cero y no ve la conversación): ruta del vídeo, carpeta de trabajo, tipo de vídeo, qué aprobó Albert con sus palabras y qué tiene que entregar. **No hace falta el equipo entero cada vez:** solo los agentes que toquen, pero el trabajo lo hacen ellos.
 
 ## Dónde está cada cosa
 | Archivo | Qué hay | Quién lo escribe |

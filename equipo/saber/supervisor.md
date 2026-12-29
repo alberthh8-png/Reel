@@ -9,4 +9,4 @@
 - Copia única: di dónde está cada vídeo y si solo existe ahí.
 
 ## Lecciones de los compañeros
-(Aún ninguna.)
+- 🌱 29 dic · tuya: para buscar un nombre tapado, recorta a tamaño completo alrededor de los puntos de `tapar_*.json`, cada 0,05 s y con margen antes y después.

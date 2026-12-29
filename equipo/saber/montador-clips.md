@@ -57,6 +57,12 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · de `critico`: en una salvada **la portería tiene que verse** en el vertical; el recorte fijo la dejó fuera (`r_calma_salvada`).
+- 🌱 29 dic · de `critico`: el subtítulo no enseña el remate antes de que suene, y no se cambia el orden de una narración (`r_alexis_fallo`).
+- 🌱 29 dic · tuya: Scribe coloca mal los gritos (en `pepe.wav`, 0,6 en vez de 2,4). Mide el volumen cada 0,05 s antes de sincronizar.
+- ✅ 29 dic · del director: **el nombre de jugador de un menor (HUGOCRACK37) se tapa siempre**, siguiéndolo hasta que sale de la pantalla. Receta: `configs/vod28/preparar_audio_viral2.py` y `tapar_*.json`.
+- 🌱 29 dic · de `buscador`: el cartel del juego sale después de la jugada (contacto en 8003,4 y cartel en 8005). Sincroniza con el contacto visto en fotogramas.
+- 🌱 29 dic · de `tendencias`: con audio viral, el toque del balón cae DENTRO del grito, ni antes ni después ("Aquí no ha entrado ni Dios": despeje en el 4,5, grito de 3,2 a 7,1).
 - 🔁 29 dic · de Albert: en GTA vuelve a querer **título escrito arriba**, siempre suyo y con situación ("Cada vez que…", "A veces solo me apetece…", "Mi carrera promedio:"). Pregúntaselo en cada boceto; no lo inventes.
 - 🌱 29 dic · de Albert: **guarda la sorpresa para el final**. No enseñes el coche destrozado antes del remate.
 - 🌱 29 dic · de Albert: si la radio dice algo gracioso, la radio es el chiste: subtitúlala y no la cortes. Lo que estorbe en la imagen (menús) se tapa con cámara lenta de lo de antes (`radio_seguida()` en `configs/vod24/preparar_clips2.py`).

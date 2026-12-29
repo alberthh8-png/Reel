@@ -1,0 +1,54 @@
+{
+ "formato": "juego",
+ "titulos": [],
+ "cam": [
+  32,
+  235,
+  287,
+  377
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.34
+ ],
+ "momentos": [
+  {
+   "id": "r_alexis_fallo0",
+   "frames": "p_r_alexis_fallo0",
+   "s_frames": 5581.66,
+   "wav": "w_r_alexis_fallo.wav",
+   "wav_inicio": 5581.96,
+   "palabras": "pal_r_alexis_fallo.json",
+   "stt": 5581.96,
+   "s0": 5581.96,
+   "s1": 5587.75,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "suave": true
+  },
+  {
+   "id": "r_alexis_fallo1",
+   "frames": "p_r_alexis_fallo1",
+   "s_frames": 5588.55,
+   "wav": "w_r_alexis_fallo.wav",
+   "wav_inicio": 5583.06,
+   "palabras": "pal_r_alexis_fallo.json",
+   "stt": 5583.06,
+   "s0": 5588.85,
+   "s1": 5590.95,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "reacciones": [
+    [
+     5588.86,
+     2.4,
+     0
+    ]
+   ],
+   "suave": true
+  }
+ ]
+}

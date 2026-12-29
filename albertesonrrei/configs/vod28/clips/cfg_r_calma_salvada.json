@@ -1,0 +1,57 @@
+{
+ "formato": "juego",
+ "titulos": [],
+ "cam": [
+  32,
+  235,
+  287,
+  377
+ ],
+ "cam_entera": true,
+ "cara": [
+  0.48,
+  0.34
+ ],
+ "momentos": [
+  {
+   "id": "r_calma_salvada0",
+   "frames": "p_r_calma_salvada0",
+   "s_frames": 5010.3,
+   "wav": "w_r_calma_salvada.wav",
+   "wav_inicio": 5010.6,
+   "palabras": "pal_r_calma_salvada.json",
+   "stt": 5010.6,
+   "s0": 5010.6,
+   "s1": 5018.3,
+   "graves": [],
+   "stickers": [],
+   "zooms": [],
+   "crop_x": [
+    [
+     5010.6,
+     700
+    ],
+    [
+     5011.3,
+     800
+    ],
+    [
+     5015.5,
+     800
+    ],
+    [
+     5016.4,
+     640
+    ]
+   ],
+   "reacciones": [
+    [
+     5016.75,
+     2.0,
+     0
+    ]
+   ],
+   "suave": true
+  }
+ ]
+}

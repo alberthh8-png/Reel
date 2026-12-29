@@ -62,6 +62,14 @@
 7. **Rocket, el colega por voz:** se rinde, canta, discute, pide "la última" o dice algo absurdo justo antes de la jugada.
 8. **Rocket, gol cantado que falla, poste o gol en propia,** con su reacción. También: rival que se burla y Albert marca después.
 
-## Sonidos (TikTok, 14-27 dic; los pone Albert, no van en el montaje)
-- **GTA 6:** "Flower In A Hurricane" (125 vídeos/día) y "My Only Vice" (33/día), de la banda sonora; "Burn This Shit Down", de Travis Scott (163/día). Los tres **van a menos** (×0,6-0,7).
-- **Rocket y goles:** sonido original de Hes Kuzon (202/día, estable) · tiktok.com/music/x-7722180987975043862; "Royal Funk" (63/día, ×0,8). El de LS|SON (62/día, ×0,9) ya se usó en un clip de Rocket de 1,3 M.
+## Sonidos
+**Voces para clips de Rocket (29 dic, 20 créditos).** Lo que decide es la JUGADA. Fotogramas mirados; segundos del audio original. Salvo donde se dice, solo se ha encontrado un clip de Rocket con cada una: son **PISTAS**, no tendencias. Ya usados: "Calma, coño" (solo salvadas) y "Como no la pares, te apuñalo".
+1. **"¡Pepe! ¡Aquí no ha entrado ni Dios!"** · 1,8 M en IG, ×10, cuenta de 3 K, 27 oct · instagram.com/reel/DfA7NfqvyoF. Balón que cae sobre su portería con 3-3 y 0:03; lo despeja en el 4,5, dentro del grito (3,2-7,1). **Sirve para: salvada, mejor en el último segundo.**
+2. **"¡Qué paradón de Oblak!" ×3** · 705 K · tiktok.com/@indefachados/video/7710472832320392480. Tres toques bajo palos (≈3, 5 y 7), cada uno con su grito (3,3 · 4,9 · 6,9). **Sirve para: varias salvadas seguidas.**
+3. **"¿Cómo la mandas pa allá, tío?… Eres malísimo, illo"** · 1,7 M, ×15, canal de 39 K, 13 oct · tiktok.com/@rl.cacahuete/video/7696146611507858710. Regala el balón (≈9) y la bronca entra en el 9,3; en el 30 encaja gol con "paso ya de ti". Usar desde el 9,3: antes cantan una canción. **Sirve para: fallo, mal despeje, gol encajado por su culpa.**
+4. **"Alexis le pegóóó"** (narrador) · 1,3 M · tiktok.com/@thelavin_96/video/7692520512819318038. Tiro que se pasea por el larguero; en lo que se ve no entra (sigue 1-1). Grito en 7,3-8,3. **Sirve para: tiro, larguero o fallo; un golazo es idea nuestra, sin prueba.**
+5. **"Si meten gol, me mato… ¡los amo, padres!"** · 660 K, ×49, 23 nov · tiktok.com/@ideynz/video/7711436465804283144; el mismo chiste en otra cuenta, 613 K. Juego normal de fondo, sin golpe que case. **Sirve para: racha mala, defensa agobiada.**
+- **Reserva, sin clip de Rocket encontrado:** "Me cago en tu madre… hasta en un palo" · 565 K, ×137, 20 dic · tiktok.com/@gaborror/video/7721392061525789972. Rabia tras perder.
+- **Descartados:** "Mikecrack" (voz con IA) y las discusiones con frases sexuales.
+
+**Canciones (14-27 dic; las pone Albert).** GTA 6: "Flower In A Hurricane" (125 vídeos/día), "My Only Vice" (33/día) y "Burn This Shit Down" (163/día), las tres **a menos**. Rocket y goles: Hes Kuzon (202/día, estable) · tiktok.com/music/x-7722180987975043862; "Royal Funk" (63/día); LS|SON (62/día).
