@@ -121,7 +121,7 @@ Yo conduciendo: 💥💥💥 ¿Quién tiene la culpa, ellos o yo? 👇
 
 ---
 
-## 6 · gta6_bolsa_en_directo (31 s)
+## 6 · gta6_bolsa_en_directo (31 s) · ❌ DESCARTADO
 ### TikTok
 ```
 Te quieren robar la bolsa en GTA 6 y encima te graban 💀 ¿Se la das o no? 👇 #gta6 #gta #npc #humor #parati

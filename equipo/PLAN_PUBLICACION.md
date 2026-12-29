@@ -16,18 +16,20 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 - **TikTok, sus 50 últimos:** 10-13 h, mediana 456; 17-20 h, 390 (solo 5); 20-24 h, la peor, 188. TikTok no da horas por vidIQ.
 - **Ojo:** son pocos vídeos por franja y de temas distintos. Son pistas, no pruebas.
 
-## Calendario (pendiente del sí de Albert)
-**29 dic: Albert dijo que todavía no.** Nada programado. Si no da el sí a tiempo, las fechas se corren; el orden se mantiene. Son 14 vídeos, 7 días. **Taxi y tigre, descartados por Albert (29 dic): no se publican ni se vuelven a proponer.**
-| Día | Vídeo A | Vídeo B |
+## Calendario (✅ sí de Albert el 29 dic)
+**Lo que dijo:** "el resto quiero que los programes para uno de Rocket y uno de GTA cada día de los que puedas siguientes, empezando por hoy". Textos, horas y ajustes, los de la página que vio; título 1 en los de Rocket. YouTube público y sin contenido alterado.
+**TikTok:** falta que acepte de forma expresa sus normas de música. Sin eso no se programa ahí.
+**Descartados por él, no se vuelven a proponer:** taxi, tigre, golpe y pelea, bolsa en directo y vuelta de campana.
+| Día | Rocket (vídeo A) | GTA (vídeo B) |
 |---|---|---|
-| mié 30 dic | Golpe y pelea (V) | Misión más rara (G) |
-| jue 31 dic, Nochevieja (más floja) | Porrazo en patinete (G) | Bolsa en directo (G) |
-| vie 1 ene | **Rocket:** Pepe, salvada (R) | Choque y garaje (G) |
-| sáb 2 ene | Playa y Cocoteo FM (G) | Los NPC me odian (G) |
-| dom 3 ene | **Rocket:** Malísimo (R) | Mi carrera promedio (G) |
-| lun 4 ene | **Rocket:** Alexis, fallo (R) | Sol en la azotea (V) |
-| mar 5 ene | **Rocket:** Calladito (R) | Vuelta de campana (V) |
-| **mié 6 ene en adelante** | **faltan vídeos** (3 de Rocket montándose) | **faltan vídeos** |
+| mar 29 dic (hoy; Rocket a las 16:30 en las tres) | Pepe, salvada (R) | Misión más rara (G) |
+| mié 30 dic | Malísimo (R) | Choque y garaje (G) |
+| jue 31 dic | Alexis, fallo (R) | Porrazo en patinete (G) |
+| vie 1 ene | Calladito (R) | Los NPC me odian (G) |
+| sáb 2 ene | falta: C2, Oblak o Si meten gol, si los aprueba | Playa y Cocoteo FM (G) |
+| dom 3 ene | falta: otro de esos tres | Mi carrera promedio (G) |
+| lun 4 ene | falta: otro de esos tres | Sol en la azotea, con su audio (V) |
+| **mar 5 ene en adelante** | **faltan vídeos** | **faltan vídeos** |
 
 **Textos:** V = `PUBLICAR_vod24.md` · G = `PUBLICAR_29dic.md` · R = `PUBLICAR_29dic_rocket.md`.
 - **Rocket:** IG 10:00, TikTok 12:00, YouTube 12:30.
@@ -36,7 +38,7 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 - **Música:** azotea y playa llevan canciones de la radio; Albert decide si van así (la azotea tiene versión `_sin_audio`). Los 4 de Rocket llevan audio ajeno: avisos en su archivo.
 
 ## Cuántos vídeos hacen falta
-**14 a la semana** (los mismos para las tres redes). Los 14 que hay llegan hasta el 5 ene; para acabar la prueba el 12 ene faltan **14 más** (6 al 12 ene), y hay 3 de Rocket montándose. Con menos de 6 listos (3 días), el `lanzador` avisa.
+**14 a la semana** (los mismos para las tres redes). Hay 11 aprobados y 3 de Rocket montándose: llegan al 4 ene. Para acabar la prueba el 12 ene faltan **16 más** (5 al 12 ene). Con menos de 6 listos (3 días), el `lanzador` avisa.
 
 ## Turno del `lanzador`: cada día a las 20:00
 1. Comprueba que ha salido lo del día y apunta los enlaces.

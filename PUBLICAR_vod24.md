@@ -75,7 +75,7 @@ Se cuela en una mansión, se encuentra un tigre blanco y le dice "muy bien, gati
 
 ---
 
-## 4 · gta6_vuelta_de_campana (13 s)
+## 4 · gta6_vuelta_de_campana (13 s) · ❌ DESCARTADO
 ### TikTok
 ```
 Vuelta de campana en GTA 6 y cae de pie como si nada 😳 ¿Suerte o talento? 👇 #gta6 #gta #coches #humor #parati
@@ -121,7 +121,7 @@ Huye en bañador, se estampa con el patinete, se esconde en una azotea y se tumb
 
 ---
 
-## 6 · gta6_golpe_y_pelea (22 s)
+## 6 · gta6_golpe_y_pelea (22 s) · ❌ DESCARTADO
 ### TikTok
 ```
 Le revienta el coche en GTA 6 y acaban a hostias 💀 ¿Quién tenía razón? 👇 #gta6 #gta #npc #humor #parati
