@@ -58,6 +58,8 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 
 **⏳ Los cuatro últimos en YouTube, sin subir aún:** el 29 dic se llegó al límite diario de subidas del canal (entraron 10). Esperan en vidIQ, que lo reintenta solo el 30 dic a las 12:44. **Mirar primero el VAR, que sale el 1 ene a las 12:30.** No repetir el `publish`; comprobar que están subidos y en privado.
 
+**Revisado el 29 dic, 21:05:** Pepe ya salió en las tres redes; Misión más rara, en TikTok e Instagram (enlaces en `equipo/RESULTADOS.md`), y en YouTube sigue en privado hasta las 02:00. Lo del 30 dic está programado. Los 4 de Rocket siguen en espera hasta el 30 dic a las 12:44.
+
 **NO PUBLICAR:** el borrador viejo de `r4_calladito`, postId `f6be2061-6131-43fa-8297-ad057701999c`. Lleva el vídeo y los textos antiguos; lo sustituye `r4_var_real`.
 
 ## Cuántos vídeos hacen falta
