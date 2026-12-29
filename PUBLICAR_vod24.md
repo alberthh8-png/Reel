@@ -6,7 +6,7 @@ Vertical, en crudo, sin títulos ni textos en el vídeo (el título lo pone Albe
 
 ---
 
-## 1 · gta6_taxi_te_atropella (15 s)
+## 1 · gta6_taxi_te_atropella (15 s) · ❌ DESCARTADO
 ### TikTok
 ```
 Pides un taxi en GTA 6 y el taxi te atropella a ti 💀 ¿Cuántas estrellas le pones? 👇 #gta6 #gta #taxi #humor #parati
@@ -52,7 +52,7 @@ Iba conduciendo perfecto… hasta que dejó de ir perfecto. Mira cómo queda el 
 
 ---
 
-## 3 · gta6_tigre_gatito (11 s)
+## 3 · gta6_tigre_gatito (11 s) · ❌ DESCARTADO
 ### TikTok
 ```
 Hay un TIGRE suelto en una mansión de GTA 6 y lo llama "gatito" 🐯💀 ¿Tú qué habrías hecho? 👇 #gta6 #gta #tigre #humor #parati
@@ -147,8 +147,6 @@ Le destroza el coche, el tío va a por él y se le echa encima aunque lleva una 
 ## Calendario
 En `equipo/PLAN_PUBLICACION.md`. El 2 y el 5 llevan música de la radio: Albert decide si van con ella o sin audio.
 
-- **Borradores en vidIQ (29 dic). Nada publicado ni programado; falta el sí de Albert:**
-  - **Clip 1, taxi:** `postId` acb76a7d-a41d-40ed-a336-b68f404185ba · YouTube 30 dic 10:00, Instagram 30 dic 12:30. TikTok (30 dic 12:00), sin guardar.
-  - **Clip 3, tigre:** `postId` e0f53b17-19f0-4b09-b703-4adbbd4c82c5 (vídeo `198b49e2-1685-40be-b3c7-da9209ef50c1`) · Instagram 30 dic 19:00, YouTube 31 dic 02:00. TikTok (30 dic 18:00), sin guardar.
+- **Taxi (1) y tigre (3): ❌ descartados por Albert (29 dic).** Sus borradores en vidIQ (`acb76a7d…`, `e0f53b17…`) están sin fecha de Instagram y no se publican.
 - **Falta que Albert decida:** en YouTube, quién lo ve y si hay contenido alterado; en TikTok, quién lo ve, comentarios y normas de música. Sin eso vidIQ no guarda la parte de TikTok.
 - Antes de publicar: reenviar el destino de YouTube con su hora (al releer sale vacía) y enseñar la versión nueva.

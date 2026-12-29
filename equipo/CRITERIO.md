@@ -29,6 +29,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
 |---|---|---|
+| 29 dic | Taxi que atropella y tigre "gatito", ya montados | "No me gustan. Esos quítalos." Sin motivo; el 28 dic dijo que le gustaban todos |
 | 6 dic | Alarma, "la señora del culo", el "ñoche" | Flojos, demasiado simples |
 | 6 dic | Clips de charla o muy simples | "Se quedan flojos y no los acabo subiendo" |
 | 14 dic | Los 9 de GTA en crudo | "Búscame otro tipo de momentos" |
