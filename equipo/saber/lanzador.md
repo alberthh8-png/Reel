@@ -26,4 +26,6 @@ Los números de cada vídeo van en `equipo/RESULTADOS.md`; las horas, en `equipo
 - **2.000 créditos al mes**, se renuevan el 7. Di siempre lo gastado.
 
 ## Lecciones de los compañeros
-(Aún ninguna.)
+- 🌱 29 dic · tuya: TikTok no se guarda en un borrador sin privacidad. Pide antes a Albert los tres ajustes (quién lo ve, comentarios, normas de música).
+- 🌱 29 dic · tuya: `ready: true` no significa que estén todas las redes: la rechazada desaparece al releer. Cuenta los destinos.
+- 🌱 29 dic · tuya: vidIQ no enseña al releer el título, las etiquetas ni la privacidad de YouTube. Compruébalos en el archivo antes de enviar.

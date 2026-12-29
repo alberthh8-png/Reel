@@ -147,5 +147,8 @@ Le destroza el coche, el tío va a por él y se le echa encima aunque lleva una 
 ## Calendario
 En `equipo/PLAN_PUBLICACION.md`. El 2 y el 5 llevan música de la radio: Albert decide si van con ella o sin audio.
 
-- **Borrador en vidIQ del clip 1 (YouTube e Instagram, sin publicar; falta añadir TikTok):** `postId` acb76a7d-a41d-40ed-a336-b68f404185ba. Falta su sí, "público" y la respuesta de contenido alterado.
-- Las tres redes están conectadas (29 dic). Para TikTok falta que Albert diga quién lo ve, si hay comentarios y si acepta sus normas de música.
+- **Borradores en vidIQ (29 dic). Nada publicado ni programado; falta el sí de Albert:**
+  - **Clip 1, taxi:** `postId` acb76a7d-a41d-40ed-a336-b68f404185ba · YouTube 30 dic 10:00, Instagram 30 dic 12:30. TikTok (30 dic 12:00), sin guardar.
+  - **Clip 3, tigre:** `postId` e0f53b17-19f0-4b09-b703-4adbbd4c82c5 (vídeo `198b49e2-1685-40be-b3c7-da9209ef50c1`) · Instagram 30 dic 19:00, YouTube 31 dic 02:00. TikTok (30 dic 18:00), sin guardar.
+- **Falta que Albert decida:** en YouTube, quién lo ve y si hay contenido alterado; en TikTok, quién lo ve, comentarios y normas de música. Sin eso vidIQ no guarda la parte de TikTok.
+- Antes de publicar: reenviar el destino de YouTube con su hora (al releer sale vacía) y enseñar la versión nueva.

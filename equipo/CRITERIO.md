@@ -24,6 +24,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | Cambios que pidió | Cortar el choque en el segundo 7 y saltar al mecánico: "así es la sorpresa de ver el coche al final". En el patinete, centrarse "en lo que dice la radio" |
 | 29 dic | Rocket con audio viral: el del VAR ("te apuñalo… solo es un gol, cállate ya") | "Me gusta bastante" |
 | 29 dic | Rocket con audio viral: Pepe (salvada en la línea), Malísimo (regala el balón y gol) y Alexis (fallo a puerta vacía) ✅ | "Me gustan todos, menos el de calma" |
+| 29 dic | De seis brutos de Rocket con audio, eligió C2 (prórroga, tres intentos de sacarla y gol de oro), O1 (tres paradas con "Oblak") y M1 (gol de oro con "los amo, padres") | Jaleo seguido y golpe final. No eligió C1, C3 ni C4 |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
