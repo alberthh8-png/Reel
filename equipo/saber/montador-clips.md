@@ -57,6 +57,9 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- ✅ 29 dic · de Albert: si la gracia está en lo que dice él, se queda SU voz; el audio viral, solo en jugadas sin frase suya.
+- 🌱 29 dic · tuya: subtítulos a y=1450-1550, en grupos de 780 px como mucho y con fondo oscuro suave; si no caben, se parten (nunca letra menor de 82). El encuadre se elige para que menús y carteles queden fuera de esa franja (`preparar_var_real.py`).
+- 🌱 29 dic · tuya: si mientras habla no pasa nada en el juego, pon la repetición de la jugada y deja su cámara pequeña en directo.
 - 🌱 29 dic · de `critico`: subtítulos por encima de y≈1550 y sin pasar de x≈930; más abajo pueden taparlos la descripción y los botones de TikTok. Medida aproximada: falta verlo en el móvil con Pepe.
 - 🌱 29 dic · tuya: los subtítulos a tamaño 72 en la franja de abajo no se notan: Albert los pidió en un clip que ya los tenía. A 112, con sombra y dentro de la parte baja del juego (`configs/vod28/preparar_var_titulo.py`). Falta saber si los quiere así en todos.
 - 🌱 29 dic · tuya: para añadir título o subtítulos a un clip aprobado, rehaz solo la imagen y copia el audio (`-c:a copy`). Con título de tres líneas, baja el juego 155 px.

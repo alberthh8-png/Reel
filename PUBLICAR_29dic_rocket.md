@@ -1,10 +1,10 @@
 # Rocket League con audio viral · 29 dic
 
-**1, 2, 3, 5, 6 y 7: ✅ VERSIÓN FINAL (29 dic) · 4 (`r4_calladito`): 🕓 VERSIÓN NUEVA, PENDIENTE DEL SÍ DE ALBERT**, sin programar.
+**1, 2, 3, 5, 6 y 7: ✅ VERSIÓN FINAL (29 dic) · 4 (`r4_var_real`): 🕓 VERSIÓN NUEVA, PENDIENTE DEL SÍ DE ALBERT**, sin programar.
 
-Del directo de Rocket, con su cámara y subtítulos; el sonido es un audio viral de TikTok. Vídeos en `entrega_clips_29dic/`. **Orden y horas:** `equipo/PLAN_PUBLICACION.md` (Instagram, primero). Lo programado está ahí.
+Del directo de Rocket, con su cámara y subtítulos; el sonido es un audio viral de TikTok, **menos en el 4, que lleva su voz real**. Vídeos en `entrega_clips_29dic/`. **Orden y horas:** `equipo/PLAN_PUBLICACION.md` (Instagram, primero). Lo programado está ahí.
 
-**El audio es de otros:**
+**El audio es de otros (todos menos el 4):**
 - **TikTok:** al subirlo desde la app, añade también el sonido original (enlace en cada clip) y **ponlo a volumen 0**: el vídeo ya lo lleva. Así queda unido a ese sonido. No es un permiso del autor.
 - **YouTube e Instagram:** un audio ajeno puede dar reclamación, silenciar el vídeo o quitarle alcance. **El de más riesgo es `r_alexis_fallo`**, porque es una narración de un partido.
 
@@ -97,31 +97,30 @@ Portería vacía, la pelota botando delante y el narrador ya gritando… 💀 ¿
 
 ---
 
-## 4 · r4_calladito (8 s)
-**🕓 VERSIÓN NUEVA, PENDIENTE DEL SÍ DE ALBERT** · previsto: 1 ene (Instagram 10:00, TikTok 12:00, YouTube 12:30). El título es de Albert y va escrito dentro del vídeo.
+## 4 · r4_var_real (unos 15-20 s)
+**🕓 PENDIENTE DEL SÍ DE ALBERT** · previsto: 1 ene (Instagram 10:00, TikTok 12:00, YouTube 12:30). El título es de Albert. Con su voz real del directo, sin audio viral.
 
-**Sonido original:** [tiktok.com/@luuciidrl/video/7714228878901824790](https://www.tiktok.com/@luuciidrl/video/7714228878901824790)
 ### Instagram
 ```
-Ese amigo de Rocket League que nunca pierde: siempre le pasa algo 😂 Etiquétalo y que lo explique 👇
+"Fuera de juego, clarísimo"… en Rocket League 😂 Etiqueta al amigo que siempre tiene una excusa 👇
 #rocketleague #rocketleagueclips #var #humor #gaming
 ```
 ### TikTok
 ```
-"Ese gol no cuenta" 😂 En Rocket League todos tenemos un amigo así. ¿Cuál es su excusa favorita? 👇 #rocketleague #rocketleagueespañol #var #humor #parati
+"Yo lo siento, pero el VAR ha hablado" 😂 Rocket League. ¿Era fuera de juego o no? 👇 #rocketleague #rocketleagueespañol #var #humor #parati
 ```
 ### YouTube Shorts
 **Título (de Albert):** `Tu amigo soltando cualquier excusa para no decir que es malo`
 
 **Descripción:**
 ```
-Rocket League: le meten gol y la culpa nunca es suya 😂 ¿Cuál es la peor excusa que te ha soltado un amigo? 👇
+Me meten gol en Rocket League, pero "fuera de juego, clarísimo" 😂 ¿Cuál es la peor excusa que te ha soltado un amigo? 👇
 🔴 Directo vie, sáb y dom a las 23:00 🇪🇸 / 16:00 🇲🇽 / 17:00 🇨🇴 / 19:00 🇦🇷 → https://www.twitch.tv/albertesonrrei
 #rocketleague #shorts #gaming
 ```
-**Etiquetas:** `rocket league, rocket league español, rocket league momentos graciosos, rocket league clips, rocket league shorts, rocket league humor, rocket league var, rocket league gol anulado, rocket league partida privada, rocket league excusas, rocket league malo, rocket league amigos, humor gamer, streamer español, twitch clips, albertesonrrei`
+**Etiquetas:** `rocket league, rocket league español, rocket league momentos graciosos, rocket league clips, rocket league shorts, rocket league humor, rocket league var, rocket league fuera de juego, rocket league partida privada, rocket league excusas, rocket league malo, rocket league amigos, humor gamer, streamer español, twitch clips, albertesonrrei`
 
-**Comentario fijado:** `¿Cuál es la peor excusa que te ha soltado un amigo para no decir que es malo? 😂👇 Suscríbete y pásate por el directo 👉 twitch.tv/albertesonrrei`
+**Comentario fijado:** `El VAR ha hablado 😂 ¿Era fuera de juego o no? 👇 Suscríbete y pásate por el directo 👉 twitch.tv/albertesonrrei`
 
 ---
 

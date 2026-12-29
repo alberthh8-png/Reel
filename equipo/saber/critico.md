@@ -33,6 +33,7 @@ El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se qu
 - **28 dic:** los 6 clips de GTA, "Me gustan todos", después de arreglar 3 que devolviste.
 
 ## Lecciones de los compañeros
+- ✅ 29 dic · de Albert: si la gracia está en lo que dice él, se queda SU voz; el audio viral, solo en jugadas sin frase suya.
 - 🌱 29 dic · tuya: para revisar nombres, recortes ampliados siguiendo la etiqueta, después los tramos sin tapado, y confirmar en el vídeo final. El OCR no basta.
 - 🗑️ 29 dic · anulada por Albert: ya no se revisan ni se tapan los nicks de los jugadores.
 - 🔁 29 dic · de Albert: eligió G21, G22, G23 y G27, que tú querías quitar, y G17 y G19, que dudabas. Sé más blando con los golpes, las bromas gruesas y los diálogos.

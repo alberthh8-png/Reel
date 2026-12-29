@@ -29,6 +29,7 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- ✅ 29 dic · de Albert: si la gracia está en lo que dice él, se queda SU voz; el audio viral, solo en jugadas sin frase suya.
 - 🌱 29 dic · de `montador-clips`: mira la cámara hasta 1,5 s después del gol: la reacción suele llegar ahí.
 - 🌱 29 dic · tuya: los directos viejos de Twitch tienen ~6 h de Rocket sin usar (v2833040730, v2833040571, v2963483851). `yt-dlp -f sb0` baja las miniaturas del directo entero en menos de 1 MB y dice qué juego hay en cada minuto.
 - 🌱 29 dic · tuya: las prórrogas son lo mejor para agobio (3 de 5). El modo buscador da una parada cada ~5 s: ideal para "Qué paradón".
