@@ -20,6 +20,6 @@ Lee solo `CLAUDE.md`, este archivo y la parte del largo en `PENDIENTE.md`. No le
 **Vídeos, en `C:\Albert\Grabaciones`** (no borrar): `2026-12-20 12-42-54` (n4), `2026-12-23 21-35-03` (n2), `2026-12-23 19-17-08` (n3) y `2026-12-24 00-01-43`. En `gta_directos/`, sus largos y trozos con cámara (para otros vídeos). En `bocetos/`, el primer boceto, descartado.
 
 ## Lo demás, por orden
-1. **30 dic, 13:00:** comprobar que entran en YouTube los cuatro en espera (`PENDIENTE.md`), el VAR primero.
+1. **30 dic, 13:00:** comprobar que entran en YouTube los cuatro en espera y el short del final (`PENDIENTE.md`): el del final sale ese día a las 16:00; el VAR, el 1 ene.
 2. **Clips para el 5-12 ene:** 8 de GTA en `configs/largo_gta/serie.md` y 8 de Rocket por buscar. En un chat aparte.
 3. **Serie de largos:** `serie.md`. No montar otro hasta ver a los 7 días la retención del primero.

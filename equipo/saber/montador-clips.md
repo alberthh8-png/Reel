@@ -57,6 +57,8 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: en cinemáticas, el recorte y=60-955 del 1080p deja fuera las franjas negras y los subtítulos del juego. En planos de dos, ventana grande sobre fondo desenfocado (`configs/largo_gta/preparar_final.py`).
+- 🌱 29 dic · tuya: imagen y sonido por separado desde el primer render: cambiar la música no obliga a repetirlo. Antes de poner música, mira el espectrograma por si el juego ya lleva.
 - ✅ 29 dic · de Albert: si la gracia está en lo que dice él, se queda SU voz; el audio viral, solo en jugadas sin frase suya.
 - 🌱 29 dic · tuya: subtítulos a y=1450-1550, en grupos de 780 px como mucho y con fondo oscuro suave; si no caben, se parten (nunca letra menor de 82). El encuadre se elige para que menús y carteles queden fuera de esa franja (`preparar_var_real.py`).
 - 🌱 29 dic · tuya: si mientras habla no pasa nada en el juego, pon la repetición de la jugada y deja su cámara pequeña en directo.

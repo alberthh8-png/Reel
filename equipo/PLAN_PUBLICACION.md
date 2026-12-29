@@ -55,6 +55,7 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 | r_calma_prorroga | `d46ca458-3f57-4046-a729-4153f6e9dea8` | `4d96c215-5851-411c-9067-3f9368dd05b5` | `390281e2-910f-43fe-b3a1-960b2626730a` | ⏳ 2 ene 12:30, sin subir aún | 2 ene 10:00 | 2 ene 12:00 |
 | r_oblak_paradas | `88c7659d-ef6f-4578-866b-677dc1c70653` | `235a0ac3-88ed-4975-8032-0f06be29e72c` | `9a5b97f9-f345-489f-a478-481a6c5183eb` | ⏳ 3 ene 12:30, sin subir aún | 3 ene 10:00 | 3 ene 12:00 |
 | r_si_meten_gol | `f64cdf15-e199-4264-b515-6c888fb3835b` | `3ed5d58f-a59a-4731-ab79-cbf9ae9aa395` | `7ae11efe-2dca-4a62-8b42-94373a569efb` | ⏳ 4 ene 12:30, sin subir aún | 4 ene 10:00 | 4 ene 12:00 |
+| gta6_final_B (largo triste) | `625e7bca-bc79-4318-963e-7b7671f07a53` | `69789e29-9aa7-416e-81aa-f7dea817cbf5` | `a939bb61-42e4-4482-a171-49a0c7aa4b23` | ⏳ 30 dic 16:00, sin subir aún (reintenta 30 dic 12:44) | 30 dic 15:30 | 30 dic 15:00 |
 
 **⏳ Los cuatro últimos en YouTube, sin subir aún:** el 29 dic se llegó al límite diario de subidas del canal (entraron 10). Esperan en vidIQ, que lo reintenta solo el 30 dic a las 12:44. **Mirar primero el VAR, que sale el 1 ene a las 12:30.** No repetir el `publish`; comprobar que están subidos y en privado.
 

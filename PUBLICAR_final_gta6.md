@@ -1,7 +1,7 @@
-# 🕓 PENDIENTE DEL SÍ DE ALBERT · El final de GTA 6 · 30 dic
+# ✅ VERSIÓN FINAL (29 dic) · El final de GTA 6 · 30 dic
 
 Short triste (unos 50 s) con música original de piano y violín, sin derechos de otros. El título de arriba del vídeo es de Albert: «Después de 100 horas jugando llegas a este final».
-**Horas propuestas, mié 30 dic:** TikTok 15:00 · Instagram 15:30 · YouTube 16:00. Nada está programado.
+**Horas, mié 30 dic:** TikTok 15:00 · Instagram 15:30 · YouTube 16:00. Programado en vidIQ con el sí de Albert (29 dic).
 **Aviso de spoiler:** pequeño, como pidió Albert, y fuera del título de YouTube.
 
 ---

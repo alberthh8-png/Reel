@@ -29,6 +29,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | C2, Oblak y "Si meten gol" montados con audio viral | Sí a los tres, a la primera |
 | 29 dic | El del VAR (`r4_var_real`), ✅ final, por lo que dice él ("está chulo por lo que digo") | Si su frase tiene gracia, se deja SU audio; el viral, solo cuando no dice nada |
 | 29 dic | Para el largo de GTA: mezcla de muertes, choques, NPC y "Lucía tranquila vs Jason loco" | Variedad y contraste; el tigre, fuera también del largo |
+| 29 dic | Short del final de GTA 6 (B): cinemática triste, su título, música propia de piano y violín, filtro oscuro | "Me gusta mucho" |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
