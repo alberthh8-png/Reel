@@ -12,7 +12,7 @@ Mira el vídeo (fotogramas y transcripción) antes de escribir: el título prome
 - **Instagram:** palabra clave en la primera frase, máximo 5 hashtags.
 - **TikTok:** la primera frase hace de título, 4-5 hashtags.
 - **Largo:** 3 títulos (UNA historia concreta), descripción con los capítulos y su **minuto real**, etiquetas y comentario fijado.
-- **Orden y hora** de cada clip. Rocket League, primero en Instagram. Comprueba la línea del directo con el horario de verano o invierno.
+- **Orden y hora** de cada clip, según `equipo/PLAN_PUBLICACION.md`. Rocket League, primero en Instagram. Comprueba la línea del directo con el horario de verano o invierno.
 
 El título que va dentro del vídeo lo pone Albert; si él da un título, se usa tal cual. Nada de "POV:" ni "Envíaselo a tu pana". Etiquetas y palabras clave que tengan que ver con el vídeo.
 
