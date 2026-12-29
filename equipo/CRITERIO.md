@@ -3,6 +3,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 
 ## Límites de contenido (no se negocian)
 - **freesavage37 (Free Savage) y Hugo tienen 16 años.** Nada sexual en lo que salgan ellos o se hable de ellos. En general, nada de contenido sexual con menores, tampoco como chiste.
+- **Nicks de jugadores (Albert, 29 dic): no se tapa ninguno,** tampoco los de Hugo y Free Savage: "son solo sus nicks del juego". Los que juegan con él ya lo saben. No se vuelve a preguntar. Sí se evita dar su nombre completo, su cara o datos personales. **El límite de arriba (nada sexual con menores) sigue igual.**
 - **No se usa en ninguna red ni en el largo:** el chiste de Ceuta y la charla de la "primera vez" en la que sale Savage (directo del 20 dic), y la frase sobre Hugo (nº 35 del directo del 28 dic).
 
 ## ✅ Le gustó
@@ -25,6 +26,8 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | Rocket con audio viral: el del VAR ("te apuñalo… solo es un gol, cállate ya") | "Me gusta bastante" |
 | 29 dic | Rocket con audio viral: Pepe (salvada en la línea), Malísimo (regala el balón y gol) y Alexis (fallo a puerta vacía) ✅ | "Me gustan todos, menos el de calma" |
 | 29 dic | De seis brutos de Rocket con audio, eligió C2 (prórroga, tres intentos de sacarla y gol de oro), O1 (tres paradas con "Oblak") y M1 (gol de oro con "los amo, padres") | Jaleo seguido y golpe final. No eligió C1, C3 ni C4 |
+| 29 dic | C2, Oblak y "Si meten gol" montados con audio viral | Sí a los tres, a la primera |
+| 29 dic | El del VAR, por lo que dice él ("está chulo por lo que digo") | Si su frase tiene gracia, se deja SU audio; el viral, solo cuando no dice nada |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |

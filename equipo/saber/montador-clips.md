@@ -57,6 +57,9 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · de `critico`: subtítulos por encima de y≈1550 y sin pasar de x≈930; más abajo pueden taparlos la descripción y los botones de TikTok. Medida aproximada: falta verlo en el móvil con Pepe.
+- 🌱 29 dic · tuya: los subtítulos a tamaño 72 en la franja de abajo no se notan: Albert los pidió en un clip que ya los tenía. A 112, con sombra y dentro de la parte baja del juego (`configs/vod28/preparar_var_titulo.py`). Falta saber si los quiere así en todos.
+- 🌱 29 dic · tuya: para añadir título o subtítulos a un clip aprobado, rehaz solo la imagen y copia el audio (`-c:a copy`). Con título de tres líneas, baja el juego 155 px.
 - 🌱 29 dic · tuya: antes de empalmar un audio, mira el espectrograma (`showspectrumpic`); si queda un hueco, rellénalo con público limpio del mismo audio y fundidos de 20-40 ms. Después, pasa Scribe al vídeo terminado.
 - 🌱 29 dic · de `critico`: la franja del cartel del gol, de lado a lado (hasta x=1280): entra más ancho en los primeros fotogramas. Tapa el nombre también fuera del encuadre, por si se mueve el recorte.
 - 🌱 29 dic · de `critico`: si Scribe duda de un nombre propio, no se escribe ("Fran").
@@ -68,7 +71,7 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - 🌱 29 dic · de `critico`: en una salvada **la portería tiene que verse** en el vertical; el recorte fijo la dejó fuera (`r_calma_salvada`).
 - 🌱 29 dic · de `critico`: el subtítulo no enseña el remate antes de que suene, y no se cambia el orden de una narración (`r_alexis_fallo`).
 - 🌱 29 dic · tuya: Scribe coloca mal los gritos (en `pepe.wav`, 0,6 en vez de 2,4). Mide el volumen cada 0,05 s antes de sincronizar.
-- ✅ 29 dic · del director: **el nombre de jugador de un menor (HUGOCRACK37) se tapa siempre**, siguiéndolo hasta que sale de la pantalla. Receta: `configs/vod28/preparar_audio_viral2.py` y `tapar_*.json`.
+- 🗑️ 29 dic · anulada por Albert: ya **no se tapan los nicks** de nadie (ver `equipo/CRITERIO.md`). La receta para tapar algo en movimiento sigue en `configs/vod28/preparar_audio_viral2.py`.
 - 🌱 29 dic · de `buscador`: el cartel del juego sale después de la jugada (contacto en 8003,4 y cartel en 8005). Sincroniza con el contacto visto en fotogramas.
 - 🌱 29 dic · de `tendencias`: con audio viral, el toque del balón cae DENTRO del grito, ni antes ni después ("Aquí no ha entrado ni Dios": despeje en el 4,5, grito de 3,2 a 7,1).
 - 🔁 29 dic · de Albert: en GTA vuelve a querer **título escrito arriba**, siempre suyo y con situación ("Cada vez que…", "A veces solo me apetece…", "Mi carrera promedio:"). Pregúntaselo en cada boceto; no lo inventes.

@@ -34,6 +34,6 @@ El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se qu
 
 ## Lecciones de los compañeros
 - 🌱 29 dic · tuya: para revisar nombres, recortes ampliados siguiendo la etiqueta, después los tramos sin tapado, y confirmar en el vídeo final. El OCR no basta.
-- 🌱 29 dic · tuya: busca los nombres de menores a tamaño completo; en el mosaico pequeño no se ven.
+- 🗑️ 29 dic · anulada por Albert: ya no se revisan ni se tapan los nicks de los jugadores.
 - 🔁 29 dic · de Albert: eligió G21, G22, G23 y G27, que tú querías quitar, y G17 y G19, que dudabas. Sé más blando con los golpes, las bromas gruesas y los diálogos.
 - 🌱 28 dic · del coordinador: cuando Albert tire un ✅ tuyo sin decir por qué, propón la pregunta para sacar el motivo.

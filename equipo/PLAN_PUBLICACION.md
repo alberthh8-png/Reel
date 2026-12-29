@@ -25,10 +25,10 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 | mar 29 dic (hoy; Rocket a las 16:30 en las tres) | Pepe, salvada (R) | Misión más rara (G) |
 | mié 30 dic | Malísimo (R) | Choque y garaje (G) |
 | jue 31 dic | Alexis, fallo (R) | Porrazo en patinete (G) |
-| vie 1 ene | Calladito (R) | Los NPC me odian (G) |
-| sáb 2 ene | falta: C2, Oblak o Si meten gol, si los aprueba | Playa y Cocoteo FM (G) |
-| dom 3 ene | falta: otro de esos tres | Mi carrera promedio (G) |
-| lun 4 ene | falta: otro de esos tres | Sol en la azotea, con su audio (V) |
+| vie 1 ene | Calladito (R): **en pausa, sin programar** | Los NPC me odian (G) |
+| sáb 2 ene | Calma, prórroga (R) | Playa y Cocoteo FM (G) |
+| dom 3 ene | Oblak, paradas (R) | Mi carrera promedio (G) |
+| lun 4 ene | Si meten gol (R) | Sol en la azotea, con su audio (V) |
 | **mar 5 ene en adelante** | **faltan vídeos** | **faltan vídeos** |
 
 **Textos:** V = `PUBLICAR_vod24.md` · G = `PUBLICAR_29dic.md` · R = `PUBLICAR_29dic_rocket.md`.
@@ -51,11 +51,16 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 | gta6_playa_cocoteo | `a0910258-0b8b-4655-a114-13758543ec14` | `e544a054-ed03-4eaf-9c04-89c208f583e6` | `09f4fca8-f5a4-41ef-ba40-e80688abd141` | [3 ene 02:00](https://youtu.be/jFdzSWr5938) | 2 ene 19:00 | 2 ene 18:00 |
 | gta6_carrera_subtitulos | `0d5f92dd-c98d-4d9b-b6df-8b667e349107` | `60b07181-59b5-4224-89a3-0534fb6fd553` | `26a66775-11dc-4c1b-8ac5-07b37472a990` | [4 ene 02:00](https://youtu.be/NDYG9fvPWOs) | 3 ene 19:00 | 3 ene 18:00 |
 | gta6_huye_sol_azotea | `197e853b-e9ba-476f-9bd9-f61d58183816` | `c2c0bc4a-e2f3-44d9-ba83-354329d388da` | `60c95511-086e-4098-802d-fc0a16336760` | [5 ene 02:00](https://youtu.be/yYnMz7iGN4o) | 4 ene 19:00 | 4 ene 18:00 |
+| r_calma_prorroga | `d46ca458-3f57-4046-a729-4153f6e9dea8` | `4d96c215-5851-411c-9067-3f9368dd05b5` | `390281e2-910f-43fe-b3a1-960b2626730a` | ⏳ 2 ene 12:30, sin subir aún | 2 ene 10:00 | 2 ene 12:00 |
+| r_oblak_paradas | `88c7659d-ef6f-4578-866b-677dc1c70653` | `235a0ac3-88ed-4975-8032-0f06be29e72c` | `9a5b97f9-f345-489f-a478-481a6c5183eb` | ⏳ 3 ene 12:30, sin subir aún | 3 ene 10:00 | 3 ene 12:00 |
+| r_si_meten_gol | `f64cdf15-e199-4264-b515-6c888fb3835b` | `3ed5d58f-a59a-4731-ab79-cbf9ae9aa395` | `7ae11efe-2dca-4a62-8b42-94373a569efb` | ⏳ 4 ene 12:30, sin subir aún | 4 ene 10:00 | 4 ene 12:00 |
+
+**⏳ Los tres últimos en YouTube:** el 29 dic se llegó al límite diario de subidas del canal (entraron 10). vidIQ los guarda y lo reintenta solo el 30 dic a las 12:44. No repetir el `publish`; comprobar después que están subidos y en privado.
 
 **En pausa, sin programar en ninguna red:** `r4_calladito` (el del VAR), postId `f6be2061-6131-43fa-8297-ad057701999c`, uploadId `d3ac2bb0-8809-4c30-b53e-34b2f7a18969`, YouTube `56b825a9-b901-4aa8-b3bf-f1fd18cff9b9`. Previsto: 1 ene, IG 10:00, TikTok 12:00, YouTube 12:30.
 
 ## Cuántos vídeos hacen falta
-**14 a la semana** (los mismos para las tres redes). Hay 11 aprobados y 3 de Rocket montándose: llegan al 4 ene. Para acabar la prueba el 12 ene faltan **16 más** (5 al 12 ene). Con menos de 6 listos (3 días), el `lanzador` avisa.
+**14 a la semana** (los mismos para las tres redes). Hay 13 programados: todo cubierto hasta el 4 ene, menos el Rocket del 1 ene (Calladito, en pausa). Para acabar la prueba el 12 ene faltan **16 más** (5 al 12 ene), o 17 si Calladito no sale. Con menos de 6 listos (3 días), el `lanzador` avisa.
 
 ## Turno del `lanzador`: cada día a las 20:00
 1. Comprueba que ha salido lo del día y apunta los enlaces.
