@@ -1,0 +1,768 @@
+{
+ "sobrante": {
+  "nota7_bruto_s": 3894,
+  "util_s": 3164,
+  "util_con_voz_s": 1415
+ },
+ "videos": [
+  {
+   "n": "A",
+   "titulo": "Huyo de la POLICÍA de 10 formas y cada una es PEOR (GTA 6)",
+   "idea": "Ranking de fugas: a pie, moto, quad, yate… Cada una acaba con un sello: ESCAPA o ELIMINADO. Gana el más absurdo: un contenedor de basura.",
+   "arranque": "El coche se come a otro de frente, a cámara lenta (7 s, de día)",
+   "remate": "El mejor «vehículo» para huir es la oficina de un abogado dentro de un contenedor",
+   "spoilers": "Leves (mansión de Dante y huida en yate). Avisar o quitar los dos",
+   "mini": "Jason (con la cara de Albert) asomando de un contenedor de basura, con luces de policía detrás. Sin texto",
+   "falta": "1-4 min con su voz. Directo: 30 min huyendo con 3 estrellas en 3 vehículos que no salen aquí (autobús, bici y camión, por ejemplo), 10 min cada uno, hasta escapar o morir. De ahí salen 3-4 min buenos",
+   "capitulos": [
+    {
+     "capitulo": "Arranque",
+     "ids": [
+      "coche_inmortal"
+     ],
+     "dur": 7.0,
+     "trozos": [
+      {
+       "id": "coche_inmortal",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+       "desde": 91.5,
+       "hasta": 98.5,
+       "dur": 7.0
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "A pie y con cervezas",
+     "ids": [
+      "F18"
+     ],
+     "dur": 62,
+     "trozos": [
+      {
+       "id": "F18",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/-81vZQQgtig.mkv",
+       "desde": 204,
+       "hasta": 218,
+       "dur": 14
+      },
+      {
+       "id": "F18",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/-81vZQQgtig.mkv",
+       "desde": 236,
+       "hasta": 284,
+       "dur": 48
+      }
+     ],
+     "voz_albert": true
+    },
+    {
+     "capitulo": "Moto",
+     "ids": [
+      "F15"
+     ],
+     "dur": 50.0,
+     "trozos": [
+      {
+       "id": "F15",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_6000-6080.mp4",
+       "desde": 12.02,
+       "hasta": 62.02,
+       "dur": 50.0
+      }
+     ],
+     "voz_albert": true
+    },
+    {
+     "capitulo": "El coche del arranque",
+     "ids": [
+      "coche_inmortal"
+     ],
+     "dur": 65.4,
+     "trozos": [
+      {
+       "id": "coche_inmortal",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+       "desde": 98.5,
+       "hasta": 109.2,
+       "dur": 10.7
+      },
+      {
+       "id": "coche_inmortal",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+       "desde": 284.8,
+       "hasta": 294.4,
+       "dur": 9.6
+      },
+      {
+       "id": "coche_inmortal",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+       "desde": 478.7,
+       "hasta": 483.4,
+       "dur": 4.7
+      },
+      {
+       "id": "coche_inmortal",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+       "desde": 541,
+       "hasta": 574.5,
+       "dur": 33.5
+      },
+      {
+       "id": "coche_inmortal",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n2.mkv",
+       "desde": 922.4,
+       "hasta": 929.3,
+       "dur": 6.9
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "El Fénix y un tejado",
+     "ids": [
+      "F04"
+     ],
+     "dur": 84.0,
+     "trozos": [
+      {
+       "id": "F04",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_8425-8689.mp4",
+       "desde": 94.02,
+       "hasta": 111.02,
+       "dur": 17.0
+      },
+      {
+       "id": "F04",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_8425-8689.mp4",
+       "desde": 169.02,
+       "hasta": 212.02,
+       "dur": 43.0
+      },
+      {
+       "id": "F04",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/7NlS1OekxQs.mkv",
+       "desde": 1438,
+       "hasta": 1462,
+       "dur": 24
+      }
+     ],
+     "voz_albert": true
+    },
+    {
+     "capitulo": "Quad robado, con un pavo",
+     "ids": [
+      "F03"
+     ],
+     "dur": 43.5,
+     "trozos": [
+      {
+       "id": "F03",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/7NlS1OekxQs.mkv",
+       "desde": 1484,
+       "hasta": 1527.5,
+       "dur": 43.5
+      }
+     ],
+     "voz_albert": true
+    },
+    {
+     "capitulo": "Superdeportivo",
+     "ids": [
+      "F11"
+     ],
+     "dur": 41.3,
+     "trozos": [
+      {
+       "id": "F11",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+       "desde": 274,
+       "hasta": 286.4,
+       "dur": 12.4
+      },
+      {
+       "id": "F11",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/JYspRwt0V8E.mkv",
+       "desde": 290.1,
+       "hasta": 319,
+       "dur": 28.9
+      }
+     ],
+     "voz_albert": true
+    },
+    {
+     "capitulo": "Yate con piloto automático",
+     "ids": [
+      "H5_huida_yate"
+     ],
+     "dur": 61.5,
+     "trozos": [
+      {
+       "id": "H5_huida_yate",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 4207,
+       "hasta": 4217,
+       "dur": 10
+      },
+      {
+       "id": "H5_huida_yate",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 4304,
+       "hasta": 4313,
+       "dur": 9
+      },
+      {
+       "id": "H5_huida_yate",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 4358,
+       "hasta": 4391,
+       "dur": 33
+      },
+      {
+       "id": "H5_huida_yate",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 4394,
+       "hasta": 4403.5,
+       "dur": 9.5
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "Lancha, con media mansión detrás",
+     "ids": [
+      "huida_mansion"
+     ],
+     "dur": 74.8,
+     "trozos": [
+      {
+       "id": "huida_mansion",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 4570,
+       "hasta": 4588,
+       "dur": 18
+      },
+      {
+       "id": "huida_mansion",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 4628.5,
+       "hasta": 4642,
+       "dur": 13.5
+      },
+      {
+       "id": "huida_mansion",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 4664,
+       "hasta": 4676.5,
+       "dur": 12.5
+      },
+      {
+       "id": "huida_mansion",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 4688,
+       "hasta": 4700,
+       "dur": 12
+      },
+      {
+       "id": "huida_mansion",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 4721,
+       "hasta": 4724.5,
+       "dur": 3.5
+      },
+      {
+       "id": "huida_mansion",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 4729,
+       "hasta": 4744.3,
+       "dur": 15.3
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "Helicóptero, y me dejo a Lucía",
+     "ids": [
+      "F19"
+     ],
+     "dur": 63,
+     "trozos": [
+      {
+       "id": "F19",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/W93YYRBoFZ4.mkv",
+       "desde": 1296,
+       "hasta": 1308,
+       "dur": 12
+      },
+      {
+       "id": "F19",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/W93YYRBoFZ4.mkv",
+       "desde": 1354,
+       "hasta": 1362,
+       "dur": 8
+      },
+      {
+       "id": "F19",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/W93YYRBoFZ4.mkv",
+       "desde": 1370,
+       "hasta": 1388,
+       "dur": 18
+      },
+      {
+       "id": "F19",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/W93YYRBoFZ4.mkv",
+       "desde": 1399,
+       "hasta": 1424,
+       "dur": 25
+      }
+     ],
+     "voz_albert": true
+    },
+    {
+     "capitulo": "Ganador: el contenedor",
+     "ids": [
+      "F08"
+     ],
+     "dur": 42,
+     "trozos": [
+      {
+       "id": "F08",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/zB5-oCr5kMQ.mkv",
+       "desde": 854,
+       "hasta": 884,
+       "dur": 30
+      },
+      {
+       "id": "F08",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/zB5-oCr5kMQ.mkv",
+       "desde": 907,
+       "hasta": 919,
+       "dur": 12
+      }
+     ],
+     "voz_albert": true
+    }
+   ],
+   "material_s": 594.5,
+   "extra_s": 56,
+   "total_s": 650.5,
+   "voz_s": 385.8,
+   "voz_pct": 59
+  },
+  {
+   "n": "B",
+   "titulo": "Jason busca TRABAJO en GTA 6 y lo echan de todos",
+   "idea": "Cada capítulo es un empleo con su entrevista de Leónidas: repartidor, obrero, piloto, mudanzas… y siempre acaba igual.",
+   "arranque": "Primer día de repartidor: lo atropellan en bici (5 s, de día)",
+   "remate": "El último trabajo: conocer a su ídolo de la tele. «Nunca conozcas a tus ídolos»",
+   "spoilers": "Sí, de misiones (Rocky y el perro). No del final",
+   "mini": "Jason con la cara de Albert y chaleco rojo de repartidor, y la oficina ardiendo detrás. Sin texto",
+   "falta": "(1) De Drive, cuando se desbloquee: jefe de equipajes (47 s) y recepcionista borde (32 s), los dos del 19 dic. (2) Con su voz, en directo: 20 min de taxista y 20 min de reparto o grúa, para sacar 3-4 min. Sin eso Albert sale demasiado poco",
+   "capitulos": [
+    {
+     "capitulo": "Arranque",
+     "ids": [
+      "oficina_repartidor"
+     ],
+     "dur": 5.0,
+     "trozos": [
+      {
+       "id": "oficina_repartidor",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 1130.5,
+       "hasta": 1135.5,
+       "dur": 5.0
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "Repartidor",
+     "ids": [
+      "oficina_repartidor"
+     ],
+     "dur": 91.3,
+     "trozos": [
+      {
+       "id": "oficina_repartidor",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 1198.8,
+       "hasta": 1231.2,
+       "dur": 32.4
+      },
+      {
+       "id": "oficina_repartidor",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 1235.2,
+       "hasta": 1240.3,
+       "dur": 5.1
+      },
+      {
+       "id": "oficina_repartidor",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 1250,
+       "hasta": 1258.7,
+       "dur": 8.7
+      },
+      {
+       "id": "oficina_repartidor",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 1262.7,
+       "hasta": 1269.3,
+       "dur": 6.6
+      },
+      {
+       "id": "oficina_repartidor",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n4.mkv",
+       "desde": 1271,
+       "hasta": 1309.5,
+       "dur": 38.5
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "Obrero",
+     "ids": [
+      "F10"
+     ],
+     "dur": 33,
+     "trozos": [
+      {
+       "id": "F10",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/yt/W93YYRBoFZ4.mkv",
+       "desde": 1510,
+       "hasta": 1543,
+       "dur": 33
+      }
+     ],
+     "voz_albert": true
+    },
+    {
+     "capitulo": "Técnico de la luz",
+     "ids": [
+      "F23"
+     ],
+     "dur": 50.0,
+     "trozos": [
+      {
+       "id": "F23",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_6565-6770.mp4",
+       "desde": 12.02,
+       "hasta": 62.02,
+       "dur": 50.0
+      }
+     ],
+     "voz_albert": true
+    },
+    {
+     "capitulo": "Piloto de carreras",
+     "ids": [
+      "carrera"
+     ],
+     "dur": 71.8,
+     "trozos": [
+      {
+       "id": "carrera",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 1179,
+       "hasta": 1187.2,
+       "dur": 8.2
+      },
+      {
+       "id": "carrera",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 1217.1,
+       "hasta": 1233.9,
+       "dur": 16.8
+      },
+      {
+       "id": "carrera",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 1244.5,
+       "hasta": 1256.3,
+       "dur": 11.8
+      },
+      {
+       "id": "carrera",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 1261.5,
+       "hasta": 1267,
+       "dur": 5.5
+      },
+      {
+       "id": "carrera",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 1305,
+       "hasta": 1312.5,
+       "dur": 7.5
+      },
+      {
+       "id": "carrera",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 1331.5,
+       "hasta": 1344,
+       "dur": 12.5
+      },
+      {
+       "id": "carrera",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 1393.5,
+       "hasta": 1403,
+       "dur": 9.5
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "Mudanzas con excavadora",
+     "ids": [
+      "F06"
+     ],
+     "dur": 64.0,
+     "trozos": [
+      {
+       "id": "F06",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_6115-6560.mp4",
+       "desde": 121.02,
+       "hasta": 160.02,
+       "dur": 39.0
+      },
+      {
+       "id": "F06",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/largo_gta/fuera/trozos/tw_6115-6560.mp4",
+       "desde": 308.02,
+       "hasta": 333.02,
+       "dur": 25.0
+      }
+     ],
+     "voz_albert": true
+    },
+    {
+     "capitulo": "Piloto de avioneta",
+     "ids": [
+      "historias_de_pete"
+     ],
+     "dur": 33.3,
+     "trozos": [
+      {
+       "id": "historias_de_pete",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 1873.5,
+       "hasta": 1906.8,
+       "dur": 33.3
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "Banquero",
+     "ids": [
+      "N1_banco"
+     ],
+     "dur": 34.3,
+     "trozos": [
+      {
+       "id": "N1_banco",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 1613,
+       "hasta": 1618.8,
+       "dur": 5.8
+      },
+      {
+       "id": "N1_banco",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 1639.5,
+       "hasta": 1650.5,
+       "dur": 11.0
+      },
+      {
+       "id": "N1_banco",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 1655.5,
+       "hasta": 1669.5,
+       "dur": 14.0
+      },
+      {
+       "id": "N1_banco",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 1674,
+       "hasta": 1677.5,
+       "dur": 3.5
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "Paseador de perros",
+     "ids": [
+      "H4_perro_rocco"
+     ],
+     "dur": 46.8,
+     "trozos": [
+      {
+       "id": "H4_perro_rocco",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 8376,
+       "hasta": 8382,
+       "dur": 6
+      },
+      {
+       "id": "H4_perro_rocco",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 8426,
+       "hasta": 8431.8,
+       "dur": 5.8
+      },
+      {
+       "id": "H4_perro_rocco",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 8687,
+       "hasta": 8700,
+       "dur": 13
+      },
+      {
+       "id": "H4_perro_rocco",
+       "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+       "desde": 8744,
+       "hasta": 8766,
+       "dur": 22
+      }
+     ],
+     "voz_albert": false
+    },
+    {
+     "capitulo": "Exterminador",
+     "ids": [
+      "motel_recepcionista",
+      "rocky_chavez"
+     ],
+     "dur": 102.9,
+     "trozos": [
+      {
+       "id": "motel_recepcionista",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 500.2,
+       "hasta": 533.6,
+       "dur": 33.4
+      },
+      {
+       "id": "rocky_chavez",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 686,
+       "hasta": 703,
+       "dur": 17
+      },
+      {
+       "id": "rocky_chavez",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 720.5,
+       "hasta": 739,
+       "dur": 18.5
+      },
+      {
+       "id": "rocky_chavez",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 747.5,
+       "hasta": 755.2,
+       "dur": 7.7
+      },
+      {
+       "id": "rocky_chavez",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 761,
+       "hasta": 769.3,
+       "dur": 8.3
+      },
+      {
+       "id": "rocky_chavez",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 786.8,
+       "hasta": 790.7,
+       "dur": 3.9
+      },
+      {
+       "id": "rocky_chavez",
+       "archivo": "C:/Users/katia/AppData/Local/Temp/claude/s/511086093705/scratchpad/vod24/n3.mkv",
+       "desde": 792.4,
+       "hasta": 806.5,
+       "dur": 14.1
+      }
+     ],
+     "voz_albert": false
+    }
+   ],
+   "material_s": 532.4,
+   "extra_s": 52,
+   "total_s": 584.4,
+   "voz_s": 147.0,
+   "voz_pct": 25
+  }
+ ],
+ "video_c": {
+  "titulo": "Paso un DÍA ENTERO en GTA 6 SIN cometer un delito",
+  "idea": "Con Lucía, contador de delitos a cero y castigo si falla. Lo contrario de todo lo anterior",
+  "arranque": "Lo más tonto que le haga perder la cuenta",
+  "remate": "El delito que la estropea a un minuto del final",
+  "spoilers": "No",
+  "mini": "Lucía sonriendo en una terraza con una taza, y detrás un policía apuntándole. Sin texto",
+  "hay_ahora": "Unos 25 s sueltos de Lucía tranquila (L4, L5, L8 y A4L)",
+  "falta": "Es casi todo grabación nueva, en un directo de 90 min: 15 min conduciendo respetando semáforos, 10 de gimnasio, 10 de compras, 10 de bar y billar, 10 de zoo o playa, 10 de paseo hablando con la gente, y lo que tarde en volver a empezar. Contador en pantalla"
+ },
+ "shorts": [
+  {
+   "n": 1,
+   "clip": "Lucía tranquila / Jason loco (3 parejas)",
+   "lleva_a": "Largo 1",
+   "nota": "Es el tráiler del largo. Mezcla directo y grabación: pedir permiso"
+  },
+  {
+   "n": 2,
+   "clip": "El chaval que quería ir al hospital (N2)",
+   "lleva_a": "Largo 1",
+   "nota": "Historia completa, de día"
+  },
+  {
+   "n": 3,
+   "clip": "Me siento a su lado (F13)",
+   "lleva_a": "Largo 1",
+   "nota": "Inédito, con su cámara"
+  },
+  {
+   "n": 4,
+   "clip": "El coche del vecino (F14)",
+   "lleva_a": "Largo 1",
+   "nota": "Inédito casi entero"
+  },
+  {
+   "n": 5,
+   "clip": "Perdón, señora (F28)",
+   "lleva_a": "Largo 1",
+   "nota": "Inédito, 25-30 s"
+  },
+  {
+   "n": 6,
+   "clip": "«¡Han subido!» en el tejado (F04)",
+   "lleva_a": "A",
+   "nota": "El principio nunca salió en crudo"
+  },
+  {
+   "n": 7,
+   "clip": "Largo de aquí o llamo a la poli (F23)",
+   "lleva_a": "B",
+   "nota": "Solo salió un trocito en un largo"
+  },
+  {
+   "n": 8,
+   "clip": "Secuestro al perro más famoso (H4)",
+   "lleva_a": "B",
+   "nota": "De día, con Lucía"
+  }
+ ],
+ "shorts_reserva": [
+  "Niko Bellic (H3, spoiler)",
+  "Atraco al banco (N1, tiene sangre)",
+  "El yate vacío (H5)",
+  "La moto contra el poste (F15, noche)"
+ ]
+}

@@ -33,6 +33,7 @@ El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se qu
 - **28 dic:** los 6 clips de GTA, "Me gustan todos", después de arreglar 3 que devolviste.
 
 ## Lecciones de los compañeros
+- 🌱 29 dic · tuya: los minutos sueltos engañan: cuenta los que caben en UNA idea (52 min sobrantes dieron un largo de 10:50 y otro de 9:44).
 - 🌱 29 dic · tuya: comprueba por programa los solapes y los segundos prohibidos antes de entregar un guion, y cruza a mano el mismo golpe en archivos distintos.
 - 🌱 29 dic · tuya: antes de proponer un largo, suma cuánto está ya publicado.
 - ✅ 29 dic · de Albert: si la gracia está en lo que dice él, se queda SU voz; el audio viral, solo en jugadas sin frase suya.
