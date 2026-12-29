@@ -141,3 +141,20 @@ Le destroza el coche, el tío va a por él y se le echa encima aunque lleva una 
 ```
 **Etiquetas:** `gta 6, gta vi, gta 6 español, gta 6 momentos graciosos, gta 6 gameplay, gta 6 pelea, gta 6 npc, gta 6 choque, gta 6 coches, gta 6 jason, gta 6 npc locos, gta 6 humor, humor gamer, streamer español, twitch clips, albertesonrrei`
 **Comentario fijado:** `¿Quién tenía razón? 👇 Suscríbete y pásate por el directo 👉 twitch.tv/albertesonrrei`
+
+---
+
+## Calendario PROPUESTO (29 dic, pendiente del sí de Albert; hora de España)
+| Clip | YouTube | Instagram | TikTok |
+|---|---|---|---|
+| 1 Taxi | mar 29, 19:00 | mar 29, 20:00 | mar 29, 20:30 |
+| 3 Tigre | mar 29, 21:30 | mié 30, 14:00 | mié 30, 14:30 |
+| 2 Coche y mecánico | mié 30, 19:00 | mié 30, 20:00 | mié 30, 20:30 |
+| 6 Golpe y pelea | mié 30, 21:30 | jue 31, 14:00 | jue 31, 14:30 |
+| 4 Vuelta de campana | jue 31, 19:00 | vie 1, 14:00 | vie 1, 14:30 |
+| 5 Sol en la azotea | vie 1, 19:00 | vie 1, 20:00 | vie 1, 20:30 |
+
+- Cambia el orden de arriba para separar los dos de coches; Nochevieja, solo uno.
+- El 2 y el 5 llevan música de la radio: Albert decide si van con ella o sin audio.
+- **Borrador en vidIQ del clip 1 (solo YouTube, sin publicar):** `postId` acb76a7d-a41d-40ed-a336-b68f404185ba. Falta su sí, "público" y la respuesta de contenido alterado.
+- Instagram (enlazada sin permiso de publicar) y TikTok (sin conectar): esperan a que Albert las autorice.
