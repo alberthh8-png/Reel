@@ -2,6 +2,7 @@
 Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo/APRENDIZAJES_hasta_29dic.md`, sección 11.
 
 ## Esperando a Albert
+- **SERIE DE LARGOS DE GTA 6 (Albert, 29 dic):** "si da para mas videos largos del estilo adelante". El `critico` reparte lo que no usa el primero. Cada largo se le enseña en boceto antes de montarlo.
 - **LARGO DE GTA 6 · ▶️ retomado el 29 dic.** Quiere "una mezcla con lo mejor de todos los estilos: muertes, choques, cosas graciosas con los npc, comparaciones de lucia vida tranquila vs la vida de jason toda loca". Con spoilers, **sin el tigre**. Lucía y Jason, como hilo entre bloques. **Guion vigente: `configs/largo_gta/guion2.md`** (19:09); boceto en vídeo en marcha. Falta su sí a las frases de Leónidas y al título.
   - **Narrador (decidido por Albert, 29 dic):** habla Leónidas, una frase al entrar en cada capítulo sin la voz de Albert. En los que lleva su voz, no habla. En el boceto, escrita en pantalla; la voz se genera cuando apruebe las frases.
   - **Vídeos:** Albert bajó y están en `C:\Albert\Grabaciones`: `2026-12-24 00-01-43.mkv` (5 h 13 min, llega al final de la historia) y los dos del 23, que ya teníamos. Siguen en Drive, bloqueados: los tres del 19 (12-44-27, 13-30-03, 15-36-09) y `2026-12-17 01-51-09`. Las del 9, 11, 12 y 16 no aparecen en Drive.
