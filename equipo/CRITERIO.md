@@ -51,6 +51,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | "Calma, coño" con una salvada de un solo susto | "Es muy simple, es salvado, básicamente". Quiere jaleo, no un toque y fuera |
 
 ## Lo que se repite
+- **Memes (30 dic):** en los vídeos del directo quiere imágenes de memes muy virales y sonidos de meme en el momento justo, para lo traumático y para lo gracioso. Los títulos y textos sueltos siguen fuera.
 - **Orden (30 dic):** en el largo, los tramos de una misma historia van **seguidos, en cadena, y siguiendo la cronología de la grabación**. La v2 estaba "muy desordenado todo": choques del mismo coche negro repartidos por el vídeo.
 - **Música:** la música del juego **se queda, aunque tenga copyright** (30 dic: "no generamos nada con el canal… lo único que nos interesa son las visitas y la música ayuda mucho"). No se corta ni se cambia un momento por llevar canción. Única excepción: `n4` 7486-7618, por la letra (límite de contenido).
 - **Quiere acción con planteamiento y desenlace**; la charla, solo si en el juego está pasando algo.

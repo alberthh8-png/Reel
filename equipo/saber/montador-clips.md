@@ -19,7 +19,7 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Excepciones que pidió él (29 dic):** en GTA con diálogo, **subtítulos grandes con un emoji al final** según lo que digan; y una **frase suya escrita arriba** cuando él la da ("No sé por qué los NPC me odian tanto… / Yo conduciendo:", "La misión más rara que he hecho"). Plantilla: `configs/vod24/preparar_clips2.py`.
 - **Zoom a los textos de abajo cada vez que habla alguien** (29 dic), si no van ya en grande.
 - **Recopilaciones:** como mucho efectos y música de fondo bajita.
-- **Solo con su sí en el boceto:** narrador, y lo que lleva algo encima del vídeo ("Top 3", mensajes del chat, imágenes de memes).
+- **Solo con su sí en el boceto:** narrador, y lo que lleva algo encima del vídeo ("Top 3", mensajes del chat). Las imágenes de memes, en los del directo, ya las pide él (30 dic): `"memes"` en el cfg.
 
 ## Voz grave y efectos
 - **Voz grave "E"** en **una** frase elegida a mano por clip (`"graves"`), sobre todo en el insulto o el humor negro. `GRAVE_AF` en `efectos.py`: cinta al 78 %, rubberband conservando formantes, menos 320 Hz, más 2,6-5,5 kHz (con la versión anterior no se entendía "gonorrea"). Se ralentiza la frase entera. La automática en todas las frases con tacos alarga y aburre.

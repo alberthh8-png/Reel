@@ -1,6 +1,14 @@
 # Pendiente
 Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo/APRENDIZAJES_hasta_29dic.md`, sección 11.
 
+## En marcha
+- **▶️ DIRECTO DEL 29 DIC (Albert, 30 dic): clips y vídeo largo.** El largo de GTA 6 queda aparcado ("de momento olvidamos el vídeo largo de GTA 6").
+  - Vídeo: `C:/Users/katia/OneDrive/Escritorio/Streams/2026-12-29 23-42-30.mkv` (3 h 56 min, 1080p60, con cámara; solo lectura). Rocket hasta ~8750 s, Need for Speed ~8900-12550, otro juego ~12594-12948 y Fortnite desde ~13300. Trabajo en `scratchpad/vod29`.
+  - **Formato, sus palabras:** "vamos con filtros en mi cara, en la cámara, vamos con zoom, vamos con subtítulos, si puedes, algún sonido de meme. Esto ya vamos como siempre normal". Y "siguiendo los parámetros que hasta ahora nos han dado buenos resultados".
+  - **Novedad: memes virales** en imagen, también en lo gracioso ("Lo típico que sale el Mister Increíble, pues más, pero en todos los sentidos… Que justo salga la imagen"). Descargar cada imagen o sonido necesita su sí.
+  - Para el largo valen sus normas del 30 dic: situaciones enteras, en cadena, por orden, con la música y sin repetir clips.
+  - Pasos: transcripción y `tendencias` (memes) → `buscador` → `critico` → **PARADA 1: elige Albert viendo los trozos en vídeo**.
+
 ## Esperando a Albert
 - **Short del final de GTA 6:** 30 dic, TikTok publicado a las 15:00; Instagram programado a las 15:30 y YouTube subido a las 12:52 para las 16:00 (los otros cuatro de Rocket en espera también entraron). Falta confirmar que Instagram y YouTube son públicos, apuntarlos en `RESULTADOS.md` y que Albert ponga el comentario fijado.
 - **SERIE DE LARGOS DE GTA 6 (Albert, 29 dic):** "si da para mas videos largos del estilo adelante". Plan en `configs/largo_gta/serie.md`: **A** "Huyo de la policía de 10 formas" (10:50 listos), **C** "Un día entero sin cometer un delito" (hay que grabarlo) y **B** "Jason busca trabajo" (9:44, falta su voz). 8 clips de GTA para el 5-12 ene. Antes de montar A, ver la retención del largo 1 a los 7 días.
