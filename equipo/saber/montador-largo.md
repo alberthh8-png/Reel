@@ -43,6 +43,7 @@
 - Disco lleno (6 dic) al unir el largo 1: los tramos de un largo de 20 min ocupan ~6 GB y el vídeo final ~3-4 GB. Antes de renderizar un largo, comprobar que hay >20 GB libres (`df -h`); si no, decirlo y preguntar qué se puede borrar. Narrador entre capítulos: `albertesonrrei/narrador_capitulos.py` (`extras["insertos"]`); carteles tipo videojuego: `extras["carteles"] = [[tramo, t, dur, texto]]`.
 
 ## Lecciones de los compañeros
+- ✅ 30 dic · de Albert: en el largo, los tramos de una misma historia van **seguidos, en cadena, y siguiendo la cronología de la grabación**. La v2 estaba "muy desordenado todo": choques del mismo coche negro repartidos por el vídeo. Manda sobre lo de alternar día y noche o separar escenas parecidas.
 - ✅ 30 dic · de Albert: la música del juego **se queda, aunque tenga copyright** (30 dic: "no generamos nada con el canal… lo único que nos interesa son las visitas y la música ayuda mucho"). No se corta ni se cambia un momento por llevar canción. Única excepción: `n4` 7486-7618, por la letra (límite de contenido). Manda sobre las lecciones de abajo que dicen de quitar canciones.
 - 🌱 30 dic · tuya: avisos de GTA 6 en 1080p: cartel hasta x=471, icono del navegador hasta x=392, distancia de arriba hasta y=102 y subtítulo del juego desde y~922 (905 si son dos líneas). Mira los CUATRO bordes con `--prueba` antes de renderizar (nº 10 y nº 4 del largo).
 - 🌱 30 dic · tuya y de `critico`: si un golpe queda en el borde, corta a un encuadre más bajo justo en el impacto y quita ahí el subtítulo (nº 10, 5:18,6).
