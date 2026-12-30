@@ -29,6 +29,7 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · de `montador-clips`: mira qué palabra cae en el borde de cada corte, y comprueba que dos momentos que quieras unir sean de la misma carrera.
 - 🌱 30 dic · tuya: las tablas finales (goles, paradas, puntos) comprueban con datos una historia, y una hoja con el marcador cada 10 s da todos los resultados. Con `-skip_frame nokey`, 2 h 28 min en menos de 15 min. Si el micro va comprimido, el volumen no encuentra los gritos.
 - ✅ 30 dic · de Albert: la música del juego **se queda, aunque tenga copyright** (30 dic: "no generamos nada con el canal… lo único que nos interesa son las visitas y la música ayuda mucho"). No se corta ni se cambia un momento por llevar canción. Única excepción: `n4` 7486-7618, por la letra (límite de contenido). Un momento con buena canción suma puntos.
 - 🔁 30 dic · de Albert y del director: para un largo no busques clips. Los golpes de 5-15 s salieron "demasiado parecidos a los clips". Cruza cada momento con los cortos ya hechos (`configs/vod24/preparar_*.py`) y di cuántos segundos repite.
