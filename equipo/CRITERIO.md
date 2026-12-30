@@ -36,6 +36,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
 |---|---|---|
+| 30 dic | Clip 29 de GTA montado (la señora que no vuela y las balas que empujan), aunque en bruto le gustaba mucho | "Busca otro momento en el que tenga las balas esas que empujan. Creo que más adelante hay un mejor momento": lo había, justo tras el corte |
 | 30 dic | Del directo del 29 dic: 2, 3, 4, 5, 9, 10, 14, 15, 25 y 28 | Sin motivo. **De los 12 recomendados, 6 no y 4 solo "no están mal"; de los 11 en duda eligió 9, y de los 6 de "quitar", 4** (el 29, el que más). El crítico volvió a fallar el orden: enseñarle siempre los tres montones |
 | 30 dic | Largo de acción de GTA 6, borrador v2 (36 momentos sueltos, 7:18) | "No me gusta mucho": los momentos son "demasiado parecidos a los clips que hemos sacado", el buscador "a lo mejor se está dejando algo" y se han cortado músicas. Comprobado: 91 de 438 s ya estaban en cortos |
 | 29 dic | Boceto del largo de GTA que mezclaba directos, grabaciones e historia | Lo quiere "solo con fragmentos fuera de cámara", tipo funny moments: peleas, caídas, choques y carreras con zooms. Confirma la norma de no mezclar directo y grabación |

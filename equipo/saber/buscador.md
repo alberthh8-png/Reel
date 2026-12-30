@@ -29,6 +29,7 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🔁 30 dic · de Albert: cuando prueba un truco o un arma, sigue hasta que deja de usarlo: lo mejor venía después del corte (coche naranja y patrullas). De noche, recorta el centro y acláralo para ver los golpes lejanos.
 - ✅ 30 dic · del director: **las grabaciones de la Play pueden llevar su micro, con llamadas privadas.** Mira antes el volumen de cada vídeo (su voz da picos de -13 a -21 dB donde el juego va a -40) y no envíes a Scribe nada que parezca una conversación privada; avísalo.
 - 🌱 30 dic · tuya: los vídeos seguidos de la Play se pisan: compara los subtítulos antes de sumar minutos. La rueda de armas sale justo antes del golpe final.
 - 🌱 30 dic · de `montador-clips`: mira qué palabra cae en el borde de cada corte, y comprueba que dos momentos que quieras unir sean de la misma carrera.
