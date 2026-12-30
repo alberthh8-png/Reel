@@ -2,7 +2,7 @@
 
 python montar.py clips/cfg_07.json --src ORIGINAL.mkv --palabras palabras.json --trabajo DIR [--preview s s s | --hoja | --audio]
 Los tiempos del cfg son segundos del directo; --preview también. Mezcla propia: micro (pista 2), juego (3) y música (4).
-cfg: trozos, graves [[a, b, efecto]], silencio [[a, b]] (micro a cero), camino [[s, cx, cy, zoom]] (1920x1080),
+cfg: trozos, graves [[a, b, efecto]], silencio [[a, b]] (micro a cero), lenta [[a, b, vel]] (imagen y juego despacio; solo donde no hable), camino [[s, cx, cy, zoom]] (1920x1080),
 lupas [{s, hasta, box, x, y, w}], reac [[s, dur]] (su cámara crece), memes [{s, dur, img|video, ss, crop, y, w, snd, snd_ss,
 snd_dur, db}], brillo, musica_db / juego_db (respecto a su voz), cambios {"segundo": "texto"} y tiempos {"segundo": [ini, fin]} para los subtítulos.
 El CHAT de la pantalla no puede salir: caja_ok() lo comprueba en todos los recortes.
@@ -65,11 +65,12 @@ class Clip:
         self.tr, u = [], 0.0             # (u0, s0, s1, vel, trozo)
         for k, (a, b) in enumerate(cfg["trozos"]):
             s = a
-            for g in sorted(g for g in cfg.get("graves", []) if a <= g[0] < b):
+            esp = [(g[0], g[1], VEL_GRAVE, g[2]) for g in cfg.get("graves", [])] + [(q[0], q[1], q[2], None) for q in cfg.get("lenta", [])]
+            for g in sorted((g for g in esp if a <= g[0] < b), key=lambda g: g[0]):
                 ga, gb = g[0], min(g[1], b)
                 if ga > s:
                     self.tr.append((u, s, ga, 1.0, k, None)); u += ga - s
-                self.tr.append((u, ga, gb, VEL_GRAVE, k, g[2])); u += (gb - ga) / VEL_GRAVE
+                self.tr.append((u, ga, gb, g[2], k, g[3])); u += (gb - ga) / g[2]
                 s = gb
             if b > s:
                 self.tr.append((u, s, b, 1.0, k, None)); u += b - s
@@ -327,7 +328,7 @@ class Clip:
                                                     f"0:a:{tr}", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"]), np.float32).copy()
         voz, juego = np.zeros(N, np.float32), np.zeros(N, np.float32)
         crudo = []
-        for u0, a, b, v, _, _ in self.tr:
+        for u0, a, b, v, _, ef in self.tr:
             n = int((b - a) * SR)
             x, g = [np.pad(q, (0, max(0, n - len(q))))[:n] for q in (lee(1, a, b - a), lee(2, a, b - a))]
             tt = a + np.arange(n) / SR
@@ -335,7 +336,7 @@ class Clip:
                 x *= np.clip(np.maximum((q0 - tt) / 0.03, (tt - q1) / 0.03), 0, 1).astype(np.float32)
             crudo.append(x)
             if v != 1:
-                x = voz_grave(x, SR)
+                x = voz_grave(x, SR) if ef else np.zeros(int(n / v), np.float32)
                 g = np.interp(np.arange(int(n / v)) * v, np.arange(n), g).astype(np.float32)
             for q, dst in ((x, voz), (g, juego)):
                 r = int(0.006 * SR); q[:r] *= np.linspace(0, 1, r); q[-r:] *= np.linspace(1, 0, r)
