@@ -57,6 +57,7 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 31 dic · tuya: frase dudosa: pasa Scribe al trocito con dos modelos, normal y al 80 %; si no coinciden, no se escribe. Si se repite algo raro, puede ser un nick ("a lo pro" era ALOPRO). Cámara lenta (`"lenta"` en `configs/vod29/montar.py`), solo con el micro callado. Si el meme va abajo, sube la acción en el encuadre.
 - 🌱 30 dic · de `critico`: para la voz grave, solo frases que Scribe transcriba igual dos veces. Si dos clips comparten segundos, copia también sus correcciones de subtítulos.
 - 🌱 30 dic · de `critico`: antes de renderizar, pasa Scribe solo al micro del clip y compáralo con los subtítulos ("el mejor de todos" era "el mejor ping de todos"). La voz grave se corta antes del golpe, porque la cara lo tapa. Si el clip acaba en voz grave, su final es el del trozo.
 - 🌱 30 dic · tuya: Scribe también alarga la última palabra antes de un silencio: mide el final en el micro (0,1 s seguidos por encima de -35 dB es voz; un pico suelto, no). Al poner un meme en Rocket, mira el balón durante TODO el meme.
