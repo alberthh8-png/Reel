@@ -24,7 +24,7 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
   - Pasos: transcripción y `tendencias` (memes) → `buscador` → `critico` → **PARADA 1: elige Albert viendo los trozos en vídeo**.
 
 - **Orden de Albert (30 dic): primero los 19 clips;** el largo del directo, parado hasta que él diga.
-- **Grabaciones de la Play (30 dic):** carpeta de Drive "Grabaciones de PS app" (`1FRvhAgGsZf4udJPYqI5De6pssYb7hxJ1`), 31 vídeos, 74 min, 1080p, ya en `C:/Albert/Grabaciones/ps_app` (5 de Rocket y 26 de GTA 6, sin cámara). `buscador` en marcha (`scratchpad/ps_app`). "Utilízalas si quieres para hacer clips o para añadirla al vídeo largo." Falta: `buscador` ve qué hay, y Albert elige en vídeo.
+- **Grabaciones de la Play (30 dic):** carpeta de Drive "Grabaciones de PS app" (`1FRvhAgGsZf4udJPYqI5De6pssYb7hxJ1`), 31 vídeos, 74 min, 1080p, ya en `C:/Albert/Grabaciones/ps_app` (5 de Rocket y 26 de GTA 6, sin cámara). Buscadas: 15 candidatos, 7 buenos (`candidatos.json` en esa carpeta). Falta enseñárselos en vídeo. **Audio que no se usa nunca:** vídeo 15 (51-90 s, llamada privada) y 26 (131-160 s). El 14 y el 21 llevan su voz. "Utilízalas si quieres para hacer clips o para añadirla al vídeo largo." Falta: `buscador` ve qué hay, y Albert elige en vídeo.
 
 ## Esperando a Albert
 - **Short del final de GTA 6:** 30 dic, TikTok publicado a las 15:00; Instagram programado a las 15:30 y YouTube subido a las 12:52 para las 16:00 (los otros cuatro de Rocket en espera también entraron). Falta confirmar que Instagram y YouTube son públicos, apuntarlos en `RESULTADOS.md` y que Albert ponga el comentario fijado.

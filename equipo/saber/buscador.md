@@ -29,6 +29,8 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- ✅ 30 dic · del director: **las grabaciones de la Play pueden llevar su micro, con llamadas privadas.** Mira antes el volumen de cada vídeo (su voz da picos de -13 a -21 dB donde el juego va a -40) y no envíes a Scribe nada que parezca una conversación privada; avísalo.
+- 🌱 30 dic · tuya: los vídeos seguidos de la Play se pisan: compara los subtítulos antes de sumar minutos. La rueda de armas sale justo antes del golpe final.
 - 🌱 30 dic · de `montador-clips`: mira qué palabra cae en el borde de cada corte, y comprueba que dos momentos que quieras unir sean de la misma carrera.
 - 🌱 30 dic · tuya: las tablas finales (goles, paradas, puntos) comprueban con datos una historia, y una hoja con el marcador cada 10 s da todos los resultados. Con `-skip_frame nokey`, 2 h 28 min en menos de 15 min. Si el micro va comprimido, el volumen no encuentra los gritos.
 - ✅ 30 dic · de Albert: la música del juego **se queda, aunque tenga copyright** (30 dic: "no generamos nada con el canal… lo único que nos interesa son las visitas y la música ayuda mucho"). No se corta ni se cambia un momento por llevar canción. Única excepción: `n4` 7486-7618, por la letra (límite de contenido). Un momento con buena canción suma puntos.
