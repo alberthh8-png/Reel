@@ -29,6 +29,8 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · de `montador-largo`: avisa de menús de armas y fundidos a negro dentro del trozo, y mira el espectro por si hay canción (el nº 29 la llevaba).
+- 🌱 30 dic · de `critico`: si la radio cuenta algo gracioso, marca dónde empieza y acaba la frase, y que el trozo la incluya entera.
 - 🌱 30 dic · tuya: en grabaciones sin su voz, las broncas de los conductores en los subtítulos del juego avisan de los golpes mejor que el volumen (2, 9, 10, 11, 17 y 18 del vídeo del 24). El pico de sonido marca menús y cargas: mejor miniaturas cada 2 s y luego 4 por segundo en lo caliente.
 - 🌱 30 dic · tuya: mira 10 s antes y después de lo ya localizado; suele faltar el remate (corre tras su coche, `n4` 6351).
 - 🌱 30 dic · de `critico`: en un choque, empieza 1,5 s antes del impacto, y cruza cada candidato con lo que Albert ya descartó en `PLAN_PUBLICACION.md`.

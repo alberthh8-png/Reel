@@ -146,7 +146,7 @@ def ventana(cam, ts, suave=0.12, base=H):
 def rotulo(texto, emo, tam=62, ancho=1500):
     f, fe = ImageFont.truetype("C:/Windows/Fonts/ariblk.ttf", tam), ImageFont.truetype("C:/Windows/Fonts/seguiemj.ttf", tam)
     d = ImageDraw.Draw(Image.new("RGB", (1, 1)))
-    ae = d.textlength(emo, font=fe) + 16
+    ae = d.textlength(emo, font=fe) + 16 if emo else 0
     n = 1 if d.textlength(texto, font=f) + ae <= ancho else 2
     pal = texto.split()
     if n == 1:
@@ -163,7 +163,7 @@ def rotulo(texto, emo, tam=62, ancho=1500):
         x = (W - d.textlength(l, font=f) - (ae if u else 0)) / 2
         assert x > 30, texto
         d.text((x, y + i * al), l, font=f, fill="white", stroke_width=7, stroke_fill="black")
-        if u:
+        if u and emo:
             d.text((x + d.textlength(l, font=f) + 16, y + i * al + 14), emo, font=fe, embedded_color=True)
     a = np.asarray(im)[y - 10:H].astype(np.float32)
     return y - 10, a[..., 2::-1] * (a[..., 3:] / 255), 1 - a[..., 3:] / 255

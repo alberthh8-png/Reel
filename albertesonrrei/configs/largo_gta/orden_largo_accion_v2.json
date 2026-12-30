@@ -1,0 +1,1894 @@
+[
+ {
+  "minuto": "0:00.0",
+  "inicio": 0.0,
+  "fin": 7.0,
+  "momento": "coche_inmortal",
+  "origen": [
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 92.1,
+    "t1": 92.983,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 92.983,
+    "t1": 93.483,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 93.483,
+    "t1": 98.6,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "0:07.0",
+  "inicio": 7.0,
+  "fin": 14.55,
+  "momento": "m30",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 5249.6,
+    "t1": 5250.5,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 5252.05,
+    "t1": 5255.55,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 5255.55,
+    "t1": 5256.0,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 5256.0,
+    "t1": 5258.25,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 7.5,
+    "hasta": 9.95,
+    "texto": "Pero ¿qué c•ño intentas? ¿Entrar hasta el fondo? Lárgate…",
+    "emoji": "😠",
+    "letras_s": 23.3
+   }
+  ]
+ },
+ {
+  "minuto": "0:14.6",
+  "inicio": 14.55,
+  "fin": 20.0,
+  "momento": "m18",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 551.3,
+    "t1": 553.37,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 553.37,
+    "t1": 554.35,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 554.78,
+    "t1": 556.2,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 14.65,
+    "hasta": 17.2,
+    "texto": "No, asere, sácale el dedo al gringo.",
+    "emoji": "🖕😂",
+    "letras_s": 14.1
+   },
+   {
+    "desde": 17.25,
+    "hasta": 18.5,
+    "texto": "¡Nos vemos en la meta!",
+    "emoji": "🏁",
+    "letras_s": 17.6
+   },
+   {
+    "desde": 18.55,
+    "hasta": 20.0,
+    "texto": "¡Venid a por nosotros, cabr•nes!",
+    "emoji": "🤬",
+    "letras_s": 22.1
+   }
+  ]
+ },
+ {
+  "minuto": "0:20.0",
+  "inicio": 20.0,
+  "fin": 35.2,
+  "momento": "m01",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 13628.9,
+    "t1": 13634.55,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 13634.55,
+    "t1": 13635.05,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 13636.45,
+    "t1": 13637.6,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 13639.4,
+    "t1": 13646.8,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 23.95,
+    "hasta": 24.84,
+    "texto": "¿Qué? ¿Qué pasa?",
+    "emoji": "😳",
+    "letras_s": 18.0
+   },
+   {
+    "desde": 24.86,
+    "hasta": 26.65,
+    "texto": "¡No, para! ¡No lo hagas!",
+    "emoji": "😱🚁",
+    "letras_s": 13.4
+   },
+   {
+    "desde": 29.35,
+    "hasta": 31.05,
+    "texto": "¡No! ¡No, no, no! ¡A mí no!",
+    "emoji": "😱",
+    "letras_s": 15.9
+   }
+  ]
+ },
+ {
+  "minuto": "0:35.2",
+  "inicio": 35.2,
+  "fin": 38.95,
+  "momento": "m08",
+  "origen": [
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 174.2,
+    "t1": 175.2,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 175.2,
+    "t1": 175.65,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 175.65,
+    "t1": 177.5,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 37.3,
+    "hasta": 38.55,
+    "texto": "¡Vete a comer p•••as!",
+    "emoji": "🖕😡",
+    "letras_s": 16.8
+   }
+  ]
+ },
+ {
+  "minuto": "0:39.0",
+  "inicio": 38.95,
+  "fin": 47.25,
+  "momento": "m15",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 2772.7,
+    "t1": 2775.9,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 2787.3,
+    "t1": 2788.15,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 2788.15,
+    "t1": 2788.6,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 2788.6,
+    "t1": 2791.95,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 40.25,
+    "hasta": 41.1,
+    "texto": "¡Venga!",
+    "emoji": "😤",
+    "letras_s": 8.2
+   },
+   {
+    "desde": 43.7,
+    "hasta": 45.02,
+    "texto": "¡Me he quedado con tu matrícula!",
+    "emoji": "👀📝",
+    "letras_s": 24.2
+   },
+   {
+    "desde": 45.05,
+    "hasta": 47.25,
+    "texto": "¡Te he visto! Ya te llegará el karma.",
+    "emoji": "👆😠",
+    "letras_s": 16.8
+   }
+  ]
+ },
+ {
+  "minuto": "0:47.2",
+  "inicio": 47.25,
+  "fin": 75.7,
+  "momento": "altavoz",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6739.2,
+    "t1": 6749.52,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6759.72,
+    "t1": 6770.0,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6773.4,
+    "t1": 6777.5,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6779.55,
+    "t1": 6783.3,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 51.95,
+    "hasta": 55.0,
+    "texto": "Tu p••a madre… Tienes suerte de no haberte criado en mi familia…",
+    "emoji": "🤬",
+    "letras_s": 21.0
+   },
+   {
+    "desde": 55.05,
+    "hasta": 57.55,
+    "texto": "Tremenda paliza te habrías llevado por esa conducta.",
+    "emoji": "👋😡",
+    "letras_s": 20.8
+   },
+   {
+    "desde": 57.7,
+    "hasta": 58.8,
+    "texto": "¡Hoy solo quería f•••ar!",
+    "emoji": "🍆😩",
+    "letras_s": 21.8
+   },
+   {
+    "desde": 58.9,
+    "hasta": 59.8,
+    "texto": "Calla la p••a boca.",
+    "emoji": "🙄",
+    "letras_s": 21.1
+   },
+   {
+    "desde": 61.05,
+    "hasta": 62.85,
+    "texto": "¡Es mi propósito en la vida!",
+    "emoji": "😤",
+    "letras_s": 15.6
+   },
+   {
+    "desde": 63.3,
+    "hasta": 67.85,
+    "texto": "¿Cuál es el tuyo? ¡Porque parece que es reventarme el día!",
+    "emoji": "🤬🏖️",
+    "letras_s": 12.7
+   },
+   {
+    "desde": 68.35,
+    "hasta": 71.9,
+    "texto": "¡Me acordaré de tu cara porque es fea de la h•••ia!",
+    "emoji": "🤡😂",
+    "letras_s": 14.4
+   },
+   {
+    "desde": 72.0,
+    "hasta": 73.1,
+    "texto": "Pobre tío.",
+    "emoji": "🥲",
+    "letras_s": 9.1
+   },
+   {
+    "desde": 73.15,
+    "hasta": 75.65,
+    "texto": "Me resbala.",
+    "emoji": "😎",
+    "letras_s": 4.4
+   }
+  ]
+ },
+ {
+  "minuto": "1:15.7",
+  "inicio": 75.7,
+  "fin": 86.0,
+  "momento": "m03",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6351.8,
+    "t1": 6353.5,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6353.5,
+    "t1": 6354.0,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6354.0,
+    "t1": 6361.6,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "1:26.0",
+  "inicio": 86.0,
+  "fin": 92.833,
+  "momento": "m16",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 18079.85,
+    "t1": 18083.22,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 18083.27,
+    "t1": 18085.4,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 18087.62,
+    "t1": 18088.95,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 86.1,
+    "hasta": 87.35,
+    "texto": "Estoy admirando las vistas.",
+    "emoji": "😍🌴",
+    "letras_s": 21.6
+   },
+   {
+    "desde": 87.5,
+    "hasta": 90.0,
+    "texto": "Muy bien, pero ¿quieres mirar a la carretera, por favor?",
+    "emoji": "🙄🚗",
+    "letras_s": 22.4
+   }
+  ]
+ },
+ {
+  "minuto": "1:32.8",
+  "inicio": 92.833,
+  "fin": 100.133,
+  "momento": "m20",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 476.3,
+    "t1": 483.6,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 92.88,
+    "hasta": 94.83,
+    "texto": "Ni siquiera puedes conducir tu propio coche,",
+    "emoji": "🤦",
+    "letras_s": 22.6
+   },
+   {
+    "desde": 94.88,
+    "hasta": 96.78,
+    "texto": "¡tú eres mantequilla!",
+    "emoji": "🧈😂",
+    "letras_s": 11.1
+   },
+   {
+    "desde": 96.93,
+    "hasta": 100.13,
+    "texto": "La próxima vez, mamalones, la próxima vez. J•der.",
+    "emoji": "😤",
+    "letras_s": 15.3
+   }
+  ]
+ },
+ {
+  "minuto": "1:40.1",
+  "inicio": 100.133,
+  "fin": 107.633,
+  "momento": "m26",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7241.9,
+    "t1": 7243.4,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7243.4,
+    "t1": 7244.1,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7244.1,
+    "t1": 7247.3,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7249.0,
+    "t1": 7250.4,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "1:47.6",
+  "inicio": 107.633,
+  "fin": 119.983,
+  "momento": "m12",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6416.6,
+    "t1": 6418.35,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6418.35,
+    "t1": 6418.8,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6418.8,
+    "t1": 6428.5,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 113.98,
+    "hasta": 117.03,
+    "texto": "Ay, Dios. ¡Ay, Dios! ¿Por qué me haces esto?",
+    "emoji": "😩🙏",
+    "letras_s": 14.4
+   },
+   {
+    "desde": 117.98,
+    "hasta": 119.98,
+    "texto": "¡Vas a espachurrar a alguien conduciendo así!",
+    "emoji": "😡",
+    "letras_s": 22.5
+   }
+  ]
+ },
+ {
+  "minuto": "2:00.0",
+  "inicio": 119.983,
+  "fin": 138.633,
+  "momento": "m29",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6890.3,
+    "t1": 6893.3,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6893.3,
+    "t1": 6893.8,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6896.3,
+    "t1": 6899.4,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6900.7,
+    "t1": 6901.05,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6901.05,
+    "t1": 6901.45,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6901.45,
+    "t1": 6902.9,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6911.8,
+    "t1": 6914.2,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6929.8,
+    "t1": 6934.25,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6934.25,
+    "t1": 6934.65,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6934.65,
+    "t1": 6935.95,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "2:18.6",
+  "inicio": 138.633,
+  "fin": 150.65,
+  "momento": "m25",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 2118.85,
+    "t1": 2120.55,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 2120.55,
+    "t1": 2121.0,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 2121.0,
+    "t1": 2123.25,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 2128.85,
+    "t1": 2132.2,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 2135.4,
+    "t1": 2139.22,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 141.63,
+    "hasta": 143.43,
+    "texto": "¡Mi•••a! ¡Espera, espera!",
+    "emoji": "😱",
+    "letras_s": 13.9
+   },
+   {
+    "desde": 149.63,
+    "hasta": 150.65,
+    "texto": "P•to trabajo de mi•••a.",
+    "emoji": "😩",
+    "letras_s": 22.6
+   }
+  ]
+ },
+ {
+  "minuto": "2:30.6",
+  "inicio": 150.65,
+  "fin": 159.8,
+  "momento": "npc1_m05",
+  "origen": [
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 110.2,
+    "t1": 111.05,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 111.05,
+    "t1": 111.6,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 111.6,
+    "t1": 116.15,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 116.15,
+    "t1": 116.55,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 116.55,
+    "t1": 118.4,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 154.85,
+    "hasta": 156.35,
+    "texto": "¿Es que quieres matar a alguien?",
+    "emoji": "😱💥",
+    "letras_s": 21.3
+   }
+  ]
+ },
+ {
+  "minuto": "2:39.8",
+  "inicio": 159.8,
+  "fin": 165.75,
+  "momento": "m31",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 8644.5,
+    "t1": 8645.6,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 8645.6,
+    "t1": 8646.0,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 8646.0,
+    "t1": 8646.2,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 8648.6,
+    "t1": 8650.85,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 8650.85,
+    "t1": 8651.25,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 8651.25,
+    "t1": 8652.05,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "2:45.7",
+  "inicio": 165.75,
+  "fin": 174.9,
+  "momento": "m21",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 331.2,
+    "t1": 333.55,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 333.55,
+    "t1": 334.0,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 334.0,
+    "t1": 339.9,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 165.75,
+    "hasta": 166.57,
+    "texto": "¡Hoy no! ¡Ni hablar!",
+    "emoji": "🚫",
+    "letras_s": 24.4
+   },
+   {
+    "desde": 166.58,
+    "hasta": 168.2,
+    "texto": "¡Así no se conduce!",
+    "emoji": "😤",
+    "letras_s": 11.7
+   },
+   {
+    "desde": 169.1,
+    "hasta": 171.4,
+    "texto": "Ya no habláis tanto, ¿eh?",
+    "emoji": "🤫",
+    "letras_s": 10.9
+   }
+  ]
+ },
+ {
+  "minuto": "2:54.9",
+  "inicio": 174.9,
+  "fin": 187.1,
+  "momento": "m06",
+  "origen": [
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 59.0,
+    "t1": 62.7,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 62.7,
+    "t1": 63.2,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 63.2,
+    "t1": 65.9,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 71.6,
+    "t1": 76.4,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "3:07.1",
+  "inicio": 187.1,
+  "fin": 213.717,
+  "momento": "pelea_familia_playa",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6624.33,
+    "t1": 6636.35,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6645.72,
+    "t1": 6648.34,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6691.7,
+    "t1": 6695.5,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6695.5,
+    "t1": 6696.05,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6696.05,
+    "t1": 6698.2,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6706.12,
+    "t1": 6711.6,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 187.15,
+    "hasta": 191.17,
+    "texto": "Anda, ahí estáis, con todo listo para vivir otro día de mi•••a.",
+    "emoji": "👋😁",
+    "letras_s": 15.7
+   },
+   {
+    "desde": 192.07,
+    "hasta": 193.77,
+    "texto": "¡Tú! ¿Sabes con quién c•ño estás hablando?",
+    "emoji": "🤨",
+    "letras_s": 24.7
+   },
+   {
+    "desde": 193.82,
+    "hasta": 195.02,
+    "texto": "¡Paso de esta mi•••a!",
+    "emoji": "🙄",
+    "letras_s": 17.5
+   },
+   {
+    "desde": 195.07,
+    "hasta": 195.97,
+    "texto": "¿Buscas pelea o qué?",
+    "emoji": "🥊",
+    "letras_s": 22.2
+   },
+   {
+    "desde": 196.02,
+    "hasta": 196.87,
+    "texto": "¿Qué has dicho?",
+    "emoji": "👂😠",
+    "letras_s": 17.6
+   },
+   {
+    "desde": 199.12,
+    "hasta": 200.7,
+    "texto": "¡Eh, que te f•••en! ¡Vete a la mi•••a!",
+    "emoji": "🖕",
+    "letras_s": 24.1
+   },
+   {
+    "desde": 201.75,
+    "hasta": 202.93,
+    "texto": "¡Bah, vete a chuparla!",
+    "emoji": "🤬",
+    "letras_s": 18.6
+   },
+   {
+    "desde": 203.93,
+    "hasta": 204.98,
+    "texto": "Vete a la mi•••a, imbécil.",
+    "emoji": "🥊",
+    "letras_s": 24.8
+   },
+   {
+    "desde": 210.81,
+    "hasta": 213.66,
+    "texto": "¿Hola? ¿Policía? Vengan, es grave…",
+    "emoji": "📞🚓",
+    "letras_s": 11.9
+   }
+  ]
+ },
+ {
+  "minuto": "3:33.7",
+  "inicio": 213.717,
+  "fin": 224.317,
+  "momento": "m07",
+  "origen": [
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 246.4,
+    "t1": 246.75,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 246.75,
+    "t1": 247.2,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 247.2,
+    "t1": 253.4,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 253.4,
+    "t1": 253.75,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 253.75,
+    "t1": 254.3,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 254.3,
+    "t1": 256.0,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "3:44.3",
+  "inicio": 224.317,
+  "fin": 229.017,
+  "momento": "m32",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 9296.7,
+    "t1": 9298.06,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 9298.06,
+    "t1": 9301.4,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "3:49.0",
+  "inicio": 229.017,
+  "fin": 236.217,
+  "momento": "m14",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 13910.7,
+    "t1": 13914.0,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 13920.0,
+    "t1": 13923.9,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 229.72,
+    "hasta": 231.02,
+    "texto": "Vale, nos vemos.",
+    "emoji": "📞",
+    "letras_s": 12.3
+   },
+   {
+    "desde": 232.67,
+    "hasta": 234.17,
+    "texto": "Cuando estemos listos, sí.",
+    "emoji": "😌",
+    "letras_s": 17.3
+   },
+   {
+    "desde": 234.22,
+    "hasta": 234.97,
+    "texto": "¿Y lo estamos?",
+    "emoji": "🤔",
+    "letras_s": 18.7
+   },
+   {
+    "desde": 235.02,
+    "hasta": 235.92,
+    "texto": "¡Mi•••a!",
+    "emoji": "💥😬",
+    "letras_s": 8.9
+   }
+  ]
+ },
+ {
+  "minuto": "3:56.2",
+  "inicio": 236.217,
+  "fin": 246.767,
+  "momento": "m24",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 820.6,
+    "t1": 824.0,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 824.0,
+    "t1": 824.5,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 824.5,
+    "t1": 830.65,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 236.32,
+    "hasta": 238.12,
+    "texto": "Tú sí que sabes escuchar, colega.",
+    "emoji": "🥹",
+    "letras_s": 18.3
+   },
+   {
+    "desde": 239.02,
+    "hasta": 242.37,
+    "texto": "Sí… ¿Sabes qué?",
+    "emoji": "🤔",
+    "letras_s": 4.5
+   },
+   {
+    "desde": 243.17,
+    "hasta": 245.42,
+    "texto": "Tú sí que sabes escuchar, colega.",
+    "emoji": "💜😂",
+    "letras_s": 14.7
+   },
+   {
+    "desde": 245.72,
+    "hasta": 246.77,
+    "texto": "Gracias.",
+    "emoji": "😌",
+    "letras_s": 7.6
+   }
+  ]
+ },
+ {
+  "minuto": "4:06.8",
+  "inicio": 246.767,
+  "fin": 261.067,
+  "momento": "m02",
+  "origen": [
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 286.4,
+    "t1": 300.7,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 246.77,
+    "hasta": 249.87,
+    "texto": "…operan en sótanos y hasta en túneles.",
+    "emoji": "📻",
+    "letras_s": 12.3
+   },
+   {
+    "desde": 250.27,
+    "hasta": 253.13,
+    "texto": "A Jennifer Cortez la operaron en una alcantarilla",
+    "emoji": "",
+    "letras_s": 17.1
+   },
+   {
+    "desde": 253.17,
+    "hasta": 257.72,
+    "texto": "y le pusieron un culo tan grande que se quedó atascada en una trampilla.",
+    "emoji": "🍑😂",
+    "letras_s": 15.8
+   },
+   {
+    "desde": 257.97,
+    "hasta": 261.07,
+    "texto": "Tuvieron que engrasarla para sacarla con un cabrestante.",
+    "emoji": "",
+    "letras_s": 18.1
+   }
+  ]
+ },
+ {
+  "minuto": "4:21.1",
+  "inicio": 261.067,
+  "fin": 282.167,
+  "momento": "carrera",
+  "origen": [
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 1245.0,
+    "t1": 1251.6,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 1261.7,
+    "t1": 1266.6,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 1308.6,
+    "t1": 1312.5,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 1337.1,
+    "t1": 1341.0,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 1341.6,
+    "t1": 1343.4,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 261.77,
+    "hasta": 265.97,
+    "texto": "Yago, pero ¿cuánto humo vas a comer? ¿Y sigues con hambre?",
+    "emoji": "💨😂",
+    "letras_s": 13.8
+   },
+   {
+    "desde": 268.37,
+    "hasta": 269.47,
+    "texto": "¡Comepinga!",
+    "emoji": "😡",
+    "letras_s": 10.0
+   },
+   {
+    "desde": 270.47,
+    "hasta": 271.87,
+    "texto": "¡Llegó papá!",
+    "emoji": "👑😎",
+    "letras_s": 8.6
+   },
+   {
+    "desde": 272.97,
+    "hasta": 274.97,
+    "texto": "¿Todavía por aquí, matado?",
+    "emoji": "💀",
+    "letras_s": 13.0
+   },
+   {
+    "desde": 275.02,
+    "hasta": 276.37,
+    "texto": "¿Es que te gusto?",
+    "emoji": "😘",
+    "letras_s": 12.6
+   },
+   {
+    "desde": 276.57,
+    "hasta": 280.27,
+    "texto": "C•ño, ¡tengo que parar! ¡El coche se va a la mi•••a!",
+    "emoji": "😭💨",
+    "letras_s": 14.1
+   }
+  ]
+ },
+ {
+  "minuto": "4:42.2",
+  "inicio": 282.167,
+  "fin": 290.517,
+  "momento": "m11",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 3107.15,
+    "t1": 3111.4,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 3111.4,
+    "t1": 3111.85,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 3111.85,
+    "t1": 3115.05,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 282.32,
+    "hasta": 285.32,
+    "texto": "¿Te crees que la gente tiene que aguantar esta mi•••a?",
+    "emoji": "🤨",
+    "letras_s": 18.0
+   },
+   {
+    "desde": 285.37,
+    "hasta": 287.37,
+    "texto": "¡Cómeme los huevos!",
+    "emoji": "🖕😎",
+    "letras_s": 9.5
+   },
+   {
+    "desde": 288.07,
+    "hasta": 290.47,
+    "texto": "¡Buen trabajo, imbécil! ¡Ya puedes dejar tus datos!",
+    "emoji": "👏😡",
+    "letras_s": 21.2
+   }
+  ]
+ },
+ {
+  "minuto": "4:50.5",
+  "inicio": 290.517,
+  "fin": 301.617,
+  "momento": "m09",
+  "origen": [
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 478.4,
+    "t1": 481.35,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 481.35,
+    "t1": 481.85,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 481.85,
+    "t1": 483.0,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 486.6,
+    "t1": 492.6,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "5:01.6",
+  "inicio": 301.617,
+  "fin": 326.167,
+  "momento": "m10",
+  "origen": [
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 541.3,
+    "t1": 546.8,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 553.4,
+    "t1": 565.2,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 565.2,
+    "t1": 565.6,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 565.6,
+    "t1": 570.0,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 572.3,
+    "t1": 574.35,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 304.17,
+    "hasta": 306.62,
+    "texto": "¡Casi me atropellas, inútil!",
+    "emoji": "😡",
+    "letras_s": 11.4
+   },
+   {
+    "desde": 307.52,
+    "hasta": 310.42,
+    "texto": "Mira, bajo a cuca, ¡ábrete, que me tienes harto!",
+    "emoji": "😤",
+    "letras_s": 16.6
+   },
+   {
+    "desde": 311.12,
+    "hasta": 314.72,
+    "texto": "¡Más vale que te vayas con tu cara arrugada de pasa lejos de aquí!",
+    "emoji": "👴😂",
+    "letras_s": 18.3
+   },
+   {
+    "desde": 315.17,
+    "hasta": 318.72,
+    "texto": "¡Pírate de aquí con ese cuello de viejo pellejo que tienes antes de que te dé una h•••ia!",
+    "emoji": "🐢👊",
+    "letras_s": 25.1
+   },
+   {
+    "desde": 320.19,
+    "hasta": 322.72,
+    "texto": "Uf, ¿pero a ti qué c•jones te pasa?",
+    "emoji": "🥴",
+    "letras_s": 13.8
+   },
+   {
+    "desde": 324.22,
+    "hasta": 326.17,
+    "texto": "Ya se ocupará la poli de ti. Yo me largo…",
+    "emoji": "🚓👋",
+    "letras_s": 21.0
+   }
+  ]
+ },
+ {
+  "minuto": "5:26.2",
+  "inicio": 326.167,
+  "fin": 336.967,
+  "momento": "m17",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 509.4,
+    "t1": 511.1,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 511.1,
+    "t1": 512.35,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 512.35,
+    "t1": 515.1,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 517.85,
+    "t1": 521.7,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 327.27,
+    "hasta": 328.72,
+    "texto": "¡Lo tenemos, uuh!",
+    "emoji": "🎉",
+    "letras_s": 11.7
+   },
+   {
+    "desde": 330.17,
+    "hasta": 333.12,
+    "texto": "Lo siento, ¡esa parte siempre me pilla por sorpresa!",
+    "emoji": "😅",
+    "letras_s": 17.6
+   },
+   {
+    "desde": 333.27,
+    "hasta": 336.97,
+    "texto": "Ey, centraos si no queréis acabar estampados contra un p•to muro.",
+    "emoji": "😡🧱",
+    "letras_s": 17.6
+   }
+  ]
+ },
+ {
+  "minuto": "5:37.0",
+  "inicio": 336.967,
+  "fin": 347.817,
+  "momento": "npc_golpes",
+  "origen": [
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 124.3,
+    "t1": 125.6,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 125.6,
+    "t1": 126.15,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 126.15,
+    "t1": 126.6,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 141.9,
+    "t1": 142.4,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 142.4,
+    "t1": 142.95,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 19-17-08.mkv",
+    "t0": 142.95,
+    "t1": 143.75,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 146.1,
+    "t1": 146.65,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 146.65,
+    "t1": 147.2,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 147.2,
+    "t1": 148.4,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 164.8,
+    "t1": 165.85,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 165.85,
+    "t1": 166.4,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 166.4,
+    "t1": 167.0,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "5:47.8",
+  "inicio": 347.817,
+  "fin": 356.317,
+  "momento": "m27",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7311.0,
+    "t1": 7315.9,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7315.9,
+    "t1": 7316.5,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7316.5,
+    "t1": 7317.9,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7319.4,
+    "t1": 7320.4,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "5:56.3",
+  "inicio": 356.317,
+  "fin": 365.217,
+  "momento": "m13",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 3300.4,
+    "t1": 3301.55,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 3301.55,
+    "t1": 3302.05,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 3302.05,
+    "t1": 3306.6,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 3312.4,
+    "t1": 3314.6,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 363.02,
+    "hasta": 365.12,
+    "texto": "¿Voy a tener que denunciarte?",
+    "emoji": "📝😡",
+    "letras_s": 13.8
+   }
+  ]
+ },
+ {
+  "minuto": "6:05.2",
+  "inicio": 365.217,
+  "fin": 384.667,
+  "momento": "m28",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6985.6,
+    "t1": 6991.3,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 6996.4,
+    "t1": 7003.9,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7004.5,
+    "t1": 7006.3,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7007.3,
+    "t1": 7008.65,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7008.65,
+    "t1": 7009.2,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7009.2,
+    "t1": 7011.2,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": []
+ },
+ {
+  "minuto": "6:24.7",
+  "inicio": 384.667,
+  "fin": 395.567,
+  "momento": "m23",
+  "origen": [
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 696.4,
+    "t1": 701.9,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 711.15,
+    "t1": 713.35,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 713.35,
+    "t1": 713.7,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-24 00-01-43.mkv",
+    "t0": 713.7,
+    "t1": 716.2,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 384.67,
+    "hasta": 386.12,
+    "texto": "¡La h•••ia! Creo que había un poli.",
+    "emoji": "👮",
+    "letras_s": 24.1
+   },
+   {
+    "desde": 386.22,
+    "hasta": 388.22,
+    "texto": "¿Sí? ¿Nos ha visto?",
+    "emoji": "😨",
+    "letras_s": 9.5
+   },
+   {
+    "desde": 388.42,
+    "hasta": 389.47,
+    "texto": "Sí.",
+    "emoji": "🚨",
+    "letras_s": 2.9
+   },
+   {
+    "desde": 390.22,
+    "hasta": 391.92,
+    "texto": "Vale, atiende.",
+    "emoji": "👌",
+    "letras_s": 8.2
+   }
+  ]
+ },
+ {
+  "minuto": "6:35.6",
+  "inicio": 395.567,
+  "fin": 407.717,
+  "momento": "m04",
+  "origen": [
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 868.9,
+    "t1": 872.1,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 872.1,
+    "t1": 872.55,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-23 21-35-03.mkv",
+    "t0": 872.55,
+    "t1": 880.6,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 401.62,
+    "hasta": 403.72,
+    "texto": "Los hombres pensáis con la entrepierna.",
+    "emoji": "🍆🙄",
+    "letras_s": 18.6
+   },
+   {
+    "desde": 405.37,
+    "hasta": 406.67,
+    "texto": "¿Esto son formas?",
+    "emoji": "🤨",
+    "letras_s": 13.1
+   }
+  ]
+ },
+ {
+  "minuto": "6:47.7",
+  "inicio": 407.717,
+  "fin": 438.017,
+  "momento": "huida_patinete_azotea",
+  "origen": [
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7167.58,
+    "t1": 7170.38,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7170.38,
+    "t1": 7171.0,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7171.0,
+    "t1": 7171.82,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7218.42,
+    "t1": 7221.6,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7221.6,
+    "t1": 7223.35,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7225.1,
+    "t1": 7230.26,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7488.35,
+    "t1": 7491.0,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7524.5,
+    "t1": 7528.3,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7612.2,
+    "t1": 7615.1,
+    "velocidad": 1.0
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7615.1,
+    "t1": 7616.147,
+    "velocidad": 0.5
+   },
+   {
+    "archivo": "2026-12-20 12-42-54.mkv",
+    "t0": 7616.147,
+    "t1": 7618.3,
+    "velocidad": 1.0
+   }
+  ],
+  "subtitulos": [
+   {
+    "desde": 412.65,
+    "hasta": 413.9,
+    "texto": "Cocoteo FM.",
+    "emoji": "🥥📻",
+    "letras_s": 8.8
+   },
+   {
+    "desde": 413.91,
+    "hasta": 415.49,
+    "texto": "Y yo tengo una pregunta para ti, Gata.",
+    "emoji": "🤔",
+    "letras_s": 24.1
+   },
+   {
+    "desde": 415.5,
+    "hasta": 416.0,
+    "texto": "Dime.",
+    "emoji": "👀",
+    "letras_s": 10.0
+   },
+   {
+    "desde": 416.05,
+    "hasta": 418.45,
+    "texto": "Cuando tú estás sola en tu casa, ¿tú perreas?",
+    "emoji": "💃😏",
+    "letras_s": 18.7
+   },
+   {
+    "desde": 418.6,
+    "hasta": 420.65,
+    "texto": "Eh, en casa mismo y en todos lados,",
+    "emoji": "😌",
+    "letras_s": 17.1
+   },
+   {
+    "desde": 420.7,
+    "hasta": 422.55,
+    "texto": "si ya nadie saca a uno a bailar.",
+    "emoji": "😩",
+    "letras_s": 17.3
+   },
+   {
+    "desde": 422.7,
+    "hasta": 424.35,
+    "texto": "No, eso está malo. Eso está malo.",
+    "emoji": "😂",
+    "letras_s": 20.0
+   }
+  ]
+ }
+]

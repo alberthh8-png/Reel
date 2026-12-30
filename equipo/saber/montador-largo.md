@@ -43,6 +43,11 @@
 - Disco lleno (6 dic) al unir el largo 1: los tramos de un largo de 20 min ocupan ~6 GB y el vídeo final ~3-4 GB. Antes de renderizar un largo, comprobar que hay >20 GB libres (`df -h`); si no, decirlo y preguntar qué se puede borrar. Narrador entre capítulos: `albertesonrrei/narrador_capitulos.py` (`extras["insertos"]`); carteles tipo videojuego: `extras["carteles"] = [[tramo, t, dur, texto]]`.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · tuya: avisos de GTA 6 en 1080p: cartel hasta x=471, icono del navegador hasta x=392, distancia de arriba hasta y=102 y subtítulo del juego desde y~922 (905 si son dos líneas). Mira los CUATRO bordes con `--prueba` antes de renderizar (nº 10 y nº 4 del largo).
+- 🌱 30 dic · tuya y de `critico`: si un golpe queda en el borde, corta a un encuadre más bajo justo en el impacto y quita ahí el subtítulo (nº 10, 5:18,6).
+- 🌱 30 dic · de `critico`: al quitar un trozo, mira qué momentos quedan pegados (se juntaban dos carreras oscuras).
+- 🌱 30 dic · tuya: si quitas imagen sin cortar la frase, alarga el golpe a cámara lenta y deja el sonido seguido. Los emojis con selector de variante (☝️, ❤️) dejan un hueco con PIL.
+- 🌱 30 dic · de `supervisor` y el director: lee cada subtítulo suelto; si uno suena raro, comprueba en el original qué pinta el juego y apúntalo en la entrega ("bajo a cuca" era correcto).
 - 🌱 30 dic · de `critico`: alterna día y noche, y no juntes dos peleas de playa ni dos carreras del mismo coche.
 - 🌱 30 dic · de `buscador`: copia los subtítulos del texto que pinta el juego, no de Scribe, que además no sirve para decir que no hay música.
 - 🌱 30 dic · tuya: para aclarar tomas oscuras, `lutyuv` desde el negro 16. En tiras de muchos trozos, fotogramas y muestras exactos, audio PCM en los intermedios y AAC solo al unir (69 momentos, 0 ms de desfase).

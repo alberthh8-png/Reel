@@ -33,6 +33,8 @@ El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se qu
 - **28 dic:** los 6 clips de GTA, "Me gustan todos", después de arreglar 3 que devolviste.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · tuya: si Scribe no reconoce una frase, mira el subtítulo del juego en el original antes de darla por mala (nº 13).
+- 🌱 30 dic · de `montador-largo`: da el segundo real en que empieza cada cartel, no solo donde molesta (nº 10: salía 4 s antes).
 - 🌱 30 dic · tuya: antes de marcar una palabra sin puntitos, búscala en las configuraciones de clips que Albert ya aprobó ("¡Comepinga!", `vod24/preparar_clips2.py`).
 - 🌱 29 dic · de `montador-largo`: en un largo, no más de unos 2 minutos seguidos sin la voz de Albert. Falta que él lo confirme.
 - 🌱 29 dic · de `montador-largo`: si hay que tapar un cuadro, búscalo en TODA la misión, no solo donde se vio.

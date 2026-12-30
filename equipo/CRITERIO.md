@@ -30,6 +30,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | El del VAR (`r4_var_real`), ✅ final, por lo que dice él ("está chulo por lo que digo") | Si su frase tiene gracia, se deja SU audio; el viral, solo cuando no dice nada |
 | 29 dic | Para el largo de GTA: mezcla de muertes, choques, NPC y "Lucía tranquila vs Jason loco" | Variedad y contraste; el tigre, fuera también del largo |
 | 29 dic | Short del final de GTA 6 (B): cinemática triste, su título, música propia de piano y violín, filtro oscuro | "Me gusta mucho" |
+| 30 dic | Largo de acción de GTA 6: muestra de 2 min (zooms, cámara lenta en el golpe, subtítulos con emoji) y momentos nº 1-32 menos 19 y 22 | "Me gusta". Para elegir: "Solo cuando juego yo" y "Uso los recomendados y dejo fuera las escenas de la historia". Las cinemáticas, fuera de este largo |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
