@@ -12,6 +12,7 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
   - **Clip pedido por Albert (30 dic): SALVADA ÉPICA Y GOL**, 8352-8384 (parada hacia 8360, gol suyo hacia 8363, repetición después). Su micro (pista 2), en silencio de 8361,3 a 8364,9; se queda el juego. Voz grave en "tranquilo, Alberte, mira eso" (8366,4) o "pum, el toquecito" (8370), para que se note la broma. Chat tapado.
   - El chat va tapado o fuera de cuadro en todo lo de este directo.
   - Memes: muestrario enviado (`C:/Albert/Grabaciones/memes`), y elegidos el 30 dic (lista en `CRITERIO.md`).
+  - **▶️ PARADA 1 (30 dic), esperando a Albert:** qué números quiere de los 29 clips (`C:/Albert/Grabaciones/bocetos/elegir_directo29/`; índice en `configs/vod29/indice_elegir.json`) y su sí al guion del largo (17:39, 12 entradas de Leónidas). Todo el trabajo, copiado en `C:/Albert/Grabaciones/trabajo_directo29` (no va a git). Después: muestra de 2 min del largo y montaje de los clips.
   - Pasos: transcripción y `tendencias` (memes) → `buscador` → `critico` → **PARADA 1: elige Albert viendo los trozos en vídeo**.
 
 ## Esperando a Albert

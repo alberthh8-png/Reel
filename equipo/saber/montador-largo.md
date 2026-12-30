@@ -43,6 +43,8 @@
 - Disco lleno (6 dic) al unir el largo 1: los tramos de un largo de 20 min ocupan ~6 GB y el vídeo final ~3-4 GB. Antes de renderizar un largo, comprobar que hay >20 GB libres (`df -h`); si no, decirlo y preguntar qué se puede borrar. Narrador entre capítulos: `albertesonrrei/narrador_capitulos.py` (`extras["insertos"]`); carteles tipo videojuego: `extras["carteles"] = [[tramo, t, dur, texto]]`.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · tuya: escribe la frase de Leónidas para que la remate lo siguiente que dice Albert, y pon la palabra clave en el segundo del gol o la parada. Comprueba por programa que en su hueco no habla nadie.
+- 🌱 30 dic · de `montador-clips`: para tapar el chat sin cortar la cámara (escena del 29 dic): x 0-530, y 564-1054 en 1080p.
 - ✅ 30 dic · de Albert: en el largo del directo del 29 dic, Leónidas **comenta de fondo de vez en cuando** según avanza la historia, no solo en la intro.
 - ✅ 30 dic · de Albert: en el largo, los tramos de una misma historia van **seguidos, en cadena, y siguiendo la cronología de la grabación**. La v2 estaba "muy desordenado todo": choques del mismo coche negro repartidos por el vídeo. Manda sobre lo de alternar día y noche o separar escenas parecidas.
 - ✅ 30 dic · de Albert: la música del juego **se queda, aunque tenga copyright** (30 dic: "no generamos nada con el canal… lo único que nos interesa son las visitas y la música ayuda mucho"). No se corta ni se cambia un momento por llevar canción. Única excepción: `n4` 7486-7618, por la letra (límite de contenido). Manda sobre las lecciones de abajo que dicen de quitar canciones.

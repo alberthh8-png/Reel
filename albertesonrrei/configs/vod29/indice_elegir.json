@@ -1,0 +1,560 @@
+[
+ {
+  "numero": 1,
+  "id": "R01",
+  "nombre": "El fake de salvada",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 3270.6,
+    "fin": 3289.6
+   }
+  ],
+  "segundo_en_video": 0,
+  "minuto_en_video": "0:00",
+  "duracion": 19.0,
+  "silenciado": []
+ },
+ {
+  "numero": 2,
+  "id": "R02",
+  "nombre": "El aura me duró 3 segundos",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 7380.4,
+    "fin": 7391.7
+   },
+   {
+    "inicio": 7401.9,
+    "fin": 7429.2
+   }
+  ],
+  "segundo_en_video": 19.5,
+  "minuto_en_video": "0:19",
+  "duracion": 38.6,
+  "silenciado": []
+ },
+ {
+  "numero": 3,
+  "id": "R03",
+  "nombre": "En 4 segundos, cosas gordas",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 8839.5,
+    "fin": 8858.0
+   },
+   {
+    "inicio": 8863.8,
+    "fin": 8879.6
+   }
+  ],
+  "segundo_en_video": 58.6,
+  "minuto_en_video": "0:58",
+  "duracion": 34.3,
+  "silenciado": []
+ },
+ {
+  "numero": 4,
+  "id": "R06",
+  "nombre": "Mi colega me ha vengado",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 2561.4,
+    "fin": 2587.7
+   }
+  ],
+  "segundo_en_video": 93.4,
+  "minuto_en_video": "1:33",
+  "duracion": 26.3,
+  "silenciado": []
+ },
+ {
+  "numero": 5,
+  "id": "R07",
+  "nombre": "Alérgico a darle al balón",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 7265.6,
+    "fin": 7287.4
+   }
+  ],
+  "segundo_en_video": 120.2,
+  "minuto_en_video": "2:00",
+  "duracion": 21.8,
+  "silenciado": []
+ },
+ {
+  "numero": 6,
+  "id": "R09",
+  "nombre": "Cuatro fakes seguidos",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 6439.0,
+    "fin": 6463.6
+   }
+  ],
+  "segundo_en_video": 142.5,
+  "minuto_en_video": "2:22",
+  "duracion": 24.6,
+  "silenciado": []
+ },
+ {
+  "numero": 7,
+  "id": "R10",
+  "nombre": "Mi amigo ve el futuro",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 5831.73,
+    "fin": 5857.05
+   }
+  ],
+  "segundo_en_video": 167.6,
+  "minuto_en_video": "2:47",
+  "duracion": 25.3,
+  "silenciado": []
+ },
+ {
+  "numero": 8,
+  "id": "N01",
+  "nombre": "Tenía que ser su coche",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 10499.3,
+    "fin": 10526.3
+   }
+  ],
+  "segundo_en_video": 193.4,
+  "minuto_en_video": "3:13",
+  "duracion": 27.0,
+  "silenciado": []
+ },
+ {
+  "numero": 9,
+  "id": "N02",
+  "nombre": "Me arrestan por el Discord",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 9588.0,
+    "fin": 9604.0
+   },
+   {
+    "inicio": 9614.5,
+    "fin": 9647.6
+   }
+  ],
+  "segundo_en_video": 220.9,
+  "minuto_en_video": "3:40",
+  "duracion": 49.1,
+  "silenciado": []
+ },
+ {
+  "numero": 10,
+  "id": "N03",
+  "nombre": "Dejadme en paz, coño",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 12602.5,
+    "fin": 12613.3
+   },
+   {
+    "inicio": 12618.0,
+    "fin": 12648.5
+   }
+  ],
+  "segundo_en_video": 270.5,
+  "minuto_en_video": "4:30",
+  "duracion": 41.3,
+  "silenciado": []
+ },
+ {
+  "numero": 11,
+  "id": "N04",
+  "nombre": "La manqueada de siempre",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 12216.5,
+    "fin": 12228.2
+   },
+   {
+    "inicio": 12230.0,
+    "fin": 12240.75
+   },
+   {
+    "inicio": 12250.0,
+    "fin": 12259.1
+   },
+   {
+    "inicio": 12268.5,
+    "fin": 12286.0
+   }
+  ],
+  "segundo_en_video": 312.3,
+  "minuto_en_video": "5:12",
+  "duracion": 49.03,
+  "silenciado": []
+ },
+ {
+  "numero": 12,
+  "id": "N05+N07",
+  "nombre": "Solo quería llegar a 250",
+  "monton": "si",
+  "video": "1_si.mp4",
+  "trozos": [
+   {
+    "inicio": 10387.5,
+    "fin": 10404.0
+   },
+   {
+    "inicio": 10608.0,
+    "fin": 10621.0
+   }
+  ],
+  "segundo_en_video": 361.83,
+  "minuto_en_video": "6:01",
+  "duracion": 29.5,
+  "silenciado": []
+ },
+ {
+  "numero": 13,
+  "id": "R05",
+  "nombre": "Media hora de diferencia",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 3032.88,
+    "fin": 3053.8
+   },
+   {
+    "inicio": 4774.7,
+    "fin": 4791.8
+   }
+  ],
+  "segundo_en_video": 0,
+  "minuto_en_video": "0:00",
+  "duracion": 38.0,
+  "silenciado": []
+ },
+ {
+  "numero": 14,
+  "id": "R08",
+  "nombre": "El peor portero de la galaxia",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 7599.4,
+    "fin": 7624.5
+   }
+  ],
+  "segundo_en_video": 38.5,
+  "minuto_en_video": "0:38",
+  "duracion": 25.1,
+  "silenciado": []
+ },
+ {
+  "numero": 15,
+  "id": "R11",
+  "nombre": "Remontada sin tirar a puerta",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 4126.2,
+    "fin": 4134.75
+   },
+   {
+    "inicio": 4184.0,
+    "fin": 4192.3
+   },
+   {
+    "inicio": 4193.83,
+    "fin": 4200.05
+   }
+  ],
+  "segundo_en_video": 64.1,
+  "minuto_en_video": "1:04",
+  "duracion": 23.03,
+  "silenciado": [
+   [
+    4193.83,
+    4196.25
+   ]
+  ]
+ },
+ {
+  "numero": 16,
+  "id": "R12",
+  "nombre": "Estaba planeado",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 6345.0,
+    "fin": 6357.9
+   },
+   {
+    "inicio": 6362.5,
+    "fin": 6377.0
+   }
+  ],
+  "segundo_en_video": 87.63,
+  "minuto_en_video": "1:27",
+  "duracion": 27.4,
+  "silenciado": []
+ },
+ {
+  "numero": 17,
+  "id": "R14",
+  "nombre": "El segundo fake",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 1696.38,
+    "fin": 1720.1
+   }
+  ],
+  "segundo_en_video": 115.53,
+  "minuto_en_video": "1:55",
+  "duracion": 23.7,
+  "silenciado": []
+ },
+ {
+  "numero": 18,
+  "id": "R16",
+  "nombre": "Soy la peste",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 8114.8,
+    "fin": 8145.2
+   }
+  ],
+  "segundo_en_video": 139.73,
+  "minuto_en_video": "2:19",
+  "duracion": 30.4,
+  "silenciado": []
+ },
+ {
+  "numero": 19,
+  "id": "N06",
+  "nombre": "De sexto a último en 3 s",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 11676.0,
+    "fin": 11699.2
+   }
+  ],
+  "segundo_en_video": 170.63,
+  "minuto_en_video": "2:50",
+  "duracion": 23.2,
+  "silenciado": []
+ },
+ {
+  "numero": 20,
+  "id": "N08",
+  "nombre": "Un rival llamado Accidente",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 11306.0,
+    "fin": 11334.4
+   }
+  ],
+  "segundo_en_video": 194.33,
+  "minuto_en_video": "3:14",
+  "duracion": 28.4,
+  "silenciado": []
+ },
+ {
+  "numero": 21,
+  "id": "N09",
+  "nombre": "No te salvas ni de casco",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 12474.0,
+    "fin": 12485.2
+   },
+   {
+    "inicio": 12486.5,
+    "fin": 12493.8
+   }
+  ],
+  "segundo_en_video": 223.23,
+  "minuto_en_video": "3:43",
+  "duracion": 18.5,
+  "silenciado": []
+ },
+ {
+  "numero": 22,
+  "id": "N10",
+  "nombre": "Pique con Clio",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 12141.0,
+    "fin": 12160.0
+   }
+  ],
+  "segundo_en_video": 242.23,
+  "minuto_en_video": "4:02",
+  "duracion": 19.0,
+  "silenciado": []
+ },
+ {
+  "numero": 23,
+  "id": "R13",
+  "nombre": "Mi regalo de Navidad",
+  "monton": "duda",
+  "video": "2_duda.mp4",
+  "trozos": [
+   {
+    "inicio": 1013.6,
+    "fin": 1030.9
+   }
+  ],
+  "segundo_en_video": 261.73,
+  "minuto_en_video": "4:21",
+  "duracion": 17.3,
+  "silenciado": []
+ },
+ {
+  "numero": 24,
+  "id": "R04",
+  "nombre": "Nivel basura tres",
+  "monton": "quitar",
+  "video": "3_quitaria.mp4",
+  "trozos": [
+   {
+    "inicio": 4751.6,
+    "fin": 4791.8
+   }
+  ],
+  "segundo_en_video": 0,
+  "minuto_en_video": "0:00",
+  "duracion": 40.2,
+  "silenciado": []
+ },
+ {
+  "numero": 25,
+  "id": "R15",
+  "nombre": "Esquivo el balón",
+  "monton": "quitar",
+  "video": "3_quitaria.mp4",
+  "trozos": [
+   {
+    "inicio": 7111.7,
+    "fin": 7136.24
+   }
+  ],
+  "segundo_en_video": 40.7,
+  "minuto_en_video": "0:40",
+  "duracion": 24.53,
+  "silenciado": []
+ },
+ {
+  "numero": 26,
+  "id": "N11",
+  "nombre": "Drift de espaldas",
+  "monton": "quitar",
+  "video": "3_quitaria.mp4",
+  "trozos": [
+   {
+    "inicio": 11551.0,
+    "fin": 11584.0
+   }
+  ],
+  "segundo_en_video": 65.73,
+  "minuto_en_video": "1:05",
+  "duracion": 33.0,
+  "silenciado": []
+ },
+ {
+  "numero": 27,
+  "id": "N12",
+  "nombre": "En la primera curva",
+  "monton": "quitar",
+  "video": "3_quitaria.mp4",
+  "trozos": [
+   {
+    "inicio": 10951.3,
+    "fin": 10969.8
+   }
+  ],
+  "segundo_en_video": 99.23,
+  "minuto_en_video": "1:39",
+  "duracion": 18.5,
+  "silenciado": []
+ },
+ {
+  "numero": 28,
+  "id": "N13",
+  "nombre": "A la mierda el árbol",
+  "monton": "quitar",
+  "video": "3_quitaria.mp4",
+  "trozos": [
+   {
+    "inicio": 10728.0,
+    "fin": 10737.0
+   }
+  ],
+  "segundo_en_video": 118.23,
+  "minuto_en_video": "1:58",
+  "duracion": 9.0,
+  "silenciado": []
+ },
+ {
+  "numero": 29,
+  "id": "N14",
+  "nombre": "La señora no ha volado",
+  "monton": "quitar",
+  "video": "3_quitaria.mp4",
+  "trozos": [
+   {
+    "inicio": 12773.4,
+    "fin": 12782.0
+   },
+   {
+    "inicio": 12783.5,
+    "fin": 12800.0
+   },
+   {
+    "inicio": 12836.8,
+    "fin": 12844.0
+   }
+  ],
+  "segundo_en_video": 127.73,
+  "minuto_en_video": "2:07",
+  "duracion": 32.3,
+  "silenciado": []
+ }
+]
