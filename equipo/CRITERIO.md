@@ -3,6 +3,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 
 ## Límites de contenido (no se negocian)
 - **freesavage37 (Free Savage) y Hugo tienen 16 años.** Nada sexual en lo que salgan ellos o se hable de ellos. En general, nada de contenido sexual con menores, tampoco como chiste.
+- **Tekashi y Arturito son mayores de edad** (Albert, 30 dic): sus bromas normales con ellos se quedan. Las sexuales, fuera si hay algún menor en la partida.
 - **Nicks de jugadores (Albert, 29 dic): no se tapa ninguno,** tampoco los de Hugo y Free Savage: "son solo sus nicks del juego". Los que juegan con él ya lo saben. No se vuelve a preguntar. Sí se evita dar su nombre completo, su cara o datos personales. **El límite de arriba (nada sexual con menores) sigue igual.**
 - **No se usa en ninguna red ni en el largo:** el chiste de Ceuta y la charla de la "primera vez" en la que sale Savage (directo del 20 dic), y la frase sobre Hugo (nº 35 del directo del 28 dic).
 

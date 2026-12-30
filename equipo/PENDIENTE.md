@@ -27,7 +27,7 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
 - **Directo de Rocket "1000hrs" (28 dic, Twitch `v2970693230`):** eligió **R1 y R4** (29 dic); el resto, sin respuesta. Tiempos en `configs/vod28/veredicto.json`.
   - Fuera siempre por el límite de contenido (Hugo, 16 años): 6864,4-6866,0, 7766,45-7768,2, desde 8210,9 y 1234-1263, y el nº 35.
   - En el nº 8 hay que difuminar la etiqueta de un rival ("HEIL MOSES").
-  - Preguntas: edad de Andrea y Tekashi, si «esta gente» del 16 incluye a algún menor y si tiene la grabación de OBS.
+  - Preguntas: edad de Andrea, si «esta gente» del 16 incluye a algún menor y si tiene la grabación de OBS.
 - **Compartir en Drive "STREAMS ANTIGUOS"** (`1B1fP6Wyi_AE7_upIWudL8QKuTOiy687Y`, ~82 GB, privada). "CAPITULO 1 PARTE 1" y "CAPITULO 2 PARTE 2" pesan lo mismo: posible repetido.
 - **Borradores sin respuesta:** 7 clips del 19 dic (`PUBLICAR_gp19.md`), NPC random partes 1 y 2 (`PUBLICAR_vod17_npc.md`), recopilaciones de Lucía y de conducción (17 dic), fakes y "la primera vez" (20 dic), 9 de GTA y 8 de Rocket (14 dic), obra v4 y Rápidos v2.
 - **Terminados que el 13 dic seguían sin publicar:** Top Gun, bachata, porro con Lucía, Jason inmortal y Rápidos (YouTube e Instagram), ciclistas (Instagram y TikTok). Se entregaron por el chat: preguntar si los guarda.
