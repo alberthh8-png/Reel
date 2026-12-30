@@ -19,12 +19,12 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
     - **"La música está muy alta… bájale la música un poco a todos".**
     - Intro del largo: mientras Leónidas presenta, imágenes de los clips de fondo, "pero solo las imágenes" (sin su sonido). El 28 sirve ahí.
     - El 13 y el 24 comparten 17 s: publicarlos separados.
-    - 19 configs corregidas tras el `critico`; falta renderizar (los 7, 8 y 29 de `entrega_clips_vod29/` son los viejos). `bash run.sh 07` en `scratchpad/vod29/clips`, de uno en uno. Los otros 16, preparados sin renderizar: `configs/vod29/preparar_clips.py` y `montar.py`, con `--trabajo` = `scratchpad/vod29/clips` (~4 min por clip). El 19 y el 20 son de carreras distintas; en la del 20 termina 5.º.
+    - **7, 8 y 29 enviados el 30 dic, APTOS del `critico`** (`entrega_clips_vod29/`), esperando a Albert: ¿música, tamaño del meme (tarjeta), final del 8? Los otros 16, renderizándose con el mismo estilo: `bash run.sh NN` en `scratchpad/vod29/clips`; después, `critico` y envío por tandas. Los otros 16, preparados sin renderizar: `configs/vod29/preparar_clips.py` y `montar.py`, con `--trabajo` = `scratchpad/vod29/clips` (~4 min por clip). El 19 y el 20 son de carreras distintas; en la del 20 termina 5.º.
     - **Muestra del largo enviada (30 dic), esperando a Albert:** `C:/Albert/Grabaciones/bocetos/muestra_directo29_v1.mp4` (1:54, md5 ef6cd39b…; scripts en `configs/vod29/largo/`). Preguntarle por los subtítulos cian de Leónidas y dos frases dudosas (0:47 y 1:35). Con su sí, el largo entero con `guion.json`.
   - Pasos: transcripción y `tendencias` (memes) → `buscador` → `critico` → **PARADA 1: elige Albert viendo los trozos en vídeo**.
 
 - **Orden de Albert (30 dic): primero los 19 clips;** el largo del directo, parado hasta que él diga.
-- **Grabaciones de la Play (30 dic):** carpeta de Drive "Grabaciones de PS app" (`1FRvhAgGsZf4udJPYqI5De6pssYb7hxJ1`), 31 vídeos, 3,9 GB, 1080p30, bajándose a `C:/Albert/Grabaciones/ps_app`. "Utilízalas si quieres para hacer clips o para añadirla al vídeo largo." Falta: `buscador` ve qué hay, y Albert elige en vídeo.
+- **Grabaciones de la Play (30 dic):** carpeta de Drive "Grabaciones de PS app" (`1FRvhAgGsZf4udJPYqI5De6pssYb7hxJ1`), 31 vídeos, 74 min, 1080p, ya en `C:/Albert/Grabaciones/ps_app` (5 de Rocket y 26 de GTA 6, sin cámara). `buscador` en marcha (`scratchpad/ps_app`). "Utilízalas si quieres para hacer clips o para añadirla al vídeo largo." Falta: `buscador` ve qué hay, y Albert elige en vídeo.
 
 ## Esperando a Albert
 - **Short del final de GTA 6:** 30 dic, TikTok publicado a las 15:00; Instagram programado a las 15:30 y YouTube subido a las 12:52 para las 16:00 (los otros cuatro de Rocket en espera también entraron). Falta confirmar que Instagram y YouTube son públicos, apuntarlos en `RESULTADOS.md` y que Albert ponga el comentario fijado.
