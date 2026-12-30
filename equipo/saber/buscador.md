@@ -29,6 +29,8 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- ✅ 30 dic · de Albert: la música del juego **se queda, aunque tenga copyright** (30 dic: "no generamos nada con el canal… lo único que nos interesa son las visitas y la música ayuda mucho"). No se corta ni se cambia un momento por llevar canción. Única excepción: `n4` 7486-7618, por la letra (límite de contenido). Un momento con buena canción suma puntos.
+- 🔁 30 dic · de Albert y del director: para un largo no busques clips. Los golpes de 5-15 s salieron "demasiado parecidos a los clips". Cruza cada momento con los cortos ya hechos (`configs/vod24/preparar_*.py`) y di cuántos segundos repite.
 - 🌱 30 dic · de `montador-largo`: avisa de menús de armas y fundidos a negro dentro del trozo, y mira el espectro por si hay canción (el nº 29 la llevaba).
 - 🌱 30 dic · de `critico`: si la radio cuenta algo gracioso, marca dónde empieza y acaba la frase, y que el trozo la incluya entera.
 - 🌱 30 dic · tuya: en grabaciones sin su voz, las broncas de los conductores en los subtítulos del juego avisan de los golpes mejor que el volumen (2, 9, 10, 11, 17 y 18 del vídeo del 24). El pico de sonido marca menús y cargas: mejor miniaturas cada 2 s y luego 4 por segundo en lo caliente.

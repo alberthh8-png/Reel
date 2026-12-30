@@ -35,6 +35,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
 |---|---|---|
+| 30 dic | Largo de acción de GTA 6, borrador v2 (36 momentos sueltos, 7:18) | "No me gusta mucho": los momentos son "demasiado parecidos a los clips que hemos sacado", el buscador "a lo mejor se está dejando algo" y se han cortado músicas. Comprobado: 91 de 438 s ya estaban en cortos |
 | 29 dic | Boceto del largo de GTA que mezclaba directos, grabaciones e historia | Lo quiere "solo con fragmentos fuera de cámara", tipo funny moments: peleas, caídas, choques y carreras con zooms. Confirma la norma de no mezclar directo y grabación |
 | 29 dic | Golpe y pelea, bolsa en directo y vuelta de campana, ya montados | "No me gusta"; la vuelta, "tampoco me parece bueno". Se queda con los que tienen título suyo o un audio fuerte |
 | 29 dic | Taxi que atropella y tigre "gatito", ya montados | "No me gustan. Esos quítalos." Sin motivo; el 28 dic dijo que le gustaban todos |
@@ -50,6 +51,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | "Calma, coño" con una salvada de un solo susto | "Es muy simple, es salvado, básicamente". Quiere jaleo, no un toque y fuera |
 
 ## Lo que se repite
+- **Música:** la música del juego **se queda, aunque tenga copyright** (30 dic: "no generamos nada con el canal… lo único que nos interesa son las visitas y la música ayuda mucho"). No se corta ni se cambia un momento por llevar canción. Única excepción: `n4` 7486-7618, por la letra (límite de contenido).
 - **Quiere acción con planteamiento y desenlace**; la charla, solo si en el juego está pasando algo.
 - Prefiere trozos largos que cuenten la historia a muchos cortes rápidos.
 - Final perdiendo: en Lucía quitó el «ELIMINADA»; en Top Gun, que le revienten el caza le pareció perfecto porque es el remate del chiste. Si se acaba perdiendo, que sea el chiste.
