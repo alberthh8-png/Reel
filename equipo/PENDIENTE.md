@@ -13,6 +13,13 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
   - El chat va tapado o fuera de cuadro en todo lo de este directo.
   - Memes: muestrario enviado (`C:/Albert/Grabaciones/memes`), y elegidos el 30 dic (lista en `CRITERIO.md`).
   - **▶️ PARADA 1 (30 dic), esperando a Albert:** qué números quiere de los 29 clips (`C:/Albert/Grabaciones/bocetos/elegir_directo29/`; índice en `configs/vod29/indice_elegir.json`) y su sí al guion del largo (17:40; frases de Leónidas rehechas sin el fontanero, 3 opciones de cada una; la 12 y el "fakeas" del cierre, aprobados). Todo el trabajo, copiado en `C:/Albert/Grabaciones/trabajo_directo29` (no va a git). Después: muestra de 2 min del largo y montaje de los clips.
+  - **✅ CLIPS ELEGIDOS (Albert, 30 dic; números de `configs/vod29/indice_elegir.json`):** 1, 6, 7, 8, 11, 12, 13, 16, 17, 18, 19+20, 21, 22, 23, 24, 26, 27 y 29 ("me gusta mucho"), más la salvada épica. **No:** 2, 3, 4, 5, 9, 10, 14, 15, 25 y 28 (este, solo de fondo).
+    - 11: "solo pon un cachito del principio y del final, para que no sea tan largo".
+    - 19 y 20, en un solo clip: primero el choque del 19, corte, y luego el 20 "que empieza a adelantar a todos"; si se alarga, cortar del medio; "que se vea sobre todo cómo voy adelantando y cómo acaba la carrera".
+    - **"La música está muy alta… bájale la música un poco a todos".**
+    - Intro del largo: mientras Leónidas presenta, imágenes de los clips de fondo, "pero solo las imágenes" (sin su sonido). El 28 sirve ahí.
+    - El 13 y el 24 comparten 17 s: publicarlos separados.
+    - Primero se montan tres (7, 8 y 29) para que vea el estilo con memes; después, el resto.
   - Pasos: transcripción y `tendencias` (memes) → `buscador` → `critico` → **PARADA 1: elige Albert viendo los trozos en vídeo**.
 
 ## Esperando a Albert

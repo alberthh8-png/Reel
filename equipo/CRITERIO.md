@@ -36,6 +36,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
 |---|---|---|
+| 30 dic | Del directo del 29 dic: 2, 3, 4, 5, 9, 10, 14, 15, 25 y 28 | Sin motivo. **De los 12 recomendados, 6 no y 4 solo "no están mal"; de los 11 en duda eligió 9, y de los 6 de "quitar", 4** (el 29, el que más). El crítico volvió a fallar el orden: enseñarle siempre los tres montones |
 | 30 dic | Largo de acción de GTA 6, borrador v2 (36 momentos sueltos, 7:18) | "No me gusta mucho": los momentos son "demasiado parecidos a los clips que hemos sacado", el buscador "a lo mejor se está dejando algo" y se han cortado músicas. Comprobado: 91 de 438 s ya estaban en cortos |
 | 29 dic | Boceto del largo de GTA que mezclaba directos, grabaciones e historia | Lo quiere "solo con fragmentos fuera de cámara", tipo funny moments: peleas, caídas, choques y carreras con zooms. Confirma la norma de no mezclar directo y grabación |
 | 29 dic | Golpe y pelea, bolsa en directo y vuelta de campana, ya montados | "No me gusta"; la vuelta, "tampoco me parece bueno". Se queda con los que tienen título suyo o un audio fuerte |
@@ -52,6 +53,7 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | "Calma, coño" con una salvada de un solo susto | "Es muy simple, es salvado, básicamente". Quiere jaleo, no un toque y fuera |
 
 ## Lo que se repite
+- **Volumen de la música (30 dic):** en los directos se oía "muy alta". Se queda, pero más baja que su voz y que el juego.
 - **Memes (30 dic):** en los vídeos del directo quiere imágenes de memes muy virales y sonidos de meme en el momento justo, para lo traumático y para lo gracioso. **Eligió (carpeta `C:/Albert/Grabaciones/memes`):** solo imagen, 1 Mr. Increíble, 2 Willem Dafoe y 4 Kurt Angle; 3 burro de Shrek, sobre todo la imagen ("puede venir muy bien para los fakes") y su sonido de vez en cuando; 5 gato "huh?", imagen y sonido, sobre todo por separado; 6 La que se avecina y 9 WASTED, imagen y sonido juntos; 7 Tano Pasman, solo el sonido; 11 vine boom y 12 FAHHH, sí. **No:** 10 Risitas ("no me gusta nada"), 13 Among Us y 14 tubo metálico. 8 gato llorando, sí, con imagen y sonido por separado. Los títulos y textos sueltos siguen fuera.
 - **Orden (30 dic):** en el largo, los tramos de una misma historia van **seguidos, en cadena, y siguiendo la cronología de la grabación**. La v2 estaba "muy desordenado todo": choques del mismo coche negro repartidos por el vídeo.
 - **Música:** la música del juego **se queda, aunque tenga copyright** (30 dic: "no generamos nada con el canal… lo único que nos interesa son las visitas y la música ayuda mucho"). No se corta ni se cambia un momento por llevar canción. Única excepción: `n4` 7486-7618, por la letra (límite de contenido).
