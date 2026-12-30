@@ -29,6 +29,10 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · tuya: en grabaciones sin su voz, las broncas de los conductores en los subtítulos del juego avisan de los golpes mejor que el volumen (2, 9, 10, 11, 17 y 18 del vídeo del 24). El pico de sonido marca menús y cargas: mejor miniaturas cada 2 s y luego 4 por segundo en lo caliente.
+- 🌱 30 dic · tuya: mira 10 s antes y después de lo ya localizado; suele faltar el remate (corre tras su coche, `n4` 6351).
+- 🌱 30 dic · de `critico`: en un choque, empieza 1,5 s antes del impacto, y cruza cada candidato con lo que Albert ya descartó en `PLAN_PUBLICACION.md`.
+- 🌱 30 dic · del director: `n2`, `n3` y `n4` están casi agotados para acción y humor, y 5 h de historia (vídeo del 24) dieron 4 min nuevos. Para más, partidas libres.
 - 🌱 30 dic · de `montador-largo`: en `n4` ya suena canción cantada desde 7232, no desde 7486.
 - 🌱 30 dic · de `montador-largo`: con dos voces a la vez o música encima, haz 3 transcripciones o más y quédate con la mayoría.
 - 🌱 29 dic · de `critico`: apunta los momentos también por tema (fugas, trabajos, vida tranquila), no solo por nota: se ve antes qué largo está casi lleno.

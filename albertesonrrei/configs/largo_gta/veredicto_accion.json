@@ -1,0 +1,1528 @@
+[
+ {
+  "num": 1,
+  "monton": "si",
+  "nombre": "Salta del helicóptero",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 13629,
+    "fin": 13646.7
+   }
+  ],
+  "duracion": 17.7,
+  "tipo": "caída",
+  "que_pasa": "Deja el helicóptero en el aire sobre una autopista y Jason se tira. Lucía: «¿Qué? ¿Qué pasa? ¡No, para! ¡No lo hagas!». Caen los dos de bruces, él se levanta y salta también por la barandilla de la escalera. Aterriza agachado en la calle, tan tranquilo.",
+  "motivo": "Caída absurda y de día, con el grito de Lucía",
+  "avisos": [
+   "un segundo tapado por un muro hacia 13635"
+  ],
+  "origen": "buscador v24 · V01_salta_helicoptero"
+ },
+ {
+  "num": 2,
+  "monton": "si",
+  "nombre": "Vuelo del puente",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 286.4,
+    "fin": 299.9
+   }
+  ],
+  "duracion": 13.5,
+  "tipo": "caída",
+  "que_pasa": "Se sale del puente volando, da una vuelta entera, cae boca abajo y Jason sale a gatas. Coche panza arriba y Jason arrastrándose fuera (297-300).",
+  "motivo": "La mejor caída: vuela, da la vuelta y sale a gatas",
+  "avisos": [
+   "locutor de radio de fondo, sin canción",
+   "ya en un corto (gta6_npc_me_odian): 5.1 s de 13.5"
+  ],
+  "origen": "buscador n234 · caida_puente_entera"
+ },
+ {
+  "num": 3,
+  "monton": "si",
+  "nombre": "Se tira en marcha",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 6351.8,
+    "fin": 6361.7
+   }
+  ],
+  "duracion": 9.9,
+  "tipo": "caída",
+  "que_pasa": "Se tira del coche en marcha, rueda por el asfalto y tiene que correr detrás de su propio coche, que sigue solo. Lo alcanza y se vuelve a subir como si nada (6361).",
+  "motivo": "Rueda y persigue su propio coche: se entiende sin sonido",
+  "avisos": [
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador n234 · salta_en_marcha"
+ },
+ {
+  "num": 4,
+  "monton": "si",
+  "nombre": "Cruce imposible",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 868.9,
+    "fin": 880.6
+   }
+  ],
+  "duracion": 11.7,
+  "tipo": "choque",
+  "que_pasa": "Cruza con el coche reventado: le da un coche rojo, luego uno blanco, se encaja contra el autobús y pasa rozando un monovolumen. Cuatro líos en 11 s, sin corte. Se cuela entre el autobús y la furgoneta y sigue echando humo.",
+  "motivo": "Cuatro líos seguidos en 11 s, sin corte",
+  "avisos": [],
+  "origen": "buscador n234 · cruce_imposible"
+ },
+ {
+  "num": 5,
+  "monton": "si",
+  "nombre": "El coche verde",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 19-17-08.mkv",
+  "trozos": [
+   {
+    "inicio": 112.4,
+    "fin": 118.9
+   }
+  ],
+  "duracion": 6.5,
+  "tipo": "choque",
+  "que_pasa": "Tras comerse la obra queda cruzado en la autopista y un coche verde se lo lleva por delante; al salir se empotra en el muro. Acaba de lado contra el muro. NPC: «¿Es que quieres matar a alguien?»",
+  "motivo": "Golpe fuerte y frase del NPC",
+  "avisos": [
+   "empieza justo donde acaba un golpe de la muestra: va pegado a él",
+   "ya en un corto (gta6_npc_me_odian): 0.1 s de 6.5"
+  ],
+  "origen": "buscador n234 · coche_verde"
+ },
+ {
+  "num": 6,
+  "monton": "si",
+  "nombre": "Atajo por el pantano",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 59,
+    "fin": 66
+   },
+   {
+    "inicio": 71.6,
+    "fin": 76.4
+   }
+  ],
+  "duracion": 11.8,
+  "tipo": "caída",
+  "que_pasa": "Toma un «atajo»: se sale de la autopista, vuela y acaba con el coche en el pantano. Vuelve a la carretera cruzándose delante de una moto y rozando un coche.",
+  "motivo": "Vuelo con salida tonta",
+  "avisos": [],
+  "origen": "buscador n234 · pantano"
+ },
+ {
+  "num": 7,
+  "monton": "si",
+  "nombre": "Todoterreno y muro",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 246.4,
+    "fin": 253.2
+   }
+  ],
+  "duracion": 6.8,
+  "tipo": "choque",
+  "que_pasa": "Le da a un todoterreno, sale girando, esquiva una camioneta y se estampa contra el muro. Pegado al muro echando humo; enlaza con el choque con el camión ya usado (253,4).",
+  "motivo": "Tres sustos y golpe final",
+  "avisos": [
+   "va justo antes de un golpe de la muestra (253,4)"
+  ],
+  "origen": "buscador n234 · muro_autopista"
+ },
+ {
+  "num": 8,
+  "monton": "si",
+  "nombre": "Frontal al coche blanco",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 174.4,
+    "fin": 177.2
+   }
+  ],
+  "duracion": 2.8,
+  "tipo": "choque",
+  "que_pasa": "Embiste a un coche blanco que venía de frente y lo manda dando un bote a la cuneta. El blanco sale despedido a la izquierda.",
+  "motivo": "Corto y claro: el otro sale volando",
+  "avisos": [
+   "para seguidilla"
+  ],
+  "origen": "buscador n234 · golpe_lateral_blanco"
+ },
+ {
+  "num": 9,
+  "monton": "si",
+  "nombre": "Coche colgado del muro",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 478.2,
+    "fin": 482.8
+   },
+   {
+    "inicio": 486.5,
+    "fin": 492.8
+   }
+  ],
+  "duracion": 10.9,
+  "tipo": "caída",
+  "que_pasa": "Recién enderezado, arranca y se queda subido de lado en un muro. Jason tiene que salir trepando (491-492,8).",
+  "motivo": "Situación ridícula y sale trepando",
+  "avisos": [
+   "en sombra",
+   "planteamiento de la bronca con el señor"
+  ],
+  "origen": "buscador n234 · coche_colgado_muro"
+ },
+ {
+  "num": 10,
+  "monton": "si",
+  "nombre": "Bronca con el señor mayor",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 541,
+    "fin": 547
+   },
+   {
+    "inicio": 552.5,
+    "fin": 574
+   }
+  ],
+  "duracion": 27.5,
+  "tipo": "pelea",
+  "que_pasa": "Empuja su coche volcado con una furgoneta, un señor le grita, se insultan («cara arrugada de pasa») y Jason le pega. Se va en la furgoneta.",
+  "motivo": "Insultos muy buenos y puñetazo: justo lo que él elige",
+  "avisos": [
+   "quitados 547-552,5, tiempo muerto",
+   "no empezar antes de 541: canción"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 11,
+  "monton": "si",
+  "nombre": "¡Cómeme los huevos!",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 3107.5,
+    "fin": 3115
+   }
+  ],
+  "duracion": 7.5,
+  "tipo": "npc",
+  "que_pasa": "Bronca de coche a coche en la autopista: «¿Qué le pasa a la peña?» / «¡Cómeme los huevos!», y a la vez choca de lado con un coche blanco. Se cruza en la vía y le gritan: «¡Buen trabajo, imbécil! ¡Ya puedes dejar tus datos!»",
+  "motivo": "Insulto y golpe a la vez",
+  "avisos": [],
+  "origen": "buscador v24 · V02_comeme_los_huevos"
+ },
+ {
+  "num": 12,
+  "monton": "si",
+  "nombre": "¿Por qué me haces esto?",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 6417,
+    "fin": 6428
+   }
+  ],
+  "duracion": 11,
+  "tipo": "choque",
+  "que_pasa": "Se sube a la acera, tumba un semáforo y se lleva un coche blanco. «¡Ay, Dios! ¿Por qué me haces esto?» «¡Vas a espachurrar a alguien conduciendo así!»",
+  "motivo": "Golpe con dos quejas graciosas",
+  "avisos": [
+   "adelantado a 6417: con 6418,5 se perdía el golpe",
+   "acaba con la misma frase que «Voy a denunciarte»: separarlos",
+   "oscuro: subir brillo"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 13,
+  "monton": "si",
+  "nombre": "Voy a denunciarte",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 3300.3,
+    "fin": 3307
+   },
+   {
+    "inicio": 3312.5,
+    "fin": 3315
+   },
+   {
+    "inicio": 3324.3,
+    "fin": 3327.3
+   }
+  ],
+  "duracion": 12.2,
+  "tipo": "choque",
+  "que_pasa": "Toma mal la curva, se sube a la acera, tumba un semáforo y barre unos patinetes. «¿Voy a tener que denunciarte?» Se baja en el hotel: «Por Dios, ¿qué te pasa?»",
+  "motivo": "Semáforo, patinetes y remate del portero",
+  "avisos": [],
+  "origen": "buscador v24 · V09_voy_a_denunciarte"
+ },
+ {
+  "num": 14,
+  "monton": "si",
+  "nombre": "Farola y casi autobús",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 13910.8,
+    "fin": 13915
+   },
+   {
+    "inicio": 13920,
+    "fin": 13924.6
+   }
+  ],
+  "duracion": 8.8,
+  "tipo": "choque",
+  "que_pasa": "De día, camino de firmar el indulto y hablando del «día grande»: tumba una farola y luego un coche le pega en el cruce y casi se come un autobús. Sigue hablando con el abogado: «Cuando estemos listos, sí».",
+  "motivo": "De día, dos golpes limpios mientras habla tan tranquilo",
+  "avisos": [
+   "cartel abajo a la derecha: taparlo con el zoom"
+  ],
+  "origen": "buscador v24 · V12_farola_y_taxi"
+ },
+ {
+  "num": 15,
+  "monton": "si",
+  "nombre": "Ya te llegará el karma",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 2772.8,
+    "fin": 2776.2
+   },
+   {
+    "inicio": 2787.3,
+    "fin": 2791.6
+   }
+  ],
+  "duracion": 7.7,
+  "tipo": "choque",
+  "que_pasa": "Se mete entre dos coches parados en el semáforo y los aparta; en la calle siguiente se lleva a otro. «¡Te he visto! Ya te llegará el karma».",
+  "motivo": "Aparta coches y la frase remata",
+  "avisos": [
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V10_karma_atasco"
+ },
+ {
+  "num": 16,
+  "monton": "si",
+  "nombre": "Mira a la carretera",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 18080.5,
+    "fin": 18088.5
+   }
+  ],
+  "duracion": 8.0,
+  "tipo": "choque",
+  "que_pasa": "Lucía: «¿Quieres mirar a la carretera, por favor?», y al segundo el descapotable choca y da un salto.",
+  "motivo": "Chiste perfecto: aviso y golpe",
+  "avisos": [
+   "cortar antes de 18090: canción"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 17,
+  "monton": "si",
+  "nombre": "Siempre me pilla por sorpresa",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 508.8,
+    "fin": 520
+   }
+  ],
+  "duracion": 11.2,
+  "tipo": "carrera",
+  "que_pasa": "«¡Lo tenemos, uuh!» y al segundo pierde el coche y se queda del revés mirando a los rivales: «Lo siento, ¡esa parte siempre me pilla por sorpresa!» Reaparece y le riñen: «Centraos si no queréis acabar estampados contra un puto muro».",
+  "motivo": "Se viene arriba y se estampa: mejor frase de las carreras",
+  "avisos": [
+   "quitar la imagen gris de 516,2-517,8 sin cortar la frase",
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V03_me_pilla_por_sorpresa"
+ },
+ {
+  "num": 18,
+  "monton": "si",
+  "nombre": "Rival encima",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 552,
+    "fin": 557.5
+   }
+  ],
+  "duracion": 5.5,
+  "tipo": "carrera",
+  "que_pasa": "Un rival le cae encima, dan vueltas de campana y gritan «¡Venid a por nosotros, cabrones!» boca abajo.",
+  "motivo": "El golpe más espectacular de las carreras",
+  "avisos": [
+   "desde 556,3 el coche reaparece en gris: imagen hasta 556,2",
+   "oscuro: subir brillo"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 19,
+  "monton": "si",
+  "nombre": "¿Vas pedo o qué?",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 381.8,
+    "fin": 388.5
+   }
+  ],
+  "duracion": 6.7,
+  "tipo": "carrera",
+  "que_pasa": "Carrera: entra pasado en la curva, se come el muro y el rival de detrás. «¿Vas pedo o qué?» Queda de lado contra el muro y sale último: «¡Voy a por ti, señor chófer!»",
+  "motivo": "Muro y vacile",
+  "avisos": [
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V04_vas_pedo"
+ },
+ {
+  "num": 20,
+  "monton": "si",
+  "nombre": "Ni tu propio coche",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 476.8,
+    "fin": 483.5
+   }
+  ],
+  "duracion": 6.7,
+  "tipo": "carrera",
+  "que_pasa": "Le tocan, hace un trompo entero y se queda en sentido contrario justo cuando dicen «Ni siquiera puedes conducir tu propio coche, ¡tú eres mantequilla!» Endereza y sigue: «La próxima vez, mamalones».",
+  "motivo": "El insulto cae justo en el trompo",
+  "avisos": [
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V05_ni_tu_propio_coche"
+ },
+ {
+  "num": 21,
+  "monton": "si",
+  "nombre": "Así no se conduce",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 331.5,
+    "fin": 341
+   }
+  ],
+  "duracion": 9.5,
+  "tipo": "choque",
+  "que_pasa": "«¡Hoy no! ¡Ni hablar! ¡Así no se conduce!» y se sale por las vías del tren, contra una pared y un armario eléctrico, delante de un camión. Pasa de 3.º a 6.º: «Ya no habláis tanto, ¿eh?»",
+  "motivo": "Presume y se sale por las vías",
+  "avisos": [
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V06_asi_no_se_conduce"
+ },
+ {
+  "num": 22,
+  "monton": "si",
+  "nombre": "Clase de nitro",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 227.4,
+    "fin": 229.8
+   },
+   {
+    "inicio": 241,
+    "fin": 249.8
+   }
+  ],
+  "duracion": 11.2,
+  "tipo": "choque",
+  "que_pasa": "Clase de nitro con Yago: roza el muro («Creo que nos hemos dado») y al rato choca mientras el otro cuenta que se le murieron dos hermanos. Se queda cruzado en la autopista: «Habrá que volver al taller, ¿eh?»",
+  "motivo": "Choca mientras le cuentan un drama",
+  "avisos": [
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V07_clase_de_nitro"
+ },
+ {
+  "num": 23,
+  "monton": "si",
+  "nombre": "El coche que vuela",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 696.5,
+    "fin": 702
+   },
+   {
+    "inicio": 711.5,
+    "fin": 716.5
+   }
+  ],
+  "duracion": 10.5,
+  "tipo": "choque",
+  "que_pasa": "«Creo que había un poli» y tumba un farol; luego un frontal y el otro coche le pasa volando por encima.",
+  "motivo": "Choque enorme, visto entero",
+  "avisos": [
+   "muy oscuro: subir brillo",
+   "no alargar el vuelo, que parezca golpe y no bug"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 24,
+  "monton": "si",
+  "nombre": "Vuelca y sigue hablando",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 820.8,
+    "fin": 830.5
+   }
+  ],
+  "duracion": 9.7,
+  "tipo": "choque",
+  "que_pasa": "Se come el quitamiedos y vuelca mientras el copiloto habla: «Tú sí que sabes escuchar, colega».",
+  "motivo": "Gracia por contraste",
+  "avisos": [
+   "muy oscuro: subir brillo",
+   "desde 826 solo avanza por la hierba: la frase manda"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 25,
+  "monton": "si",
+  "nombre": "Huida del banco",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 2117.5,
+    "fin": 2123.3
+   },
+   {
+    "inicio": 2128,
+    "fin": 2139.6
+   }
+  ],
+  "duracion": 17.4,
+  "tipo": "persecución",
+  "que_pasa": "Huye del Fleeca con la policía encima: se empotra en la terraza de un bar, luego en la de otra cafetería (vuela un semáforo) y arrasa otra acera. Sale por la calle con medio coche: «Puto trabajo de mierda».",
+  "motivo": "Destroza dos terrazas con la policía encima",
+  "avisos": [
+   "muy oscuro: subir brillo",
+   "misión, pero jugando"
+  ],
+  "origen": "buscador v24 · V08_robo_banco_huida"
+ },
+ {
+  "num": 26,
+  "monton": "si",
+  "nombre": "Patinete contra el grupo",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 7241.6,
+    "fin": 7250.4
+   }
+  ],
+  "duracion": 8.8,
+  "tipo": "atropello",
+  "que_pasa": "Con el patinete se mete en un grupo en la acera y caen todos. Se levanta, recoge el patinete y sigue (7250).",
+  "motivo": "Bolos con gente, de día",
+  "avisos": [
+   "cambiar el sonido (canción en la radio)"
+  ],
+  "origen": "buscador n234 · patinete_grupo"
+ },
+ {
+  "num": 27,
+  "monton": "si",
+  "nombre": "Patinete a las macetas",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 7306.4,
+    "fin": 7321
+   }
+  ],
+  "duracion": 14.6,
+  "tipo": "persecución",
+  "que_pasa": "Huye con policía detrás: cruza el paso de cebra, esquiva a un grupo y se empotra contra las macetas de un hotel. Tirado entre macetas y carteles; se levanta a por el patinete.",
+  "motivo": "Huida con porrazo y desenlace",
+  "avisos": [
+   "cambiar el sonido (canción en la radio)"
+  ],
+  "origen": "buscador n234 · patinete_macetas"
+ },
+ {
+  "num": 28,
+  "monton": "si",
+  "nombre": "Uno contra seis",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 6985.5,
+    "fin": 6992
+   },
+   {
+    "inicio": 6996.2,
+    "fin": 7004.5
+   },
+   {
+    "inicio": 7005,
+    "fin": 7011.6
+   }
+  ],
+  "duracion": 21.4,
+  "tipo": "pelea",
+  "que_pasa": "Rodeado por todo el grupo: patadas, el pelirrojo quemado por el sol vuela y se come la arena. Dos en el suelo y siguen llegando más.",
+  "motivo": "La pelea más loca de la playa",
+  "avisos": [
+   "cambiar el sonido (canción en la radio)",
+   "ya en un corto (gta6_playa_cocoteo): 10.0 s de 21.4"
+  ],
+  "origen": "buscador n234 · uno_contra_seis"
+ },
+ {
+  "num": 29,
+  "monton": "si",
+  "nombre": "Duelo de la tabla",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 6880,
+    "fin": 6882.6
+   },
+   {
+    "inicio": 6888,
+    "fin": 6894
+   },
+   {
+    "inicio": 6896,
+    "fin": 6903.2
+   },
+   {
+    "inicio": 6911.8,
+    "fin": 6914.6
+   },
+   {
+    "inicio": 6930,
+    "fin": 6936
+   }
+  ],
+  "duracion": 24.6,
+  "tipo": "pelea",
+  "que_pasa": "Duelo de uno contra uno en la orilla con un tío de gafas verdes, junto a una tabla azul. «Me estás chafando las vistas», y a puñetazos; él responde con patadas. Jason lo agarra y lo deja en el suelo (6934,5).",
+  "motivo": "Pelea clara con ganador",
+  "avisos": [
+   "falta escuchar si hay radio de fondo",
+   "se puede acortar"
+  ],
+  "origen": "buscador n234 · pelea_tabla"
+ },
+ {
+  "num": 30,
+  "monton": "si",
+  "nombre": "El guardia del patio",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 5250,
+    "fin": 5259
+   }
+  ],
+  "duracion": 9,
+  "tipo": "pelea",
+  "que_pasa": "«Pero ¿qué coño intentas? ¿Entrar hasta el fondo? Lárgate», le dice el guardia. Jason lo tumba en 5 s.",
+  "motivo": "Frase chula y tumbado en 5 s",
+  "avisos": [],
+  "origen": "buscador n234 · guardia_patio"
+ },
+ {
+  "num": 31,
+  "monton": "si",
+  "nombre": "Lucía a culatazos",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 8644.8,
+    "fin": 8651.9
+   }
+  ],
+  "duracion": 7.1,
+  "tipo": "pelea",
+  "que_pasa": "En la cubierta del crucero, de día, Lucía tumba a los guardias a golpes de arma, uno detrás de otro. El último acaba en el suelo junto a las mesas.",
+  "motivo": "De día, dos golpes limpios",
+  "avisos": [
+   "misión, pero jugando",
+   "quitado el primer trozo (8610-8613): eran tiros"
+  ],
+  "origen": "buscador v24 · V13_lucia_culatazos"
+ },
+ {
+  "num": 32,
+  "monton": "si",
+  "nombre": "La bomba en la pared",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 9296.8,
+    "fin": 9301.2
+   }
+  ],
+  "duracion": 4.4,
+  "tipo": "muerte tonta",
+  "que_pasa": "Dispara a la bomba que acaba de pegar en la pared y vuela por los aires. HAS FALLADO.",
+  "motivo": "Muerte tonta de 4 s",
+  "avisos": [
+   "muy oscuro al empezar",
+   "misión, pero jugando"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 33,
+  "monton": "duda",
+  "nombre": "Coche reventado al taller",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 922.4,
+    "fin": 929.3
+   }
+  ],
+  "duracion": 6.9,
+  "tipo": "choque",
+  "que_pasa": "Llega al taller con el coche destrozado y se burlan de él.",
+  "motivo": "Gran cierre, pero ya va en un corto",
+  "avisos": [
+   "cortar en 929,3: menú",
+   "ya en un corto (gta6_choque_y_garaje): 5.7 s de 6.9"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 34,
+  "monton": "duda",
+  "nombre": "Bronca en la playa, el resto",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 6636.4,
+    "fin": 6645.6
+   },
+   {
+    "inicio": 6650.6,
+    "fin": 6654.6
+   },
+   {
+    "inicio": 6659.6,
+    "fin": 6665
+   }
+  ],
+  "duracion": 18.6,
+  "tipo": "pelea",
+  "que_pasa": "El resto de la pelea contra el grupo: «¿Quieres parar de una puta vez?», «¿Dónde te has dejado la nariz de payaso?», llegan los cuatro a la vez. Uno al suelo en 6664,5; «No te conocemos y das bastante miedito. Aléjate».",
+  "motivo": "Buenos insultos, pero es la pelea de la muestra alargada",
+  "avisos": [
+   "pega también a mujeres",
+   "nunca 6678-6686"
+  ],
+  "origen": "buscador n234 · ida_de_olla_playa"
+ },
+ {
+  "num": 35,
+  "monton": "duda",
+  "nombre": "Remate de la playa",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 7030,
+    "fin": 7037.5
+   },
+   {
+    "inicio": 7046.3,
+    "fin": 7050
+   }
+  ],
+  "duracion": 11.2,
+  "tipo": "pelea",
+  "que_pasa": "Sigue a puñetazos con el grupo hasta dejar a dos en la arena.",
+  "motivo": "Acción clara, pero más de lo mismo",
+  "avisos": [
+   "cambiar el sonido (canción en la radio)",
+   "ya en un corto (gta6_playa_cocoteo): 11.2 s de 11.2"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 36,
+  "monton": "duda",
+  "nombre": "La máquina de humo",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 19-17-08.mkv",
+  "trozos": [
+   {
+    "inicio": 1365,
+    "fin": 1373
+   },
+   {
+    "inicio": 1393.5,
+    "fin": 1403.5
+   }
+  ],
+  "duracion": 18.0,
+  "tipo": "npc",
+  "que_pasa": "Tras la carrera se burlan de Yago y del coche destrozado: «¿Esta es tu máquina de humo?» «Tiene pinta de que chocaste bastante».",
+  "motivo": "Remata la carrera de la muestra, pero solo hablan",
+  "avisos": [
+   "escena de la historia",
+   "oscuro: subir brillo"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 37,
+  "monton": "duda",
+  "nombre": "Mattia se tira",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 8233,
+    "fin": 8264
+   }
+  ],
+  "duracion": 31,
+  "tipo": "caída",
+  "que_pasa": "Mattia corre, salta de la terraza y se rompe la pierna: «¡Ahora tienes que llevarme al hospital!»",
+  "motivo": "Muy gracioso, pero no juega él",
+  "avisos": [
+   "escena de la historia",
+   "recortado de 74 a 31 s"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 38,
+  "monton": "duda",
+  "nombre": "La puerta del motel",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 1590.6,
+    "fin": 1600
+   }
+  ],
+  "duracion": 9.4,
+  "tipo": "npc",
+  "que_pasa": "Salta del balcón del motel, llama a la puerta de abajo y le gritan desde dentro. «Que me dejes en paz, hostia. No pienso follarte, cacho de mierda».",
+  "motivo": "La respuesta es buenísima; en imagen está quieto",
+  "avisos": [
+   "frase subida de tono, adultos"
+  ],
+  "origen": "buscador n234 · puerta_motel"
+ },
+ {
+  "num": 39,
+  "monton": "duda",
+  "nombre": "Bailarina",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 6472.6,
+    "fin": 6481
+   },
+   {
+    "inicio": 6484,
+    "fin": 6495.6
+   },
+   {
+    "inicio": 6504.6,
+    "fin": 6509.4
+   }
+  ],
+  "duracion": 24.8,
+  "tipo": "npc",
+  "que_pasa": "Una mujer lo reta a bailar en la pasarela: «no tienes lo que hay que tener». Él baila fatal y la insulta delante del público. «¡Puta escoria!» y ella: «¿Qué bicho te ha picado?».",
+  "motivo": "Pique gracioso, pero 25 s de charla",
+  "avisos": [
+   "frases subidas de tono, adultos"
+  ],
+  "origen": "buscador n234 · bailarina"
+ },
+ {
+  "num": 40,
+  "monton": "duda",
+  "nombre": "Robo del camión",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 5421.4,
+    "fin": 5424.6
+   },
+   {
+    "inicio": 5426.6,
+    "fin": 5433.4
+   },
+   {
+    "inicio": 5446,
+    "fin": 5457.8
+   },
+   {
+    "inicio": 5475.4,
+    "fin": 5480
+   }
+  ],
+  "duracion": 26.4,
+  "tipo": "persecución",
+  "que_pasa": "Tumba a un trabajador, roba el camión, se abre paso entre furgonetas («¿llamo a seguridad?») y se lleva otra en el cruce. Se va con el camión y otra furgoneta empotrada (5477,7).",
+  "motivo": "Tiene golpes, pero se hace largo",
+  "avisos": [
+   "dejarlo en unos 12 s si entra"
+  ],
+  "origen": "buscador n234 · robo_camion_corto"
+ },
+ {
+  "num": 41,
+  "monton": "duda",
+  "nombre": "Policía desarmado",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 7336.4,
+    "fin": 7345
+   }
+  ],
+  "duracion": 8.6,
+  "tipo": "pelea",
+  "que_pasa": "Un agente lo acorrala en el garaje; Jason se le echa encima y le quita el arma. El agente cae y él recoge la pistola.",
+  "motivo": "Pelea rápida, en sombra y ya en un corto",
+  "avisos": [
+   "oscuro: subir brillo",
+   "cambiar el sonido (canción en la radio)",
+   "ya en un corto (gta6_huye_sol_azotea): 8.5 s de 8.6"
+  ],
+  "origen": "buscador n234 · policia_desarmado"
+ },
+ {
+  "num": 42,
+  "monton": "duda",
+  "nombre": "Vas a matar a alguien",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 1782.8,
+    "fin": 1788
+   },
+   {
+    "inicio": 1794.6,
+    "fin": 1803
+   }
+  ],
+  "duracion": 13.6,
+  "tipo": "choque",
+  "que_pasa": "Se empotra con un todoterreno («¿Qué cojones? ¡Que me pillas!») y luego se sube a la acera y se lleva unas bicis. «¡Vas a matar a alguien! ¡Y puede que no se lo merezca!»",
+  "motivo": "Buena frase, pero casi no se ve",
+  "avisos": [
+   "muy oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V11_vas_a_matar_a_alguien"
+ },
+ {
+  "num": 43,
+  "monton": "duda",
+  "nombre": "Casi me matas, coño",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 1398,
+    "fin": 1403
+   }
+  ],
+  "duracion": 5,
+  "tipo": "npc",
+  "que_pasa": "Pasa el semáforo en rojo rozando a otro coche: «¡Que casi me matas, coño!» «¡Gracias por arruinarme las vacaciones!»",
+  "motivo": "Solo la frase: no hay golpe",
+  "avisos": [
+   "muy oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V16_casi_me_matas"
+ },
+ {
+  "num": 44,
+  "monton": "duda",
+  "nombre": "He sido testigo",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 13662.8,
+    "fin": 13667
+   }
+  ],
+  "duracion": 4.2,
+  "tipo": "npc",
+  "que_pasa": "Pasa pegado a una moto y a los coches: «¡Déjanos en paz, joder! ¿A ti qué cojones te pasa?» Una testigo: «¡He sido testigo! Más te vale dejarle tus datos».",
+  "motivo": "De día y con gracia, pero solo roza la moto",
+  "avisos": [
+   "para seguidilla"
+  ],
+  "origen": "buscador v24 · V17_testigo_moto"
+ },
+ {
+  "num": 45,
+  "monton": "duda",
+  "nombre": "Pórtate bien",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 3173.6,
+    "fin": 3178.8
+   }
+  ],
+  "duracion": 5.2,
+  "tipo": "npc",
+  "que_pasa": "Choca con un coche en el semáforo al girar. «Vale, en serio, ¿qué cojones?» «Si quieres un pedazo, tienes que portarte bien» / «Ah, ¡muy bonito, joder!»",
+  "motivo": "Toque flojo; mandan las frases",
+  "avisos": [
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V18_portate_bien"
+ },
+ {
+  "num": 46,
+  "monton": "duda",
+  "nombre": "Atropello en la cebra",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 1956.3,
+    "fin": 1959.6
+   }
+  ],
+  "duracion": 3.3,
+  "tipo": "atropello",
+  "que_pasa": "Gira mal, se sube a la isleta y se lleva por delante a alguien de rojo en el paso de cebra. El patinete o la bici sale rodando por la izquierda.",
+  "motivo": "Medio segundo y a oscuras; el 28 dic tiró otro atropello",
+  "avisos": [
+   "muy oscuro: subir brillo",
+   "pide cámara lenta"
+  ],
+  "origen": "buscador v24 · V19_atropello_paso_cebra"
+ },
+ {
+  "num": 47,
+  "monton": "duda",
+  "nombre": "Pelea en el portal",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 2653.3,
+    "fin": 2655.8
+   },
+   {
+    "inicio": 2657.4,
+    "fin": 2662
+   }
+  ],
+  "duracion": 7.1,
+  "tipo": "pelea",
+  "que_pasa": "Tres tíos en la puerta de un piso: «¡Ayúdenme con esta vaina!». Jason se tira encima de los dos. Los dos en el suelo y él entra al piso.",
+  "motivo": "Empieza bien, pero acaba a tiros",
+  "avisos": [
+   "muy oscuro: subir brillo",
+   "sangre"
+  ],
+  "origen": "buscador v24 · V20_pelea_portal"
+ },
+ {
+  "num": 48,
+  "monton": "duda",
+  "nombre": "Lucía y el poli",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 16428,
+    "fin": 16433
+   }
+  ],
+  "duracion": 5,
+  "tipo": "pelea",
+  "que_pasa": "Un poli la para en la calle: «¡No hay salida!». Lucía lo tumba a golpes contra el césped. Le quita el fusil del suelo.",
+  "motivo": "Golpe claro, sin gracia especial",
+  "avisos": [
+   "oscuro: subir brillo",
+   "misión, pero jugando"
+  ],
+  "origen": "buscador v24 · V21_lucia_y_el_poli"
+ },
+ {
+  "num": 49,
+  "monton": "duda",
+  "nombre": "Coche colgado del edificio",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 17713.7,
+    "fin": 17726
+   }
+  ],
+  "duracion": 12.3,
+  "tipo": "caída",
+  "que_pasa": "Se suben a un deportivo colgado de una plataforma en lo alto del edificio, el coche se inclina y resbalan: «¡Ay, joder, joder!» Saltan dentro mientras gritan «¡No se os ocurra tocar ese coche!»",
+  "motivo": "Resbalón vistoso, medio cinemática",
+  "avisos": [
+   "en parte escena de la historia",
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V22_coche_colgado"
+ },
+ {
+  "num": 50,
+  "monton": "duda",
+  "nombre": "Caída del ascensor",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 17562.5,
+    "fin": 17581
+   }
+  ],
+  "duracion": 18.5,
+  "tipo": "caída",
+  "que_pasa": "Colgado del hueco del ascensor («¡Joder, no!»), el helicóptero le ametralla y la cabina cae con él encima. Se estampa abajo y sale rodando por el garaje.",
+  "motivo": "Caída bestia, pero no juega él",
+  "avisos": [
+   "escena de la historia",
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V15_ascensor"
+ },
+ {
+  "num": 51,
+  "monton": "duda",
+  "nombre": "Pelea esposado",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 15817,
+    "fin": 15834
+   }
+  ],
+  "duracion": 17,
+  "tipo": "pelea",
+  "que_pasa": "Jason, esposado, pelea en la escalera de la comisaría y lanza al otro por el hueco. Se agacha a por la pistola y aparece una poli: «Ponte donde yo te vea».",
+  "motivo": "Pelea de verdad, pero de la historia y lenta",
+  "avisos": [
+   "en parte escena de la historia",
+   "muy oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V14_pelea_esposado"
+ },
+ {
+  "num": 52,
+  "monton": "duda",
+  "nombre": "Carga en la autopista",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 11618.5,
+    "fin": 11624
+   }
+  ],
+  "duracion": 5.5,
+  "tipo": "choque",
+  "que_pasa": "La carga cae y se lleva varios vehículos en la autopista.",
+  "motivo": "Choque enorme, pero es escena",
+  "avisos": [
+   "en parte escena de la historia",
+   "oscuro: subir brillo",
+   "sin comprobar la música"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 53,
+  "monton": "duda",
+  "nombre": "Deportivo reventado",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 17771,
+    "fin": 17779.5
+   }
+  ],
+  "duracion": 8.5,
+  "tipo": "muerte",
+  "que_pasa": "Huyen en un deportivo por un piso alto, el helicóptero les dispara y el coche revienta. ELIMINADA.",
+  "motivo": "Final explosivo, más épico que gracioso",
+  "avisos": [
+   "oscuro: subir brillo",
+   "misión, pero jugando"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 54,
+  "monton": "duda",
+  "nombre": "Muro de la autopista",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 13756.8,
+    "fin": 13764
+   }
+  ],
+  "duracion": 7.2,
+  "tipo": "carrera",
+  "que_pasa": "Carrera de día: entra largo en la curva, se come el muro y va raspándolo de lado. Endereza y sigue primero.",
+  "motivo": "De día y se ve bien; sin remate",
+  "avisos": [
+   "para seguidilla"
+  ],
+  "origen": "buscador v24 · V24_muro_autopista"
+ },
+ {
+  "num": 55,
+  "monton": "duda",
+  "nombre": "El seto",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 856.6,
+    "fin": 859.0
+   }
+  ],
+  "duracion": 2.4,
+  "tipo": "choque",
+  "que_pasa": "Sale de la calle atravesando la verja y los arbustos. Aparece en la calle con el coche humeando.",
+  "motivo": "Tonto y corto; la planta tapa medio segundo",
+  "avisos": [
+   "para seguidilla"
+  ],
+  "origen": "buscador n234 · seto"
+ },
+ {
+  "num": 56,
+  "monton": "duda",
+  "nombre": "Camioneta de noche",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 3907.6,
+    "fin": 3917.4
+   },
+   {
+    "inicio": 3928,
+    "fin": 3930.4
+   },
+   {
+    "inicio": 3943.8,
+    "fin": 3947.4
+   }
+  ],
+  "duracion": 15.8,
+  "tipo": "persecución",
+  "que_pasa": "De noche, rodeado: embiste los coches de policía con una camioneta enorme. Cámara lenta del juego: la camioneta salta y suelta chispas (3945-3946).",
+  "motivo": "Buen salto final, casi todo negro",
+  "avisos": [
+   "muy oscuro: subir brillo",
+   "música del juego"
+  ],
+  "origen": "buscador n234 · camioneta_noche"
+ },
+ {
+  "num": 57,
+  "monton": "quitar",
+  "nombre": "Paracaídas en la calle",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 4311.6,
+    "fin": 4317.4
+   }
+  ],
+  "duracion": 5.8,
+  "tipo": "caída",
+  "que_pasa": "Aterriza en paracaídas y rueda por mitad de la calle. Se levanta justo cuando pasa una furgoneta.",
+  "motivo": "Es de la «bolsa en directo», que ya descartaste",
+  "avisos": [
+   "muy oscuro: subir brillo",
+   "no se vuelve a proponer salvo que él quiera"
+  ],
+  "origen": "buscador n234 · paracaidas"
+ },
+ {
+  "num": 58,
+  "monton": "quitar",
+  "nombre": "Golpe flojo",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 1699.5,
+    "fin": 1705
+   }
+  ],
+  "duracion": 5.5,
+  "tipo": "choque",
+  "que_pasa": "Roza un todoterreno negro al girar.",
+  "motivo": "Un roce",
+  "avisos": [],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 59,
+  "monton": "quitar",
+  "nombre": "Trompo con el camión",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 21-35-03.mkv",
+  "trozos": [
+   {
+    "inicio": 116.1,
+    "fin": 121.8
+   }
+  ],
+  "duracion": 5.7,
+  "tipo": "choque",
+  "que_pasa": "Patina, se mete entre una cisterna y una furgoneta y acaba en trompo. Coche cruzado y otra vez al lío.",
+  "motivo": "Roce sin remate",
+  "avisos": [],
+  "origen": "buscador n234 · trompo_camion"
+ },
+ {
+  "num": 60,
+  "monton": "quitar",
+  "nombre": "Palmeras",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 418.8,
+    "fin": 424.2
+   }
+  ],
+  "duracion": 5.4,
+  "tipo": "choque",
+  "que_pasa": "Carrera: se sale por el césped y va contra las palmeras. «SENTIDO CONTRARIO», 3.º a 4.º.",
+  "motivo": "Se sale y ya está",
+  "avisos": [
+   "oscuro: subir brillo",
+   "en 424,5 se abre el menú"
+  ],
+  "origen": "buscador v24 · V25_palmeras"
+ },
+ {
+  "num": 61,
+  "monton": "quitar",
+  "nombre": "Y si me mato, ¿qué?",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 3711.3,
+    "fin": 3717
+   }
+  ],
+  "duracion": 5.7,
+  "tipo": "npc",
+  "que_pasa": "Se cruza en la curva por delante de un coche: «¿Qué narices…? Y si me mato, ¿qué?» «¿A ti qué mierda te pasa?» Y sigue como si nada.",
+  "motivo": "Casi choca, pero no choca",
+  "avisos": [
+   "oscuro: subir brillo"
+  ],
+  "origen": "buscador v24 · V23_y_si_me_mato"
+ },
+ {
+  "num": 62,
+  "monton": "quitar",
+  "nombre": "Lancha de la policía",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 4720,
+    "fin": 4724.6
+   },
+   {
+    "inicio": 4737,
+    "fin": 4742
+   }
+  ],
+  "duracion": 9.6,
+  "tipo": "persecución",
+  "que_pasa": "Huye en lancha y se le pega la lancha de la policía. Golpe entre lanchas y humo (4739-4740).",
+  "motivo": "No se entiende ni acaba en nada",
+  "avisos": [
+   "muy oscuro: subir brillo",
+   "música del juego"
+  ],
+  "origen": "buscador n234 · lancha_policia"
+ },
+ {
+  "num": 63,
+  "monton": "quitar",
+  "nombre": "Plantado en la calle",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 7671,
+    "fin": 7682
+   }
+  ],
+  "duracion": 11,
+  "tipo": "npc",
+  "que_pasa": "Se planta delante de un coche en plena calle y el conductor lo manda a paseo. «Vete con tus gilipolleces a otra parte, anda. ¿Qué coño haces?».",
+  "motivo": "La gracia es la voz, y ahí hay que cambiar el sonido",
+  "avisos": [
+   "n4 desde 7232: cambiar el sonido"
+  ],
+  "origen": "buscador n234 · en_medio_de_la_calle"
+ },
+ {
+  "num": 64,
+  "monton": "quitar",
+  "nombre": "Salida de la carrera",
+  "archivo": "C:/Albert/Grabaciones/2026-12-23 19-17-08.mkv",
+  "trozos": [
+   {
+    "inicio": 1229,
+    "fin": 1234
+   }
+  ],
+  "duracion": 5,
+  "tipo": "carrera",
+  "que_pasa": "Los coches esperan y salen: «¡Sí! ¡Buena esa!»",
+  "motivo": "Solo arrancan; vale como enlace",
+  "avisos": [
+   "ya en un corto (gta6_carrera_subtitulos): 4.9 s de 5"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 65,
+  "monton": "quitar",
+  "nombre": "Antes de la pelea de la playa",
+  "archivo": "C:/Albert/Grabaciones/2026-12-20 12-42-54.mkv",
+  "trozos": [
+   {
+    "inicio": 6944.5,
+    "fin": 6962.5
+   }
+  ],
+  "duracion": 18.0,
+  "tipo": "npc",
+  "que_pasa": "Provoca al grupo de la sombrilla: «Dais mucha pena, ¿lo sabíais?»",
+  "motivo": "18 s de pie sin que pase nada",
+  "avisos": [
+   "comprobar si hay radio de fondo",
+   "ya en un corto (gta6_playa_cocoteo): 2.8 s de 18.0"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 66,
+  "monton": "quitar",
+  "nombre": "Eliminada en el río",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 15430,
+    "fin": 15435
+   }
+  ],
+  "duracion": 5,
+  "tipo": "muerte",
+  "que_pasa": "Lucía sale del río y un poli le dispara. ELIMINADA.",
+  "motivo": "Muerte seria y a oscuras",
+  "avisos": [
+   "muy oscuro: subir brillo",
+   "sin comprobar la música"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 67,
+  "monton": "quitar",
+  "nombre": "La grúa se parte",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 17466,
+    "fin": 17477
+   }
+  ],
+  "duracion": 11,
+  "tipo": "caída",
+  "que_pasa": "Explota el helicóptero y se parte la grúa donde está Lucía.",
+  "motivo": "Cinemática pura, vista de lejos",
+  "avisos": [
+   "escena de la historia"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 68,
+  "monton": "quitar",
+  "nombre": "Deportivo entre escombros",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 17802,
+    "fin": 17808.5
+   }
+  ],
+  "duracion": 6.5,
+  "tipo": "choque",
+  "que_pasa": "El deportivo se empotra entre los escombros.",
+  "motivo": "Repite el 53 (deportivo reventado), con menos gracia",
+  "avisos": [
+   "en parte escena de la historia",
+   "oscuro: subir brillo"
+  ],
+  "origen": "ya localizado"
+ },
+ {
+  "num": 69,
+  "monton": "quitar",
+  "nombre": "El perro salva a Jason",
+  "archivo": "C:/Albert/Grabaciones/2026-12-24 00-01-43.mkv",
+  "trozos": [
+   {
+    "inicio": 10050,
+    "fin": 10076
+   }
+  ],
+  "duracion": 26,
+  "tipo": "pelea",
+  "que_pasa": "Un tío le estrangula en el carguero y el perro le salva.",
+  "motivo": "26 s de escena oscura y seria",
+  "avisos": [
+   "escena de la historia",
+   "muy oscuro: subir brillo",
+   "sin comprobar la música"
+  ],
+  "origen": "ya localizado"
+ }
+]

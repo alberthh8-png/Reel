@@ -43,6 +43,9 @@
 - Disco lleno (6 dic) al unir el largo 1: los tramos de un largo de 20 min ocupan ~6 GB y el vídeo final ~3-4 GB. Antes de renderizar un largo, comprobar que hay >20 GB libres (`df -h`); si no, decirlo y preguntar qué se puede borrar. Narrador entre capítulos: `albertesonrrei/narrador_capitulos.py` (`extras["insertos"]`); carteles tipo videojuego: `extras["carteles"] = [[tramo, t, dur, texto]]`.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · de `critico`: alterna día y noche, y no juntes dos peleas de playa ni dos carreras del mismo coche.
+- 🌱 30 dic · de `buscador`: copia los subtítulos del texto que pinta el juego, no de Scribe, que además no sirve para decir que no hay música.
+- 🌱 30 dic · tuya: para aclarar tomas oscuras, `lutyuv` desde el negro 16. En tiras de muchos trozos, fotogramas y muestras exactos, audio PCM en los intermedios y AAC solo al unir (69 momentos, 0 ms de desfase).
 - 🌱 30 dic · de `critico`: al unir trozos de una discusión, deja dentro el momento en que el otro se va; si no, su última frase queda sin dueño (altavoz, `n4` 6773,4).
 - 🌱 30 dic · tuya y de `critico`: mide las letras por segundo antes de renderizar (`muestra_accion.py --plan`) y acorta lo que pase de 25-26. Límite sin confirmar por Albert.
 - 🌱 30 dic · tuya: para que no asomen los subtítulos del juego, la ventana acaba por encima de y=922; para quitar mapa y marcador, y=860. Prueba el encuadre con fotogramas sueltos antes del render, y que lo que vuela o choca siga entero.

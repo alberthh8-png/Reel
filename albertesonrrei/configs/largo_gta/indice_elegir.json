@@ -1,0 +1,569 @@
+{
+ "1_si": {
+  "esperada": 359.0,
+  "momentos": [
+   {
+    "num": 1,
+    "nombre": "Salta del helicóptero",
+    "inicio": 0.0,
+    "fin": 17.7,
+    "minuto": "0:00",
+    "gamma": 1.0
+   },
+   {
+    "num": 2,
+    "nombre": "Vuelo del puente",
+    "inicio": 17.9,
+    "fin": 31.4,
+    "minuto": "0:17",
+    "gamma": 1.0
+   },
+   {
+    "num": 3,
+    "nombre": "Se tira en marcha",
+    "inicio": 31.6,
+    "fin": 41.5,
+    "minuto": "0:31",
+    "gamma": 1.0
+   },
+   {
+    "num": 4,
+    "nombre": "Cruce imposible",
+    "inicio": 41.7,
+    "fin": 53.4,
+    "minuto": "0:41",
+    "gamma": 1.0
+   },
+   {
+    "num": 5,
+    "nombre": "El coche verde",
+    "inicio": 53.6,
+    "fin": 60.1,
+    "minuto": "0:53",
+    "gamma": 1.0
+   },
+   {
+    "num": 6,
+    "nombre": "Atajo por el pantano",
+    "inicio": 60.3,
+    "fin": 72.1,
+    "minuto": "1:00",
+    "gamma": 1.0
+   },
+   {
+    "num": 7,
+    "nombre": "Todoterreno y muro",
+    "inicio": 72.3,
+    "fin": 79.1,
+    "minuto": "1:12",
+    "gamma": 1.0
+   },
+   {
+    "num": 8,
+    "nombre": "Frontal al coche blanco",
+    "inicio": 79.3,
+    "fin": 82.1,
+    "minuto": "1:19",
+    "gamma": 1.0
+   },
+   {
+    "num": 9,
+    "nombre": "Coche colgado del muro",
+    "inicio": 82.3,
+    "fin": 93.2,
+    "minuto": "1:22",
+    "gamma": 1.0
+   },
+   {
+    "num": 10,
+    "nombre": "Bronca con el señor mayor",
+    "inicio": 93.4,
+    "fin": 120.9,
+    "minuto": "1:33",
+    "gamma": 1.0
+   },
+   {
+    "num": 11,
+    "nombre": "¡Cómeme los huevos!",
+    "inicio": 121.1,
+    "fin": 128.6,
+    "minuto": "2:01",
+    "gamma": 1.0
+   },
+   {
+    "num": 12,
+    "nombre": "¿Por qué me haces esto?",
+    "inicio": 128.8,
+    "fin": 139.8,
+    "minuto": "2:08",
+    "gamma": 1.0
+   },
+   {
+    "num": 13,
+    "nombre": "Voy a denunciarte",
+    "inicio": 140.0,
+    "fin": 152.2,
+    "minuto": "2:20",
+    "gamma": 1.0
+   },
+   {
+    "num": 14,
+    "nombre": "Farola y casi autobús",
+    "inicio": 152.4,
+    "fin": 161.2,
+    "minuto": "2:32",
+    "gamma": 1.0
+   },
+   {
+    "num": 15,
+    "nombre": "Ya te llegará el karma",
+    "inicio": 161.4,
+    "fin": 169.1,
+    "minuto": "2:41",
+    "gamma": 1.0
+   },
+   {
+    "num": 16,
+    "nombre": "Mira a la carretera",
+    "inicio": 169.3,
+    "fin": 177.3,
+    "minuto": "2:49",
+    "gamma": 1.0
+   },
+   {
+    "num": 17,
+    "nombre": "Siempre me pilla por sorpresa",
+    "inicio": 177.5,
+    "fin": 188.7,
+    "minuto": "2:57",
+    "gamma": 1.0
+   },
+   {
+    "num": 18,
+    "nombre": "Rival encima",
+    "inicio": 188.9,
+    "fin": 194.4,
+    "minuto": "3:08",
+    "gamma": 1.0
+   },
+   {
+    "num": 19,
+    "nombre": "¿Vas pedo o qué?",
+    "inicio": 194.6,
+    "fin": 201.3,
+    "minuto": "3:14",
+    "gamma": 1.0
+   },
+   {
+    "num": 20,
+    "nombre": "Ni tu propio coche",
+    "inicio": 201.5,
+    "fin": 208.2,
+    "minuto": "3:21",
+    "gamma": 1.0
+   },
+   {
+    "num": 21,
+    "nombre": "Así no se conduce",
+    "inicio": 208.4,
+    "fin": 217.9,
+    "minuto": "3:28",
+    "gamma": 1.0
+   },
+   {
+    "num": 22,
+    "nombre": "Clase de nitro",
+    "inicio": 218.1,
+    "fin": 229.3,
+    "minuto": "3:38",
+    "gamma": 1.0
+   },
+   {
+    "num": 23,
+    "nombre": "El coche que vuela",
+    "inicio": 229.5,
+    "fin": 240.0,
+    "minuto": "3:49",
+    "gamma": 1.61
+   },
+   {
+    "num": 24,
+    "nombre": "Vuelca y sigue hablando",
+    "inicio": 240.2,
+    "fin": 249.9,
+    "minuto": "4:00",
+    "gamma": 1.68
+   },
+   {
+    "num": 25,
+    "nombre": "Huida del banco",
+    "inicio": 250.1,
+    "fin": 267.5,
+    "minuto": "4:10",
+    "gamma": 1.58
+   },
+   {
+    "num": 26,
+    "nombre": "Patinete contra el grupo",
+    "inicio": 267.7,
+    "fin": 276.5,
+    "minuto": "4:27",
+    "gamma": 1.0
+   },
+   {
+    "num": 27,
+    "nombre": "Patinete a las macetas",
+    "inicio": 276.7,
+    "fin": 291.3,
+    "minuto": "4:36",
+    "gamma": 1.0
+   },
+   {
+    "num": 28,
+    "nombre": "Uno contra seis",
+    "inicio": 291.5,
+    "fin": 312.9,
+    "minuto": "4:51",
+    "gamma": 1.0
+   },
+   {
+    "num": 29,
+    "nombre": "Duelo de la tabla",
+    "inicio": 313.1,
+    "fin": 337.7,
+    "minuto": "5:13",
+    "gamma": 1.0
+   },
+   {
+    "num": 30,
+    "nombre": "El guardia del patio",
+    "inicio": 337.9,
+    "fin": 346.9,
+    "minuto": "5:37",
+    "gamma": 1.0
+   },
+   {
+    "num": 31,
+    "nombre": "Lucía a culatazos",
+    "inicio": 347.1,
+    "fin": 354.2,
+    "minuto": "5:47",
+    "gamma": 1.0
+   },
+   {
+    "num": 32,
+    "nombre": "La bomba en la pared",
+    "inicio": 354.4,
+    "fin": 358.8,
+    "minuto": "5:54",
+    "gamma": 1.57
+   }
+  ]
+ },
+ "2_duda": {
+  "esperada": 290.3,
+  "momentos": [
+   {
+    "num": 33,
+    "nombre": "Coche reventado al taller",
+    "inicio": 0.0,
+    "fin": 6.9,
+    "minuto": "0:00",
+    "gamma": 1.0
+   },
+   {
+    "num": 34,
+    "nombre": "Bronca en la playa, el resto",
+    "inicio": 7.1,
+    "fin": 25.7,
+    "minuto": "0:07",
+    "gamma": 1.0
+   },
+   {
+    "num": 35,
+    "nombre": "Remate de la playa",
+    "inicio": 25.9,
+    "fin": 37.1,
+    "minuto": "0:25",
+    "gamma": 1.0
+   },
+   {
+    "num": 36,
+    "nombre": "La máquina de humo",
+    "inicio": 37.3,
+    "fin": 55.3,
+    "minuto": "0:37",
+    "gamma": 1.0
+   },
+   {
+    "num": 37,
+    "nombre": "Mattia se tira",
+    "inicio": 55.5,
+    "fin": 86.5,
+    "minuto": "0:55",
+    "gamma": 1.0
+   },
+   {
+    "num": 38,
+    "nombre": "La puerta del motel",
+    "inicio": 86.7,
+    "fin": 96.1,
+    "minuto": "1:26",
+    "gamma": 1.0
+   },
+   {
+    "num": 39,
+    "nombre": "Bailarina",
+    "inicio": 96.3,
+    "fin": 121.1,
+    "minuto": "1:36",
+    "gamma": 1.0
+   },
+   {
+    "num": 40,
+    "nombre": "Robo del camión",
+    "inicio": 121.3,
+    "fin": 147.7,
+    "minuto": "2:01",
+    "gamma": 1.0
+   },
+   {
+    "num": 41,
+    "nombre": "Policía desarmado",
+    "inicio": 147.9,
+    "fin": 156.5,
+    "minuto": "2:27",
+    "gamma": 1.0
+   },
+   {
+    "num": 42,
+    "nombre": "Vas a matar a alguien",
+    "inicio": 156.7,
+    "fin": 170.3,
+    "minuto": "2:36",
+    "gamma": 1.62
+   },
+   {
+    "num": 43,
+    "nombre": "Casi me matas, coño",
+    "inicio": 170.5,
+    "fin": 175.5,
+    "minuto": "2:50",
+    "gamma": 1.71
+   },
+   {
+    "num": 44,
+    "nombre": "He sido testigo",
+    "inicio": 175.7,
+    "fin": 179.9,
+    "minuto": "2:55",
+    "gamma": 1.0
+   },
+   {
+    "num": 45,
+    "nombre": "Pórtate bien",
+    "inicio": 180.1,
+    "fin": 185.3,
+    "minuto": "3:00",
+    "gamma": 1.0
+   },
+   {
+    "num": 46,
+    "nombre": "Atropello en la cebra",
+    "inicio": 185.5,
+    "fin": 188.8,
+    "minuto": "3:05",
+    "gamma": 1.77
+   },
+   {
+    "num": 47,
+    "nombre": "Pelea en el portal",
+    "inicio": 189.0,
+    "fin": 196.1,
+    "minuto": "3:09",
+    "gamma": 1.55
+   },
+   {
+    "num": 48,
+    "nombre": "Lucía y el poli",
+    "inicio": 196.3,
+    "fin": 201.3,
+    "minuto": "3:16",
+    "gamma": 1.0
+   },
+   {
+    "num": 49,
+    "nombre": "Coche colgado del edificio",
+    "inicio": 201.5,
+    "fin": 213.8,
+    "minuto": "3:21",
+    "gamma": 1.0
+   },
+   {
+    "num": 50,
+    "nombre": "Caída del ascensor",
+    "inicio": 214.0,
+    "fin": 232.5,
+    "minuto": "3:34",
+    "gamma": 1.0
+   },
+   {
+    "num": 51,
+    "nombre": "Pelea esposado",
+    "inicio": 232.7,
+    "fin": 249.7,
+    "minuto": "3:52",
+    "gamma": 1.65
+   },
+   {
+    "num": 52,
+    "nombre": "Carga en la autopista",
+    "inicio": 249.9,
+    "fin": 255.4,
+    "minuto": "4:09",
+    "gamma": 1.0
+   },
+   {
+    "num": 53,
+    "nombre": "Deportivo reventado",
+    "inicio": 255.6,
+    "fin": 264.1,
+    "minuto": "4:15",
+    "gamma": 1.0
+   },
+   {
+    "num": 54,
+    "nombre": "Muro de la autopista",
+    "inicio": 264.3,
+    "fin": 271.5,
+    "minuto": "4:24",
+    "gamma": 1.0
+   },
+   {
+    "num": 55,
+    "nombre": "El seto",
+    "inicio": 271.7,
+    "fin": 274.1,
+    "minuto": "4:31",
+    "gamma": 1.0
+   },
+   {
+    "num": 56,
+    "nombre": "Camioneta de noche",
+    "inicio": 274.3,
+    "fin": 290.1,
+    "minuto": "4:34",
+    "gamma": 1.69
+   }
+  ]
+ },
+ "3_quitaria": {
+  "esperada": 122.8,
+  "momentos": [
+   {
+    "num": 57,
+    "nombre": "Paracaídas en la calle",
+    "inicio": 0.0,
+    "fin": 5.8,
+    "minuto": "0:00",
+    "gamma": 1.57
+   },
+   {
+    "num": 58,
+    "nombre": "Golpe flojo",
+    "inicio": 6.0,
+    "fin": 11.5,
+    "minuto": "0:06",
+    "gamma": 1.0
+   },
+   {
+    "num": 59,
+    "nombre": "Trompo con el camión",
+    "inicio": 11.7,
+    "fin": 17.4,
+    "minuto": "0:11",
+    "gamma": 1.0
+   },
+   {
+    "num": 60,
+    "nombre": "Palmeras",
+    "inicio": 17.6,
+    "fin": 23.0,
+    "minuto": "0:17",
+    "gamma": 1.0
+   },
+   {
+    "num": 61,
+    "nombre": "Y si me mato, ¿qué?",
+    "inicio": 23.2,
+    "fin": 28.9,
+    "minuto": "0:23",
+    "gamma": 1.0
+   },
+   {
+    "num": 62,
+    "nombre": "Lancha de la policía",
+    "inicio": 29.1,
+    "fin": 38.7,
+    "minuto": "0:29",
+    "gamma": 1.59
+   },
+   {
+    "num": 63,
+    "nombre": "Plantado en la calle",
+    "inicio": 38.9,
+    "fin": 49.9,
+    "minuto": "0:38",
+    "gamma": 1.0
+   },
+   {
+    "num": 64,
+    "nombre": "Salida de la carrera",
+    "inicio": 50.1,
+    "fin": 55.1,
+    "minuto": "0:50",
+    "gamma": 1.0
+   },
+   {
+    "num": 65,
+    "nombre": "Antes de la pelea de la playa",
+    "inicio": 55.3,
+    "fin": 73.3,
+    "minuto": "0:55",
+    "gamma": 1.0
+   },
+   {
+    "num": 66,
+    "nombre": "Eliminada en el río",
+    "inicio": 73.5,
+    "fin": 78.5,
+    "minuto": "1:13",
+    "gamma": 1.7
+   },
+   {
+    "num": 67,
+    "nombre": "La grúa se parte",
+    "inicio": 78.7,
+    "fin": 89.7,
+    "minuto": "1:18",
+    "gamma": 1.0
+   },
+   {
+    "num": 68,
+    "nombre": "Deportivo entre escombros",
+    "inicio": 89.9,
+    "fin": 96.4,
+    "minuto": "1:29",
+    "gamma": 1.0
+   },
+   {
+    "num": 69,
+    "nombre": "El perro salva a Jason",
+    "inicio": 96.6,
+    "fin": 122.6,
+    "minuto": "1:36",
+    "gamma": 1.47
+   }
+  ]
+ }
+}
