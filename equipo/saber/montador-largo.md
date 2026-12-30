@@ -43,6 +43,10 @@
 - Disco lleno (6 dic) al unir el largo 1: los tramos de un largo de 20 min ocupan ~6 GB y el vídeo final ~3-4 GB. Antes de renderizar un largo, comprobar que hay >20 GB libres (`df -h`); si no, decirlo y preguntar qué se puede borrar. Narrador entre capítulos: `albertesonrrei/narrador_capitulos.py` (`extras["insertos"]`); carteles tipo videojuego: `extras["carteles"] = [[tramo, t, dur, texto]]`.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · de `critico`: al unir trozos de una discusión, deja dentro el momento en que el otro se va; si no, su última frase queda sin dueño (altavoz, `n4` 6773,4).
+- 🌱 30 dic · tuya y de `critico`: mide las letras por segundo antes de renderizar (`muestra_accion.py --plan`) y acorta lo que pase de 25-26. Límite sin confirmar por Albert.
+- 🌱 30 dic · tuya: para que no asomen los subtítulos del juego, la ventana acaba por encima de y=922; para quitar mapa y marcador, y=860. Prueba el encuadre con fotogramas sueltos antes del render, y que lo que vuela o choca siga entero.
+- 🌱 30 dic · tuya: si hay que quitar una canción, busca ambiente limpio en la misma grabación y confírmalo con espectro y transcripción (olas de `n4` 6600-6613,6).
 - ✅ 29 dic · de Albert: el largo tipo "funny moments" de grabaciones va **sin narrador** y sin frases en pantalla. Solo acción (peleas, caídas, choques, carreras) con zooms. La regla del narrador es para los largos de un directo.
 - 🌱 29 dic · tuya: boceto por piezas sueltas a 480p, 3 a la vez y unión sin recodificar: 96 piezas en unos 6 minutos (`configs/largo_gta/preparar_boceto.py --solo N` rehace solo uno).
 - 🌱 29 dic · tuya: en cinemáticas sin transcribir, ajusta los cortes con una tira de subtítulos del juego (cada 0,4 s, 1,6 s a cada lado del corte).
