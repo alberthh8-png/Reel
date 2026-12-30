@@ -23,6 +23,9 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
     - **Muestra del largo enviada (30 dic), esperando a Albert:** `C:/Albert/Grabaciones/bocetos/muestra_directo29_v1.mp4` (1:54, md5 ef6cd39b…; scripts en `configs/vod29/largo/`). Preguntarle por los subtítulos cian de Leónidas y dos frases dudosas (0:47 y 1:35). Con su sí, el largo entero con `guion.json`.
   - Pasos: transcripción y `tendencias` (memes) → `buscador` → `critico` → **PARADA 1: elige Albert viendo los trozos en vídeo**.
 
+- **Orden de Albert (30 dic): primero los 19 clips;** el largo del directo, parado hasta que él diga.
+- **Grabaciones de la Play (30 dic):** carpeta de Drive "Grabaciones de PS app" (`1FRvhAgGsZf4udJPYqI5De6pssYb7hxJ1`), 31 vídeos, 3,9 GB, 1080p30, bajándose a `C:/Albert/Grabaciones/ps_app`. "Utilízalas si quieres para hacer clips o para añadirla al vídeo largo." Falta: `buscador` ve qué hay, y Albert elige en vídeo.
+
 ## Esperando a Albert
 - **Short del final de GTA 6:** 30 dic, TikTok publicado a las 15:00; Instagram programado a las 15:30 y YouTube subido a las 12:52 para las 16:00 (los otros cuatro de Rocket en espera también entraron). Falta confirmar que Instagram y YouTube son públicos, apuntarlos en `RESULTADOS.md` y que Albert ponga el comentario fijado.
 - **SERIE DE LARGOS DE GTA 6 (Albert, 29 dic):** "si da para mas videos largos del estilo adelante". Plan en `configs/largo_gta/serie.md`: **A** "Huyo de la policía de 10 formas" (10:50 listos), **C** "Un día entero sin cometer un delito" (hay que grabarlo) y **B** "Jason busca trabajo" (9:44, falta su voz). 8 clips de GTA para el 5-12 ene. Antes de montar A, ver la retención del largo 1 a los 7 días.
