@@ -97,17 +97,18 @@ class Clip:
         ws = []
         for a, b in self.c["trozos"]:
             for w in P:
+                orig = w["t"]                             # "tiempos" y "cambios" se apuntan con el segundo de Scribe
+                w = dict(w)
+                for k, (t0, t1) in tiempos.items():       # Scribe alarga los gritos: hora real medida en el micro
+                    if abs(k - w["t"]) < 0.03:
+                        w["t"], w["f"] = t0, t1
                 if w["tipo"] != "word" or w["t"] < a - 0.12 or w["t"] > b - 0.12 or any(q0 <= w["t"] < q1 for q0, q1 in quitar):
                     continue
                 t = w["p"].strip()
                 if t.endswith("--") and len(t) <= 7:      # tartamudeos ("pre-- es una pregunta"): no se escriben
                     continue
-                w = dict(w)
-                for k, (t0, t1) in tiempos.items():       # Scribe alarga los gritos: hora real medida en el micro
-                    if abs(k - w["t"]) < 0.03:
-                        w["t"], w["f"] = t0, t1
                 for k, v in camb.items():
-                    if abs(k - w["t"]) < 0.03:
+                    if abs(k - orig) < 0.03:
                         t = v
                 for k, v in self.nombres.items():         # nombres que no se escriben nunca (lista fuera del repo)
                     t = re.sub(k, v, t, flags=re.I)
@@ -315,7 +316,7 @@ class Clip:
         return ["-vf", "hqdn3d=3:2:7:6"] if self.c.get("brillo") else []
 
     def suelto(self, s):
-        p = corre(["ffmpeg", "-v", "error", "-ss", f"{s:.3f}", "-i", self.src, "-map", "0:v", "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"])
+        p = corre(["ffmpeg", "-v", "error", "-threads", "2", "-ss", f"{s:.3f}", "-i", self.src, "-map", "0:v", "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"])
         return np.frombuffer(p, np.uint8).reshape(1080, 1920, 3)
 
     # ---------- sonido ----------
