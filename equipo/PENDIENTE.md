@@ -8,7 +8,8 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
   - **Novedad: memes virales** en imagen, también en lo gracioso ("Lo típico que sale el Mister Increíble, pues más, pero en todos los sentidos… Que justo salga la imagen"). Descargar cada imagen o sonido necesita su sí.
   - Para el largo valen sus normas del 30 dic: situaciones enteras, en cadena, por orden, con la música y sin repetir clips.
   - **💡 IDEA DEL LARGO (Albert, 30 dic):** título provisional, "no es el título final": "Este es el resumen de lo que significa jugar con el alberte". "Que sea con cronología y con los partidos". Una curva: al principio juega bien y tranquilo; después "ya me salen demasiados fakes", se frustra y "se va toda la mierda". "Siempre dando énfasis con los fakes". **Leónidas comenta de fondo de vez en cuando** ("al principio Alberte empieza a dar esperanzas, empieza a darle al balón, aprende a rotar, entiende cómo calcular el balón…"). Con memes y todo lo hablado. "Los shorts seguimos igual, como siempre."
-  - Memes: lista propuesta en `scratchpad/vod29/memes.md`; falta su sí para descargarlos.
+  - Búsqueda hecha en `scratchpad/vod29` (`rocket` y `resto`): 30 clips candidatos y los partidos del largo. La curva ocurrió: gana 5 de los 6 primeros y 2 de los 10 siguientes; los fakes no aumentan (19 y 21). Ahora, `critico`. Los tramos prohibidos están en el campo `limites` de cada `candidatos.json`: leerlos siempre antes de montar.
+  - Memes: muestrario enviado (`C:/Albert/Grabaciones/memes`), falta que diga qué números. Antes: lista propuesta en `scratchpad/vod29/memes.md`; falta su sí para descargarlos.
   - Pasos: transcripción y `tendencias` (memes) → `buscador` → `critico` → **PARADA 1: elige Albert viendo los trozos en vídeo**.
 
 ## Esperando a Albert

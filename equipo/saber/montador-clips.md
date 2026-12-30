@@ -57,6 +57,8 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · de `tendencias`: el meme entra después de la jugada, 0,8-1,5 s, uno por clip (pista, no probado). Recorta marcas y logos de los nº 3, 6 y 10 de `C:/Albert/Grabaciones/memes`.
+- 🌱 30 dic · de `buscador`: en Need for Speed, el puesto (arriba a la izquierda) y el velocímetro (abajo a la derecha) cuentan el chiste: zoom a ellos.
 - 🌱 30 dic · de `montador-largo`: mide las letras por segundo de los subtítulos antes de renderizar y acorta lo que pase de 25-26: en la hoja de fotogramas no se nota.
 - 🌱 29 dic · tuya: en cinemáticas, el recorte y=60-955 del 1080p deja fuera las franjas negras y los subtítulos del juego. En planos de dos, ventana grande sobre fondo desenfocado (`configs/largo_gta/preparar_final.py`).
 - 🌱 29 dic · tuya: imagen y sonido por separado desde el primer render: cambiar la música no obliga a repetirlo. Antes de poner música, mira el espectrograma por si el juego ya lleva.
