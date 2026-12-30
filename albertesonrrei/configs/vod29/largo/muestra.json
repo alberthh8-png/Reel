@@ -1,0 +1,175 @@
+{
+ "leonidas": [
+  {
+   "id": "i1",
+   "voz": "Bienvenidos a… Al verte sonreí. Esto es jugar con el Alberte.",
+   "hueco": 5.0,
+   "entra": 0.4,
+   "toma": 1,
+   "sub": "Bienvenidos a… Al verte sonreí. Esto es jugar con el Alberte."
+  },
+  {
+   "id": "i2",
+   "voz": "Si la mete, es un crack. Si falla, era un feik.",
+   "hueco": 5.0,
+   "entra": 6.4,
+   "toma": 1,
+   "sub": "Si la mete, es un crack. Si falla, era un fake."
+  },
+  {
+   "id": "i3",
+   "voz": "Y hoy, agarraos, juega bien. Se habrá roto el juego.",
+   "hueco": 5.0,
+   "entra": 10.7,
+   "toma": 1,
+   "sub": "Y hoy, agarraos, juega bien. Se habrá roto el juego."
+  },
+  {
+   "id": "i4",
+   "voz": "¿Cuánto le dura al gilipollas? Ponte cómodo.",
+   "hueco": 5.0,
+   "entra": 16.95,
+   "toma": 1,
+   "sub": "¿Cuánto le dura al gilipollas? Ponte cómodo."
+  },
+  {
+   "id": "e4",
+   "voz": "Cinco a cero y se está gustando. Guardad el vídeo, que mañana no se lo cree nadie.",
+   "hueco": 7.7,
+   "entra": 3025.5,
+   "toma": 1,
+   "sub": "Cinco a cero y se está gustando. Guardad el vídeo, que mañana no se lo cree nadie."
+  },
+  {
+   "id": "e5",
+   "vel": 1.2,
+   "voz": "Vuelve a clasificatoria. Se acabó el recreo: aquí los feiks se pagan.",
+   "hueco": 5.8,
+   "entra": 3113.7,
+   "toma": 2,
+   "sub": "Vuelve a clasificatoria. Se acabó el recreo: aquí los fakes se pagan."
+  }
+ ],
+ "_intro": "[segundo de salida, segundo del directo, zoom inicial, zoom final]; la entrada de i1-i4 es segundo de salida y la de e4-e5, del directo",
+ "intro_total": 19.9,
+ "intro": [
+  [0, 10611.6, 1, 1.07],
+  [1.5, 11570.6, 1.07, 1],
+  [3.0, 10957.0, 1, 1.08],
+  [4.7, 10731.2, 1.08, 1.02],
+  [6.4, 3276.2, 1, 1.08],
+  [9.0, 1708.4, 1.08, 1],
+  [10.6, 10506.4, 1, 1.07],
+  [12.6, 1704.4, 1, 1.08],
+  [14.4, 10399.3, 1.07, 1],
+  [16.7, 10735.2, 1.08, 1],
+  [18.2, 11580.2, 1, 1.07]
+ ],
+ "trozos": [
+  [3025.2, 3053.8],
+  [3113.4, 3119.2],
+  [3140.9, 3151.2],
+  [3270.6, 3288.7],
+  [3423.2, 3427.5],
+  [3490.9, 3517.3]
+ ],
+ "graves": [
+  [3052.3, 3053.65, "vortice"],
+  [3286.48, 3288.02, "vortice"]
+ ],
+ "silencio": [
+  [3025.0, 3025.45],
+  [3113.2, 3119.19],
+  [3509.94, 3510.4]
+ ],
+ "cambios": {"3053.04": "día", "3053.1": "en el", "3053.18": "Rocket.", "3496.15": "bloquean,", "3496.35": "", "3496.71": "qué", "3496.97": "puercos.", "3497.23": "", "3497.47": "Pero"},
+ "sin_sub": [[3509.98, 3510.4], [3427.07, 3428.0]],
+ "tiempos": {
+  "3271.99": [3276.2, 3276.66],
+  "3036.6": [3038.9, 3039.4],
+  "3497.93": [3500.35, 3500.55],
+  "3287.15": [3287.15, 3287.95]
+ },
+ "_camino": "[segundo, centro x, centro y, zoom] en 1920x1080",
+ "camino": [
+  [3038.6, 960, 540, 1],
+  [3039.6, 960, 560, 1.35],
+  [3041.3, 960, 540, 1.35],
+  [3041.7, 960, 540, 1],
+  [3140.9, 980, 560, 1],
+  [3141.4, 980, 580, 1.3],
+  [3142.5, 980, 580, 1.3],
+  [3143.1, 980, 560, 1],
+  [3275.8, 960, 540, 1],
+  [3276.4, 990, 560, 1.3],
+  [3277.9, 990, 560, 1.3],
+  [3278.5, 960, 540, 1],
+  [3279.4, 960, 540, 1],
+  [3279.9, 960, 540, 1.28],
+  [3280.8, 960, 540, 1.28],
+  [3281.4, 960, 540, 1],
+  [3423.9, 960, 540, 1],
+  [3424.4, 960, 560, 1.3],
+  [3425.6, 960, 560, 1.3],
+  [3426.1, 960, 540, 1]
+ ],
+ "lenta": [
+  [3039.2, 0],
+  [3040.3, 0.55],
+  [3041.4, 0]
+ ],
+ "camara": [
+  [3043.0, 1],
+  [3043.4, 1.25],
+  [3045.3, 1.25],
+  [3045.7, 1],
+  [3050.3, 1],
+  [3050.7, 1.35],
+  [3052.2, 1.4],
+  [3053.8, 1],
+  [3281.9, 1],
+  [3282.3, 1.35],
+  [3286.3, 1.45],
+  [3288.1, 1],
+  [3509.6, 1],
+  [3510.0, 1.75],
+  [3516.0, 1.95],
+  [3516.3, 1]
+ ],
+ "acerca": [
+  [3510.0, 1],
+  [3516.0, 1.45],
+  [3516.3, 1]
+ ],
+ "oro": [3050.3, 3053.8],
+ "frio": [3113.4, 3119.2],
+ "memes": [
+  {
+   "s": 3281.1,
+   "dur": 1.0,
+   "img": "03_burro_shrek.mp4",
+   "ss": 1.0,
+   "crop": "560:560:200:108",
+   "w": 500
+  },
+  {
+   "s": 3516.25,
+   "dur": 1.0,
+   "img": "04_kurt_angle.mp4",
+   "ss": 0.6,
+   "w": 600
+  }
+ ],
+ "musica": {
+  "intro": 3064.2,
+  "3025.2": 3025.2,
+  "3113.4": 3113.4
+ },
+ "db": {
+  "leonidas": 2,
+  "juego": -8,
+  "musica": -14,
+  "musica_intro": -12,
+  "baja_con_leonidas": -6
+ }
+}

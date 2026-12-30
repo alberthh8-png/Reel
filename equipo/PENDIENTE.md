@@ -20,7 +20,7 @@ Al terminar algo, se borra de aquí. El detalle antiguo está en `equipo/archivo
     - Intro del largo: mientras Leónidas presenta, imágenes de los clips de fondo, "pero solo las imágenes" (sin su sonido). El 28 sirve ahí.
     - El 13 y el 24 comparten 17 s: publicarlos separados.
     - 19 configs corregidas tras el `critico`; falta renderizar (los 7, 8 y 29 de `entrega_clips_vod29/` son los viejos). `bash run.sh 07` en `scratchpad/vod29/clips`, de uno en uno. Los otros 16, preparados sin renderizar: `configs/vod29/preparar_clips.py` y `montar.py`, con `--trabajo` = `scratchpad/vod29/clips` (~4 min por clip). El 19 y el 20 son de carreras distintas; en la del 20 termina 5.º.
-    - Muestra de 2 min del largo: en marcha.
+    - **Muestra del largo enviada (30 dic), esperando a Albert:** `C:/Albert/Grabaciones/bocetos/muestra_directo29_v1.mp4` (1:54, md5 ef6cd39b…; scripts en `configs/vod29/largo/`). Preguntarle por los subtítulos cian de Leónidas y dos frases dudosas (0:47 y 1:35). Con su sí, el largo entero con `guion.json`.
   - Pasos: transcripción y `tendencias` (memes) → `buscador` → `critico` → **PARADA 1: elige Albert viendo los trozos en vídeo**.
 
 ## Esperando a Albert

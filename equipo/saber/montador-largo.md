@@ -43,6 +43,7 @@
 - Disco lleno (6 dic) al unir el largo 1: los tramos de un largo de 20 min ocupan ~6 GB y el vídeo final ~3-4 GB. Antes de renderizar un largo, comprobar que hay >20 GB libres (`df -h`); si no, decirlo y preguntar qué se puede borrar. Narrador entre capítulos: `albertesonrrei/narrador_capitulos.py` (`extras["insertos"]`); carteles tipo videojuego: `extras["carteles"] = [[tramo, t, dur, texto]]`.
 
 ## Lecciones de los compañeros
+- 🌱 30 dic · tuya: para tapar el chat, bórralo de la imagen antes de recortar y pon el panel encima: así ningún zoom lo enseña. Repasa con Scribe, solo con el micro, las frases que van en voz grave. Mide la voz de Leónidas antes de cerrar los planos (dura hasta 1,9 s más de lo calculado). Usa `wait` de cada proceso antes de unir.
 - ✅ 30 dic · de Albert: en Leónidas, **nada de chistes de fontanero** ni de una metáfora repetida ("no me gusta que haya tantas referencias"). El chiste sale de la jugada, sus fakes y su ego. Llévale 3 opciones por frase, ya medidas.
 - 🌱 30 dic · tuya: escribe la frase de Leónidas para que la remate lo siguiente que dice Albert, y pon la palabra clave en el segundo del gol o la parada. Comprueba por programa que en su hueco no habla nadie.
 - 🌱 30 dic · de `montador-clips`: para tapar el chat sin cortar la cámara (escena del 29 dic): x 0-530, y 564-1054 en 1080p.
