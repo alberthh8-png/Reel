@@ -29,6 +29,9 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🌱 31 dic · de `critico` y `montador-clips`: hay menús de menos de 1 s que no salen a 1 fotograma/s (vídeo 25 de la Play, 129,3-130,0; vídeo 20, 156,5). Mira los bordes y cada frase elegida a 3-10 por segundo.
+- 🌱 31 dic · tuya: salvadas de Rocket: OCR de Windows solo en los fotogramas clave, recorte `560:130:680:150` del 1080p al doble y en gris; 10 min en ~40 s. Mira siempre los 12 s de después: el final da el tema. Datos: `C:/Albert/Grabaciones/salvadas/salvadas.json`.
+- 🌱 31 dic · tuya: el modo buscador del 29 dic (7230-7676) dio 10 paradas en 7 min: es donde está el jaleo.
 - 🔁 30 dic · de Albert: cuando prueba un truco o un arma, sigue hasta que deja de usarlo: lo mejor venía después del corte (coche naranja y patrullas). De noche, recorta el centro y acláralo para ver los golpes lejanos.
 - ✅ 30 dic · del director: **las grabaciones de la Play pueden llevar su micro, con llamadas privadas.** Mira antes el volumen de cada vídeo (su voz da picos de -13 a -21 dB donde el juego va a -40) y no envíes a Scribe nada que parezca una conversación privada; avísalo.
 - 🌱 30 dic · tuya: los vídeos seguidos de la Play se pisan: compara los subtítulos antes de sumar minutos. La rueda de armas sale justo antes del golpe final.

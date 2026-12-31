@@ -57,6 +57,8 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 31 dic · tuya: **clips de la Play con título y subtítulos con emoji: `configs/play31/montar.py`** (uso en la cabecera). Ventana y=60-880 del 1080p: deja fuera los subtítulos pequeños (y≈885-955) y el minimapa.
+- 🌱 31 dic · tuya: el texto español se lee del propio juego (tira de la franja de abajo, 5 fotogramas/s) y Scribe solo pone los tiempos. Al final, Scribe al vídeo terminado: enseña la sincronía y lo escrito que no se oye.
 - 🌱 31 dic · de `critico`: antes de renderizar, busca voz sin subtítulo: micro por encima de -38 dB más de 0,25 s y sin texto. Había huecos en los tres clips (29b, 26 y 13). Script: `C:/Albert/Grabaciones/trabajo_directo29/critico/revision_31dic/huecos.py`.
 - 🌱 31 dic · de `critico`: no corrijas una palabra solo por gramática (26: «loquita» pasó a «loquito» sin prueba). Si dudas, deja lo que oyó Scribe y pregunta.
 - 🌱 31 dic · de `critico`: antes de poner un meme, mira que lo que comenta esté en pantalla en ese segundo (26: el gato sale en 2,7 y el Herbie vuelve en 4,0).

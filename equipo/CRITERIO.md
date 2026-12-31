@@ -32,10 +32,20 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | Para el largo de GTA: mezcla de muertes, choques, NPC y "Lucía tranquila vs Jason loco" | Variedad y contraste; el tigre, fuera también del largo |
 | 29 dic | Short del final de GTA 6 (B): cinemática triste, su título, música propia de piano y violín, filtro oscuro | "Me gusta mucho" |
 | 30 dic | Largo de acción de GTA 6: muestra de 2 min (zooms, cámara lenta en el golpe, subtítulos con emoji) y momentos nº 1-32 menos 19 y 22 | "Me gusta". Para elegir: "Solo cuando juego yo" y "Uso los recomendados y dejo fuera las escenas de la historia". Las cinemáticas, fuera de este largo |
+| 31 dic | Play, 1, el coche que lo secuestra | Sí: "me gusta y con subtitulos traducidos con emojis" |
+| 31 dic | Play, 3, su mejor amigo era policía (cinemática) | Sí: "esta bien rollo cuando por fin tienes un buen amigo en GTA 6" |
+| 31 dic | Play, 4, el pasajero que le tiende una trampa | Sí: "me gusta rollo «Creo que no le gusto mucho secuestrarme?»" |
+| 31 dic | Play, 5, el chimpancé que baila | Sí: "me encanta rollo «No se a que programador le toco hacer esta escena XD»" |
+| 31 dic | Play, 6, el del cajero y el atraco | Sí: "me gusta". Sin motivo |
+| 31 dic | Play, 7 (puro), 8 (muerte y revancha), 9 (pelea en el Conch King), 10 (puente), 11 (gigantón) y 13 (la de la calle) | Sí: "me encantan haz una recopilacion rollo «El Jeison despues de pasarte el juego» si hay para varios haz una mini serie con los que puedas hacer" |
+| 31 dic | Play, 12, encerrados en Megamundo | Sí, con cambios: "qita las partes que salgo yo en el audio y de titulo pon «colandome en el edificio megamundo»" |
+| 31 dic | Play, 14, la avioneta sin gasolina | Sí: "me gusta con un meme antes de explotar" |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
 |---|---|---|
+| 31 dic | Play, 2, el otro final de la historia (cinemática) | Suelto no; como material sí: "lo usaria para hacer edits o memes con otros clips" |
+| 31 dic | Play, 15, salvada y gol en contra (Rocket) | Suelto no: "mejor haz recopilaciones de salvadas" |
 | 30 dic | Clip 29 de GTA montado (la señora que no vuela y las balas que empujan), aunque en bruto le gustaba mucho | "Busca otro momento en el que tenga las balas esas que empujan. Creo que más adelante hay un mejor momento": lo había, justo tras el corte |
 | 30 dic | Del directo del 29 dic: 2, 3, 4, 5, 9, 10, 14, 15, 25 y 28 | Sin motivo. **De los 12 recomendados, 6 no y 4 solo "no están mal"; de los 11 en duda eligió 9, y de los 6 de "quitar", 4** (el 29, el que más). El crítico volvió a fallar el orden: enseñarle siempre los tres montones |
 | 30 dic | Largo de acción de GTA 6, borrador v2 (36 momentos sueltos, 7:18) | "No me gusta mucho": los momentos son "demasiado parecidos a los clips que hemos sacado", el buscador "a lo mejor se está dejando algo" y se han cortado músicas. Comprobado: 91 de 438 s ya estaban en cortos |
@@ -54,6 +64,12 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 29 dic | "Calma, coño" con una salvada de un solo susto | "Es muy simple, es salvado, básicamente". Quiere jaleo, no un toque y fuera |
 
 ## Lo que se repite
+- **Lo que cambian las respuestas del 31 dic (15 momentos de la Play: 13 sí; el 2 y el 15, solo como material):**
+  - **Peleas, cinemáticas y avionetas no están vetadas.** Los "no" del 28 y 29 dic fueron a esos vídeos concretos. No se descarta nada por ser de un tipo que ya tiró una vez: se le enseña.
+  - **Lo pide con una idea encima** (pista): a casi todos les puso un título con situación reconocible o los juntó bajo una idea. Las peleas las quiere juntas, en miniserie. Al enseñarle un momento, llevar pensada la situación que cuenta.
+  - **Salvadas de Rocket: en recopilación,** no sueltas (31 dic; ya el 29 dic una salvada sola era "muy simple").
+  - **Subtítulos traducidos con emojis:** los pidió para el 1 (grabación de GTA). Va con los del 29 y 30 dic; el "sin emojis" del 17 y 20 dic sigue para títulos y textos sueltos.
+  - **En el 12, sin su voz.**
 - **Volumen de la música (30 dic):** en los directos se oía "muy alta". Se queda, pero más baja que su voz y que el juego.
 - **Memes (30 dic):** en los vídeos del directo quiere imágenes de memes muy virales y sonidos de meme en el momento justo, para lo traumático y para lo gracioso. **Eligió (carpeta `C:/Albert/Grabaciones/memes`):** solo imagen, 1 Mr. Increíble, 2 Willem Dafoe y 4 Kurt Angle; 3 burro de Shrek, sobre todo la imagen ("puede venir muy bien para los fakes") y su sonido de vez en cuando; 5 gato "huh?", imagen y sonido, sobre todo por separado; 6 La que se avecina y 9 WASTED, imagen y sonido juntos; 7 Tano Pasman, solo el sonido; 11 vine boom y 12 FAHHH, sí. **No:** 10 Risitas ("no me gusta nada"), 13 Among Us y 14 tubo metálico. 8 gato llorando, sí, con imagen y sonido por separado. Los títulos y textos sueltos siguen fuera.
 - **Orden (30 dic):** en el largo, los tramos de una misma historia van **seguidos, en cadena, y siguiendo la cronología de la grabación**. La v2 estaba "muy desordenado todo": choques del mismo coche negro repartidos por el vídeo.

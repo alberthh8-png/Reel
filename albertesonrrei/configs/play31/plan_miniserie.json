@@ -1,0 +1,1487 @@
+{
+ "serie": "El Jeison despues de pasarte el juego",
+ "tipo": "grabación normal (solo juego, sin cámara ni voz de Albert)",
+ "hecho": "31 dic 2026, critico. Falta el sí de Albert al plan.",
+ "material": "C:/Albert/Grabaciones/ps_app (solo lectura)",
+ "memes": "C:/Albert/Grabaciones/memes/bajado",
+ "normas": [
+  "Título solo en la publicación, no dentro del vídeo.",
+  "Segundos del archivo original; atención en 1280x720.",
+  "sale_en y duracion_aprox ya cuentan la cámara lenta al 50 % y el meme.",
+  "Los subtítulos son los que pone el juego en español, algunos acortados. Quitar o tapar el del juego para que no salga doble.",
+  "Precisión de los segundos: ±0,2 s. No se ha oído el audio: ajustar cada corte a la onda para no partir palabras.",
+  "Sonido original del juego en todo. Un meme por episodio y no se repite.",
+  "Los botones APACIGUAR/PROVOCAR salen abajo a la derecha (x > 1130): quedan fuera con el recorte vertical, salvo en el trozo 8 del episodio 2."
+ ],
+ "episodios": [
+  {
+   "parte": 1,
+   "titulo": "El Jeison despues de pasarte el juego - Parte 1",
+   "duracion_aprox": 58.1,
+   "idea": "Tira a dos por el puente, se ríe de un gigantón y acaba fumándose un puro en el local que ha destrozado.",
+   "por_que_engancha": "A los 2 segundos ya vuela uno por la barandilla. Cada escena sube (golpes, broma y pelea, tiros) y termina en calma total.",
+   "remate": "Jason fumando y mirando a cámara, con la mujer aún con las manos en alto detrás.",
+   "trozos": [
+    {
+     "orden": 1,
+     "momento": 10,
+     "video": 17,
+     "archivo": "1a2c8c9ce1a30.mp4",
+     "inicio": 20.7,
+     "fin": 25.3,
+     "sale_en": 0,
+     "que_se_ve": "Agarra al primero y lo lanza por la barandilla; plano desde arriba de la caída",
+     "atencion": [
+      {
+       "segundo": 20.7,
+       "x": 640,
+       "y": 330
+      },
+      {
+       "segundo": 22.9,
+       "x": 830,
+       "y": 360
+      },
+      {
+       "segundo": 24.2,
+       "x": 600,
+       "y": 400
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "zoom",
+       "segundo": 22.4,
+       "en": "el que cae"
+      },
+      {
+       "tipo": "camara_lenta",
+       "desde": 22.7,
+       "hasta": 23.3,
+       "velocidad": 0.5,
+       "en": "pasa por encima de la barandilla"
+      }
+     ],
+     "nota": "Fotograma 0: los dos de pie, ya peleando. Sin frases."
+    },
+    {
+     "orden": 2,
+     "momento": 10,
+     "video": 17,
+     "archivo": "1a2c8c9ce1a30.mp4",
+     "inicio": 29.7,
+     "fin": 31.3,
+     "sale_en": 5.2,
+     "que_se_ve": "Tumba al segundo de un golpe",
+     "atencion": [
+      {
+       "segundo": 29.7,
+       "x": 590,
+       "y": 350
+      },
+      {
+       "segundo": 31.2,
+       "x": 500,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "orden": 3,
+     "momento": 10,
+     "video": 17,
+     "archivo": "1a2c8c9ce1a30.mp4",
+     "inicio": 45.2,
+     "fin": 53.2,
+     "sale_en": 6.8,
+     "que_se_ve": "Se lo carga al hombro, camina con él y lo tira también",
+     "atencion": [
+      {
+       "segundo": 45.2,
+       "x": 500,
+       "y": 540
+      },
+      {
+       "segundo": 46.5,
+       "x": 560,
+       "y": 330
+      },
+      {
+       "segundo": 51.3,
+       "x": 590,
+       "y": 260
+      },
+      {
+       "segundo": 52.3,
+       "x": 590,
+       "y": 420
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "camara_lenta",
+       "desde": 51.0,
+       "hasta": 51.5,
+       "velocidad": 0.5,
+       "en": "lo lanza"
+      }
+     ],
+     "nota": "Si se hace largo, quitar 47,3-49,6."
+    },
+    {
+     "orden": 4,
+     "momento": 11,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 17.9,
+     "fin": 20.4,
+     "sale_en": 15.3,
+     "que_se_ve": "Jason de espaldas; el gigantón, a oscuras en la puerta",
+     "atencion": [
+      {
+       "segundo": 17.9,
+       "x": 580,
+       "y": 320
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 18.0,
+       "hasta": 20.2,
+       "texto": "Seguro que tú estabas en el equipo de baloncesto, ¿eh?",
+       "emoji": "🏀",
+       "grande": true
+      }
+     ]
+    },
+    {
+     "orden": 5,
+     "momento": 11,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 25.8,
+     "fin": 32.5,
+     "sale_en": 17.8,
+     "que_se_ve": "Sigue riéndose de él",
+     "atencion": [
+      {
+       "segundo": 25.8,
+       "x": 580,
+       "y": 320
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "zoom",
+       "segundo": 26.0,
+       "en": "Jason y la puerta, para romper el plano quieto"
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 26.0,
+       "hasta": 28.0,
+       "texto": "¿Qué c•ño te daba de comer tu madre?",
+       "emoji": "🍼",
+       "grande": true
+      },
+      {
+       "desde": 28.4,
+       "hasta": 31.0,
+       "texto": "Eso casi ha tenido gracia, ¿eh? ¡Casi, casi!",
+       "emoji": "😐",
+       "grande": false
+      },
+      {
+       "desde": 31.2,
+       "hasta": 32.4,
+       "texto": "¿Y no vas a hacer nada, eh?",
+       "emoji": "🥱",
+       "grande": false
+      }
+     ],
+     "nota": "Primera broma y esta frase son de Jason; «casi ha tenido gracia», del otro."
+    },
+    {
+     "orden": 6,
+     "momento": 11,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 37.0,
+     "fin": 46.8,
+     "sale_en": 25.5,
+     "que_se_ve": "Sale el gigantón, le amenaza y empiezan los golpes",
+     "atencion": [
+      {
+       "segundo": 37.0,
+       "x": 700,
+       "y": 300
+      },
+      {
+       "segundo": 41.5,
+       "x": 620,
+       "y": 320
+      },
+      {
+       "segundo": 44.5,
+       "x": 560,
+       "y": 380
+      },
+      {
+       "segundo": 46.7,
+       "x": 590,
+       "y": 380
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "zoom",
+       "segundo": 42.0,
+       "en": "el primer golpe"
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 37.2,
+       "hasta": 38.6,
+       "texto": "Qué falta de respeto…",
+       "emoji": "😤",
+       "grande": false
+      },
+      {
+       "desde": 39.6,
+       "hasta": 42.8,
+       "texto": "¡Voy a acabar contigo! ¡Vas a terminar en el hospital!",
+       "emoji": "🏥",
+       "grande": true
+      }
+     ],
+     "nota": "En 42,8-43,8 hay otra frase encima («¿Qué sabes hacer, idiota?»): no poner las dos."
+    },
+    {
+     "orden": 7,
+     "momento": 11,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 51.7,
+     "fin": 53.9,
+     "sale_en": 35.3,
+     "que_se_ve": "Intercambio de golpes",
+     "atencion": [
+      {
+       "segundo": 51.7,
+       "x": 640,
+       "y": 380
+      }
+     ]
+    },
+    {
+     "orden": 8,
+     "momento": 11,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 56.0,
+     "fin": 58.2,
+     "sale_en": 37.5,
+     "que_se_ve": "Lo dobla y lo tira al suelo",
+     "atencion": [
+      {
+       "segundo": 56.0,
+       "x": 650,
+       "y": 400
+      },
+      {
+       "segundo": 58.0,
+       "x": 720,
+       "y": 430
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "camara_lenta",
+       "desde": 56.8,
+       "hasta": 57.2,
+       "velocidad": 0.5,
+       "en": "el golpe que lo dobla"
+      }
+     ]
+    },
+    {
+     "orden": 9,
+     "momento": 11,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 65.0,
+     "fin": 66.8,
+     "sale_en": 40.1,
+     "que_se_ve": "El grande tirado; Jason se levanta",
+     "atencion": [
+      {
+       "segundo": 65.0,
+       "x": 680,
+       "y": 480
+      }
+     ],
+     "nota": "Cortar en 66,8, antes de que se vaya andando."
+    },
+    {
+     "orden": 10,
+     "momento": 7,
+     "video": 25,
+     "archivo": "1a2c8ce48728.mp4",
+     "inicio": 86.5,
+     "fin": 88.7,
+     "sale_en": 41.9,
+     "que_se_ve": "Entra apuntando; uno con las manos en alto",
+     "atencion": [
+      {
+       "segundo": 86.5,
+       "x": 600,
+       "y": 350
+      },
+      {
+       "segundo": 87.4,
+       "x": 580,
+       "y": 360
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 86.5,
+       "hasta": 87.6,
+       "texto": "¡Tengo papeles! ¡Tengo papeles!",
+       "emoji": "📄",
+       "grande": true
+      }
+     ],
+     "nota": "Antes de 86,45 aún se ve borroso por el menú. La cámara lenta morada ya es del juego: no añadir otra."
+    },
+    {
+     "orden": 11,
+     "momento": 7,
+     "video": 25,
+     "archivo": "1a2c8ce48728.mp4",
+     "inicio": 90.8,
+     "fin": 92.0,
+     "sale_en": 44.1,
+     "que_se_ve": "Cae el segundo",
+     "atencion": [
+      {
+       "segundo": 90.8,
+       "x": 640,
+       "y": 400
+      }
+     ]
+    },
+    {
+     "orden": 12,
+     "momento": 7,
+     "video": 25,
+     "archivo": "1a2c8ce48728.mp4",
+     "inicio": 131.5,
+     "fin": 135.5,
+     "sale_en": 45.3,
+     "que_se_ve": "Va al sillón y se sienta",
+     "atencion": [
+      {
+       "segundo": 131.5,
+       "x": 540,
+       "y": 380
+      },
+      {
+       "segundo": 134.0,
+       "x": 480,
+       "y": 380
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 128.3,
+       "hasta": 129.5,
+       "texto": "Estoy hasta el mismísimo c•ño de gilipolleces…",
+       "emoji": "😮‍💨",
+       "grande": true
+      }
+     ],
+     "nota": "Truco: poner aquí el SONIDO de 128,1-131,0 (la frase) sobre esta imagen. No usar la imagen de 129,3-130,0: sale un menú que no estaba avisado."
+    },
+    {
+     "orden": 13,
+     "momento": 7,
+     "video": 25,
+     "archivo": "1a2c8ce48728.mp4",
+     "inicio": 147.7,
+     "fin": 154.3,
+     "sale_en": 49.3,
+     "que_se_ve": "Fuma tranquilo; detrás, la mujer con las manos en alto",
+     "atencion": [
+      {
+       "segundo": 147.7,
+       "x": 600,
+       "y": 420
+      },
+      {
+       "segundo": 149.5,
+       "x": 330,
+       "y": 300
+      },
+      {
+       "segundo": 151.8,
+       "x": 750,
+       "y": 350
+      },
+      {
+       "segundo": 153.8,
+       "x": 330,
+       "y": 320
+      }
+     ],
+     "nota": "El chiste está en ver a los DOS: Jason en x 190-450 y ella en x 700-800. Pasear el encuadre de él a ella y volver, o abrir el plano. Un recorte fijo se lo carga."
+    },
+    {
+     "orden": 14,
+     "momento": 7,
+     "video": 25,
+     "archivo": "1a2c8ce48728.mp4",
+     "inicio": 156.3,
+     "fin": 158.5,
+     "sale_en": 55.9,
+     "que_se_ve": "Primer plano con el puro, mirando al frente",
+     "atencion": [
+      {
+       "segundo": 156.3,
+       "x": 530,
+       "y": 380
+      },
+      {
+       "segundo": 158.0,
+       "x": 560,
+       "y": 340
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "zoom",
+       "segundo": 157.0,
+       "en": "la cara"
+      }
+     ],
+     "nota": "Último fotograma: calada mirando a cámara. Sin efecto después."
+    }
+   ],
+   "meme": {
+    "archivo": "04_kurt_angle.mp4",
+    "cual": "4 Kurt Angle, solo imagen",
+    "tras_trozo": 5,
+    "duracion": 1.0,
+    "por_que": "Silencio incómodo tras «¡Casi, casi!» y «¿no vas a hacer nada?»; además tapa el salto hasta que sale el gigantón.",
+    "sale_en": 24.5
+   },
+   "dudas": [
+    "Puede llegar a 60 s; lo primero que sobra es 47,3-49,6 del puente.",
+    "En TikTok, disparar a gente con las manos en alto es lo más duro del episodio."
+   ]
+  },
+  {
+   "parte": 2,
+   "titulo": "El Jeison despues de pasarte el juego - Parte 2",
+   "duracion_aprox": 52.4,
+   "idea": "Se mete con un grupo de noche, lo matan, reaparece de día y se mete con otro.",
+   "por_que_engancha": "Es una historia: chulería, muerte y revancha. Se espera a ver si aprende, y no aprende.",
+   "remate": "Los tres en el suelo mientras alguien grita que la violencia no es la respuesta.",
+   "trozos": [
+    {
+     "orden": 1,
+     "momento": 8,
+     "video": 28,
+     "archivo": "1a2c8d0136275.mp4",
+     "inicio": 128.7,
+     "fin": 131.2,
+     "sale_en": 0,
+     "que_se_ve": "Jason de espaldas ante el grupo",
+     "atencion": [
+      {
+       "segundo": 128.7,
+       "x": 600,
+       "y": 340
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "zoom",
+       "segundo": 128.8,
+       "en": "cerrar poco a poco sobre él y el grupo"
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 128.8,
+       "hasta": 131.0,
+       "texto": "Camina, gilipollas. Venga.",
+       "emoji": "😠",
+       "grande": true
+      }
+     ],
+     "nota": "Escena muy oscura: subir la luz sin que se ponga rojiza."
+    },
+    {
+     "orden": 2,
+     "momento": 8,
+     "video": 28,
+     "archivo": "1a2c8d0136275.mp4",
+     "inicio": 132.2,
+     "fin": 135.2,
+     "sale_en": 2.5,
+     "que_se_ve": "Contesta sin moverse",
+     "atencion": [
+      {
+       "segundo": 132.2,
+       "x": 600,
+       "y": 340
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 132.4,
+       "hasta": 133.8,
+       "texto": "Pues no sé, me lo paso bien.",
+       "emoji": "🤷",
+       "grande": true
+      },
+      {
+       "desde": 134.0,
+       "hasta": 135.0,
+       "texto": "Se te acaba el tiempo.",
+       "emoji": "⏳",
+       "grande": false
+      }
+     ]
+    },
+    {
+     "orden": 3,
+     "momento": 8,
+     "video": 28,
+     "archivo": "1a2c8d0136275.mp4",
+     "inicio": 136.4,
+     "fin": 144.6,
+     "sale_en": 5.5,
+     "que_se_ve": "Se le encara una, la tumba y piden refuerzos",
+     "atencion": [
+      {
+       "segundo": 136.4,
+       "x": 600,
+       "y": 380
+      },
+      {
+       "segundo": 140.5,
+       "x": 640,
+       "y": 380
+      },
+      {
+       "segundo": 141.6,
+       "x": 660,
+       "y": 380
+      },
+      {
+       "segundo": 144.4,
+       "x": 600,
+       "y": 480
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "camara_lenta",
+       "desde": 141.4,
+       "hasta": 141.9,
+       "velocidad": 0.5,
+       "en": "el golpe que la tumba"
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 137.0,
+       "hasta": 139.2,
+       "texto": "¿Crees que me gusta este vertedero? ¿Ahora qué?",
+       "emoji": "🗑️",
+       "grande": false
+      },
+      {
+       "desde": 143.4,
+       "hasta": 144.4,
+       "texto": "Necesito ayuda ya.",
+       "emoji": "📞",
+       "grande": true
+      }
+     ]
+    },
+    {
+     "orden": 4,
+     "momento": 8,
+     "video": 28,
+     "archivo": "1a2c8d0136275.mp4",
+     "inicio": 151.8,
+     "fin": 154.0,
+     "sale_en": 14.2,
+     "que_se_ve": "Ya son varios contra él",
+     "atencion": [
+      {
+       "segundo": 151.8,
+       "x": 640,
+       "y": 400
+      },
+      {
+       "segundo": 153.0,
+       "x": 600,
+       "y": 430
+      }
+     ]
+    },
+    {
+     "orden": 5,
+     "momento": 8,
+     "video": 28,
+     "archivo": "1a2c8d0136275.mp4",
+     "inicio": 159.1,
+     "fin": 161.5,
+     "sale_en": 16.4,
+     "que_se_ve": "Sigue peleando rodeado",
+     "atencion": [
+      {
+       "segundo": 159.1,
+       "x": 620,
+       "y": 420
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 159.2,
+       "hasta": 161.4,
+       "texto": "Te voy a matar, joder.",
+       "emoji": "💀",
+       "grande": false
+      }
+     ]
+    },
+    {
+     "orden": 6,
+     "momento": 8,
+     "video": 28,
+     "archivo": "1a2c8d0136275.mp4",
+     "inicio": 167.3,
+     "fin": 171.8,
+     "sale_en": 18.8,
+     "que_se_ve": "Lo rematan; pantalla roja y luego gris",
+     "atencion": [
+      {
+       "segundo": 167.3,
+       "x": 680,
+       "y": 400
+      },
+      {
+       "segundo": 169.6,
+       "x": 780,
+       "y": 400
+      },
+      {
+       "segundo": 170.8,
+       "x": 800,
+       "y": 360
+      }
+     ],
+     "nota": "Cortar en 171,8. La cámara lenta de la muerte ya es del juego."
+    },
+    {
+     "orden": 7,
+     "momento": 8,
+     "video": 29,
+     "archivo": "1a2c8d0a9e024.mp4",
+     "inicio": 56.7,
+     "fin": 58.0,
+     "sale_en": 24.8,
+     "que_se_ve": "Reaparece de día, como nuevo",
+     "atencion": [
+      {
+       "segundo": 56.7,
+       "x": 430,
+       "y": 300
+      }
+     ],
+     "nota": "Antes de 56,7 la imagen está en blanco. La cabeza queda pegada arriba: así viene."
+    },
+    {
+     "orden": 8,
+     "momento": 8,
+     "video": 29,
+     "archivo": "1a2c8d0a9e024.mp4",
+     "inicio": 106.3,
+     "fin": 108.2,
+     "sale_en": 26.1,
+     "que_se_ve": "Otro grupo le da el alto",
+     "atencion": [
+      {
+       "segundo": 106.3,
+       "x": 1077,
+       "y": 380
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 106.4,
+       "hasta": 108.0,
+       "texto": "¿Tú sabes dónde te has metido?",
+       "emoji": "📍",
+       "grande": true
+      }
+     ],
+     "nota": "El que habla está a la derecha del todo: encuadrarle a él."
+    },
+    {
+     "orden": 9,
+     "momento": 8,
+     "video": 29,
+     "archivo": "1a2c8d0a9e024.mp4",
+     "inicio": 111.6,
+     "fin": 113.5,
+     "sale_en": 28.0,
+     "que_se_ve": "Se planta delante de los tres",
+     "atencion": [
+      {
+       "segundo": 111.6,
+       "x": 600,
+       "y": 350
+      },
+      {
+       "segundo": 113.2,
+       "x": 760,
+       "y": 370
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 111.7,
+       "hasta": 112.7,
+       "texto": "Esto no es Ocean Beach. Aquí estamos en el barrio.",
+       "emoji": "🏘️",
+       "grande": false
+      }
+     ],
+     "nota": "La frase se corta porque Albert contesta antes: escuchar el borde."
+    },
+    {
+     "orden": 10,
+     "momento": 8,
+     "video": 29,
+     "archivo": "1a2c8d0a9e024.mp4",
+     "inicio": 117.3,
+     "fin": 125.9,
+     "sale_en": 29.9,
+     "que_se_ve": "Insultos y primer golpe contra el coche",
+     "atencion": [
+      {
+       "segundo": 117.3,
+       "x": 640,
+       "y": 380
+      },
+      {
+       "segundo": 122.5,
+       "x": 640,
+       "y": 380
+      },
+      {
+       "segundo": 123.4,
+       "x": 580,
+       "y": 400
+      },
+      {
+       "segundo": 124.3,
+       "x": 680,
+       "y": 400
+      },
+      {
+       "segundo": 125.6,
+       "x": 620,
+       "y": 400
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "camara_lenta",
+       "desde": 123.1,
+       "hasta": 123.6,
+       "velocidad": 0.5,
+       "en": "lo estampa contra el coche"
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 117.4,
+       "hasta": 119.0,
+       "texto": "Tú lo has querido, caramierda.",
+       "emoji": "👊",
+       "grande": true
+      },
+      {
+       "desde": 119.6,
+       "hasta": 121.8,
+       "texto": "El jambo este se va a cagar encima.",
+       "emoji": "💩",
+       "grande": true
+      },
+      {
+       "desde": 123.6,
+       "hasta": 125.8,
+       "texto": "¡Para ya, joder!",
+       "emoji": "🛑",
+       "grande": false
+      }
+     ],
+     "nota": "En 120-120,6 hay otra frase a la vez («blandengue…»): dejar solo la del jambo."
+    },
+    {
+     "orden": 11,
+     "momento": 8,
+     "video": 29,
+     "archivo": "1a2c8d0a9e024.mp4",
+     "inicio": 130.9,
+     "fin": 132.0,
+     "sale_en": 39.0,
+     "que_se_ve": "Cae el segundo",
+     "atencion": [
+      {
+       "segundo": 130.9,
+       "x": 560,
+       "y": 380
+      }
+     ]
+    },
+    {
+     "orden": 12,
+     "momento": 8,
+     "video": 29,
+     "archivo": "1a2c8d0a9e024.mp4",
+     "inicio": 134.6,
+     "fin": 136.4,
+     "sale_en": 40.1,
+     "que_se_ve": "Va a por el tercero",
+     "atencion": [
+      {
+       "segundo": 134.6,
+       "x": 720,
+       "y": 380
+      }
+     ]
+    },
+    {
+     "orden": 13,
+     "momento": 8,
+     "video": 29,
+     "archivo": "1a2c8d0a9e024.mp4",
+     "inicio": 144.8,
+     "fin": 148.5,
+     "sale_en": 41.9,
+     "que_se_ve": "Lo tira al otro lado de la valla",
+     "atencion": [
+      {
+       "segundo": 144.8,
+       "x": 680,
+       "y": 340
+      },
+      {
+       "segundo": 146.7,
+       "x": 560,
+       "y": 340
+      },
+      {
+       "segundo": 148.4,
+       "x": 500,
+       "y": 470
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 146.8,
+       "hasta": 148.4,
+       "texto": "¿Todavía quieres seguir?",
+       "emoji": "😏",
+       "grande": true
+      }
+     ],
+     "nota": "No seguir hasta 152: «chupapollas» y apuntar a la nada no suman."
+    },
+    {
+     "orden": 14,
+     "momento": 8,
+     "video": 29,
+     "archivo": "1a2c8d0a9e024.mp4",
+     "inicio": 159.4,
+     "fin": 166.2,
+     "sale_en": 45.6,
+     "que_se_ve": "Los remata en el suelo mientras alguien se lo recrimina",
+     "atencion": [
+      {
+       "segundo": 159.4,
+       "x": 640,
+       "y": 400
+      },
+      {
+       "segundo": 161.4,
+       "x": 560,
+       "y": 420
+      },
+      {
+       "segundo": 163.0,
+       "x": 600,
+       "y": 440
+      },
+      {
+       "segundo": 166.0,
+       "x": 600,
+       "y": 460
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 160.4,
+       "hasta": 166.0,
+       "texto": "¡Por Dios, que la violencia no es la respuesta!",
+       "emoji": "🕊️",
+       "grande": true
+      }
+     ],
+     "nota": "Cortar en 166,2: hay menú en 167-169."
+    }
+   ],
+   "meme": {
+    "archivo": "09_wasted.mp4",
+    "cual": "9 WASTED, imagen y sonido juntos",
+    "tras_trozo": 6,
+    "duracion": 1.5,
+    "por_que": "Sustituye al cartel ELIMINADO del juego (entra en 171,85). Es la bisagra del chiste; sin los dos carteles seguidos.",
+    "sale_en": 23.3
+   },
+   "dudas": [
+    "Al final dispara a dos que ya están en el suelo: es el chiste negro del episodio, pero es lo más delicado para TikTok.",
+    "Si no gusta el remate con tiros, acabar en 148,5 con «¿Todavía quieres seguir?»."
+   ]
+  },
+  {
+   "parte": 3,
+   "titulo": "El Jeison despues de pasarte el juego - Parte 3",
+   "duracion_aprox": 50.3,
+   "idea": "Una mujer respondona lo tumba a golpes y él lo paga con toda la calle.",
+   "por_que_engancha": "Empieza con ella plantándole cara. Que lo tumbe a él es la sorpresa, y de ahí pasa de una a diez personas.",
+   "remate": "El coche dorado arranca entre todos los que ha dejado en el suelo.",
+   "trozos": [
+    {
+     "orden": 1,
+     "momento": 13,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 128.1,
+     "fin": 130.7,
+     "sale_en": 0,
+     "que_se_ve": "Ella se le acerca",
+     "atencion": [
+      {
+       "segundo": 128.1,
+       "x": 590,
+       "y": 310
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 128.2,
+       "hasta": 130.6,
+       "texto": "¡Vuelve a decir eso, venga!",
+       "emoji": "😡",
+       "grande": true
+      }
+     ],
+     "nota": "Encuadre de pecho para arriba en todo el momento 13."
+    },
+    {
+     "orden": 2,
+     "momento": 13,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 136.1,
+     "fin": 139.7,
+     "sale_en": 2.6,
+     "que_se_ve": "Lo amenaza en la cara",
+     "atencion": [
+      {
+       "segundo": 136.1,
+       "x": 600,
+       "y": 300
+      },
+      {
+       "segundo": 139.4,
+       "x": 420,
+       "y": 310
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "zoom",
+       "segundo": 136.2,
+       "en": "las dos caras"
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 136.2,
+       "hasta": 139.6,
+       "texto": "Si quieres ver lo chunga que soy, ya puedes ir preparándote…",
+       "emoji": "😤",
+       "grande": false
+      }
+     ]
+    },
+    {
+     "orden": 3,
+     "momento": 13,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 140.5,
+     "fin": 142.8,
+     "sale_en": 6.2,
+     "que_se_ve": "Sigue la bronca",
+     "atencion": [
+      {
+       "segundo": 140.5,
+       "x": 430,
+       "y": 300
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 140.6,
+       "hasta": 142.8,
+       "texto": "¿Pero tú quién c•ño te crees?",
+       "emoji": "🤨",
+       "grande": true
+      }
+     ],
+     "nota": "Cortar en 142,8. Lo que dice en 143,6-145,6 suena a otra cosa: fuera."
+    },
+    {
+     "orden": 4,
+     "momento": 13,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 147.0,
+     "fin": 150.0,
+     "sale_en": 8.5,
+     "que_se_ve": "Jason se harta y empiezan los golpes",
+     "atencion": [
+      {
+       "segundo": 147.0,
+       "x": 620,
+       "y": 290
+      },
+      {
+       "segundo": 148.5,
+       "x": 560,
+       "y": 280
+      },
+      {
+       "segundo": 149.6,
+       "x": 600,
+       "y": 290
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 147.0,
+       "hasta": 148.2,
+       "texto": "¡A la mierda con esto!",
+       "emoji": "💢",
+       "grande": false
+      }
+     ],
+     "nota": "En 148-149 ella se dobla de espaldas: encuadre alto, centrado en Jason."
+    },
+    {
+     "orden": 5,
+     "momento": 13,
+     "video": 30,
+     "archivo": "1a2c8d26ce937.mp4",
+     "inicio": 160.3,
+     "fin": 166.4,
+     "sale_en": 11.5,
+     "que_se_ve": "Ella le pega y lo deja de rodillas",
+     "atencion": [
+      {
+       "segundo": 160.3,
+       "x": 640,
+       "y": 310
+      },
+      {
+       "segundo": 163.0,
+       "x": 600,
+       "y": 350
+      },
+      {
+       "segundo": 164.5,
+       "x": 440,
+       "y": 440
+      },
+      {
+       "segundo": 166.3,
+       "x": 560,
+       "y": 370
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "camara_lenta",
+       "desde": 162.9,
+       "hasta": 163.4,
+       "velocidad": 0.5,
+       "en": "el golpe que lo tumba"
+      },
+      {
+       "tipo": "zoom",
+       "segundo": 164.0,
+       "en": "Jason en el suelo"
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 163.6,
+       "hasta": 166.4,
+       "texto": "Uy, ni hablar… Vámonos. ¡Deprisa!",
+       "emoji": "🏃",
+       "grande": false
+      }
+     ],
+     "nota": "Al caer él, seguirle a él y no a ella. No usar de 171 en adelante, con ella en el suelo."
+    },
+    {
+     "orden": 6,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 97.8,
+     "fin": 99.5,
+     "sale_en": 19.1,
+     "que_se_ve": "Llega cabreado al Conch King",
+     "atencion": [
+      {
+       "segundo": 97.8,
+       "x": 620,
+       "y": 340
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 98.0,
+       "hasta": 99.4,
+       "texto": "Ey, qué asco dais.",
+       "emoji": "🤮",
+       "grande": true
+      }
+     ]
+    },
+    {
+     "orden": 7,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 100.5,
+     "fin": 103.3,
+     "sale_en": 20.8,
+     "que_se_ve": "El grupo se le encara",
+     "atencion": [
+      {
+       "segundo": 100.5,
+       "x": 480,
+       "y": 350
+      },
+      {
+       "segundo": 102.5,
+       "x": 600,
+       "y": 370
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 100.6,
+       "hasta": 103.2,
+       "texto": "¿Cómo dices? ¿No vas a retirarlo?",
+       "emoji": "😳",
+       "grande": false
+      }
+     ]
+    },
+    {
+     "orden": 8,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 104.8,
+     "fin": 107.1,
+     "sale_en": 23.6,
+     "que_se_ve": "Les contesta",
+     "atencion": [
+      {
+       "segundo": 104.8,
+       "x": 600,
+       "y": 340
+      }
+     ],
+     "efectos": [
+      {
+       "tipo": "zoom",
+       "segundo": 105.0,
+       "en": "Jason"
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 105.0,
+       "hasta": 105.8,
+       "texto": "Me suda la p•lla quién seas.",
+       "emoji": "🥱",
+       "grande": true
+      }
+     ],
+     "nota": "Hay dos frases a la vez: solo la de Jason."
+    },
+    {
+     "orden": 9,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 108.9,
+     "fin": 113.8,
+     "sale_en": 25.9,
+     "que_se_ve": "Se le echan encima y él responde",
+     "atencion": [
+      {
+       "segundo": 108.9,
+       "x": 500,
+       "y": 340
+      },
+      {
+       "segundo": 111.0,
+       "x": 570,
+       "y": 330
+      },
+      {
+       "segundo": 112.0,
+       "x": 480,
+       "y": 420
+      },
+      {
+       "segundo": 113.4,
+       "x": 560,
+       "y": 330
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 109.0,
+       "hasta": 110.2,
+       "texto": "Has metido la pata hasta el fondo.",
+       "emoji": "🫠",
+       "grande": true
+      },
+      {
+       "desde": 112.8,
+       "hasta": 113.6,
+       "texto": "Pues nos damos, joder.",
+       "emoji": "👊",
+       "grande": false
+      }
+     ]
+    },
+    {
+     "orden": 10,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 119.0,
+     "fin": 122.6,
+     "sale_en": 30.8,
+     "que_se_ve": "Tumba al primero junto al coche",
+     "atencion": [
+      {
+       "segundo": 119.0,
+       "x": 590,
+       "y": 400
+      },
+      {
+       "segundo": 122.0,
+       "x": 560,
+       "y": 430
+      }
+     ]
+    },
+    {
+     "orden": 11,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 128.9,
+     "fin": 131.8,
+     "sale_en": 34.4,
+     "que_se_ve": "Otro cae mientras alguien llama a la policía",
+     "atencion": [
+      {
+       "segundo": 128.9,
+       "x": 560,
+       "y": 440
+      },
+      {
+       "segundo": 131.4,
+       "x": 680,
+       "y": 420
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 129.0,
+       "hasta": 131.6,
+       "texto": "¿Hola, policía? ¡Sí, necesito ayuda aquí!",
+       "emoji": "📞",
+       "grande": true
+      }
+     ]
+    },
+    {
+     "orden": 12,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 134.8,
+     "fin": 136.9,
+     "sale_en": 37.3,
+     "que_se_ve": "Cae el de la camiseta de rayas",
+     "atencion": [
+      {
+       "segundo": 134.8,
+       "x": 620,
+       "y": 430
+      },
+      {
+       "segundo": 136.6,
+       "x": 640,
+       "y": 440
+      }
+     ]
+    },
+    {
+     "orden": 13,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 144.5,
+     "fin": 146.3,
+     "sale_en": 39.4,
+     "que_se_ve": "Aparece otro más",
+     "atencion": [
+      {
+       "segundo": 144.5,
+       "x": 590,
+       "y": 390
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 144.6,
+       "hasta": 146.4,
+       "texto": "¡Quítame las putas manos de encima!",
+       "emoji": "✋",
+       "grande": false
+      }
+     ],
+     "nota": "Cortar en 146,3: menú en 147-148,5."
+    },
+    {
+     "orden": 14,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 156.9,
+     "fin": 160.0,
+     "sale_en": 41.2,
+     "que_se_ve": "Le piden que pare; la acera, llena",
+     "atencion": [
+      {
+       "segundo": 156.9,
+       "x": 560,
+       "y": 400
+      },
+      {
+       "segundo": 159.6,
+       "x": 600,
+       "y": 410
+      }
+     ],
+     "subtitulos": [
+      {
+       "desde": 157.0,
+       "hasta": 159.8,
+       "texto": "Déjanos en paz, ¡no nos andamos con tonterías!",
+       "emoji": "🙏",
+       "grande": true
+      }
+     ]
+    },
+    {
+     "orden": 15,
+     "momento": 9,
+     "video": 10,
+     "archivo": "1a2c8c4a12e57.mp4",
+     "inicio": 167.0,
+     "fin": 173.0,
+     "sale_en": 44.3,
+     "que_se_ve": "Se sube al coche; desde arriba, los cuerpos a su lado; se va",
+     "atencion": [
+      {
+       "segundo": 167.0,
+       "x": 520,
+       "y": 360
+      },
+      {
+       "segundo": 168.5,
+       "x": 480,
+       "y": 400
+      },
+      {
+       "segundo": 171.0,
+       "x": 580,
+       "y": 430
+      },
+      {
+       "segundo": 172.8,
+       "x": 660,
+       "y": 440
+      }
+     ],
+     "nota": "En 168-170 dejar dentro del encuadre a los del suelo (x 150-300). Acabar con el coche saliendo."
+    }
+   ],
+   "meme": {
+    "archivo": "05_gato_huh.mp4",
+    "cual": "5 gato «huh?», imagen y sonido",
+    "tras_trozo": 5,
+    "duracion": 1.0,
+    "por_que": "Reacción a que ella lo haya tumbado; une las dos escenas.",
+    "sale_en": 18.1
+   },
+   "final_alternativo_del_13": {
+    "archivo": "1a2c8d26ce937.mp4",
+    "inicio": 168.7,
+    "fin": 170.6,
+    "que_se_ve": "Jason se levanta y le da el último golpe",
+    "cuando": "Solo si Albert quiere que se vea que al final gana él. Encuadre en Jason (x 600, y 300)."
+   },
+   "dudas": [
+    "Tal como está, parece que ella le gana; en la grabación él la tumba después. Es a propósito, por el chiste, y Albert vio el final original.",
+    "Es una pelea con una mujer: menos arriesgado así que con ella en el suelo."
+   ]
+  }
+ ]
+}
