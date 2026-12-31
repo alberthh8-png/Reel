@@ -37,6 +37,7 @@ Lo leen los agentes que bajan, transcriben o renderizan. Lo propio de cada ofici
 - **Tutorial del token de Drive para Albert (19 dic, lo pidió):** developers.google.com/oauthplayground → en "Input your own scopes" poner `https://www.googleapis.com/auth/drive.file` → "Authorize APIs" con su cuenta → "Exchange authorization code for tokens" → copiar el **Access token** (empieza por `ya29.`, dura ~1 h) → pegarlo SOLO en el formulario seguro que abre Claude (`request_credential`, host www.googleapis.com, Bearer), nunca en el chat.
 
 ## Lecciones de los compañeros
+- 🌱 31 dic · de `montador-clips`: si ffprobe da el color "unknown", se arregla sin recodificar: `-c copy -bsf:v h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1`.
 - 🌱 30 dic · de `montador-clips`: el AAC sube los picos: mide el pico en el mp4 final. La mezcla del directo va baja (-24 a -29 LUFS) y se sube clip a clip.
 - 🌱 29 dic · de `buscador`: `--download-sections` puede empezar 10 s antes de lo pedido. Compara el reloj del partido antes de apuntar segundos.
 - 🌱 29 dic · de `buscador`: en Drive, una sola petición normal por archivo y, si responde, dejar que baje entero. Cortar muchas descargas los bloquea todos.
