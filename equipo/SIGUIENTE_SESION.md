@@ -1,4 +1,4 @@
-# Relevo para la sesión siguiente (31 dic 2026, 04:05)
+# Relevo para la sesión siguiente (31 dic 2026, 08:20)
 Lee `CLAUDE.md`, este archivo, `equipo/CRITERIO.md` y la parte "En marcha" de `PENDIENTE.md`. Nada más para empezar.
 
 **Tema: directo del 29 dic.** Vídeo (solo lectura): `C:/Users/katia/OneDrive/Escritorio/Streams/2026-12-29 23-42-30.mkv`.
@@ -20,8 +20,8 @@ En `entrega_clips_vod29/` (borradores hasta que Albert diga "versión final").
 - Título provisional suyo: "Este es el resumen de lo que significa jugar con el alberte".
 
 ## 3. Grabaciones de la Play
-- 31 vídeos en `C:/Albert/Grabaciones/ps_app`. 15 candidatos en bruto **comprobados y enviados el 31 dic** (`C:/Albert/Grabaciones/bocetos/elegir_play/`, `1_buenos.mp4` 1-7 y `2_otros.mp4` 8-15); **falta que elija por número**. Índice en `trabajo_directo29/ps_app/indice_play.json`. El 5 se queda parado los últimos 4 s: cortarlos.
-- Sin cámara: para clips o para el largo de GTA 6, no se mezclan con el directo. El 2, 3 y 5 son cinemáticas; 2 y 3, con spoilers. El 6 y, unos segundos, el 12 llevan su voz de fondo: preguntarle si se queda. Hoja: `elegir_play/hoja_comprobacion.jpg`.
+- **Elegidas, montadas, APTAS del `critico` y enviadas el 31 dic:** clips 1, 3, 4, 5, 6, 12 y 14, y la miniserie "El Jeison despues de pasarte el juego" (3 partes). Esperando su versión final y tres títulos (1, 6 y 14). También enviados los brutos de salvadas para elegir.
+- Sus palabras, el estado y lo que falta: `PENDIENTE.md`, "GRABACIONES DE LA PLAY". Scripts: `configs/play31/`.
 
 ## 4. Largo de GTA 6 sin cámara: aparcado
 "De momento olvidamos el vídeo largo de GTA 6." Sus normas nuevas (historias enteras, en cadena, en orden y con la música) están en `PENDIENTE.md` y `CRITERIO.md`.

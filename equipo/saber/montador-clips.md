@@ -57,6 +57,7 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🌱 31 dic · tuya: letrero del juego que cruza el centro: `delogo` por fotogramas (`sin_letrero()` en `play31/clips_jeison.py`). De `critico`: si su frase sigue cuando salta la repetición del gol, tapa con su cara en grande.
 - 🔁 31 dic · de `critico`: **ninguna frase mordida.** En cada corte, espectrograma de ±0,5 s y la hora a la que el juego pone y quita su subtítulo; mira también gritos de fondo y radio de la policía. Pasó en 5 de 7 clips. Varios trozos seguidos de menos de 1 s, mejor uno continuo.
 - 🌱 31 dic · tuya: si un menú corta la frase, alarga solo el sonido encima de la imagen siguiente; el mismo truco suma un fondo (`lluvia()` en `play31/clips_61214.py`). Al bajar o parchear su voz, pon debajo ambiente del mismo vídeo.
 - 🌱 31 dic · tuya: letreros del juego: con objetivo activo, ventana desde y=100 (zoom 1,40, y 486); en peleas, revisa la franja baja cada 0,2 s («L1 CUCHILLO»). `blackdetect` con `d=0.01`: un fotograma negro suelto se escapa.

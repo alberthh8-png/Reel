@@ -33,6 +33,8 @@ El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se qu
 - **28 dic:** los 6 clips de GTA, "Me gustan todos", después de arreglar 3 que devolviste.
 
 ## Lecciones de los compañeros
+- 🌱 31 dic · tuya: para saber si un micro está quitado, compara por programa el montado con su pista original (0,02-0,05 quitado; 0,68-0,85 si se oye). Al dar un segundo de corte, di si es el inicio del ruido o el último instante limpio.
+- 🌱 31 dic · tuya (vale para `montador-clips`): ¿voz de Albert o del juego? Compara el centro (L+R) con los lados (L-R): si sale también en los lados, es del juego; solo en el centro, su micro o la radio (que se corta en ~3,5 kHz). Vídeo 21 de la Play, 91,9 y 94,0.
 - 🌱 31 dic · tuya: un espectrograma de ±0,8 s en cada corte enseña palabras cortadas que en fotogramas no se ven («Jason», «Oye», «¡No!»).
 - 🌱 31 dic · tuya: una hoja solo con la franja de arriba (56 px) y otra con la de abajo, a 3-4 fotogramas/s, enseñan marcadores y letreros que el mosaico general tapa.
 - 🌱 31 dic · tuya: no bajes un momento por ser de un tipo que Albert ya tiró: el 31 dijo sí a 13 de 15, con peleas, cinemáticas y avioneta. Enséñaselos con la situación ya pensada.
