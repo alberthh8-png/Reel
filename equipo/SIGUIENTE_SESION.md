@@ -1,5 +1,12 @@
-# Relevo para la sesión siguiente (31 dic 2026, 08:20)
+# Relevo para la sesión siguiente (31 dic 2026, tras las respuestas de Albert a la Play)
 Lee `CLAUDE.md`, este archivo, `equipo/CRITERIO.md` y la parte "En marcha" de `PENDIENTE.md`. Nada más para empezar.
+
+## 0. Por aquí se retoma (se paró por el límite de uso; no quedó nada a medias ni ningún render en marcha)
+1. **Clip 1 de la Play:** `montador-clips` nuevo lo acaba en "Mantenga la calma" (~0:51). Segundos y líneas exactas en `PENDIENTE.md`, "RESPUESTA DE ALBERT TRAS VER LOS CLIPS". Luego `critico` con md5, y enviarlo.
+2. **Preguntar a Albert, en un solo mensaje:** título del 1; si el 1 corregido, el 3, el 4 y el 5 son versión final; y si el Jeison sale también en cortos o solo en el largo.
+3. **Con su versión final:** `publicacion` (textos), `supervisor` y `lanzador`, con su sí a cada vídeo y texto. Desde el 5 ene no hay nada programado.
+4. **Salvadas:** las mira él; esperar.
+5. `critico`: pasar sus respuestas del 31 dic a `CRITERIO.md`.
 
 **Tema: directo del 29 dic.** Vídeo (solo lectura): `C:/Users/katia/OneDrive/Escritorio/Streams/2026-12-29 23-42-30.mkv`.
 **Material de trabajo, fuera de git:** `C:/Albert/Grabaciones/trabajo_directo29`. **Antes de montar o encargar nada, leer ahí `LIMITES_directo29.md`** (no se sube a GitHub: lleva datos de menores).
@@ -20,11 +27,12 @@ En `entrega_clips_vod29/` (borradores hasta que Albert diga "versión final").
 - Título provisional suyo: "Este es el resumen de lo que significa jugar con el alberte".
 
 ## 3. Grabaciones de la Play
-- **Elegidas, montadas, APTAS del `critico` y enviadas el 31 dic:** clips 1, 3, 4, 5, 6, 12 y 14, y la miniserie "El Jeison despues de pasarte el juego" (3 partes). Esperando su versión final y tres títulos (1, 6 y 14). También enviados los brutos de salvadas para elegir.
+- **Le gustan el 1 (con cambio de final), el 3, el 4 y el 5, y las tres partes del Jeison (para el largo).** El 14, flojo; el 6 y el 12, fuera. Los brutos de salvadas los mira luego.
 - Sus palabras, el estado y lo que falta: `PENDIENTE.md`, "GRABACIONES DE LA PLAY". Scripts: `configs/play31/`.
 
 ## 4. Largo de GTA 6 sin cámara: aparcado
 "De momento olvidamos el vídeo largo de GTA 6." Sus normas nuevas (historias enteras, en cadena, en orden y con la música) están en `PENDIENTE.md` y `CRITERIO.md`.
+**Nuevo (31 dic):** las tres partes de "El Jeison despues de pasarte el juego" entran en el largo. Sigue parado hasta que él avise.
 
 ## 5. Mediciones y varios
 - Hechas las de 24 h de Pepe y de Misión más rara (TikTok e Instagram), y apuntado el short del final, público en las tres redes. La siguiente la hace sola la tarea del `lanzador`, el 31 a las 20:00. Lo primero: Misión más rara en YouTube, con 0 visitas a las 18 h.
