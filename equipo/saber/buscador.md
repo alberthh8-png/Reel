@@ -29,6 +29,7 @@
 - **Subtítulos de GTA:** abajo en el centro, y≈880-990 en 1080p, hasta 3 líneas.
 
 ## Lecciones de los compañeros
+- 🌱 31 dic · de `critico`: si alguien muere «sin saber por qué», mira los 15 s de antes, incluida la rueda de armas (12: la granada era de Jason). Apunta también si la grabación se queda quieta o muda (vídeo 12, 170,4-174).
 - 🌱 31 dic · de `critico` y `montador-clips`: hay menús de menos de 1 s que no salen a 1 fotograma/s (vídeo 25 de la Play, 129,3-130,0; vídeo 20, 156,5). Mira los bordes y cada frase elegida a 3-10 por segundo.
 - 🌱 31 dic · tuya: salvadas de Rocket: OCR de Windows solo en los fotogramas clave, recorte `560:130:680:150` del 1080p al doble y en gris; 10 min en ~40 s. Mira siempre los 12 s de después: el final da el tema. Datos: `C:/Albert/Grabaciones/salvadas/salvadas.json`.
 - 🌱 31 dic · tuya: el modo buscador del 29 dic (7230-7676) dio 10 paradas en 7 min: es donde está el jaleo.

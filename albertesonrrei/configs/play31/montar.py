@@ -13,7 +13,7 @@ SALIDA: ENTREGA/NOMBRE.mp4, y en ENTREGA/capas/ el vídeo sin título y el títu
 
 CLIPS.py define (ver clips_1345.py):
     ORIGEN   carpeta de los vídeos        ENTREGA  carpeta de salida
-    CLIPS = {nombre: {"titulo": "texto" o None, "trozos": [T(...)…], "subs": [(ini, fin, "texto", "emojis")…], "sfx": [(s_final, wav, vol)…]}}
+    CLIPS = {nombre: {"titulo": "texto" o None ("\\n" = salto de línea), "trozos": [T(...)…], "subs": [(ini, fin, "texto", "emojis")…], "sfx": [(s_final, wav, vol)…], "limite": 0.8}}   (bájalo si el pico del mp4 pasa de -1)
     T(archivo, t0, t1, camino, vel=1, filtro=None, audio=None)
         camino = [[s, zoom, x, y, "corte"?]…]  s del original; centro en 1920x1080; ventana 4:3 de 1440/zoom de ancho; "corte" = salto seco
         vel    = 0.35 pone la IMAGEN a cámara lenta; el sonido sigue a su velocidad desde t0
@@ -53,8 +53,9 @@ def dur(tr):
     return round((tr["t1"] - tr["t0"]) / tr["vel"] * FPS) / FPS
 
 
-def rotulo(texto, emojis, tam=TAM, color=(255, 255, 255), ancho=ANCHO, minimo=60, lineas=2):
-    """Texto centrado con borde negro y los emojis al final. Baja un poco la letra si así cabe en 2 líneas."""
+def rotulo(texto, emojis, tam=TAM, color=(255, 255, 255), ancho=ANCHO, minimo=60, lineas=2, repartir=True):
+    """Texto centrado con borde negro y los emojis al final. Baja un poco la letra si así cabe en 2 líneas.
+    repartir = las 2 líneas, lo más iguales posible (sin palabras sueltas abajo). Con "\n" en el texto, las líneas son esas."""
     emojis = emojis.replace("\ufe0f", "")       # si no, algunos salen con un hueco al lado
     d0 = ImageDraw.Draw(Image.new("RGB", (1, 1)))
     while True:
@@ -62,6 +63,12 @@ def rotulo(texto, emojis, tam=TAM, color=(255, 255, 255), ancho=ANCHO, minimo=60
         an = lambda s: d0.textlength(s, font=f)
         ae = d0.textlength(emojis, font=fe) + 14 if emojis else 0
         pal, lin = texto.split(), [""]
+        if "\n" in texto:
+            lin = texto.split("\n")
+            if max(an(l) for l in lin) <= ancho or tam <= minimo:
+                break
+            tam -= 2
+            continue
         for i, w in enumerate(pal):
             t = (lin[-1] + " " + w).strip()
             if an(t) + (ae if i == len(pal) - 1 else 0) > ancho and lin[-1]:
@@ -71,6 +78,9 @@ def rotulo(texto, emojis, tam=TAM, color=(255, 255, 255), ancho=ANCHO, minimo=60
         if len(lin) <= lineas or tam <= minimo:
             break
         tam -= 2
+    if repartir and len(lin) == 2 and "\n" not in texto:
+        lin = min(([" ".join(pal[:i]), " ".join(pal[i:])] for i in range(1, len(pal))),
+                  key=lambda l: (len(pal) > 3 and " " not in l[1], max(an(l[0]), an(l[1]) + ae)))
     al = int(tam * 1.28)
     im = Image.new("RGBA", (W, al * len(lin) + 30), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
@@ -91,7 +101,7 @@ def pegar(img, png, y):
 
 
 def titulo_png(t):
-    im, n = rotulo(t, "", tam=70, color=(255, 210, 63), ancho=960, minimo=62)
+    im, n = rotulo(t, "", tam=70, color=(255, 210, 63), ancho=960, minimo=62, repartir=False)
     return im, Y0 - 12 - im.height
 
 
@@ -188,7 +198,7 @@ def sonido(m, c, total, out):
     # compresión suave + ganancia medida + limitador: llega a -14 sin el bombeo de loudnorm
     base, g = "acompressor=threshold=-24dB:ratio=2.5:attack=15:release=250", 0.0
     for _ in range(4):
-        af = f"{base},volume={g:.2f}dB,alimiter=limit=0.8:level=0:attack=4:release=80"
+        af = f"{base},volume={g:.2f}dB,alimiter=limit={c.get('limite', 0.8)}:level=0:attack=4:release=80"
         e = subprocess.run(["ffmpeg", "-hide_banner", *ent, "-af", af + ",ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
         i = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])
         if abs(i + 14) < 0.15:

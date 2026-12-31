@@ -57,6 +57,11 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - **Cámara lenta:** fotogramas con `setpts=2*PTS`; el `-t` va ANTES del `-i` o corta a la mitad. Ejemplo: `configs/vod9/preparar_caza.py`.
 
 ## Lecciones de los compañeros
+- 🔁 31 dic · de `critico`: **ninguna frase mordida.** En cada corte, espectrograma de ±0,5 s y la hora a la que el juego pone y quita su subtítulo; mira también gritos de fondo y radio de la policía. Pasó en 5 de 7 clips. Varios trozos seguidos de menos de 1 s, mejor uno continuo.
+- 🌱 31 dic · tuya: si un menú corta la frase, alarga solo el sonido encima de la imagen siguiente; el mismo truco suma un fondo (`lluvia()` en `play31/clips_61214.py`). Al bajar o parchear su voz, pon debajo ambiente del mismo vídeo.
+- 🌱 31 dic · tuya: letreros del juego: con objetivo activo, ventana desde y=100 (zoom 1,40, y 486); en peleas, revisa la franja baja cada 0,2 s («L1 CUCHILLO»). `blackdetect` con `d=0.01`: un fotograma negro suelto se escapa.
+- 🌱 31 dic · de `critico`: si el remate depende de algo pequeño (la granada del 12), síguelo con zoom de la mano al golpe. Texto blanco del juego = voz que se oye; gris = de fondo. Que esté escrito no asegura que suene: pasa Scribe.
+- 🌱 31 dic · del director: dos montadores no tocan `montar.py` a la vez, y el informe se entrega cuando el render ha acabado.
 - 🌱 31 dic · tuya: **clips de la Play con título y subtítulos con emoji: `configs/play31/montar.py`** (uso en la cabecera). Ventana y=60-880 del 1080p: deja fuera los subtítulos pequeños (y≈885-955) y el minimapa.
 - 🌱 31 dic · tuya: el texto español se lee del propio juego (tira de la franja de abajo, 5 fotogramas/s) y Scribe solo pone los tiempos. Al final, Scribe al vídeo terminado: enseña la sincronía y lo escrito que no se oye.
 - 🌱 31 dic · de `critico`: antes de renderizar, busca voz sin subtítulo: micro por encima de -38 dB más de 0,25 s y sin texto. Había huecos en los tres clips (29b, 26 y 13). Script: `C:/Albert/Grabaciones/trabajo_directo29/critico/revision_31dic/huecos.py`.
