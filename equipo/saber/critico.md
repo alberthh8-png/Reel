@@ -33,6 +33,7 @@ El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se qu
 - **28 dic:** los 6 clips de GTA, "Me gustan todos", después de arreglar 3 que devolviste.
 
 ## Lecciones de los compañeros
+- 🌱 31 dic · tuya: calcula las letras por segundo con los bloques de `montar.py`; el aviso del registro señalaba 21,9-22,9 y lo rápido estaba en 13,5-14,7 (29b).
 - 🌱 30 dic · tuya: que un subtítulo vaya a tiempo no significa que diga lo correcto: compáralo con Scribe del micro solo.
 - 🌱 30 dic · tuya: antes de alargar un final por una frase, mira qué se ve mientras la dice.
 - 🌱 30 dic · tuya: quita del clip lo que sostiene el largo: la repetición bajó a 40 s. Mira también el chat en pantalla, no solo la voz.
