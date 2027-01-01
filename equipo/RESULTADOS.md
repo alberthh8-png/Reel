@@ -12,6 +12,7 @@ Lo rellena `lanzador` a la hora, a las 24 h, a los 3 días y a los 7 días. Lo l
 | Misión más rara (`gta6_mision_mas_rara`) | TikTok | 29 dic 18:13 | [ver](https://www.tiktok.com/@albertesonrrei/video/7724774955786800405) | 241 visitas, 4 me gusta, 0 comentarios, 0 compartidos | 690 visitas (a las 76 h), 13 me gusta, 0 comentarios, 0 compartidos | | A las 24 h, por debajo; a los 3 días, casi el doble de su mediana (357) |
 | Misión más rara | Instagram | 29 dic 19:09 | [ver](https://www.instagram.com/reel/Dhir6p-RCl_/) | 2.478 visitas, 31 me gusta, 0 comentarios, 8 compartidos, 20 guardados | 2.502 visitas (a las 75 h), 31 me gusta, 0 comentarios, 8 compartidos, 20 guardados; visto el 51 % | | Por encima (1,3-2 K) |
 | Misión más rara | YouTube | 30 dic 02:00 | [ver](https://youtu.be/t2tNepmBZkY) | 0 visitas (a las 44 h), 0 me gusta, 0 comentarios | | | ⚠️ No es normal: sigue en 0 a las 68 h, y los demás pasan de 900 a las 24 h. Causa sin saber |
+| Misión más rara, resubida | YouTube | 5 ene 10:00 (programada) | [ver](https://youtu.be/SEpDoR1A3J0) | | | | Sustituye a `t2tNepmBZkY`, en privado desde el 1 ene con 0 visitas |
 | Malísimo (`r_malisimo`) | Instagram | 30 dic 10:02 | [ver](https://www.instagram.com/reel/DhkSCqpAng8/) | 201 visitas (a las 36 h), 4 me gusta, 0 comentarios, 0 compartidos, 0 guardados; visto el 68 % | | | Muy por debajo (1,3-2 K) |
 | Malísimo | TikTok | 30 dic 12:01 | [ver](https://www.tiktok.com/@albertesonrrei/video/7725050178268351765) | 396 visitas (a las 34 h), 3 me gusta, 0 comentarios, 0 compartidos | | | Lo normal (mediana 357) |
 | Malísimo | YouTube | 30 dic 12:30 | [ver](https://youtu.be/q92Z4p2b1FU) | 1.138 visitas (a las 33 h: 1.140, 3 me gusta, 0 comentarios) | | | 7.º de 9 Shorts suyos a las 24 h |
@@ -36,8 +37,8 @@ Lo rellena `lanzador` a la hora, a las 24 h, a los 3 días y a los 7 días. Lo l
 Casilla vacía = aún no toca medirlo.
 
 ## Próximas revisiones
-- **⚠️ Misión más rara en YouTube:** sigue en 0 visitas a las 68 h (1 ene), pública y con título y etiquetas bien. Que Albert la abra en YouTube Studio y mire la columna "Restricciones": vidIQ no pudo leerla el 31 dic (`channel_mismatch`). No borrarla ni resubirla sin su sí.
-- **2 ene, 20:00:** comprobar que NPC salió en YouTube a las 02:00. 3 días de Misión más rara (YouTube), Malísimo y Final (las tres) y Choque (TikTok e Instagram). 24 h de Patinete (YouTube), VAR (las tres) y NPC (TikTok e Instagram).
+- **Misión más rara en YouTube:** la vieja (`t2tNepmBZkY`), en privado desde el 1 ene con el sí de Albert, sin borrar; ya no se mide. La nueva (`SEpDoR1A3J0`) sale el 5 ene a las 10:00: mirar ese día a las 20:00 que no siga en 0, 24 h el 6, 3 días el 8 y 7 días el 12. Si vuelve a quedarse en 0, el problema es del vídeo y no de la subida.
+- **2 ene, 20:00:** comprobar que NPC salió en YouTube a las 02:00. 3 días de Malísimo y Final (las tres) y Choque (TikTok e Instagram). 24 h de Patinete (YouTube), VAR (las tres) y NPC (TikTok e Instagram).
 - **3 ene, 20:00:** 3 días de Choque (YouTube), Alexis (las tres) y Patinete (TikTok e Instagram). 24 h de NPC (YouTube), Calma (las tres) y Playa (TikTok e Instagram).
 - **5 ene, 20:00:** 7 días de Pepe y de Misión más rara (TikTok e Instagram).
 - **"Se quedaron a verlo" (YouTube):** sin dato mientras el navegador siga con otra cuenta de Studio.

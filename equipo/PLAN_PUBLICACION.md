@@ -29,7 +29,7 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 | sáb 2 ene | Calma, prórroga (R) | Playa y Cocoteo FM (G) |
 | dom 3 ene | Oblak, paradas (R) | Mi carrera promedio (G) |
 | lun 4 ene | Si meten gol (R) | Sol en la azotea, con su audio (V) |
-| **mar 5 ene en adelante** | **faltan vídeos** | **faltan vídeos** |
+| **mar 5 ene en adelante** | **faltan vídeos** | **faltan vídeos** (solo YouTube: Misión más rara, resubida, 5 ene 10:00) |
 
 **Textos:** V = `PUBLICAR_vod24.md` · G = `PUBLICAR_29dic.md` · R = `PUBLICAR_29dic_rocket.md`.
 - **Rocket:** IG 10:00, TikTok 12:00, YouTube 12:30.
@@ -43,6 +43,7 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 |---|---|---|---|---|---|---|
 | r_pepe_salvada | `e2c01e2f-ef3f-4618-b9a2-672f84d72ba5` | `0166fa11-c93d-40b9-8ca1-7537afabbd21` | `4c3ad4bb-2c3f-4113-82a8-a7ab298d824b` | [29 dic 16:30](https://youtu.be/n8xXjdpLQik) | 29 dic 16:30 | 29 dic 16:30 |
 | gta6_mision_mas_rara | `652fde8c-45ee-4f2c-8b32-57d02574b13c` | `e96ac066-52e9-4ce3-9c7d-526dd1c9fce0` | `3829c89e-4bd4-43ce-baf8-825637c4dec5` | [30 dic 02:00](https://youtu.be/t2tNepmBZkY) | 29 dic 19:00 | 29 dic 18:00 |
+| gta6_mision_mas_rara, **resubida (solo YouTube)** | `484999d6-b3e9-4b92-a6ab-6e03e8ff402d` | `e96ac066-52e9-4ce3-9c7d-526dd1c9fce0` | `95acd860-8a68-46a7-b35b-6a794b252832` | [5 ene 10:00](https://youtu.be/SEpDoR1A3J0) | — | — |
 | r_malisimo | `181a69d6-19dc-4fe4-8ff8-2349abb9b542` | `2f032e66-3621-4375-9d75-7cbf259999c1` | `3510d554-c94f-4298-a55a-8456044b9bda` | [30 dic 12:30](https://youtu.be/q92Z4p2b1FU) | 30 dic 10:00 | 30 dic 12:00 |
 | gta6_choque_y_garaje | `19599aeb-212e-45a0-b2b0-4c5c3f0dad85` | `69737a7e-551e-4429-ba1e-57766ac5716d` | `df09c66d-d121-4fdd-b19e-9d0c48ad94ee` | [31 dic 02:00](https://youtu.be/RlKpKt86A8Q) | 30 dic 19:00 | 30 dic 18:00 |
 | r_alexis_fallo | `e4b193f6-d956-450e-983c-c4b693b809ed` | `41f9cc57-f688-42cb-9e50-288f1e874a26` | `4dd1cb5b-6216-4892-88e9-c00e7ee48e0d` | [31 dic 12:30](https://youtu.be/SNS6OKkREWQ) | 31 dic 10:00 | 31 dic 12:00 |
