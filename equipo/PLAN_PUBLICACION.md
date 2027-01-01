@@ -59,6 +59,8 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 
 **Revisado el 30 dic, 20:10:** los cinco que esperaban en YouTube ya están subidos (entraron entre las 12:44 y las 12:52), en privado y con su hora puesta; el Final ya es público. Todo lo previsto hasta las 20:00 del 30 dic ha salido, sin fallos. Lo del 31 dic (Alexis y Patinete) está programado en las tres redes: no hacen falta borradores.
 
+**Revisado el 31 dic, 22:02:** todo lo previsto ha salido, sin fallos. Lo del 1 ene (VAR y NPC) está programado en las tres redes: no hacen falta borradores. Patinete sale en YouTube el 1 ene a las 02:00. Quedan 8 vídeos por salir, hasta el 4 ene; desde el 5 no hay nada.
+
 **NO PUBLICAR:** el borrador viejo de `r4_calladito`, postId `f6be2061-6131-43fa-8297-ad057701999c`. Lleva el vídeo y los textos antiguos; lo sustituye `r4_var_real`.
 
 ## Cuántos vídeos hacen falta
