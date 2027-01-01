@@ -40,10 +40,15 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
 | 31 dic | Play, 7 (puro), 8 (muerte y revancha), 9 (pelea en el Conch King), 10 (puente), 11 (gigantón) y 13 (la de la calle) | Sí: "me encantan haz una recopilacion rollo «El Jeison despues de pasarte el juego» si hay para varios haz una mini serie con los que puedas hacer" |
 | 31 dic | Play, 12, encerrados en Megamundo | Sí, con cambios: "qita las partes que salgo yo en el audio y de titulo pon «colandome en el edificio megamundo»" |
 | 31 dic | Play, 14, la avioneta sin gasolina | Sí: "me gusta con un meme antes de explotar" |
+| 31 dic | Clips de la Play ya montados: 1 (coche) | "el 1 me gusta pero acabalo cuando el coche dice mantenga la calma" |
+| 31 dic | Ya montados: 3 (buen amigo), 4 (pasajero) y 5 (chimpancé). ✅ final el 1 ene: "Sí, los tres" | "los otros 3 de despues me gustan". Sin motivo |
+| 31 dic | Ya montados: Jeison, partes 1, 2 y 3 | "de los demas solo me gustan las recopilaciones de jason que las incluiria todas en el video largo" |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
 |---|---|---|
+| 31 dic | Play, 14, la avioneta, ya montada (en bruto fue un sí) | "no esta mal pero es flojo y muy simple" |
+| 31 dic | Play, 6 (cajero) y 12 (Megamundo), ya montados (en bruto fueron un sí) | No están entre los que le gustan: "de los demas solo me gustan las recopilaciones de jason". Sin motivo propio |
 | 31 dic | Play, 2, el otro final de la historia (cinemática) | Suelto no; como material sí: "lo usaria para hacer edits o memes con otros clips" |
 | 31 dic | Play, 15, salvada y gol en contra (Rocket) | Suelto no: "mejor haz recopilaciones de salvadas" |
 | 30 dic | Clip 29 de GTA montado (la señora que no vuela y las balas que empujan), aunque en bruto le gustaba mucho | "Busca otro momento en el que tenga las balas esas que empujan. Creo que más adelante hay un mejor momento": lo había, justo tras el corte |
@@ -70,6 +75,8 @@ Lo que Albert ha aceptado y rechazado, con sus palabras. Lo leen todos los agent
   - **Salvadas de Rocket: en recopilación,** no sueltas (31 dic; ya el 29 dic una salvada sola era "muy simple").
   - **Subtítulos traducidos con emojis:** los pidió para el 1 (grabación de GTA). Va con los del 29 y 30 dic; el "sin emojis" del 17 y 20 dic sigue para títulos y textos sueltos.
   - **En el 12, sin su voz.**
+- **Un sí en bruto no es un sí al clip montado** (31 dic: 6, 12 y 14 cayeron ya montados; antes, 29 y 30 dic). Pista: aguanta mejor lo que tiene una situación con remate; "muy simple" vuelve a ser el motivo del no.
+- **Acabar en el remate** (pista, 31 dic, el 1): cortó lo que venía después de la frase graciosa del coche.
 - **Volumen de la música (30 dic):** en los directos se oía "muy alta". Se queda, pero más baja que su voz y que el juego.
 - **Memes (30 dic):** en los vídeos del directo quiere imágenes de memes muy virales y sonidos de meme en el momento justo, para lo traumático y para lo gracioso. **Eligió (carpeta `C:/Albert/Grabaciones/memes`):** solo imagen, 1 Mr. Increíble, 2 Willem Dafoe y 4 Kurt Angle; 3 burro de Shrek, sobre todo la imagen ("puede venir muy bien para los fakes") y su sonido de vez en cuando; 5 gato "huh?", imagen y sonido, sobre todo por separado; 6 La que se avecina y 9 WASTED, imagen y sonido juntos; 7 Tano Pasman, solo el sonido; 11 vine boom y 12 FAHHH, sí. **No:** 10 Risitas ("no me gusta nada"), 13 Among Us y 14 tubo metálico. 8 gato llorando, sí, con imagen y sonido por separado. Los títulos y textos sueltos siguen fuera.
 - **Orden (30 dic):** en el largo, los tramos de una misma historia van **seguidos, en cadena, y siguiendo la cronología de la grabación**. La v2 estaba "muy desordenado todo": choques del mismo coche negro repartidos por el vídeo.

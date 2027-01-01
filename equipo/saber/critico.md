@@ -55,3 +55,4 @@ El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se qu
 - 🗑️ 29 dic · anulada por Albert: ya no se revisan ni se tapan los nicks de los jugadores.
 - 🔁 29 dic · de Albert: eligió G21, G22, G23 y G27, que tú querías quitar, y G17 y G19, que dudabas. Sé más blando con los golpes, las bromas gruesas y los diálogos.
 - 🌱 28 dic · del coordinador: cuando Albert tire un ✅ tuyo sin decir por qué, propón la pregunta para sacar el motivo.
+- 🌱 1 ene · tuya (pista): al revisar un clip montado, pregúntate otra vez si es "muy simple", aunque en bruto fuera un sí. El 14 salió APTO y Albert lo vio flojo.

@@ -106,3 +106,5 @@ Reglas vigentes de los clips y recetas de `compilacion.py` y `crudo.py`. Los ví
 - 🌱 29 dic · de Albert: si la radio dice algo gracioso, la radio es el chiste: subtitúlala y no la cortes. Lo que estorbe en la imagen (menús) se tapa con cámara lenta de lo de antes (`radio_seguida()` en `configs/vod24/preparar_clips2.py`).
 - 🌱 28 dic · de `critico`: un plano clave de menos de 0,5 s no se entiende (el taller). Déjalo respirar.
 - 🌱 28 dic · de `critico`: la cámara lenta, solo en el golpe; en el resto sobra (el taxi).
+- 🌱 1 ene · de Albert (pista, 1 caso): si el momento acaba en una frase graciosa, corta al terminarla. En el 1 de la Play quitó los 7 s que venían detrás.
+- 🌱 1 ene · tuya: si Scribe no entiende una voz lejana, saca la franja del subtítulo del juego a 10 fotogramas por segundo: el hueco entre dos textos iguales marca el corte.

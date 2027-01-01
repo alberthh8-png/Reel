@@ -2,11 +2,11 @@
 Lee `CLAUDE.md`, este archivo, `equipo/CRITERIO.md` y la parte "En marcha" de `PENDIENTE.md`. Nada más para empezar.
 
 ## 0. Por aquí se retoma (se paró por el límite de uso; no quedó nada a medias ni ningún render en marcha)
-1. **Clip 1 de la Play:** `montador-clips` nuevo lo acaba en "Mantenga la calma" (~0:51). Segundos y líneas exactas en `PENDIENTE.md`, "RESPUESTA DE ALBERT TRAS VER LOS CLIPS". Luego `critico` con md5, y enviarlo.
-2. **Preguntar a Albert, en un solo mensaje:** título del 1; si el 1 corregido, el 3, el 4 y el 5 son versión final; y si el Jeison sale también en cortos o solo en el largo.
-3. **Con su versión final:** `publicacion` (textos), `supervisor` y `lanzador`, con su sí a cada vídeo y texto. Desde el 5 ene no hay nada programado.
-4. **Salvadas:** las mira él; esperar.
-5. `critico`: pasar sus respuestas del 31 dic a `CRITERIO.md`.
+1. **Clip 1 de la Play:** hecho y enviado (1 ene). Falta su título y su versión final.
+2. **Clips 3, 4 y 5:** versión final. Esperando su sí a textos, horas (5, 6 y 7 ene) y normas de TikTok: `PUBLICAR_1ene_play.md`. Con su sí: `supervisor` y `lanzador`.
+3. **Sin contestar:** si el Jeison sale también en cortos o solo en el largo. Salvadas: las mira él; esperar.
+4. **Reels de prueba:** propuesto el 14 como extra en Instagram; sin respuesta (`PENDIENTE.md`).
+5. `tendencias`: el archivo es del 28 dic; renovarlo antes del próximo directo.
 
 **Tema: directo del 29 dic.** Vídeo (solo lectura): `C:/Users/katia/OneDrive/Escritorio/Streams/2026-12-29 23-42-30.mkv`.
 **Material de trabajo, fuera de git:** `C:/Albert/Grabaciones/trabajo_directo29`. **Antes de montar o encargar nada, leer ahí `LIMITES_directo29.md`** (no se sube a GitHub: lleva datos de menores).

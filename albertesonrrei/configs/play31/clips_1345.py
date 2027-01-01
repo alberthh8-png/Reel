@@ -35,9 +35,8 @@ CLIPS = {
                                    (122.2, 990), (125.2, 950), (128.2, 990), (132.8, 1040), (134.2, 990), (141.8, 1020), (144.8, 900), (146.0, 760), (147.0, 760),
                                    (147.8, 780), (149.2, 860), (150.7, 870))),
             T(V20, 160.65, 164.45, [[160.65, 1.5, 800, 480], [162.8, 1.5, 800, 480], [163.5, 1.6, 860, 480], [164.45, 1.6, 860, 480]]),
-            T(V20, 165.2, 173.25, [[165.2, 1.4, 760, 486], [166.5, 1.4, 760, 486], [168, 1.4, 700, 486], [172, 1.4, 700, 486], [173.25, 1.4, 860, 486]]),
-            T(V20, 173.25, 174.05, [[173.25, 1.4, 900, 486], [173.4, 1.7, 1230, 430], [173.6, 2.6, 1070, 330], [174.05, 3.0, 1085, 310]], vel=0.35),
-            T(V20, 174.05, 175.05, [[174.05, 1.4, 760, 486], [175.05, 1.4, 740, 486]], audio=[(V20, 175.55, 1.0, 1.0)])],
+            # Albert, 1 ene: acaba cuando el coche dice «Mantenga la calma» (la voz para en 168,9; en 169,16 entra un pitido y en 169,25 un paso)
+            T(V20, 165.2, 169.15, [[165.2, 1.4, 760, 486], [166.5, 1.4, 760, 486], [168, 1.4, 700, 486], [169.15, 1.4, 700, 486]])],
         "subs": [
             (109.32, 110.45, "Robo detectado.", "🚨"), (110.45, 113.05, "Autonomía de Navegación Optimizada activada.", "🤖"),
             (113.08, 114.95, "Siéntese y disfrute de la experiencia A.N.O.", "🍑"), (114.95, 116.6, "Venga ya, ¿en serio?", "🤨"),
@@ -49,7 +48,7 @@ CLIPS = {
             (133.15, 135.1, "Le ruego que no toque el volante", "☝️"), (135.1, 137.2, "mientras el protocolo antirrobo esté activado.", "🚫"),
             (137.44, 140.4, "El uso de la fuerza puede dañar el tejido.", "😌"), (140.55, 143.3, "¡Su p•ta madre! ¡Qué mi•••a, j•der!", "🤬"),
             (145.9, 147.6, "Permanezca en la zona.", "🤖"), (147.85, 150.7, "La policía llegará en breve.", "🚓"),
-            (163.7, 166.3, "Mantenga la calma.", "🔥"), (167.0, 169.0, "Mantenga la calma.", "🔥😌"), (171.15, 172.3, "¡Que alguien pida ayuda!", "🆘")]},
+            (163.7, 166.3, "Mantenga la calma.", "🔥"), (167.0, 169.0, "Mantenga la calma.", "🔥😌")]},
     "03_buen_amigo": {
         "titulo": "Cuando por fin tienes un buen amigo en GTA 6",
         "trozos": [
