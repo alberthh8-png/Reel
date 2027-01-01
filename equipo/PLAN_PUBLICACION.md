@@ -61,6 +61,8 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 
 **Revisado el 31 dic, 22:02:** todo lo previsto ha salido, sin fallos. Lo del 1 ene (VAR y NPC) está programado en las tres redes: no hacen falta borradores. Patinete sale en YouTube el 1 ene a las 02:00. Quedan 8 vídeos por salir, hasta el 4 ene; desde el 5 no hay nada.
 
+**Revisado el 1 ene, 21:50:** todo lo previsto ha salido, sin fallos (Patinete en YouTube, VAR en las tres, NPC en TikTok e Instagram). NPC sale en YouTube el 2 ene a las 02:00. Lo del 2 ene (Calma y Playa) está programado en las tres redes: no hacen falta borradores. Quedan 6 vídeos por salir, hasta el 4 ene (Playa y Azotea salen en YouTube a las 02:00 del día siguiente); desde el 5 no hay nada.
+
 **NO PUBLICAR:** el borrador viejo de `r4_calladito`, postId `f6be2061-6131-43fa-8297-ad057701999c`. Lleva el vídeo y los textos antiguos; lo sustituye `r4_var_real`.
 
 ## Cuántos vídeos hacen falta
