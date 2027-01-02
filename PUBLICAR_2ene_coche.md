@@ -1,5 +1,5 @@
 # Textos · El coche que lo secuestra (GTA 6, Play) · 2 ene 2027
-**Borrador, pendiente del sí de Albert.** Vídeo de 51 s, grabación normal, sin cámara: `entrega_clips_play/` (01_coche_secuestra; el título va dentro).
+**✅ VERSIÓN FINAL. Aprobado y programado el 2 ene.** Vídeo de 51 s, grabación normal, sin cámara: `entrega_clips_play/` (01_coche_secuestra; el título va dentro).
 
 ## Orden y hora (hora de España)
 | Día | Vídeo | TikTok | Instagram | YouTube |
