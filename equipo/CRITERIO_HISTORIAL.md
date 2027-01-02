@@ -37,6 +37,7 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 31 dic | Clips de la Play ya montados: 1 (coche) | "el 1 me gusta pero acabalo cuando el coche dice mantenga la calma" |
 | 31 dic | Ya montados: 3 (buen amigo), 4 (pasajero) y 5 (chimpancé). ✅ final el 1 ene: "Sí, los tres" | "los otros 3 de despues me gustan". Sin motivo |
 | 31 dic | Ya montados: Jeison, partes 1, 2 y 3 | "de los demas solo me gustan las recopilaciones de jason que las incluiria todas en el video largo" |
+| 2 ene | Twitch: emotes 1 Guiño, 3 Apolo, 4 Fake, 6 VAR y 7 Ping, y el boceto de la escena en directo | "me gusta el 1, el 3, el 4, el 6, el 7 y ya está"; la escena, "me gusta" |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
@@ -61,3 +62,4 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 28 dic | Repartidor atropellado (7), avioneta con cocaína (8), Lucía en el gimnasio (11), dron (16), tigre largo (20 y 31), Omar (26) | "No me gusta" (sin motivo; ojo: 7 y 8 el crítico los daba por buenos) |
 | 29 dic | Audio "Calma, coño" en el fallo a puerta vacía | "El audio es bueno, pero es más para salvadas, cuando se queda el balón ahí cerquita de la portería, intentando salvarlo" |
 | 29 dic | "Calma, coño" con una salvada de un solo susto | "Es muy simple, es salvado, básicamente". Quiere jaleo, no un toque y fuera |
+| 2 ene | Emblemas de Twitch de fontanero, Apolo y gemas | Los quiere "más chulos. Rollo como si fueran rangos de un juego" |

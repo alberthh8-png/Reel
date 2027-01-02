@@ -1,6 +1,12 @@
 # Mejorar el canal de Twitch (2 ene 2027)
 **Pedido de Albert:** "centrásemos en mejorar mi canal de Twitch… overlay, alertas, sobre todo emoticonos que no tengo, emblemas para suscripciones… vayan acorde a lo que jugamos". Después: "Quería preparar un tráiler para el canal" (se entiende que el de Twitch; no lo ha confirmado).
-**Estado: PROPUESTA enviada, esperando que elija.** Nada generado ni subido, 0 créditos gastados. Boceto: `albertesonrrei/marca/twitch/boceto_twitch.jpg` (script `albertesonrrei/configs/twitch/boceto.py`).
+**Estado (2 ene, segunda ronda):**
+- **Emotes ELEGIDOS por Albert: 1 Guiño, 3 Apolo, 4 Fake, 6 VAR y 7 Ping, "y ya está".** Hechos sin créditos en `albertesonrrei/marca/twitch/emotes/` (PNG de 896 px para subir con ajuste automático, y 112/56/28). Entregados; falta su visto bueno. Los otros 5 quedan fuera.
+- **Emblemas:** los de la primera propuesta (A, B y C) no le valen: los quiere "más chulos, rollo rangos de un juego". Boceto nuevo `boceto_rangos.jpg`: 1 escudos de taller (recomendado), 2 núcleos de tuerca, 3 calaveras fontaneras. **Falta que elija.** Después, exportar a 72/36/18 px (menos de 25 KB).
+- **Paneles:** quiere cambiarlos todos ("son antiguos"). Boceto `boceto_paneles.jpg`: 1 tarjetas (recomendado) o 2 barras; 8 paneles, 6 nuevos. Textos en `PUBLICAR_twitch_paneles.md`. **Falta que elija.**
+- **Escena en directo:** el boceto le gusta. Falta montarla (marco, fondo del chat y pasos para OBS).
+- **Alertas y tráiler:** propuestos, sin respuesta.
+- Scripts: `albertesonrrei/configs/twitch/` (`boceto.py`, `emotes_rangos.py` y `paneles.py`). Gastado: 0 créditos.
 
 ## Cómo está su canal (visto sin sesión, 2 ene)
 - 533 seguidores, botón de suscripción. Sin insignia de verificado: se supone **afiliado**, sin confirmar. Meta pública: 4/10 suscripciones nuevas y 790/10.000 bits.
@@ -16,7 +22,7 @@
 - **Emblemas** ([guía](https://help.twitch.tv/s/article/subscriber-badge-guide?language=en_US)): PNG transparente de 18, 36 y 72 px, 25 KB como mucho. Huecos hasta 1 año al empezar, y un año más que su antigüedad. El de fundador no se cambia.
 - **Tráiler y paneles** ([Channel Page Setup](https://help.twitch.tv/s/article/channel-page-setup?language=en_US)): hasta 60 s, MP4 H.264/AAC, hasta 1080p60 y 10 Mbps, **música con permiso**; pasa revisión. Paneles: 320 px de ancho, menos de 2,9 MB. Bio: 300 caracteres.
 
-## Propuesta
+## Primera propuesta (manda el estado de arriba)
 - **Emotes, por orden:** 1 Guiño, 2 Clip, 3 Apolo, 4 Fake, 5 NoEntra, 6 VAR, 7 Ping, 8 Fuga, 9 Casi (diamante roto), 10 Calma (coche). Seguidores gratis: 1, 2, 3, 8 y 9. Suscriptores: 4, 5, 6, 7 y 10. Segunda tanda, animados: 11 coco bailando, 12 Apolo moviendo la cabeza, 13 micro cabreado (Leónidas), 14 copa del torneo.
 - **Emblemas:** A fontanero (recomendada), B Apolo, C diamantes. 6 dibujos: 1, 2, 3, 6, 9 y 12 meses.
 - **Alertas** (4 s, sin tapar el centro, sonidos propios): seguidor = VAR; sub = se abre la válvula; bits = tuerca; raid = coche "Mantengan la calma".
