@@ -5,7 +5,7 @@ import dibujos as D
 N = "#08070f"
 NOMBRES = ["Bestia", "Deportivo", "Supercoche", "Leyenda"]
 # pintura: brillo, claro, medio, oscuro
-PI = [("#d8fff5", "#35e0bd", "#0b8f78", "#03332d"), ("#fff7c9", "#ffc62e", "#e08600", "#6b3000"), ("#dff1ff", "#3b9dff", "#0f4fd0", "#04164f"), ("#f0d9ff", "#8d45ff", "#4a12b8", "#14052f")]
+PI = [("#e6ecf8", "#565d70", "#1d2029", "#07080c"), ("#fff7c9", "#ffc62e", "#e08600", "#6b3000"), ("#dff1ff", "#3b9dff", "#0f4fd0", "#04164f"), ("#f0d9ff", "#8d45ff", "#4a12b8", "#14052f")]
 LU = [("#ff2a1a", "#ff3a28", "#ffe0c8"), ("#ff1f2a", "#ff2b36", "#ffe3da"), ("#ff1238", "#ff1f45", "#fff0f0"), ("#ff22c8", "#ff3ad2", "#fff0fd")]
 # techo (ancho, y), base de la luna (ancho, y), hombro (ancho, y), bajo (ancho, y), ancho de rueda
 GE = [((50, 58), (70, 92), (94, 108), (90, 156), 32), ((46, 64), (68, 96), (93, 110), (88, 156), 30), ((40, 70), (64, 99), (97, 112), (90, 156), 36), ((36, 70), (60, 99), (100, 112), (92, 156), 38)]
@@ -22,6 +22,7 @@ def trasera(i):
     cab = f"M0 {ty} C{tw*.7:.0f} {ty} {tw-3} {ty+2} {tw+2} {ty+9} C{tw+9} {ty+19} {bw-4} {by-9} {bw} {by+4} H0Z"
     lun = f"M0 {ty+6} C{tw*.66:.0f} {ty+6} {tw-8} {ty+7} {tw-4} {ty+13} C{tw+2} {ty+21} {bw-14} {by-10} {bw-11} {by-3} H0Z"
     cue = f"M0 {by} H{bw-6} C{bw+10} {by+1} {sw-9} {sy-9} {sw-1} {sy} C{sw+4} {sy+8} {sw+4} {my-4} {sw+2} {my+3} C{sw+1} {ly-10} {lw+3} {ly-3} {lw-4} {ly} H0Z"
+    if i == 0: s += dos(f'<path d="{cab}" fill="none" stroke="#9aa4ba" stroke-width="11" stroke-linejoin="round"/><path d="{cue}" fill="none" stroke="#9aa4ba" stroke-width="11.5" stroke-linejoin="round"/><rect x="{lw-rw+4}" y="{ly-30}" width="{rw}" height="46" rx="7" fill="none" stroke="#9aa4ba" stroke-width="10"/>')
     # ruedas
     x0 = lw-rw+4; s += dos(f'<rect x="{x0}" y="{ly-30}" width="{rw}" height="46" rx="7" fill="url(#n{u})" stroke="{N}" stroke-width="5"/>'+"".join(f'<path d="M{x0+rw*q:.1f} {ly-2}V{ly+14}" stroke="#08080d" stroke-width="2"/>' for q in (.25, .5, .75)))
     # retrovisores
@@ -43,9 +44,9 @@ def trasera(i):
     def opt(d): return f'<path d="{d}" fill="#1a0509" stroke="{N}" stroke-width="3" stroke-linejoin="round"/>'
     y = sy
     hx = lambda x, yy, r: "M"+"L".join(f"{x+r*math.cos(math.radians(60*k+30)):.1f} {yy+r*math.sin(math.radians(60*k+30)):.1f}" for k in range(6))+"Z"
-    if i == 0:    # pilotos de tuerca
-        s += dos(opt(f"M34 {y+2} H84 L90 {y+7} V{y+20} L82 {y+25} H38 L32 {y+20} V{y+6}Z")+"".join(led(hx(x, y+13.5, r), .7, 3)+f'<path d="{hx(x, y+13.5, r-4.5)}" fill="{lc}"/><circle cx="{x}" cy="{y+13.5}" r="2" fill="{lb}"/>' for x, r in ((73, 9.5), (47, 8)))
-        )+f'<path d="M66 {y+13}H134" stroke="#1a0509" stroke-width="7"/><path d="M66 {y+13}H134" stroke="{lc}" stroke-width="1.8"/>'
+    if i == 0:    # cuatro pilotos redondos, sin raya en medio
+        aro = lambda x, r: f"M{x-r} {y+13}a{r} {r} 0 1 0 {2*r} 0a{r} {r} 0 1 0 {-2*r} 0Z"
+        s += dos("".join(f'<circle cx="{x}" cy="{y+13}" r="{r+4.5}" fill="#0a0306" stroke="#5d6476" stroke-width="1.6"/>'+led(aro(x, r), .9, 3.2)+f'<circle cx="{x}" cy="{y+13}" r="{r-4.2}" fill="{lc}"/><circle cx="{x-1}" cy="{y+12}" r="2.2" fill="{lb}"/>' for x, r in ((74, 10), (47, 8.6))))
     if i == 1:    # dos trazos en punta
         s += dos(opt(f"M26 {y+5} L82 {y+1} L90 {y+6} L87 {y+17} L70 {y+22} L30 {y+15}Z")+led(f"M33 {y+9} L80 {y+6} L84 {y+9}", .9)+led(f"M40 {y+13} L69 {y+17} L82 {y+14}", .6, 2.6))
     if i == 2:    # barra de lado a lado

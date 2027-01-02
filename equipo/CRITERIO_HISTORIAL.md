@@ -38,8 +38,9 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 31 dic | Ya montados: 3 (buen amigo), 4 (pasajero) y 5 (chimpancé). ✅ final el 1 ene: "Sí, los tres" | "los otros 3 de despues me gustan". Sin motivo |
 | 31 dic | Ya montados: Jeison, partes 1, 2 y 3 | "de los demas solo me gustan las recopilaciones de jason que las incluiria todas en el video largo" |
 | 2 ene | Twitch: emotes 1 Guiño, 3 Apolo, 4 Fake, 6 VAR y 7 Ping, y el boceto de la escena en directo | "me gusta el 1, el 3, el 4, el 6, el 7 y ya está"; la escena, "me gusta" |
-| 2 ene | Twitch: escudos de cristal (bits), emote Rey Apolo y puntos "Albertines" | "me gustan". Pista: su cara, Apolo o una palabra corta |
+| 2 ene | Twitch: escudos de cristal (bits), emote Rey Apolo y puntos "Albertines" | "me gustan" |
 | 2 ene | Twitch: emotes Lag, ¿Eh? y Crack; moneda A de los Albertines; traseras Bestia, Deportivo, Supercoche y Leyenda | La moneda, "me gusta mucho". Los coches, con alerones más bajos y "un poquito más realistas" |
+| 2 ene | Twitch: paneles de letrero de neón | "Me gustan", pero con dibujos "más impactantes, más elaborados" |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
@@ -68,3 +69,4 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Primer boceto de rangos (escudos, tuercas y calaveras) y de paneles con iconos | Escudos, sí para los bits, pero "no me gusta así tan básico". Suscriptores: "con coches, parecidos al Rocket League". Paneles: las imágenes "tienen que ser más chulas" |
 | 2 ene | Emotes de Twitch de objetos (coche, gol, mando, sirena, llave), piñata de papel y coches de lado | "Me gusta el estilo de los emotes, pero no los emotes en sí"; los coches, mejor "partes de atrás… con los faros encendidos" |
 | 2 ene | Twitch: piñata de fiesta, traseras Tartana y Tuneado, brillo en los escapes | La piñata, "de momento dejamos eso aparte". Los paneles le gustan, pero "no quiero que tengan el mismo estilo que los emojis" |
+| 2 ene | Diez emotes de Twitch con su cara o Apolo y una palabra | "No quiero que tengan mi cara ni del Apolo": mejor lo que pasa en el directo, "como explosiones, o un coche de Rocket League, o una pelota" |
