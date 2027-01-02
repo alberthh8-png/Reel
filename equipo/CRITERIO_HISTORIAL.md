@@ -78,3 +78,4 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Alertas del tren estrellándose en cada nivel, aunque lo había pedido él | "No me gusta ninguna": mejor "la típica de un tren recorriendo la pantalla con fiesta y con luces", igual de realista |
 | 2 ene | Tren de fiesta, primera versión: grande y casi igual en todos los niveles | Más pequeño, con techno y "que cada nivel fuera incrementando la fiesta", hasta los fuegos artificiales |
 | 2 ene | Coche azul de la alerta de suscriptor | "Se ve como de dibujo, muy mal": lo quiere semirrealista, como el negro |
+| 2 ene | Coche morado de la alerta (el azul rehecho: "chulísimo") | "Le pasa lo mismo al morado": también de dibujo. Los coches, siempre con aspecto de vídeo real |

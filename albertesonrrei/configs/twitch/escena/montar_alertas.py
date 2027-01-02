@@ -7,7 +7,7 @@ AQ = Path(__file__).resolve().parent; RAIZ = AQ.parents[3]; C = Path(sys.argv[1]
 LUFS = {"bits": -17, "raid": -16, "sub": -18, "seguidor": -18}
 def ff(*a): subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, a)], check=True)
 def pagina():
-    # sub_sup y pista_sup son los del coche azul realista (coche_sup2)
+    # sub_sup y pista_sup son los del azul realista (coche_sup2); sub_ley y pista_ley, los del morado realista (coche_ley3)
     for o, d in [("seguidor2", "seguidor"), ("raid", "raid")]+[(f"sub_{c}", f"sub_{c}") for c in ("bes", "dep", "sup", "ley")]+[(f"bits_{k}", f"bits_{k}") for k in range(6)]:     # el video no se toca: solo se iguala el volumen
         ff("-i", C/f"{o}.webm", "-c:v", "copy", "-af", f"loudnorm=I={LUFS[d.split('_')[0]]}:TP=-1.5,aresample=48000", "-c:a", "libopus", "-b:a", "112k", OUT/f"{d}.webm")
     X, Y, E = 150, 130, 1280/1536; pis = {}

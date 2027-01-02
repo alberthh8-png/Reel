@@ -22,14 +22,16 @@ def placa(n):
     return np.array(im)
 P = placa(NOM); src = np.float32([[0, 0], [P.shape[1], 0], [P.shape[1], P.shape[0]], [0, P.shape[0]]]); rgb = P[..., :3].astype(np.float32)*(P[..., 3:]/255.)
 v = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", V, "-vf", f"crop={CW}:{CH}:{X}:{Y},scale={W}:{H}:flags=lanczos", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout, np.uint8).reshape(-1, H, W, 3); G = np.median(np.stack([verde(v[k]) for k in range(0, len(v), 20)]), 0); ks = sorted(ES); n = len(v)
-AZUL = "sup2" in V; PL0, LET = np.float32([[878, 563], [1168, 563], [1168, 631], [878, 631]]), np.float32([[905, 485], [1152, 485], [1152, 506], [905, 506]])
-def azul(x, k):
-    """Coche azul realista: borra unas manchas que parecian letras bajo la barra de luz y aclara la pintura, que tiraba a morado."""
+# retoques de los dos coches realistas, en el fotograma de referencia: (placa, zona que se borra)
+RET = {"sup2": ((878, 563, 1168, 631), (905, 485, 1152, 506)), "ley3": ((875, 608, 1165, 676), (996, 724, 1044, 752))}; CU = next((c for c in RET if c in V), None); caja = lambda a, b, c, d: np.float32([[a, b], [c, b], [c, d], [a, d]])
+def retoca(x, k):
+    """Borra manchas que parecian letras o marcas. Al azul, ademas, le aclara la pintura, que tiraba a morado."""
     x = x.copy()
-    if k in ES: M = cv2.getPerspectiveTransform(PL0, ES[k]); q = (cv2.perspectiveTransform(LET[None], M)[0]-[X, Y])*E; m = np.zeros((H, W), np.uint8); cv2.fillPoly(m, [np.int32(np.rint(q))], 255); x = cv2.inpaint(x, m, 3, cv2.INPAINT_TELEA)
+    if k in ES: pl, z = map(lambda q: caja(*q), RET[CU]); M = cv2.getPerspectiveTransform(pl, ES[k]); q = (cv2.perspectiveTransform(z[None], M)[0]-[X, Y])*E; m = np.zeros((H, W), np.uint8); cv2.fillPoly(m, [np.int32(np.rint(q))], 255); x = cv2.inpaint(x, m, 3, cv2.INPAINT_TELEA)
+    if CU != "sup2": return x
     h = cv2.cvtColor(x, cv2.COLOR_RGB2HSV).astype(np.float32); p = np.clip((h[..., 1]-60)/60, 0, 1)*((h[..., 0] > 106) & (h[..., 0] < 142)); h[..., 0] -= 11*p; h[..., 2] = np.minimum(255, h[..., 2]*(1+.45*p)); return cv2.cvtColor(h.astype(np.uint8), cv2.COLOR_HSV2RGB)
 def uno(k):
-    c = croma(azul(v[k], k) if AZUL else v[k], G)
+    c = croma(retoca(v[k], k) if CU else v[k], G)
     if k in ES:
         M = cv2.getPerspectiveTransform(src, ((ES[k]-[X, Y])*E).astype(np.float32)); a = cv2.warpPerspective(P[..., 3].astype(np.float32)/255, M, (W, H), flags=cv2.INTER_AREA); r = cv2.warpPerspective(rgb, M, (W, H), flags=cv2.INTER_AREA); a *= min(1, (k-ks[0])/4, (ks[-1]-k)/3); a = a[..., None]
         t = min(1, (k-ks[0])/4, (ks[-1]-k)/3); c = np.dstack([c[..., :3]*(1-a)+r*t*.96, np.maximum(c[..., 3], a[..., 0]*255)]).clip(0, 255).astype(np.uint8)
