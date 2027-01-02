@@ -2,20 +2,18 @@
 <!-- Chat ligero para OBS. Lee el chat en modo anónimo (solo lectura): no usa cuenta ni clave. Pruebas: #demo, o #canal=nombre -->
 <style>
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:transparent}
-#c{position:absolute;inset:5px;border-radius:13px;padding:3px;background:linear-gradient(135deg,#00e1ff,#5a7bff 45%,#a855ff 75%,#ff2f9e);box-shadow:0 0 5px #7b5cff;transition:opacity .8s}
-#c.vacio{opacity:0}
-#i{position:relative;height:100%;border-radius:10px;background:#0b0916e0;box-shadow:inset 0 0 0 1px #ffffff90;overflow:hidden}
-#l{position:absolute;left:9px;right:7px;bottom:7px;display:flex;flex-direction:column;gap:5px}
-.m{font:600 15px/1.24 "Segoe UI",system-ui,sans-serif;color:#fff;overflow-wrap:anywhere;text-shadow:0 1px 2px #000;animation:e .22s ease-out}
-.m b{font-weight:800}.m img.g{height:18px;width:18px;vertical-align:-4px;margin-right:3px}.m img.x{height:23px;vertical-align:-6px;margin:0 1px}.m svg{width:16px;height:16px;vertical-align:-3px;margin-right:3px}
-#i::after{content:"";position:absolute;inset:0 0 auto;height:22px;background:linear-gradient(#0b0916,#0b091600)}
+#c{position:absolute;inset:0;overflow:hidden}
+#l{position:absolute;left:8px;right:4px;top:4px;display:flex;flex-direction:column;gap:5px}
+/* sin fondo: contorno negro alrededor de la letra para que se lea sobre cualquier juego */
+.m{font:700 16px/1.25 "Segoe UI",system-ui,sans-serif;color:#fff;overflow-wrap:anywhere;-webkit-text-stroke:3.5px #000;paint-order:stroke fill;text-shadow:0 1px 3px #000,0 0 6px #000a;animation:e .22s ease-out;transition:opacity .7s}.m.fuera{opacity:0}
+.m b{font-weight:800}.m img,.m svg{filter:drop-shadow(0 0 1px #000) drop-shadow(0 1px 1px #000)}.m img.g{height:18px;width:18px;vertical-align:-4px;margin-right:3px}.m img.x{height:23px;vertical-align:-6px;margin:0 1px}.m svg{width:16px;height:16px;vertical-align:-3px;margin-right:3px}
 @keyframes e{from{opacity:0;transform:translateX(-14px)}}
 </style>
-<div id="c" class="vacio"><div id="i"><div id="l"></div></div></div>
+<div id="c"><div id="l"></div></div>
 <script>
 const EMB=/*EMBLEMAS*/{};
 const P=new URLSearchParams(location.hash.slice(1)),CANAL=(P.get('canal')||'albertesonrrei').toLowerCase(),L=document.getElementById('l'),C=document.getElementById('c');
-const MAX=14,OCULTAR=120000;let apaga;
+const DURA=90000; // cada mensaje se va solo a los 90 s, y antes si no cabe
 const ICO={broadcaster:['#ffc928','M2 13 1 4l4 3 3-5 3 5 4-3-1 9z'],moderator:['#19f08a','M6 15V8C3 7 2 4 4 1l2 3h3l2-3c2 3 1 6-2 7v7z'],vip:['#ff5cf4','M4 2h8l3 4-7 9-7-9z']};
 function icono(t){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 16 16');const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',ICO[t][1]);p.setAttribute('fill',ICO[t][0]);s.append(p);return s}
 function img(src,cl){const i=new Image();i.className=cl;i.src=src;i.alt='';return i}
@@ -30,7 +28,7 @@ function pinta(g,usuario,texto){const m=document.createElement('div');m.classNam
   for(const b of(g.badges||'').split(',')){const[k,v]=b.split('/');if(ICO[k])m.append(icono(k));if(k==='subscriber'||k==='founder')sub=true;if(k==='bits')bits=+v}
   if(sub){const s=tope(EMB.subs,Math.max(1,meses));if(s)m.append(img(s,'g'))}if(bits){const s=tope(EMB.bits,bits);if(s)m.append(img(s,'g'))}
   const n=document.createElement('b');n.textContent=nom;n.style.color=claro(g.color,usuario);const accion=/^\x01ACTION (.*)\x01$/.exec(texto);if(accion)texto=accion[1];
-  m.append(n,accion?' ':': ',...trozos(texto,accion?'':g.emotes));if(accion)m.style.fontStyle='italic';L.append(m);while(L.children.length>MAX)L.firstChild.remove();C.classList.remove('vacio');clearTimeout(apaga);apaga=setTimeout(()=>C.classList.add('vacio'),OCULTAR)}
+  m.append(n,accion?' ':': ',...trozos(texto,accion?'':g.emotes));if(accion)m.style.fontStyle='italic';L.append(m);while(L.children.length>1&&L.offsetHeight+6>C.clientHeight)L.firstChild.remove();setTimeout(()=>{m.classList.add('fuera');setTimeout(()=>m.remove(),700)},DURA)}
 function linea(s){let g={};if(s[0]==='@'){const i=s.indexOf(' ');for(const k of s.slice(1,i).split(';')){const j=k.indexOf('=');g[k.slice(0,j)]=k.slice(j+1)}s=s.slice(i+1)}
   if(s.startsWith('PING')){ws&&ws.send('PONG'+s.slice(4));return}
   const r=/^(?::(\S+) )?(\S+)(?: (?!:)\S+)*(?: :(.*))?$/.exec(s);if(!r)return;const[,de='',c,t='']=r;
@@ -43,5 +41,5 @@ function conecta(){window.DENTRO=false;ws=new WebSocket('wss://irc-ws.chat.twitc
   ws.onmessage=e=>e.data.split('\r\n').forEach(x=>x&&linea(x));ws.onerror=()=>ws.close();ws.onclose=()=>{setTimeout(conecta,espera);espera=Math.min(espera*2,30000)}}
 window.probar=linea;
 if(P.has('demo')){const D=[['Pelotudito_01','#0000FF','subscriber/1','subscriber/1','GOLAAAZO 🔥'],['LaTuerca','','moderator/1,subscriber/3','subscriber/4','qué paradón, aquí no entra ni Dios'],['ElVecino33','#FF4500','','','llegué tarde, ¿qué pasó?'],['Valvulita','#00FF7F','vip/1,bits/1000','','ni el VAR lo salva jajaja'],['Turbo_Nico','#8A2BE2','subscriber/6,bits/5000','subscriber/8','vamos para Diamante'],['DonSiniestro','#1E90FF','subscriber/12','subscriber/14','mantenga la calma'],['ApoloFan','','','','999 de ping 💀']];
-  D.forEach(([n,c,b,i,t],k)=>linea(`@badge-info=${i};badges=${b};color=${c};display-name=${n};emotes=;id=d${k} :${n.toLowerCase()}!a@b PRIVMSG #x :${t}`));clearTimeout(apaga)}else conecta();
+  D.forEach(([n,c,b,i,t],k)=>linea(`@badge-info=${i};badges=${b};color=${c};display-name=${n};emotes=;id=d${k} :${n.toLowerCase()}!a@b PRIVMSG #x :${t}`))}else conecta();
 </script></html>

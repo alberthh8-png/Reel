@@ -71,3 +71,4 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Emotes de Twitch de objetos (coche, gol, mando, sirena, llave), piñata de papel y coches de lado | "Me gusta el estilo de los emotes, pero no los emotes en sí"; los coches, mejor "partes de atrás… con los faros encendidos" |
 | 2 ene | Twitch: piñata de fiesta, traseras Tartana y Tuneado, brillo en los escapes | La piñata, "de momento dejamos eso aparte". Los paneles le gustan, pero "no quiero que tengan el mismo estilo que los emojis" |
 | 2 ene | Diez emotes de Twitch con su cara o Apolo y una palabra | "No quiero que tengan mi cara ni del Apolo": mejor lo que pasa en el directo, "como explosiones, o un coche de Rocket League, o una pelota" |
+| 2 ene | Chat del directo con fondo oscuro y borde de neón, y la cámara más arriba para GTA | "Prefiero que el chat no tenga fondo, que simplemente aparezca ahí". El marco de neón de la cámara sí le gusta |

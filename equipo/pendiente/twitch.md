@@ -10,8 +10,8 @@
 - **Huecos libres:** 3 de seguidores, nivel 2, nivel 3, bits de 5.000 y 10.000, y 5 animados.
 - **Descartado:** los demás emotes, la piñata ("dejamos eso aparte", no volver a proponerla), monedas B y C, coches de lado, Tartana y Tuneado.
 - **Escena del directo, hecha (2 ene, la pidió él):** `C:/Albert/Grabaciones/escena_obs/` (marco, chat neón, colección para importar, dos vistas previas y `COMO PONER LA ESCENA.txt`). **Falta que la importe y la pruebe**, y su opinión.
-  - Dos escenas: `DIRECTO Rocket` (cámara donde siempre) y `DIRECTO GTA y coches` (más arriba: no tapa el minimapa; sí los avisos del juego a la izquierda). Su colección "Sin Título" no se ha tocado.
-  - Chat propio (`configs/twitch/escena/chat.html`): letra de 15 px, lee en anónimo, usa sus coches y escudos, y se esconde a los 2 min sin mensajes. Probado con mensajes reales. El chat antiguo (StreamElements) se quita recortando 500 px por la izquierda de "Overlay y alertas": **sin comprobar si alguna alerta sale por ese lado**.
+  - **Cambios suyos (2 ene):** el chat "que no tenga fondo, que simplemente aparezca ahí en la pantalla debajo de mí"; el neón del marco le gusta; la cámara, a la izquierda y en medio, como ahora. Hecho: **una sola escena, `DIRECTO`**. Su colección "Sin Título" no se ha tocado.
+  - Chat propio (`configs/twitch/escena/chat.html`): letra de 16 px con contorno negro, lee en anónimo, usa sus coches y escudos, y cada mensaje se va a los 90 s. Con el chat lleno, pisa algo del minimapa de GTA. El chat antiguo (StreamElements) se quita recortando 500 px por la izquierda de "Overlay y alertas": **sin comprobar si alguna alerta sale por ese lado**.
   - **La colección .json lleva las claves de StreamElements: nunca a git ni a Drive.** Se rehace con `configs/twitch/escena/montar_escena.py CARPETA`.
   - Su OBS (2 ene): lienzo de 1280x720 a 60 FPS, cámara girada 180° en (287,5; 374).
 - **Siguiente:** alertas y tráiler, propuestos y sin respuesta.

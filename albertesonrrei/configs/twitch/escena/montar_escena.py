@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepara la escena del directo: marco de camara, chat neon y una coleccion de OBS para importar, con dos escenas nuevas (Rocket, y GTA y coches).
+"""Prepara la escena del directo: marco de camara, chat neon y una coleccion de OBS para importar, con una escena nueva, DIRECTO.
 Lee la configuracion de OBS, no la cambia. OJO: la coleccion lleva las claves de StreamElements: se queda en C:/Albert/Grabaciones/escena_obs y NUNCA va a git.
 Uso: python .../montar_escena.py CARPETA_TEMPORAL"""
 import base64, copy, glob, json, os, sys, uuid
@@ -12,7 +12,7 @@ OUT = Path("C:/Albert/Grabaciones/escena_obs"); OUT.mkdir(exist_ok=True); L = SA
 CX, CW, CH = 32.8, 254.7, 143.3           # camara, tal y como la tiene
 MG = 16; ANCHO, ALTO = round(CW)+2*MG, round(CH)+2*MG+8
 CHW, CHH = 272, 258                       # fuente del chat
-ESC = {"DIRECTO Rocket": (230.7, 385), "DIRECTO GTA y coches": (44, 198)}   # arriba de la camara, arriba del chat
+ESC = {"DIRECTO": (230.7, 385)}   # arriba de la camara, arriba del chat
 # ---- marco (al doble)
 w, h = round(CW), round(CH); x, y = MG, MG
 g = '<linearGradient id="n" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e1ff"/><stop offset=".45" stop-color="#5a7bff"/><stop offset=".75" stop-color="#a855ff"/><stop offset="1" stop-color="#ff2f9e"/></linearGradient>'
@@ -46,6 +46,6 @@ for n, (cy, hy) in ESC.items():
     for f, px, py, sc in ((fm, CX-MG, cy-MG, .5), (fc, CX-9, hy, 1.0)):
         it = copy.deepcopy(its[-1]); it.update(name=f["name"], source_uuid=f["uuid"], id=max(i["id"] for i in its)+1, rot=0.0, visible=True, locked=True); its.append(pon(it, px, py, sc))
     e["settings"]["id_counter"] = max(i["id"] for i in its); d["sources"].append(e); d["scene_order"].insert(0, {"name": n})
-d["name"] = "Albertesonrrei Neon"; d["current_scene"] = d["current_program_scene"] = "DIRECTO Rocket"
+d["name"] = "Albertesonrrei Neon"; d["current_scene"] = d["current_program_scene"] = "DIRECTO"
 (OUT/"Albertesonrrei_Neon_para_importar.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf8")
 print("marco", Image.open(OUT/"marco_camara.png").size, "| escenas:", [x["name"] for x in d["scene_order"]])
