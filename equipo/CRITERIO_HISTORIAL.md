@@ -63,3 +63,4 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 29 dic | Audio "Calma, coño" en el fallo a puerta vacía | "El audio es bueno, pero es más para salvadas, cuando se queda el balón ahí cerquita de la portería, intentando salvarlo" |
 | 29 dic | "Calma, coño" con una salvada de un solo susto | "Es muy simple, es salvado, básicamente". Quiere jaleo, no un toque y fuera |
 | 2 ene | Emblemas de Twitch de fontanero, Apolo y gemas | Los quiere "más chulos. Rollo como si fueran rangos de un juego" |
+| 2 ene | Primer boceto de rangos (escudos, tuercas y calaveras) y de paneles con iconos | Escudos, sí para los bits, pero "no me gusta así tan básico". Suscriptores: "con coches, parecidos al Rocket League". Paneles: las imágenes "tienen que ser más chulas" |

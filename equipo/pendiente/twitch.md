@@ -1,12 +1,19 @@
 # Mejorar el canal de Twitch (2 ene 2027)
 **Pedido de Albert:** "centrásemos en mejorar mi canal de Twitch… overlay, alertas, sobre todo emoticonos que no tengo, emblemas para suscripciones… vayan acorde a lo que jugamos". Después: "Quería preparar un tráiler para el canal" (se entiende que el de Twitch; no lo ha confirmado).
-**Estado (2 ene, segunda ronda):**
-- **Emotes ELEGIDOS por Albert: 1 Guiño, 3 Apolo, 4 Fake, 6 VAR y 7 Ping, "y ya está".** Hechos sin créditos en `albertesonrrei/marca/twitch/emotes/` (PNG de 896 px para subir con ajuste automático, y 112/56/28). Entregados; falta su visto bueno. Los otros 5 quedan fuera.
-- **Emblemas:** los de la primera propuesta (A, B y C) no le valen: los quiere "más chulos, rollo rangos de un juego". Boceto nuevo `boceto_rangos.jpg`: 1 escudos de taller (recomendado), 2 núcleos de tuerca, 3 calaveras fontaneras. **Falta que elija.** Después, exportar a 72/36/18 px (menos de 25 KB).
-- **Paneles:** quiere cambiarlos todos ("son antiguos"). Boceto `boceto_paneles.jpg`: 1 tarjetas (recomendado) o 2 barras; 8 paneles, 6 nuevos. Textos en `PUBLICAR_twitch_paneles.md`. **Falta que elija.**
+**Estado (2 ene, tercera ronda). Gastado: 0 créditos. Nada subido por nosotros.**
+- **Emotes elegidos y entregados: 1 Guiño, 3 Apolo, 4 Fake, 6 VAR y 7 Ping** (`albertesonrrei/marca/twitch/emotes/`). Van en los 5 huecos fijos de suscriptor. Ojo: el 2 ene a las 11:32 desaparecieron de la carpeta los 5 PNG grandes (quizá los movió Albert); siguen en git (94fd8da). Preguntado; no restaurar ni borrar sin saberlo.
+- **Emotes nuevos, borrador esperando su opinión** (`emotes_extra/`, hoja `boceto_emotes_extra.jpg`): animados para suscriptores 11 Boost, 12 Gol, 13 Apolo DJ, 14 Mando y 15 Sirena; 16 Jefe (nivel 2) y 17 Dios (nivel 3); bits 18 Forrado (1.000), 19 Llave de oro (5.000) y 20 Rey Apolo (10.000); **21 piñata, animada**, con versión fija.
+- **Emblemas de suscriptor:** pidió "coches, parecidos al Rocket League, pero sin romper las reglas, y que vayan siendo más chulos". Borrador `boceto_emblemas_v3.jpg`: furgoneta, tuneado, deportivo, bestia, supercoche y leyenda. Coches propios, sin modelos ni logos del juego.
+- **Emblemas de bits:** le gusta la idea de los escudos, pero "no me gusta así tan básico". Dos estilos: 1 cristal (recomendado) y 2 blindado. **Falta que elija.**
+- **Paneles:** "me gustan, pero cambiar las imágenes… tienen que ser más chulas". Borrador con escenas: `boceto_paneles_v2.jpg` (8 paneles). Textos en `PUBLICAR_twitch_paneles.md`.
+- **Icono de los puntos del canal** (lo pidió el 2 ene): 1 Tuercas (recomendado), 2 Albertines o 3 Gotas, en `puntos/` a 448, 112, 56 y 28 px. La guía de Twitch deja cambiar nombre e icono, pero no da la medida. **Falta que elija.**
 - **Escena en directo:** el boceto le gusta. Falta montarla (marco, fondo del chat y pasos para OBS).
 - **Alertas y tráiler:** propuestos, sin respuesta.
-- Scripts: `albertesonrrei/configs/twitch/` (`boceto.py`, `emotes_rangos.py` y `paneles.py`). Gastado: 0 créditos.
+- **Cuando diga sí:** exportar emblemas a 72/36/18 px (PNG, menos de 25 KB) y paneles a 320 px de ancho (menos de 2,9 MB).
+- **Scripts** (`albertesonrrei/configs/twitch/`, todos con una carpeta temporal): `emotes_rangos.py` primero; `dibujos.py` (piezas); `boceto_emblemas.py`; `emotes_extra.py` por partes (`PARTE=piezas`, luego las animaciones a la vez, luego `PARTE=hoja`; ~10 s en total); `paneles_v2.py`.
+
+## La piñata de Twitch (leído el 2 ene)
+Activa en todos los canales con bits y suscripciones desde el 7 dic 2026 ([ayuda](https://help.twitch.tv/s/article/pinata?language=en_US), [blog](https://blog.twitch.tv/en/2026/12/07/pinatas-are-live-time-to-take-a-swing/)). Sale cuando quiere Twitch, no la lanza el streamer. El chat tiene 5 min (hasta 15) para romperla con bits, subs o subs regaladas. Si la rompen, **todos los que están en el chat** ganan el emote del canal 24 h, para usarlo en todo Twitch. Se sube en el Panel de creador; si no, sale FeelingGoated. **La ayuda no dice si admite GIF:** por eso hay versión fija.
 
 ## Cómo está su canal (visto sin sesión, 2 ene)
 - 533 seguidores, botón de suscripción. Sin insignia de verificado: se supone **afiliado**, sin confirmar. Meta pública: 4/10 suscripciones nuevas y 790/10.000 bits.
