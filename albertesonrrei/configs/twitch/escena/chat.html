@@ -20,7 +20,7 @@
 <script>
 const EMB=/*EMBLEMAS*/{};
 const P=new URLSearchParams(location.hash.slice(1)),CANAL=(P.get('canal')||'albertesonrrei').toLowerCase(),L=document.getElementById('l'),C=document.getElementById('c');
-const ESTILO=/*ESTILO*/1;document.body.className='e'+(P.get('estilo')||ESTILO);
+const ESTILO=/*ESTILO*/5;document.body.className='e'+(P.get('estilo')||ESTILO);
 const DURA=90000; // cada mensaje se va solo a los 90 s, y antes si no cabe
 const ICO={broadcaster:['#ffc928','M2 13 1 4l4 3 3-5 3 5 4-3-1 9z'],moderator:['#19f08a','M6 15V8C3 7 2 4 4 1l2 3h3l2-3c2 3 1 6-2 7v7z'],vip:['#ff5cf4','M4 2h8l3 4-7 9-7-9z']};
 function icono(t){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 16 16');const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',ICO[t][1]);p.setAttribute('fill',ICO[t][0]);s.append(p);return s}
