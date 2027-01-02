@@ -1,13 +1,18 @@
 # Relevo para el chat siguiente (2 ene 2027)
 Lee `CLAUDE.md` (**cambió el 2 ene**), este archivo y `equipo/PENDIENTE.md`. Nada más para empezar: las reglas de cada oficio se cargan solas como skills cuando tocan.
 
-## 0. Lo primero: medir si los agentes pesan menos
-El 2 ene se cambió la forma de trabajar (sí de Albert a agentes ligeros, quitar skills sin usar, skills por tarea y que el director también haga). **Falta comprobarlo en un chat nuevo,** porque las fichas se leen al abrirlo:
-1. Lanza una prueba mínima: `supervisor` ("prueba de arranque: di qué herramientas tienes, si ves una lista de skills y si tienes cargada `revisar-entrega`") y `lanzador` (lo mismo, con `publicar-y-medir`, y que llame a `vidiq_balance`, gratis).
-2. Mide el arranque con `python equipo/medir_arranque.py`. **Antes: unos 83.000 tokens** (lanzador 82.783, supervisor 81.369).
-3. Si a un agente le falta una herramienta, se añade en `tools` de su ficha. Si no arranca o no baja, la copia de antes está en la etiqueta de git `antes-de-optimizar`.
-4. Mira si han desaparecido las skills `social-media-skills`, `marketing` y `posty`. Si siguen, las apaga Albert en la app.
-5. Cuéntaselo a Albert en 3 líneas, con el antes y el después.
+## 0. Agentes ligeros: comprobado el 2 ene, funcionan
+Medido en un chat nuevo con `python equipo/medir_arranque.py 4` (tokens al arrancar):
+
+| Agente | Antes | Después | Baja |
+|---|---|---|---|
+| `supervisor` | 81.369 | 11.322 | 86 % |
+| `lanzador` | 82.783 | 16.333 | 80 % |
+
+- Los dos traen cargada su skill (`revisar-entrega` y `publicar-y-medir`) y las herramientas de su ficha. `lanzador` llamó a `vidiq_balance` sin problema (carga antes las de vidIQ con `ToolSearch`). No hubo que tocar ninguna ficha.
+- **Sin probar:** los otros agentes. Si a uno le falta una herramienta, se añade en `tools` de su ficha. Copia de antes: etiqueta de git `antes-de-optimizar`.
+- **No ha funcionado: quitar las skills sin usar.** En el chat del director siguen saliendo 115: `social-media-skills` (106), `marketing` (8) y `posty` (1). Lo puesto en `.claude/settings.json` no las apaga, porque están activadas en la cuenta de Claude de Albert: las tiene que apagar él ahí. A los dos agentes probados no les llegan.
+- El chat del director arranca en 112.607 tokens: **no ha bajado** (100.936 y 108.226 en los dos anteriores).
 
 ## 1. Publicaciones
 - Programado hasta el 8 ene (`equipo/PLAN_PUBLICACION.md`). **Faltan vídeos:** Rocket desde el 5 ene y GTA desde el 9.
