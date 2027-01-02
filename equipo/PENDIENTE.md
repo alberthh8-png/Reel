@@ -10,7 +10,7 @@
 | Clips del directo del 29 dic (17 + 29b, 26 y 13) | Enviados y APTOS. Faltan sus títulos y su versión final | `directo_29dic.md` |
 | Largo del directo del 29 dic | PARADO hasta que él diga. Muestra enviada | `directo_29dic.md` |
 | Largos de GTA 6 | PARADOS hasta que él diga | `largo_gta6.md` |
-| Canal de Twitch (emotes, emblemas, puntos, paneles, alertas, escenas y tráiler) | Lo aprobado, en `LISTO_PARA_SUBIR/` (lo sube él). En borrador: Bestia negra, 12 emotes **sin caras** y paneles de neón elaborados. **Falta su opinión** y si se quedan los emotes con cara | `twitch.md` |
+| Canal de Twitch | Emotes, emblemas, puntos y paneles aprobados, en `LISTO_PARA_SUBIR/` con su guía: **los sube Albert**. Siguiente: escena para OBS; después, alertas y tráiler | `twitch.md` |
 
 ## Esperando a Albert
 - **Shorts de YouTube "que no se suben" (Albert, 1 ene, 21:50). Revisado uno a uno:** los 8 que tocaban están públicos y salen en su canal; los 7 restantes están en privado con su hora puesta (del 2 al 5 ene). **Falla uno: Misión más rara (`t2tNepmBZkY`), 0 visitas en casi 3 días** aunque es público, apto para todos, válido como Short y visible en 249 países. Causa sin saber. **✅ Hecho con su sí (1 ene):** resubido para el 5 ene a las 10:00 (`SEpDoR1A3J0`) y el viejo en privado, sin borrar. Falta que Albert ponga el comentario fijado cuando salga. Además, el vídeo B sale en YouTube a las 02:00, horas después que en Instagram y TikTok: puede parecer que falta.

@@ -41,6 +41,7 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Twitch: escudos de cristal (bits), emote Rey Apolo y puntos "Albertines" | "me gustan" |
 | 2 ene | Twitch: emotes Lag, ¿Eh? y Crack; moneda A de los Albertines; traseras Bestia, Deportivo, Supercoche y Leyenda | La moneda, "me gusta mucho". Los coches, con alerones más bajos y "un poquito más realistas" |
 | 2 ene | Twitch: paneles de letrero de neón | "Me gustan", pero con dibujos "más impactantes, más elaborados" |
+| 2 ene | Twitch: emotes Bolazo, Siniestro, Muerto, Botín, Último segundo y Copa; paneles de neón elaborados; cuatro traseras de coches | Emotes, "me gusta mucho"; paneles, "me encantan"; emblemas, "perfectos" |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |

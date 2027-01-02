@@ -1,16 +1,17 @@
 # Mejorar el canal de Twitch (2 ene 2027)
 **Pedido de Albert:** "centrásemos en mejorar mi canal de Twitch… overlay, alertas, sobre todo emoticonos que no tengo, emblemas para suscripciones… vayan acorde a lo que jugamos". Después: "Quería preparar un tráiler para el canal" (se entiende que el de Twitch; no lo ha confirmado).
-**Estado (2 ene, sexta ronda). Gastado: 0 créditos. Nada subido por nosotros.** Todo en `albertesonrrei/marca/twitch/`.
-- **LA REGLA NUEVA DE LOS EMOTES (Albert, 2 ene): "no quiero que tengan mi cara ni del Apolo… hazlos aleatorios, con lo que suele pasar en mi directo. Como explosiones, o un coche de Rocket League, o una pelota".** Anula la pista anterior de caras y palabras. **Sin aclarar** si también quita los que ya había aprobado con cara (1, 3, 4, 20, 23, 24 y 27): preguntado. 6 VAR y 7 Ping no llevan cara.
-- **Emotes sin caras, borrador** (`emotes_v4/`, hoja `boceto_emotes_v4.jpg`): 42 Boom, 43 A por ella, 44 Bolazo, 45 Siniestro, 46 Bomba, 47 Muerto, 48 Misil, 49 Botín, 50 Golazo, 51 Último segundo, 52 Quemado y 53 Copa.
-- **Emblemas de suscriptor** (`boceto_traseras.jpg`, ya sacados en `LISTO_PARA_SUBIR/emblemas_subs/`): "me gustan más". Bestia, rehecha en **negro, con cuatro pilotos redondos rojos y sin raya en medio**, falta su visto bueno; Deportivo, Supercoche y Leyenda, bien. Propuesto: 1, 3, 6 y 12 meses.
-- **Paneles:** elige los **letreros de neón**, pero con dibujos "más impactantes, más elaborados". Rehechos: `boceto_paneles_neon.jpg`, falta su visto bueno. **Con su sí:** `paneles_neon.py CARPETA final` (320x200). Textos en `PUBLICAR_twitch_paneles.md`.
-- **Aprobado y en `LISTO_PARA_SUBIR/`:** escudos de cristal (bits), Albertines con la moneda A, 6 VAR, 7 Ping y los de cara citados arriba.
-- **Descartado:** emotes 2, 5, 8 a 19, 21, 22, 25, 26 y 28 a 41; piñata ("dejamos eso aparte", no volver a proponerla); monedas B y C; coches de lado, Tartana y Tuneado.
-- **Ojo:** el 2 ene a las 11:32 desaparecieron de `emotes/` los 5 PNG grandes (quizá los movió Albert). Hay copia en `LISTO_PARA_SUBIR/` y en git.
-- **Escena en directo:** el boceto le gusta. Falta montarla (marco, fondo del chat y pasos para OBS).
-- **Alertas y tráiler:** propuestos, sin respuesta.
-- **Scripts** (`albertesonrrei/configs/twitch/`, todos con una carpeta temporal): `dibujos.py` y `traseras.py` (piezas); `emotes_v4.py`; `hoja_traseras.py`; `paneles_neon.py`; `exportar_emblemas.py`. Los de las rondas descartadas (`emotes_extra`, `emotes_v2`, `emotes_v3`, `paneles`, `paneles_v2`, `paneles_v3`) se quedan solo por si se quiere volver atrás.
+**Estado (2 ene, séptima ronda). Gastado: 0 créditos.** Todo lo aprobado está en `albertesonrrei/marca/twitch/LISTO_PARA_SUBIR/`, con la guía `COMO_SUBIRLO.md`. Medidas y pesos comprobados. **Lo sube Albert; falta que lo suba.**
+- **Aprobado:**
+  - Emotes sin caras: **44 Bolazo, 45 Siniestro, 47 Muerto, 49 Botín, 51 Último segundo y 53 Copa** ("me gusta mucho"). Reparto propuesto: suscriptores 44, 45, 47, 6 VAR y 7 Ping; seguidores 51 y 53; bits de 1.000, 49.
+  - **Paneles de neón** ("me encantan"), 8 a 320x200. Textos y bio en `PUBLICAR_twitch_paneles.md`.
+  - **Emblemas de suscriptor** ("perfectos"): Bestia negra, Deportivo, Supercoche y Leyenda, para 1, 3, 6 y 12 meses.
+  - **Escudos de cristal** para los bits y **Albertines**, moneda A.
+- **Regla de los emotes (2 ene):** "no quiero que tengan mi cara ni del Apolo", sino lo que pasa en el directo. Los de cara que había elegido antes (1, 3, 4, 20, 23, 24 y 27) están aparte en `con_caras_opcional/`: preguntado dos veces, sin respuesta. No entran en el reparto.
+- **Huecos libres:** 3 de seguidores, nivel 2, nivel 3, bits de 5.000 y 10.000, y 5 animados.
+- **Descartado:** los demás emotes, la piñata ("dejamos eso aparte", no volver a proponerla), monedas B y C, coches de lado, Tartana y Tuneado.
+- **Siguiente:** montar la escena en directo, cuyo boceto le gustó (marco de cámara, fondo del chat y pasos para OBS). Después, alertas y tráiler, propuestos y sin respuesta.
+- **Ojo:** el 2 ene a las 11:32 desaparecieron de `emotes/` 5 PNG grandes (quizá los movió Albert). Hay copia en `LISTO_PARA_SUBIR/` y en git.
+- **Scripts** (`albertesonrrei/configs/twitch/`, todos con una carpeta temporal): `dibujos.py` y `traseras.py` (piezas); `emotes_v4.py`; `paneles_neon.py CARPETA final`; `exportar_emblemas.py CARPETA subs|bits`. Los de rondas descartadas se quedan por si se quiere volver atrás.
 
 ## La piñata de Twitch (leído el 2 ene)
 Activa en todos los canales con bits y suscripciones desde el 7 dic 2026 ([ayuda](https://help.twitch.tv/s/article/pinata?language=en_US), [blog](https://blog.twitch.tv/en/2026/12/07/pinatas-are-live-time-to-take-a-swing/)). Sale cuando quiere Twitch, no la lanza el streamer. El chat tiene 5 min (hasta 15) para romperla con bits, subs o subs regaladas. Si la rompen, **todos los que están en el chat** ganan el emote del canal 24 h, para usarlo en todo Twitch. Se sube en el Panel de creador; si no, sale FeelingGoated. **La ayuda no dice si admite GIF:** por eso hay versión fija.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Paneles de neon elaborados: escena de varios tubos, marco, pared de ladrillo y reflejo en el suelo mojado. 320x200 (se dibujan al doble).
-Uso: python .../paneles_neon.py CARPETA_TEMPORAL [final]   ('final' saca los 8 archivos a LISTO_PARA_SUBIR/paneles)"""
+Uso: python .../paneles_neon.py CARPETA_TEMPORAL [final]   ('final' saca los 8 archivos a LISTO_PARA_SUBIR/7_paneles)"""
 import math, random, sys
 from PIL import Image, ImageDraw, ImageFont
 from boceto_emblemas import captura, RAIZ, SAL
@@ -58,7 +58,7 @@ Z = 2; FN = f"@font-face{{font-family:M;src:url('{(RAIZ/'fonts/Inter-Medium.otf'
 R = captura(f"<style>{FN}</style><div style='zoom:{Z};width:{W*4}px;display:flex;flex-wrap:wrap'>"+"".join(panel(k) for k in range(8))+"</div>", "neon", W*4*Z, H*2*Z).convert("RGB")
 ims = [R.crop((k % 4*W*Z, k//4*H*Z, (k % 4+1)*W*Z, (k//4+1)*H*Z)) for k in range(8)]
 if "final" in sys.argv:
-    o = SAL/"LISTO_PARA_SUBIR/paneles"; o.mkdir(exist_ok=True)
+    o = SAL/"LISTO_PARA_SUBIR/7_paneles"; o.mkdir(exist_ok=True)
     for k, n in enumerate("1_quien_soy 2_horario 3_torneos 4_normas 5_discord 6_clips 7_tienda 8_donaciones".split()): ims[k].resize((320, 200), Image.LANCZOS).save(o/f"{n}.png", optimize=True)
 F = lambda t: ImageFont.truetype(str(RAIZ/"fonts/Inter-ExtraBold.otf"), t); o = Image.new("RGB", (1200, 1560), (24, 24, 27)); d = ImageDraw.Draw(o); d.text((40, 16), "PANELES DE NEÓN · más elaborados", font=F(24), fill="white")
 for k, im in enumerate(ims): o.paste(im.resize((552, 345), Image.LANCZOS), (40+k % 2*568, 62+k//2*361))
