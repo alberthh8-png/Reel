@@ -29,11 +29,12 @@ def placa(c, dur):
         (x0, y0), (x1, y1), _, (x3, y3) = [((x-X)*E, (y-Y)*E) for x, y in es[k]]; o = max(0, min(1, (k-a)/4, (z-k)/3))
         L.append(f"{100*k/25/dur:.2f}%{{opacity:{o:.2g};transform:matrix({(x1-x0)/W:.4f},{(y1-y0)/W:.4f},{(x3-x0)/H:.4f},{(y3-y0)/H:.4f},{x0:.1f},{y0:.1f})}}")
     return PLACA.replace("DUR", str(dur))+"@keyframes placa{0%{opacity:0}"+"".join(L)+"100%{opacity:0}}\n"
+# Twitch arranca los videos en silencio y solo los activa si hay algun "has-animation": sin texto animado (los trenes), la marca va en la caja
 def linea(k, y, z, t, c=None):
     """Twitch bloquea style="..." en el HTML, asi que la posicion de cada linea va en el CSS."""
     return f'  <p class="linea l{k}{" titulo" if c else ""} has-animation">{t}</p>\n', f".l{k}{{top:{y}px;font-size:{z}px"+(f";text-shadow:0 0 16px {c},0 0 34px {c}" if c else "")+"}\n"
 def alerta(n, video, c, dur, a, b, lin, nombre="{username}", extra=""):
-    L = [linea(k, *l) for k, l in enumerate(lin, 1)]; h = f'<div class="caja">\n  <video id="main-image" src="VIDEO_URL" autoplay playsinline></video>\n'+(f'  <div class="placa has-animation"><span>{nombre}</span></div>\n' if c else "")+"".join(a for a, _ in L)+"</div>\n"
+    L = [linea(k, *l) for k, l in enumerate(lin, 1)]; h = f'<div class="caja{"" if lin else " has-animation"}">\n  <video id="main-image" src="VIDEO_URL" autoplay playsinline></video>\n'+(f'  <div class="placa has-animation"><span>{nombre}</span></div>\n' if c else "")+"".join(a for a, _ in L)+"</div>\n"
     css = textos(dur, a, b)+"".join(x for _, x in L)+extra+(placa(c, dur) if c else ""); (OUT/f"{n}.html").write_text(h, encoding="utf8"); (OUT/f"{n}.css").write_text(css, encoding="utf8"); return n, video, h, css
 hechas = [alerta(f"sub_{m}", f"sub_{c}", c, 5.2, .8, 4.2, [(612, 38, "¡Al garaje, <b>{username}</b>!"), (660, 26, t)]) for m, c, t in [(1, "bes", "nueva suscripción"), (2, "bes", "ya van {tenure} meses"), (3, "dep", "ya van {tenure} meses"), (6, "sup", "ya van {tenure} meses"), (12, "ley", "ya van {tenure} meses")]]
 hechas.append(alerta("seguidor", "seguidor", "dep", 5.2, .8, 4.2, [(628, 40, "<b>¡Nuevo pelotudito!</b>")]))
@@ -42,7 +43,7 @@ for m, c, v in [(1, "bes", "sub_bes"), (5, "dep", "sub_dep"), (10, "sup", "sub_s
 hechas.append(alerta("regalo_suelto", "sub_bes", "bes", 5.2, .8, 4.2, [(612, 38, "<b>{sender}</b> regala una sub"), (660, 26, "para {username}")], "{sender}"))
 for n, t, u in [("regalo_anon", "<b>Un anónimo</b> regala subs: {amount}", "¡ronda de coches para todos!"), ("regalo_anon_suelto", "<b>Un anónimo</b> regala una sub", "para {username}")]: hechas.append(alerta(n, "sub_bes", "bes", 5.2, .8, 4.2, [(612, 38, t), (660, 26, u)], "Anónimo"))
 TIT = '.titulo{font-family:"Inter Display","Arial Black",sans-serif;font-weight:900;font-style:italic;letter-spacing:1px;-webkit-text-stroke-width:11px}\n'; BIT = ".caja video{left:240px;top:-10px;width:800px;height:560px}\n"
-for k, (m, f, c) in enumerate([(1, "una tuerca menos que comprar", "#d9772f"), (100, "no llega ni para una junta, pero gracias", "#aab6c9"), (1000, "esto ya da para un par de tubos", "#ffb400"), (5000, "¡para un grifo de los buenos!", "#14d3ac"), (10000, "¡con esto cambio la caldera!", "#1b96ff"), (25000, "¡con esto me compro el garaje entero!", "#b13dff")]): hechas.append(alerta(f"bits_{m}", f"bits_{k}", None, 4.8, .62, 4.3, [(448, 66, "{amount} BITS", c), (530, 40, "<b>{username}</b>"), (584, 25, f)], extra=BIT+TIT))
+for k, (m, f, c) in enumerate([(1, "¡todo suma, pelotudito!", "#d9772f"), (100, "¡directo al depósito de nitro!", "#aab6c9"), (1000, "¡golazo por toda la escuadra!", "#ffb400"), (5000, "¡esto no se saca ni atracando el banco!", "#14d3ac"), (10000, "¡cinco estrellas de búsqueda por esto!", "#1b96ff"), (25000, "¡leyenda absoluta del canal!", "#b13dff")]): hechas.append(alerta(f"bits_{m}", f"bits_{k}", None, 4.8, .62, 4.3, [(448, 66, "{amount} BITS", c), (530, 40, "<b>{username}</b>"), (584, 25, f)], extra=BIT+TIT))
 hechas.append(alerta("raid", "raid", None, 6, .9, 5.4, [(250, 92, "¡REDADA!", "#ff3038"), (365, 40, "<b>{username}</b> llega con <b>{amount}</b> pelotuditos"), (424, 30, "Mantengan la calma")], extra=TIT))
 for k in range(1, 6): hechas.append(alerta(f"tren_{k}", f"tren_nivel_{k}", None, 7.6, .5, 6.8, []))      # el texto ya va dentro del video
 def prueba(n, video, h, css, nombre):

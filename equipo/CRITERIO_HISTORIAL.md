@@ -79,3 +79,4 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Tren de fiesta, primera versión: grande y casi igual en todos los niveles | Más pequeño, con techno y "que cada nivel fuera incrementando la fiesta", hasta los fuegos artificiales |
 | 2 ene | Coche azul de la alerta de suscriptor | "Se ve como de dibujo, muy mal": lo quiere semirrealista, como el negro |
 | 2 ene | Coche morado de la alerta (el azul rehecho: "chulísimo") | "Le pasa lo mismo al morado": también de dibujo. Los coches, siempre con aspecto de vídeo real |
+| 2 ene | Frases de fontanero en las alertas de bits | "Que no sea todo tanto de fontanería": la fontanería, de vez en cuando; en Twitch, mejor GTA, Rocket y el canal |
