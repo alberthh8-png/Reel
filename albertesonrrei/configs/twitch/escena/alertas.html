@@ -1,0 +1,64 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Alertas de Albertesonrrei</title>
+<!-- Alertas para OBS (1280x720). Lee el chat en modo anónimo: suscripciones, regalos, bits y raids salen solos; el seguidor y el tren del hype, con los mensajes del bot de StreamElements.
+     Prueba en directo: escribe en tu chat  !alerta seguidor | sub | sub3 | sub6 | sub12 | regalo | bits | bits1000 | raid | tren1..tren5   (solo te hace caso a ti). En el navegador: #prueba -->
+<style>
+@font-face{font-family:R;src:local("Arial Rounded MT Bold"),local("ArialRoundedMTBold")}
+@font-face{font-family:K;src:url(titulo.otf)}
+*{box-sizing:border-box}html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:transparent}
+#e{position:absolute;inset:0;width:1280px;height:720px;overflow:hidden}video{position:absolute}
+#n{position:absolute;left:0;top:0;width:1200px;height:280px;padding:8px 30px 0 180px;transform-origin:0 0;display:flex;align-items:center;justify-content:center;font:700 200px Bahnschrift,"Arial Narrow",sans-serif;font-stretch:100%;color:#12101c;white-space:nowrap;visibility:hidden}
+.p{position:absolute;left:0;right:0;text-align:center;margin:0;opacity:0;transition:opacity .2s}.ve .p{opacity:1}
+.t{font:66px K,"Arial Black",sans-serif;color:#fff;-webkit-text-stroke:11px #0b0916;paint-order:stroke fill;text-shadow:0 0 16px var(--c),0 0 34px var(--c);letter-spacing:1px}
+.s{font:400 30px R,"Segoe UI",sans-serif;color:#fff;-webkit-text-stroke:7px #0b0916;paint-order:stroke fill}.s b{color:#ffe14a;font-weight:400}
+</style>
+<div id="e"></div>
+<script>
+const PISTA=/*PISTAS*/{};
+const P=new URLSearchParams(location.hash.slice(1)),CANAL=(P.get('canal')||'albertesonrrei').toLowerCase(),E=document.getElementById('e'),VOL=Math.min(1,+(P.get('volumen')||100)/100);
+const esperar=ms=>new Promise(r=>setTimeout(r,ms)),mil=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.'),lienzo=document.createElement('canvas').getContext('2d');
+function txt(cl,y,z,partes,color){const p=document.createElement('p');p.className='p '+cl;p.style.top=y+'px';p.style.fontSize=z+'px';if(color)p.style.setProperty('--c',color);for(const x of partes){if(Array.isArray(x)){const b=document.createElement('b');b.textContent=x[0];p.append(b)}else p.append(x)}return p}
+function encaja(p,max){const r=document.createRange();r.selectNodeContents(p);let z=parseFloat(p.style.fontSize);p.style.whiteSpace='nowrap';while(z>16&&r.getBoundingClientRect().width>max){z-=2;p.style.fontSize=z+'px'}}
+/* homografía: lleva la caja de 1200x280 a las cuatro esquinas de la placa */
+function matriz(q){const[[x0,y0],[x1,y1],[x2,y2],[x3,y3]]=q,W=1200,H=280,dx1=x1-x2,dx2=x3-x2,dy1=y1-y2,dy2=y3-y2,sx=x0-x1+x2-x3,sy=y0-y1+y2-y3,d=dx1*dy2-dx2*dy1,g=(sx*dy2-dx2*sy)/d,h=(dx1*sy-sx*dy1)/d;
+  const a=x1-x0+g*x1,b=x3-x0+h*x3,c=x0,D=y1-y0+g*y1,e=y3-y0+h*y3,f=y0;return`matrix3d(${[a/W,D/W,0,g/W,b/H,e/H,0,h/H,0,0,1,0,c,f,0,1].join()})`}
+function seguir(v,n,pi){const k0=pi.k0,k1=k0+pi.q.length-1,pon=t=>{const k=t*25,i=Math.floor(k);if(i<k0||i>=k1){n.style.visibility='hidden';return}const a=pi.q[i-k0],b=pi.q[i-k0+1],u=k-i;n.style.transform=matriz(a.map((p,j)=>[p[0]+(b[j][0]-p[0])*u,p[1]+(b[j][1]-p[1])*u]));n.style.opacity=Math.max(0,Math.min(1,(k-k0)/4,(k1-k)/3));n.style.visibility='visible'};
+  if(v.requestVideoFrameCallback){const f=(_,m)=>{pon(m.mediaTime);v.isConnected&&v.requestVideoFrameCallback(f)};v.requestVideoFrameCallback(f)}else{const f=()=>{pon(v.currentTime);v.isConnected&&requestAnimationFrame(f)};f()}}
+async function saca(a){E.replaceChildren();E.className='';const v=document.createElement('video');v.src=a.video+'.webm';v.volume=VOL*(a.vol??1);const[x,y,w,h]=a.caja||[0,0,1280,720];v.style.cssText=`left:${x}px;top:${y}px;width:${w}px;height:${h}px`;v.playsInline=true;E.append(v);
+  if(a.placa){const n=document.createElement('div');n.id='n';n.textContent=a.nombre.toUpperCase();lienzo.font='700 200px Bahnschrift, "Arial Narrow"';n.style.fontSize=Math.min(200,200*920/Math.max(1,lienzo.measureText(n.textContent).width))+'px';E.append(n);seguir(v,n,PISTA[a.placa])}
+  for(const t of a.textos||[])E.append(t);for(const t of a.textos||[])encaja(t,1180);
+  const fin=new Promise(r=>{v.onended=r;v.onerror=()=>{console.error('No se puede abrir',v.src);r()}});v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})});
+  setTimeout(()=>E.classList.add('ve'),(a.de??.8)*1000);setTimeout(()=>E.classList.remove('ve'),(a.a??4.2)*1000);await Promise.race([fin,esperar(12000)]);E.replaceChildren();await esperar(350)}
+const COLA=[];let ocupado=false;
+async function cola(a){if(COLA.length>=12&&a.tipo==='seguidor')return;COLA.push(a);if(ocupado)return;ocupado=true;while(COLA.length){const x=COLA.shift();window.ULTIMA=x;try{await saca(x)}catch(e){console.error(e)}}ocupado=false}
+const COCHES=[[12,'sub_ley','ley'],[6,'sub_sup','sup'],[3,'sub_dep','dep'],[0,'sub_bes','bes']];
+const A={
+ seguidor:n=>({tipo:'seguidor',video:'seguidor',placa:'dep',nombre:n,textos:[txt('s',628,40,[['¡Nuevo pelotudito!']])]}),
+ sub:(n,m=1)=>{const c=COCHES.find(c=>m>=c[0]);return{tipo:'sub',video:c[1],placa:c[2],nombre:n,textos:[txt('s',612,38,['¡Al garaje, ',[n],'!']),txt('s',660,26,[m>1?`ya van ${m} meses`:'nueva suscripción'])]}},
+ regalo:(n,q,para)=>{const c=COCHES.find(c=>q>=[20,10,5,0][COCHES.indexOf(c)]);return{tipo:'regalo',video:c[1],placa:c[2],nombre:n,textos:[txt('s',612,38,[[n],q>1?` regala ${q} subs`:' regala una sub']),txt('s',660,26,[para?`para ${para}`:'¡ronda de coches para todos!'])]}},
+ bits:(n,q)=>{const i=[25000,10000,5000,1000,100,0].findIndex(x=>q>=x),f=['¡con esto me compro el garaje entero!','¡con esto cambio la caldera!','¡para un grifo de los buenos!','esto ya da para un par de tubos','no llega ni para una junta, pero gracias','una tuerca menos que comprar'][i],c=['#b13dff','#1b96ff','#14d3ac','#ffb400','#aab6c9','#d9772f'][i];
+   return{tipo:'bits',video:'bits_'+(5-i),caja:[240,-10,800,560],de:.62,a:4.3,textos:[txt('t',448,66,[mil(q)+(q===1?' BIT':' BITS')],c),txt('s',530,40,[[n]]),txt('s',584,25,[f])]}},
+ raid:(n,q)=>({tipo:'raid',video:'raid',de:.9,a:5.4,textos:[txt('t',250,92,['¡REDADA!'],'#ff3038'),txt('s',365,40,[[n],' llega con ',[mil(q)],q===1?' pelotudito':' pelotuditos']),txt('s',424,30,['Mantengan la calma'])]}),
+ tren:k=>({tipo:'tren',video:'tren_nivel_'+k})};
+/* tren: el bot avisa al empezar, en cada avance y al acabar; solo sale cuando sube de nivel */
+let nivel=0,ultimo=0;function tren(t){if(/fin del tren/i.test(t)){nivel=0;return}const m=/tren del hype.*?nivel\s*(\d+)/i.exec(t);if(!m)return;const n=+m[1]||1,ya=Date.now();if(ya-ultimo>12*60000)nivel=0;ultimo=ya;if(n>nivel){nivel=n;cola(A.tren(Math.min(5,n)))}}
+function demo(o,n){const m=/^([a-z]+)(\d*)$/.exec(o.toLowerCase());if(!m)return;const q=+m[2];
+  if(m[1]==='seguidor')cola(A.seguidor(n));else if(m[1]==='sub')cola(A.sub(n,q||1));else if(m[1]==='regalo')cola(A.regalo(n,q||5));else if(m[1]==='bits')cola(A.bits(n,q||100));else if(m[1]==='raid')cola(A.raid(n,q||25));else if(m[1]==='tren'&&q>=1&&q<=5)cola(A.tren(q))}
+const desc=s=>(s||'').replace(/\\(.)/g,(_,c)=>({':':';',s:' ',r:'',n:'',"\\":"\\"})[c]??c),lotes=new Set();
+function linea(s){let g={};if(s[0]==='@'){const i=s.indexOf(' ');for(const k of s.slice(1,i).split(';')){const j=k.indexOf('=');g[k.slice(0,j)]=k.slice(j+1)}s=s.slice(i+1)}
+  if(s.startsWith('PING')){ws&&ws.send('PONG'+s.slice(4));return}
+  const r=/^(?::(\S+) )?(\S+)(?: (?!:)\S+)*(?: :(.*))?$/.exec(s);if(!r)return;const[,de='',c,t='']=r,login=de.split('!')[0],quien=desc(g['display-name'])||g.login||login;
+  if(c==='PRIVMSG'){const b=+g.bits||0;if(b>0)return cola(A.bits(quien,b));
+    if(login==='streamelements'){const m=/bienvenid[oa]s?,?\s+@?([\p{L}\p{N}_]{1,30})\s*!\s*ya eres pelotudit/iu.exec(t);if(m)cola(A.seguidor(m[1]));else tren(t)}
+    const p=/^!alerta\s+(\S+)/i.exec(t);if(p&&/(^|,)broadcaster\//.test(g.badges||''))demo(p[1],'LaTuerca');return}
+  if(c==='USERNOTICE'){const id=g['msg-id'],anon=login=>/^ananonymousgifter$/i.test(login)?'Anónimo':login,lote=g['msg-param-community-gift-id']||g['msg-param-origin-id'];
+    if(id==='sub'||id==='resub')cola(A.sub(quien,+g['msg-param-cumulative-months']||1));
+    else if(id==='submysterygift'){lote&&lotes.add(lote);cola(A.regalo(anon(quien),+g['msg-param-mass-gift-count']||1))}
+    else if(id==='subgift'){if(lote&&lotes.has(lote))return;cola(A.regalo(anon(quien),1,desc(g['msg-param-recipient-display-name'])||g['msg-param-recipient-user-name']))}
+    else if(id==='raid')cola(A.raid(desc(g['msg-param-displayName'])||quien,+g['msg-param-viewerCount']||1))}
+  else if(c==='RECONNECT')ws.close();else if(c==='366')window.DENTRO=true}
+let ws,espera=1000,pulso;
+function conecta(){window.DENTRO=false;ws=new WebSocket('wss://irc-ws.chat.twitch.tv:443');ws.onopen=()=>{espera=1000;ws.send('CAP REQ :twitch.tv/tags twitch.tv/commands');ws.send('NICK justinfan'+(10000+Math.floor(Math.random()*80000)));ws.send('JOIN #'+CANAL);clearInterval(pulso);pulso=setInterval(()=>ws.readyState===1&&ws.send('PING :yo'),240000)};
+  ws.onmessage=e=>e.data.split('\r\n').forEach(x=>x&&linea(x));ws.onerror=()=>ws.close();ws.onclose=()=>{setTimeout(conecta,espera);espera=Math.min(espera*2,30000)}}
+window.probar=linea;document.fonts.load('40px K');document.fonts.load('40px R');
+if(P.has('prueba'))(P.get('prueba')||'seguidor,sub,sub12,regalo,bits5000,raid,tren5').split(',').forEach(x=>demo(x,P.get('nombre')||'LaTuerca'));else conecta();
+</script></html>

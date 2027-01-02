@@ -43,6 +43,7 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Twitch: paneles de letrero de neón | "Me gustan", pero con dibujos "más impactantes, más elaborados" |
 | 2 ene | Twitch: emotes Bolazo, Siniestro, Muerto, Botín, Último segundo y Copa; paneles de neón elaborados; cuatro traseras de coches | Emotes, "me gusta mucho"; paneles, "me encantan"; emblemas, "perfectos" |
 | 2 ene | Alerta de raid: sus cuatro coches realistas en drift por toda la pantalla; y el coche naranja derrapando | "Me gusta". El naranja lo quiere para el seguidor, con el nombre en la matrícula |
+| 2 ene | Alertas: tren del hype de fiesta en cinco niveles, y el coche negro derrapando | El tren, "sí, me gusta"; el negro, "me gusta mucho, se ve semi-realista" |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
@@ -76,3 +77,4 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Primer boceto de alertas: VAR para seguidor, tren de dibujo y coches parados en la raid | Solo le gusta la de bits. Quiere movimiento por toda la pantalla, tren realista que se estrella distinto en cada nivel, cremallera con personita y drift; "todas con sonido sobre todo" |
 | 2 ene | Alertas del tren estrellándose en cada nivel, aunque lo había pedido él | "No me gusta ninguna": mejor "la típica de un tren recorriendo la pantalla con fiesta y con luces", igual de realista |
 | 2 ene | Tren de fiesta, primera versión: grande y casi igual en todos los niveles | Más pequeño, con techno y "que cada nivel fuera incrementando la fiesta", hasta los fuegos artificiales |
+| 2 ene | Coche azul de la alerta de suscriptor | "Se ve como de dibujo, muy mal": lo quiere semirrealista, como el negro |

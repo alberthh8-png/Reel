@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """Alerta de seguidor: el coche naranja derrapa con la matricula. Sin NOMBRE deja la placa en blanco (el nombre lo pone Twitch con el CSS que se imprime en nombre.css).
-Uso: python .../seguidor_coche.py coche_dep.mp4 pista.json salida.webm [NOMBRE]"""
+Uso: python .../seguidor_coche.py coche_dep.mp4 pista.json salida.webm [NOMBRE|""] [GG|SUB]"""
 import json, subprocess, sys
 import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from comun import croma, verde, webm
-V, PI, SAL = sys.argv[1:4]; NOM = sys.argv[4] if len(sys.argv) > 4 else ""; d = json.load(open(PI)); ES = {int(k): np.float32(v) for k, v in d["esquinas"].items()}
+V, PI, SAL = sys.argv[1:4]; NOM = sys.argv[4] if len(sys.argv) > 4 else ""; BAN = sys.argv[5] if len(sys.argv) > 5 else "GG"; d = json.load(open(PI)); ES = {int(k): np.float32(v) for k, v in d["esquinas"].items()}
 X, Y, CW, CH = 150, 130, 1536, 864; W, H = 960, 540; E = W/CW          # recorte: acerca el coche para que la placa se lea
 def placa(n):
     w, h = 1200, 280; im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); q = ImageDraw.Draw(im); q.rounded_rectangle((0, 0, w-1, h-1), 40, fill=(12, 11, 20, 255)); g = np.linspace(250, 205, h-32).astype(np.uint8)
     f = Image.fromarray(np.dstack([np.repeat(g[:, None], w-32, 1)]*3+[np.full((h-32, w-32), 255, np.uint8)])); m = Image.new("L", f.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w-33, h-33), 28, fill=255); im.paste(f, (16, 16), m); q.rounded_rectangle((30, 30, w-31, h-31), 20, outline=(30, 28, 44), width=6)
     q.rounded_rectangle((16, 16, 150, h-17), 26, fill=(106, 27, 214)); q.rectangle((110, 16, 150, h-17), fill=(106, 27, 214)); F = lambda z: ImageFont.truetype("C:/Windows/Fonts/ariblk.ttf", z)
-    q.regular_polygon((83, 92, 42), 5, fill=(255, 201, 40)); q.text((83, 200), "GG", font=F(56), fill="white", anchor="mm")
+    q.regular_polygon((83, 92, 42), 5, fill=(255, 201, 40)); q.text((83, 200), BAN, font=F(56 if len(BAN) < 3 else 46), fill="white", anchor="mm")
     if n:
         z = 200
         while True:
@@ -22,8 +22,14 @@ def placa(n):
     return np.array(im)
 P = placa(NOM); src = np.float32([[0, 0], [P.shape[1], 0], [P.shape[1], P.shape[0]], [0, P.shape[0]]]); rgb = P[..., :3].astype(np.float32)*(P[..., 3:]/255.)
 v = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", V, "-vf", f"crop={CW}:{CH}:{X}:{Y},scale={W}:{H}:flags=lanczos", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout, np.uint8).reshape(-1, H, W, 3); G = np.median(np.stack([verde(v[k]) for k in range(0, len(v), 20)]), 0); ks = sorted(ES); n = len(v)
+AZUL = "sup2" in V; PL0, LET = np.float32([[878, 563], [1168, 563], [1168, 631], [878, 631]]), np.float32([[905, 485], [1152, 485], [1152, 506], [905, 506]])
+def azul(x, k):
+    """Coche azul realista: borra unas manchas que parecian letras bajo la barra de luz y aclara la pintura, que tiraba a morado."""
+    x = x.copy()
+    if k in ES: M = cv2.getPerspectiveTransform(PL0, ES[k]); q = (cv2.perspectiveTransform(LET[None], M)[0]-[X, Y])*E; m = np.zeros((H, W), np.uint8); cv2.fillPoly(m, [np.int32(np.rint(q))], 255); x = cv2.inpaint(x, m, 3, cv2.INPAINT_TELEA)
+    h = cv2.cvtColor(x, cv2.COLOR_RGB2HSV).astype(np.float32); p = np.clip((h[..., 1]-60)/60, 0, 1)*((h[..., 0] > 106) & (h[..., 0] < 142)); h[..., 0] -= 11*p; h[..., 2] = np.minimum(255, h[..., 2]*(1+.45*p)); return cv2.cvtColor(h.astype(np.uint8), cv2.COLOR_HSV2RGB)
 def uno(k):
-    c = croma(v[k], G)
+    c = croma(azul(v[k], k) if AZUL else v[k], G)
     if k in ES:
         M = cv2.getPerspectiveTransform(src, ((ES[k]-[X, Y])*E).astype(np.float32)); a = cv2.warpPerspective(P[..., 3].astype(np.float32)/255, M, (W, H), flags=cv2.INTER_AREA); r = cv2.warpPerspective(rgb, M, (W, H), flags=cv2.INTER_AREA); a *= min(1, (k-ks[0])/4, (ks[-1]-k)/3); a = a[..., None]
         t = min(1, (k-ks[0])/4, (ks[-1]-k)/3); c = np.dstack([c[..., :3]*(1-a)+r*t*.96, np.maximum(c[..., 3], a[..., 0]*255)]).clip(0, 255).astype(np.uint8)

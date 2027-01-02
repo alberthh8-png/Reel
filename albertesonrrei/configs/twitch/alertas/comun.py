@@ -8,8 +8,7 @@ def croma(a, G=None):
     """a = RGB uint8. Devuelve RGBA: calcula cuanto verde se ve a traves de cada punto (el humo queda transparente) y lo quita del color."""
     f = a.astype(np.float32); G = verde(a) if G is None else G; ex = f[..., 1]-np.maximum(f[..., 0], f[..., 2]); eG = G[1]-max(G[0], G[2])
     t = np.clip((ex/eG-.13)/.72, 0, 1); al = 1-t; c = (f-t[..., None]*G*.94)/np.maximum(al, .06)[..., None]; mx = np.maximum(c[..., 0], c[..., 2]); c[..., 1] = np.minimum(c[..., 1], mx+4)
-    gris = np.abs(c[..., 0]-c[..., 2]) < 34; c[..., 1] = np.where(gris, np.minimum(c[..., 1], (c[..., 0]+c[..., 2])/2+1), c[..., 1])     # humo sin tono verde
-    fue = (al < .93) & (c[..., 0] > c[..., 2]+30); c[..., 1] = np.where(fue, np.minimum(c[..., 1], c[..., 0]*.66+c[..., 2]*.2), c[..., 1])     # fuego y chispas medio transparentes, sin borde verde
+    R, B = c[..., 0], c[..., 2]; tope = np.where(R > B, R*.70+B*.30, R*.8+B*.2)+1; c[..., 1] = np.where((al < .95) | ((np.abs(R-B) < 26) & (c[..., 1] > tope)), np.minimum(c[..., 1], tope), c[..., 1])     # humo, chispas y fuego medio transparentes: sin nada de verde
     return np.dstack([c, al*255]).clip(0, 255).astype(np.uint8)
 def leer(v, w, h, fps=30, ini=0, dur=None):
     c = ["ffmpeg", "-v", "error", "-ss", str(ini)]+(["-t", str(dur)] if dur else [])+["-i", str(v), "-vf", f"fps={fps},scale={w}:{h}:flags=lanczos", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]

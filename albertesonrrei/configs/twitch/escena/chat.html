@@ -1,6 +1,7 @@
 <!doctype html><html lang="es"><meta charset="utf-8"><title>Chat neón de Albertesonrrei</title>
 <!-- Chat ligero para OBS. Lee el chat en modo anónimo (solo lectura): no usa cuenta ni clave. Pruebas: #demo, o #canal=nombre -->
 <style>
+@font-face{font-family:R;src:local("Arial Rounded MT Bold"),local("ArialRoundedMTBold")}
 *{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:transparent}
 #c{position:absolute;inset:0;overflow:hidden}
 #l{position:absolute;left:8px;right:4px;top:4px;display:flex;flex-direction:column;gap:5px}
@@ -12,7 +13,7 @@
 .e2 .m{font:700 18px/1.16 "Berlin Sans FB Demi","Berlin Sans FB",sans-serif;letter-spacing:.2px}.e2 .m b{font-weight:700}
 .e3 .m{font:600 15.5px/1.3 "Segoe UI",sans-serif;-webkit-text-stroke:2.4px #0a0616;text-shadow:0 0 5px var(--c),0 0 11px var(--c),0 1px 3px #000}.e3 .m b{color:#fff!important}
 .e4 .m{font:700 21px/1.06 "Agency FB",Bahnschrift,sans-serif;letter-spacing:.5px}.e4 .m b{text-transform:uppercase}
-.e5 .m{font:700 16px/1.25 "Arial Rounded MT Bold","Arial Rounded MT","Segoe UI",sans-serif}.e5 .m b{font-weight:700}
+.e5 .m{font:400 16px/1.25 R,"Segoe UI",sans-serif}.e5 .m b{font-weight:400}
 .e6 .m{font:400 17px/1.2 Impact,sans-serif;letter-spacing:.7px;-webkit-text-stroke-width:4px}.e6 .m b{font-weight:400;text-transform:uppercase}
 @keyframes e{from{opacity:0;transform:translateX(-14px)}}
 </style>
@@ -40,7 +41,8 @@ function pinta(g,usuario,texto){const m=document.createElement('div');m.classNam
 function linea(s){let g={};if(s[0]==='@'){const i=s.indexOf(' ');for(const k of s.slice(1,i).split(';')){const j=k.indexOf('=');g[k.slice(0,j)]=k.slice(j+1)}s=s.slice(i+1)}
   if(s.startsWith('PING')){ws&&ws.send('PONG'+s.slice(4));return}
   const r=/^(?::(\S+) )?(\S+)(?: (?!:)\S+)*(?: :(.*))?$/.exec(s);if(!r)return;const[,de='',c,t='']=r;
-  if(c==='PRIVMSG')pinta(g,de.split('!')[0],t);
+  if(c==='PRIVMSG'){const q=de.split('!')[0];if(!(q==='streamelements'&&/tren del hype/i.test(t))&&!/^!alerta\s/i.test(t))pinta(g,q,t)}   // los avisos para las alertas no se ensenan
+  
   else if(c==='CLEARMSG')[...L.children].filter(m=>m.dataset.id===g['target-msg-id']).forEach(m=>m.remove());
   else if(c==='CLEARCHAT')t?[...L.children].filter(m=>m.dataset.u===t).forEach(m=>m.remove()):L.replaceChildren();
   else if(c==='RECONNECT')ws.close();else if(c==='366')window.DENTRO=true}
