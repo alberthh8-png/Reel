@@ -11,8 +11,9 @@ Medido en un chat nuevo con `python equipo/medir_arranque.py 4` (tokens al arran
 
 - Los dos traen cargada su skill (`revisar-entrega` y `publicar-y-medir`) y las herramientas de su ficha. `lanzador` llamó a `vidiq_balance` sin problema (carga antes las de vidIQ con `ToolSearch`). No hubo que tocar ninguna ficha.
 - **Sin probar:** los otros agentes. Si a uno le falta una herramienta, se añade en `tools` de su ficha. Copia de antes: etiqueta de git `antes-de-optimizar`.
-- **No ha funcionado: quitar las skills sin usar.** En el chat del director siguen saliendo 115: `social-media-skills` (106), `marketing` (8) y `posty` (1). Lo puesto en `.claude/settings.json` no las apaga, porque están activadas en la cuenta de Claude de Albert: las tiene que apagar él ahí. A los dos agentes probados no les llegan.
-- El chat del director arranca en 112.607 tokens: **no ha bajado** (100.936 y 108.226 en los dos anteriores).
+- **Plugins sin usar:** el 2 ene Albert quitó `social-media-skills`, `marketing` y `posty` de su cuenta (comprobado: ya no sale ninguno). Sumaban 115 skills. El ajuste de `.claude/settings.json` no las apagaba.
+- El chat del director arrancaba en 112.607 tokens con esas skills puestas (100.936 y 108.226 en los dos anteriores). **Falta medirlo en el primer chat que se abra después de quitarlas.**
+- **Nada perdido con el cambio:** comparados línea a línea los textos de `antes-de-optimizar` con los de ahora; reglas, recetas y datos siguen. Solo cambian las normas de organización que Albert sustituyó y las menciones a los cuadernos.
 
 ## 1. Publicaciones
 - Programado hasta el 8 ene (`equipo/PLAN_PUBLICACION.md`). **Faltan vídeos:** Rocket desde el 5 ene y GTA desde el 9.
