@@ -7,19 +7,27 @@
 /* sin fondo: contorno negro alrededor de la letra para que se lea sobre cualquier juego */
 .m{font:700 16px/1.25 "Segoe UI",system-ui,sans-serif;color:#fff;overflow-wrap:anywhere;-webkit-text-stroke:3.5px #000;paint-order:stroke fill;text-shadow:0 1px 3px #000,0 0 6px #000a;animation:e .22s ease-out;transition:opacity .7s}.m.fuera{opacity:0}
 .m b{font-weight:800}.m img,.m svg{filter:drop-shadow(0 0 1px #000) drop-shadow(0 1px 1px #000)}.m img.g{height:18px;width:18px;vertical-align:-4px;margin-right:3px}.m img.x{height:23px;vertical-align:-6px;margin:0 1px}.m svg{width:16px;height:16px;vertical-align:-3px;margin-right:3px}
+/* estilos de letra: se elige con ESTILO (abajo). Todas vienen con su Windows u Office */
+.e1 .m{font:700 17px/1.2 Bahnschrift,"Segoe UI",sans-serif;font-stretch:87%;letter-spacing:.2px}.e1 .m b{font-style:italic;text-transform:uppercase;font-size:16px}
+.e2 .m{font:700 18px/1.16 "Berlin Sans FB Demi","Berlin Sans FB",sans-serif;letter-spacing:.2px}.e2 .m b{font-weight:700}
+.e3 .m{font:600 15.5px/1.3 "Segoe UI",sans-serif;-webkit-text-stroke:2.4px #0a0616;text-shadow:0 0 5px var(--c),0 0 11px var(--c),0 1px 3px #000}.e3 .m b{color:#fff!important}
+.e4 .m{font:700 21px/1.06 "Agency FB",Bahnschrift,sans-serif;letter-spacing:.5px}.e4 .m b{text-transform:uppercase}
+.e5 .m{font:700 16px/1.25 "Arial Rounded MT Bold","Arial Rounded MT","Segoe UI",sans-serif}.e5 .m b{font-weight:700}
+.e6 .m{font:400 17px/1.2 Impact,sans-serif;letter-spacing:.7px;-webkit-text-stroke-width:4px}.e6 .m b{font-weight:400;text-transform:uppercase}
 @keyframes e{from{opacity:0;transform:translateX(-14px)}}
 </style>
 <div id="c"><div id="l"></div></div>
 <script>
 const EMB=/*EMBLEMAS*/{};
 const P=new URLSearchParams(location.hash.slice(1)),CANAL=(P.get('canal')||'albertesonrrei').toLowerCase(),L=document.getElementById('l'),C=document.getElementById('c');
+const ESTILO=/*ESTILO*/1;document.body.className='e'+(P.get('estilo')||ESTILO);
 const DURA=90000; // cada mensaje se va solo a los 90 s, y antes si no cabe
 const ICO={broadcaster:['#ffc928','M2 13 1 4l4 3 3-5 3 5 4-3-1 9z'],moderator:['#19f08a','M6 15V8C3 7 2 4 4 1l2 3h3l2-3c2 3 1 6-2 7v7z'],vip:['#ff5cf4','M4 2h8l3 4-7 9-7-9z']};
 function icono(t){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 16 16');const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',ICO[t][1]);p.setAttribute('fill',ICO[t][0]);s.append(p);return s}
 function img(src,cl){const i=new Image();i.className=cl;i.src=src;i.alt='';return i}
 const tope=(o,n)=>{let r;for(const k of Object.keys(o||{}).map(Number).sort((a,b)=>a-b))if(k<=n)r=o[k];return r};
 function claro(h,n){if(!/^#[0-9a-f]{6}$/i.test(h||'')){const v=['#00e1ff','#ff5cae','#ffc928','#19f08a','#b98aff','#ff8a5c'];let s=0;for(const c of n)s+=c.codePointAt(0);return v[s%v.length]}
-  let c=[1,3,5].map(k=>parseInt(h.substr(k,2),16));const l=.3*c[0]+.59*c[1]+.11*c[2];if(l<135){const t=(135-l)/(255-l);c=c.map(x=>Math.round(x+(255-x)*t))}return`rgb(${c})`}
+  let c=[1,3,5].map(k=>parseInt(h.substr(k,2),16));const l=.3*c[0]+.59*c[1]+.11*c[2];if(l<158){const t=(158-l)/(255-l);c=c.map(x=>Math.round(x+(255-x)*t))}return`rgb(${c})`}
 const desc=s=>s.replace(/\\(.)/g,(_,c)=>({':':';',s:' ',r:'',n:'',"\\":"\\"})[c]??c);
 function trozos(t,e){const a=Array.from(t),q=[];for(const g of(e||'').split('/')){const[id,r]=g.split(':');if(!r||!/^[\w-]+$/.test(id))continue;for(const z of r.split(',')){const[i,f]=z.split('-').map(Number);q.push([i,f,id])}}
   q.sort((x,y)=>x[0]-y[0]);const o=[];let p=0;for(const[i,f,id]of q){if(i<p)continue;if(i>p)o.push(a.slice(p,i).join(''));o.push(img(`https://static-cdn.jtvnw.net/emoticons/v2/${id}/default/dark/2.0`,'x'));p=f+1}o.push(a.slice(p).join(''));return o}
@@ -27,7 +35,7 @@ function pinta(g,usuario,texto){const m=document.createElement('div');m.classNam
   let meses=0,bits=0,sub=false;for(const b of(g['badge-info']||'').split(',')){const[k,v]=b.split('/');if(k==='subscriber'||k==='founder')meses=+v||1}
   for(const b of(g.badges||'').split(',')){const[k,v]=b.split('/');if(ICO[k])m.append(icono(k));if(k==='subscriber'||k==='founder')sub=true;if(k==='bits')bits=+v}
   if(sub){const s=tope(EMB.subs,Math.max(1,meses));if(s)m.append(img(s,'g'))}if(bits){const s=tope(EMB.bits,bits);if(s)m.append(img(s,'g'))}
-  const n=document.createElement('b');n.textContent=nom;n.style.color=claro(g.color,usuario);const accion=/^\x01ACTION (.*)\x01$/.exec(texto);if(accion)texto=accion[1];
+  const n=document.createElement('b');n.textContent=nom;n.style.color=claro(g.color,usuario);m.style.setProperty('--c',n.style.color);const accion=/^\x01ACTION (.*)\x01$/.exec(texto);if(accion)texto=accion[1];
   m.append(n,accion?' ':': ',...trozos(texto,accion?'':g.emotes));if(accion)m.style.fontStyle='italic';L.append(m);while(L.children.length>1&&L.offsetHeight+6>C.clientHeight)L.firstChild.remove();setTimeout(()=>{m.classList.add('fuera');setTimeout(()=>m.remove(),700)},DURA)}
 function linea(s){let g={};if(s[0]==='@'){const i=s.indexOf(' ');for(const k of s.slice(1,i).split(';')){const j=k.indexOf('=');g[k.slice(0,j)]=k.slice(j+1)}s=s.slice(i+1)}
   if(s.startsWith('PING')){ws&&ws.send('PONG'+s.slice(4));return}
