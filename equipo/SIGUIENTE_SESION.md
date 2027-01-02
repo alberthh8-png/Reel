@@ -3,7 +3,7 @@ Lee `CLAUDE.md`, este archivo, `equipo/CRITERIO.md` y la parte "En marcha" de `P
 
 ## 0. Por aquí se retoma (se paró por el límite de uso; no quedó nada a medias ni ningún render en marcha)
 1. **Clip 1 de la Play:** hecho y enviado (1 ene). Falta su título y su versión final.
-2. **Clips 3, 4 y 5:** versión final. Esperando su sí a textos, horas (5, 6 y 7 ene) y normas de TikTok: `PUBLICAR_1ene_play.md`. Con su sí: `supervisor` y `lanzador`.
+2. **Clips 4, 5 y 3:** programados en las tres redes (5, 6 y 7 ene). Falta que Albert mire en YouTube Studio si hay aviso de derechos. Faltan vídeos: Rocket desde el 5 ene y GTA desde el 8.
 3. **Sin contestar:** si el Jeison sale también en cortos o solo en el largo. Salvadas: las mira él; esperar.
 4. **Reels de prueba:** propuesto el 14 como extra en Instagram; sin respuesta (`PENDIENTE.md`).
 5. `tendencias`: el archivo es del 28 dic; renovarlo antes del próximo directo.

@@ -37,3 +37,5 @@ Los números de cada vídeo van en `equipo/RESULTADOS.md`; las horas, en `equipo
 - 🌱 29 dic · tuya: TikTok no se guarda en un borrador sin privacidad. Pide antes a Albert los tres ajustes (quién lo ve, comentarios, normas de música).
 - 🌱 29 dic · tuya: `ready: true` no significa que estén todas las redes: la rechazada desaparece al releer. Cuenta los destinos.
 - 🌱 29 dic · tuya: vidIQ no enseña al releer el título, las etiquetas ni la privacidad de YouTube. Compruébalos en el archivo antes de enviar.
+- 🌱 2 ene · tuya: si la hora de YouTube sale vacía en el borrador, reenvía el destino de YouTube completo y publica con la `revision` de esa respuesta, sin releer (3 de 3).
+- 🌱 2 ene · tuya: tras un corte, los archivos ya subidos valen: `vidiq_video_upload` con solo el `uploadId` dice si están `ready`.

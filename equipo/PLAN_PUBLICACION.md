@@ -29,9 +29,12 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 | sáb 2 ene | Calma, prórroga (R) | Playa y Cocoteo FM (G) |
 | dom 3 ene | Oblak, paradas (R) | Mi carrera promedio (G) |
 | lun 4 ene | Si meten gol (R) | Sol en la azotea, con su audio (V) |
-| **mar 5 ene en adelante** | **faltan vídeos** | **faltan vídeos** (solo YouTube: Misión más rara, resubida, 5 ene 10:00) |
+| mar 5 ene | **falta** | Pasajero (P). En YouTube, también Misión más rara resubida, 10:00 |
+| mié 6 ene | **falta** | Chimpancé (P) |
+| jue 7 ene | **falta** | Buen amigo (P) |
+| **vie 8 ene en adelante** | **faltan vídeos** | **faltan vídeos** (propuesto: el coche, sin título aún) |
 
-**Textos:** V = `PUBLICAR_vod24.md` · G = `PUBLICAR_29dic.md` · R = `PUBLICAR_29dic_rocket.md`.
+**Textos:** V = `PUBLICAR_vod24.md` · G = `PUBLICAR_29dic.md` · R = `PUBLICAR_29dic_rocket.md` · P = `PUBLICAR_1ene_play.md` (sí de Albert el 2 ene, con las normas de TikTok para esos tres).
 - **Rocket:** IG 10:00, TikTok 12:00, YouTube 12:30.
 - **Vídeo B en YouTube:** a las 02:00 del día siguiente (el del 30 sale el 31).
 - **Choque y garaje sustituye a `gta6_coche_bien_mal_mecanico`:** se parecen mucho, ese no se publica.
@@ -57,6 +60,9 @@ Si el vídeo A es de Rocket League, Instagram sale primero: IG 10:00, TikTok 12:
 | r_oblak_paradas | `88c7659d-ef6f-4578-866b-677dc1c70653` | `235a0ac3-88ed-4975-8032-0f06be29e72c` | `9a5b97f9-f345-489f-a478-481a6c5183eb` | [3 ene 12:30](https://youtu.be/LTrO60B2XAA) | 3 ene 10:00 | 3 ene 12:00 |
 | r_si_meten_gol | `f64cdf15-e199-4264-b515-6c888fb3835b` | `3ed5d58f-a59a-4731-ab79-cbf9ae9aa395` | `7ae11efe-2dca-4a62-8b42-94373a569efb` | [4 ene 12:30](https://youtu.be/SJBwtiKf84Y) | 4 ene 10:00 | 4 ene 12:00 |
 | gta6_final_B (largo triste) | `625e7bca-bc79-4318-963e-7b7671f07a53` | `69789e29-9aa7-416e-81aa-f7dea817cbf5` | `a939bb61-42e4-4482-a171-49a0c7aa4b23` | [30 dic 16:00](https://youtu.be/EIH_VgtAHPw) | 30 dic 15:30 | 30 dic 15:00 |
+| 04_pasajero (Play) | `4168f8bf-a93c-43c2-bce2-a8742537ce49` | `f16e59cd-1e2e-48da-a0b9-b3577cdf3628` | `f4403f88-fe75-483b-bab4-ac961869f093` | [6 ene 02:00](https://youtu.be/Cjz6oRM5_ic) | 5 ene 19:00 | 5 ene 18:00 |
+| 05_chimpance (Play) | `e58c43de-47db-4fc9-98ed-3d949317e179` | `44e113b9-202c-4a63-9bf2-2fc634264b21` | `9390908d-acdb-4ed7-8448-83fc936cb49a` | [7 ene 02:00](https://youtu.be/48DpasEmSf0) | 6 ene 19:00 | 6 ene 18:00 |
+| 03_buen_amigo (Play) | `dd5e4f83-eb84-4899-b78a-828e6d47b040` | `0e2e0293-6814-4519-9ffd-a3422cf8285f` | `13026334-9c3e-4acf-a44d-6db7fc1d741a` | [8 ene 02:00](https://youtu.be/RhE_bSULSvs) | 7 ene 19:00 | 7 ene 18:00 |
 
 **Revisado el 30 dic, 20:10:** los cinco que esperaban en YouTube ya están subidos (entraron entre las 12:44 y las 12:52), en privado y con su hora puesta; el Final ya es público. Todo lo previsto hasta las 20:00 del 30 dic ha salido, sin fallos. Lo del 31 dic (Alexis y Patinete) está programado en las tres redes: no hacen falta borradores.
 

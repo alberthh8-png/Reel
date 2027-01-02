@@ -1,5 +1,5 @@
 # Textos · 3 clips de GTA 6 de la Play · 1 ene 2027
-**✅ VERSIÓN FINAL (vídeos). Los textos, pendientes de tu sí.** Vídeos en `entrega_clips_play/`. Grabación normal, sin cámara.
+**✅ VERSIÓN FINAL (vídeos). Textos aprobados y programados el 2 ene.** Vídeos en `entrega_clips_play/`. Grabación normal, sin cámara.
 
 ## Orden y horas (vídeo B, hora de España)
 | Día | Vídeo | TikTok | Instagram | YouTube |
