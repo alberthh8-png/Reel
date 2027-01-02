@@ -1,65 +1,66 @@
-"""Emblemas de suscriptor: traseras de coches con los pilotos encendidos. Disenos inventados, sin marcas ni modelos reales."""
+"""Emblemas de suscriptor: traseras de coches con los pilotos encendidos, en version realista. Disenos inventados, sin marcas ni modelos reales.
+Orden de Albert (2 ene): Bestia, Deportivo, Supercoche y Leyenda. Sin brillo en los escapes y con los alerones bajos."""
 import math
 import dibujos as D
-N = D.N; b = D.borde
-# pintura (claro, medio, oscuro), luz (halo, color, centro)
-PI = [("#f2b98a", "#b8622c", "#5a2710"), ("#ffffff", "#aeb9cc", "#4d586f"), ("#fff3a0", "#ffb200", "#8c4a00"), ("#c8fff0", "#10c9a2", "#04493f"), ("#cfeeff", "#1583ff", "#06206e"), ("#d8a6ff", "#5a1bd6", "#16063f")]
-LU = [("#ff3b30", "#d3202a", "#ff8f7a"), ("#ff2a3c", "#ff1f35", "#ffb3a6"), ("#ff2a2a", "#ff2330", "#ffd0c0"), ("#ff3a1f", "#ff3020", "#ffe2b8"), ("#ff1446", "#ff1446", "#ffffff"), ("#ff2bd6", "#ff2bd6", "#ffffff")]
-#      techo(ancho,y)  base luna(ancho,y)  hombro(ancho,y)  cintura(ancho,y)  bajo(ancho,y)  rueda(ancho,alto)
-GE = [((48, 44), (60, 88), (68, 96), (72, 120), (68, 160), (24, 40)), ((50, 50), (64, 92), (78, 100), (82, 122), (78, 160), (28, 42)),
-      ((45, 60), (66, 96), (86, 106), (90, 126), (84, 162), (32, 46)), ((48, 54), (68, 94), (92, 102), (98, 124), (92, 160), (38, 54)),
-      ((38, 66), (62, 98), (92, 106), (100, 126), (92, 162), (38, 50)), ((34, 64), (58, 96), (94, 102), (104, 126), (94, 162), (40, 52))]
-def red(p, r):
-    """Poligono con esquinas redondeadas."""
-    n = len(p); s = ""
-    for k in range(n):
-        a, c, d = p[k-1], p[k], p[(k+1) % n]; la, ld = math.dist(a, c), math.dist(c, d); q = min(r, la/2, ld/2)
-        u = (c[0]+(a[0]-c[0])*q/la, c[1]+(a[1]-c[1])*q/la); v = (c[0]+(d[0]-c[0])*q/ld, c[1]+(d[1]-c[1])*q/ld)
-        s += f"{'M' if not s else 'L'}{u[0]:.1f} {u[1]:.1f}Q{c[0]:.1f} {c[1]:.1f} {v[0]:.1f} {v[1]:.1f}"
-    return s+"Z"
-def sim(p, r=8): return red([(100+x, y) for x, y in p]+[(100-x, y) for x, y in reversed(p)], r)
-def dos(s): return s+f'<g transform="translate(200 0) scale(-1 1)">{s}</g>'
-def luz(d, i, halo=1.0):
-    h, c, w = LU[i]; f = f'filter="url(#bl{i})"'
-    return f'<path d="{d}" fill="{h}" stroke="{h}" stroke-width="{12*halo:.0f}" {f} opacity=".95"/><path d="{d}" fill="{c}" {b(5)}/><path d="{d}" fill="none" stroke="{w}" stroke-width="2.6" opacity=".95" transform="translate(0 0)"/>'
-def faros(i):
-    hx = lambda x, y, r: red([(x+r*math.cos(math.radians(60*k+30)), y+r*math.sin(math.radians(60*k+30))) for k in range(6)], 2)
-    ce = lambda x, y, r: f"M{x-r} {y}A{r} {r} 0 1 0 {x+r} {y}A{r} {r} 0 1 0 {x-r} {y}Z"
-    if i == 0: return dos(luz(red([(146, 102), (164, 102), (165, 128), (146, 128)], 4), i, .7))
-    if i == 1: return dos(luz(red([(140, 106), (176, 104), (179, 122), (166, 133), (140, 128)], 9), i, .9)+f'<path d="{ce(163, 117, 6)}" fill="#fff" opacity=".9"/>')
-    if i == 2: return dos(luz(red([(126, 112), (182, 108), (185, 124), (160, 131), (126, 124)], 5), i))+"" 
-    if i == 3: return dos(luz(hx(173, 118, 15), i)+luz(hx(144, 119, 11), i, .8))
-    if i == 4: return luz("M10 112L54 116L146 116L190 112L186 126L150 124L142 121L58 121L50 124L14 126Z", i, 1.2)
-    return dos(luz("M196 106L160 112L118 113L118 119L158 119L148 138L162 138L176 119L199 117Z", i, 1.2))+f'<path d="M84 113H116V119H84Z" fill="{LU[5][1]}"/><path d="M84 116H116" stroke="#fff" stroke-width="2.4"/>'
-def aleron(i):
-    c, m, o = PI[i]; g = f'fill="url(#pt{i})"'
-    if i == 2: return f'<path d="{sim([(60, 84), (78, 84), (82, 95), (60, 96)], 4)}" {g} {b(6)}/>'
-    if i == 3: return dos(f'<path d="M150 98V72H162V98Z" fill="{o}" {b(5)}/>')+f'<path d="{sim([(86, 58), (92, 76), (60, 74)], 4)}" {g} {b(7)}/><path d="M22 64H178" stroke="{c}" stroke-width="3" opacity=".9"/>'
-    if i == 4: return dos(f'<path d="M140 102L146 54H157L153 102Z" fill="{o}" {b(5)}/><path d="M182 32L200 30L202 66L186 66Z" {g} {b(6)}/>')+f'<path d="{sim([(92, 40), (94, 57), (40, 54)], 4)}" {g} {b(7)}/><path d="M16 46H184" stroke="{c}" stroke-width="3.5"/>'
-    if i == 5: return dos(f'<path d="M136 100L146 44H158L151 100Z" fill="{o}" {b(5)}/><path d="M184 46L206 16L203 62L190 70Z" fill="url(#oro)" {b(6)}/>')+f'<path d="{sim([(20, 40), (94, 30), (98, 49), (30, 54)], 4)}" {g} {b(7)}/><path d="M10 37L82 46H118L190 37" stroke="#ffd34a" stroke-width="4.5" fill="none"/>'
-    return ""
-def escape(i):
-    n = [[(128, 158, 5)], [(138, 158, 7)], [(128, 157, 7), (145, 157, 7)], [(122, 155, 9), (144, 155, 9)], [(116, 156, 9), (137, 156, 9)], [(116, 155, 10), (139, 155, 10)]][i]; s = ""
-    for x, y, r in n:
-        if i >= 3: col = ["", "", "", "#ff9a1f", "#27b6ff", "#ff4df0"][i]; s += f'<circle cx="{x}" cy="{y}" r="{r+8}" fill="{col}" filter="url(#bl{i})"/>'
-        s += f'<circle cx="{x}" cy="{y}" r="{r}" fill="#dfe6f2" {b(4)}/><circle cx="{x}" cy="{y}" r="{r*.62:.1f}" fill="{N if i < 3 else ["", "", "", "#ffcf5a", "#9fe4ff", "#ffc2fa"][i]}"/>'
-    return dos(s)
+N = "#08070f"
+NOMBRES = ["Bestia", "Deportivo", "Supercoche", "Leyenda"]
+# pintura: brillo, claro, medio, oscuro
+PI = [("#d8fff5", "#35e0bd", "#0b8f78", "#03332d"), ("#fff7c9", "#ffc62e", "#e08600", "#6b3000"), ("#dff1ff", "#3b9dff", "#0f4fd0", "#04164f"), ("#f0d9ff", "#8d45ff", "#4a12b8", "#14052f")]
+LU = [("#ff2a1a", "#ff3a28", "#ffe0c8"), ("#ff1f2a", "#ff2b36", "#ffe3da"), ("#ff1238", "#ff1f45", "#fff0f0"), ("#ff22c8", "#ff3ad2", "#fff0fd")]
+# techo (ancho, y), base de la luna (ancho, y), hombro (ancho, y), bajo (ancho, y), ancho de rueda
+GE = [((50, 58), (70, 92), (94, 108), (90, 156), 32), ((46, 64), (68, 96), (93, 110), (88, 156), 30), ((40, 70), (64, 99), (97, 112), (90, 156), 36), ((36, 70), (60, 99), (100, 112), (92, 156), 38)]
+def dos(s): return f'<g transform="translate(100 0)">{s}</g><g transform="translate(100 0) scale(-1 1)">{s}</g>'
 def trasera(i):
-    t, lu, ho, ci, ba, (rw, rh) = GE[i]; c, m, o = PI[i]
-    s = f'''<defs><linearGradient id="pt{i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c}"/><stop offset=".42" stop-color="{m}"/><stop offset="1" stop-color="{o}"/></linearGradient><linearGradient id="lu{i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fd4ff"/><stop offset=".4" stop-color="#2c4a86"/><stop offset="1" stop-color="#0c1230"/></linearGradient>
-<linearGradient id="oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6b8"/><stop offset=".5" stop-color="#ffb800"/><stop offset="1" stop-color="#9a5200"/></linearGradient><filter id="bl{i}" x="-60%" y="-120%" width="220%" height="340%"><feGaussianBlur stdDeviation="{[3, 4, 5, 6, 7, 8][i]}"/></filter><clipPath id="cu{i}"><path d="{sim([lu, ho, ci, ba], 9)}"/></clipPath></defs>'''
-    if i >= 4:   # estelas de luz detras
-        h = LU[i][0]; w = [0, 0, 0, 0, 9, 12][i]
-        for k in range([0, 0, 0, 0, 2, 3][i]): y = 92+k*17; dy = 30+k*12; s += dos(f'<path d="M150 {y+18} C184 {y+10} 200 {y-2} {211+3*k} {y-dy*.7:.0f}" fill="none" stroke="{N}" stroke-width="{w+6-k*2}" stroke-linecap="round"/><path d="M150 {y+18} C184 {y+10} 200 {y-2} {211+3*k} {y-dy*.7:.0f}" fill="none" stroke="{[h, "#ffb800", "#8d3bff"][k] if i == 5 else [h, "#27b6ff"][k]}" stroke-width="{w-k*2}" stroke-linecap="round"/><path d="M160 {y+15} C186 {y+8} 199 {y-3} {209+3*k} {y-dy*.7+4:.0f}" fill="none" stroke="#fff" stroke-width="2.5" opacity=".8" stroke-linecap="round"/>')
-    s += dos(f'<rect x="{100+ba[0]-rw+5}" y="{176-rh}" width="{rw}" height="{rh}" rx="8" fill="#1d1b2b" {b(7)}/>'+"".join(f'<path d="M{100+ba[0]-rw+10+q*(rw-10)/3:.0f} {164}V173" stroke="#4a4763" stroke-width="3"/>' for q in range(4)))
-    s += f'<path d="{sim([t, lu], 12 if i < 2 else 15)}" fill="url(#pt{i})" {b(8)}/><path d="{sim([(t[0]-7, t[1]+8), (lu[0]-9, lu[1]-4)], 8)}" fill="url(#lu{i})" {b(4)}/><path d="M{100-t[0]*.55:.0f} {lu[1]-6}L{100-t[0]*.2:.0f} {t[1]+10}H{100+t[0]*.1:.0f}L{100-t[0]*.2:.0f} {lu[1]-6}Z" fill="#fff" opacity=".3"/>'
-    if i in (0, 1): s += f'<rect x="{100-20}" y="{t[1]-7}" width="40" height="7" rx="3" fill="{LU[i][1]}" {b(4)}/>'
-    s += f'<path d="{sim([lu, ho, ci, ba], 9)}" fill="url(#pt{i})" {b(8)}/><g clip-path="url(#cu{i})"><path d="M0 {lu[1]+5}H200" stroke="#fff" stroke-width="4" opacity=".65"/><path d="M-10 {ba[1]-22}H210V200H-10Z" fill="#332f52"/><path d="M-10 {ba[1]-22}H210" stroke="{c}" stroke-width="2.5" opacity=".8"/>'
-    if i >= 2: s += "".join(f'<path d="M{100+x} {ba[1]-12}L{100+x*1.25:.0f} {ba[1]+4}" stroke="{c if i < 5 else "#ffb800"}" stroke-width="4"/>' for x in ((-12, 0, 12) if i < 5 else (-9, 0, 9)))
-    if i == 2: s += f'<path d="M88 90H112V140H88Z" fill="#fff" opacity=".85"/><path d="M94 90H106V140H94Z" fill="#ff2330"/>'
-    if i == 5: s += f'<path d="M-4 108L30 126L22 150L-4 150Z M204 108L170 126L178 150L204 150Z" fill="url(#oro)" stroke="{N}" stroke-width="4"/>'
-    s += "</g>"
-    if i != 2 and i != 4 and i != 5: s += f'<rect x="80" y="{ci[1]-8}" width="40" height="15" rx="3" fill="#fff" {b(4)}/><path d="M86 {ci[1]-.5}H114" stroke="{N}" stroke-width="5" stroke-dasharray="6 3"/>'
-    s += aleron(i)+faros(i)+escape(i)
-    if i == 5: s += D.corona(100, 12, 1.05)
+    (tw, ty), (bw, by), (sw, sy), (lw, ly), rw = GE[i]; h, c, m, o = PI[i]; lh, lc, lb = LU[i]; u = f"r{i}"; my = (sy+ly)/2
+    s = f'''<defs><linearGradient id="p{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{h}"/><stop offset=".1" stop-color="{c}"/><stop offset=".45" stop-color="{m}"/><stop offset=".85" stop-color="{o}"/></linearGradient>
+<linearGradient id="s{u}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".62" stop-color="#000" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+<linearGradient id="v{u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f7ea8"/><stop offset=".35" stop-color="#1f2c47"/><stop offset="1" stop-color="#070a14"/></linearGradient>
+<linearGradient id="n{u}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b0a12"/><stop offset=".5" stop-color="#34323f"/><stop offset="1" stop-color="#0b0a12"/></linearGradient>
+<radialGradient id="e{u}"><stop offset="0" stop-color="#050508"/><stop offset=".62" stop-color="#15151c"/><stop offset=".7" stop-color="#f4f7ff"/><stop offset=".86" stop-color="#8b93a6"/><stop offset="1" stop-color="#2b2e3a"/></radialGradient>
+<linearGradient id="oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".5" stop-color="#f5b000"/><stop offset="1" stop-color="#8a4a00"/></linearGradient>
+<filter id="g{u}" x="-50%" y="-150%" width="200%" height="400%"><feGaussianBlur stdDeviation="{[4.5, 5, 6, 6.5][i]}"/></filter><filter id="d{u}"><feGaussianBlur stdDeviation="1.6"/></filter></defs>'''
+    cab = f"M0 {ty} C{tw*.7:.0f} {ty} {tw-3} {ty+2} {tw+2} {ty+9} C{tw+9} {ty+19} {bw-4} {by-9} {bw} {by+4} H0Z"
+    lun = f"M0 {ty+6} C{tw*.66:.0f} {ty+6} {tw-8} {ty+7} {tw-4} {ty+13} C{tw+2} {ty+21} {bw-14} {by-10} {bw-11} {by-3} H0Z"
+    cue = f"M0 {by} H{bw-6} C{bw+10} {by+1} {sw-9} {sy-9} {sw-1} {sy} C{sw+4} {sy+8} {sw+4} {my-4} {sw+2} {my+3} C{sw+1} {ly-10} {lw+3} {ly-3} {lw-4} {ly} H0Z"
+    # ruedas
+    x0 = lw-rw+4; s += dos(f'<rect x="{x0}" y="{ly-30}" width="{rw}" height="46" rx="7" fill="url(#n{u})" stroke="{N}" stroke-width="5"/>'+"".join(f'<path d="M{x0+rw*q:.1f} {ly-2}V{ly+14}" stroke="#08080d" stroke-width="2"/>' for q in (.25, .5, .75)))
+    # retrovisores
+    s += dos(f'<path d="M{bw-6} {by-5} L{bw+7} {by-12} H{bw+17} Q{bw+20} {by-6} {bw+15} {by-2} H{bw+2}Z" fill="{m}" stroke="{N}" stroke-width="4" stroke-linejoin="round"/>')
+    # carroceria
+    s += dos(f'<path d="{cab}" fill="{N}" stroke="{N}" stroke-width="6" stroke-linejoin="round"/><path d="{cue}" fill="{N}" stroke="{N}" stroke-width="6.5" stroke-linejoin="round"/>')
+    s += dos(f'<path d="{cab}" fill="url(#p{u})"/><path d="{cab}" fill="url(#s{u})"/><path d="{lun}" fill="url(#v{u})"/><path d="{lun[:-3]}" fill="none" stroke="#05060c" stroke-width="2"/>')
+    hy = by-15; s += dos(f'<rect x="13" y="{hy}" width="17" height="20" rx="6" fill="#05060c" opacity=".85"/>')
+    s += f'<path d="M{100-tw*.7:.0f} {by-4}L{100-tw*.3:.0f} {ty+8}H{100-tw*.02:.0f}L{100-tw*.36:.0f} {by-4}Z" fill="#fff" opacity=".17"/><rect x="88" y="{ty+7}" width="24" height="3.4" rx="1.5" fill="{lc}"/>'
+    s += dos(f'<path d="{cue}" fill="url(#p{u})"/>'
+      f'<path d="M0 {by+3} H{bw-8} C{bw+6} {by+4} {sw-14} {sy-7} {sw-6} {sy}" fill="none" stroke="#fff" stroke-width="3" opacity=".8" filter="url(#d{u})"/>'
+      f'<path d="{cue}" fill="url(#s{u})"/>')
+    # paragolpes, difusor y juntas
+    dy = ly-17; dw = [60, 58, 64, 66][i]
+    s += dos(f'<path d="M0 {dy} H{dw-8} L{dw} {ly-9} L{dw-3} {ly+3} H0Z" fill="#0d0c14" stroke="{N}" stroke-width="2"/><path d="M0 {dy} H{dw-8} L{dw} {ly-9}" fill="none" stroke="#5b5970" stroke-width="1.6"/>'+"".join(f'<path d="M{x} {dy+4} L{x*1.14:.1f} {ly+4}" stroke="#4b495c" stroke-width="2.6"/>' for x in [(6, 18), (6, 18), (6, 17, 28), (6, 17, 28)][i])
+      +f'<path d="M{sw-5} {my+10} L{sw-24} {my+12} L{sw-22} {my+17} L{sw-7} {my+17}Z" fill="#14121f"/><rect x="{sw-21}" y="{my+12.6}" width="12" height="2.6" rx="1" fill="{lc}"/>')
+    ry = sy+21; s += dos(f'<path d="M0 {ry+4} H44 C52 {ry+4} 56 {ry-1} 60 {ry-4}" fill="none" stroke="#000" stroke-width="1.8" opacity=".55"/><path d="M0 {ry+6} H44 C53 {ry+6} 57 {ry+1} 61 {ry-2}" fill="none" stroke="#fff" stroke-width="1" opacity=".35"/>')
+    def led(d, ho=1.0, gr=3.4): return f'<path d="{d}" fill="none" stroke="{lh}" stroke-width="{gr+7*ho:.1f}" stroke-linecap="round" stroke-linejoin="round" filter="url(#g{u})"/><path d="{d}" fill="none" stroke="{lc}" stroke-width="{gr+1.6}" stroke-linecap="round" stroke-linejoin="round"/><path d="{d}" fill="none" stroke="{lb}" stroke-width="{gr*.45:.1f}" stroke-linecap="round" stroke-linejoin="round"/>'
+    def opt(d): return f'<path d="{d}" fill="#1a0509" stroke="{N}" stroke-width="3" stroke-linejoin="round"/>'
+    y = sy
+    hx = lambda x, yy, r: "M"+"L".join(f"{x+r*math.cos(math.radians(60*k+30)):.1f} {yy+r*math.sin(math.radians(60*k+30)):.1f}" for k in range(6))+"Z"
+    if i == 0:    # pilotos de tuerca
+        s += dos(opt(f"M34 {y+2} H84 L90 {y+7} V{y+20} L82 {y+25} H38 L32 {y+20} V{y+6}Z")+"".join(led(hx(x, y+13.5, r), .7, 3)+f'<path d="{hx(x, y+13.5, r-4.5)}" fill="{lc}"/><circle cx="{x}" cy="{y+13.5}" r="2" fill="{lb}"/>' for x, r in ((73, 9.5), (47, 8)))
+        )+f'<path d="M66 {y+13}H134" stroke="#1a0509" stroke-width="7"/><path d="M66 {y+13}H134" stroke="{lc}" stroke-width="1.8"/>'
+    if i == 1:    # dos trazos en punta
+        s += dos(opt(f"M26 {y+5} L82 {y+1} L90 {y+6} L87 {y+17} L70 {y+22} L30 {y+15}Z")+led(f"M33 {y+9} L80 {y+6} L84 {y+9}", .9)+led(f"M40 {y+13} L69 {y+17} L82 {y+14}", .6, 2.6))
+    if i == 2:    # barra de lado a lado
+        s += dos(opt(f"M0 {y+5} H46 L88 {y+1} L95 {y+6} L88 {y+18} L52 {y+14} H0Z"))+dos(led(f"M0 {y+9.5} H48 L88 {y+6}", 1)+led(f"M56 {y+11.5} L84 {y+13.5} L89 {y+7}", .5, 2.2))
+    if i == 3:    # trazo en Y con barra fina
+        s += dos(opt(f"M0 {y+5} H40 L92 {y} L98 {y+4} L80 {y+14} L68 {y+29} L54 {y+27} L60 {y+14} H0Z"))+dos(led(f"M0 {y+9} H50 L93 {y+3.5}", 1)+led(f"M78 {y+9} L66 {y+14} L60 {y+25}", .8, 3))
+    # matricula
+    py = ry+ [7, 6, 5, 6][i]; s += f'<rect x="80" y="{py}" width="40" height="11" rx="2" fill="#eef1f8" stroke="{N}" stroke-width="2.4"/><rect x="80" y="{py}" width="5" height="11" fill="#1c49c9"/><path d="M89 {py+5.5}H116" stroke="#15131f" stroke-width="4.6" stroke-dasharray="4 2.2"/>'
+    # escapes, sin brillo
+    for x, yy, r in [((41, ly-4, 6.2), (54, ly-4.5, 6.2)), ((40, ly-4, 5.8), (52, ly-4.5, 5.8)), ((42, ly-4, 6.6), (56, ly-4.5, 6.6)), ((42, ly-4, 6.8), (57, ly-4.5, 6.8))][i]:
+        s += dos(f'<circle cx="{x}" cy="{yy}" r="{r+1.4}" fill="{N}"/><circle cx="{x}" cy="{yy}" r="{r}" fill="url(#e{u})"/>')
+    # alerones bajos
+    def ala(d, br, f=f"url(#p{u})"): return dos(f'<path d="{d}" fill="{N}" stroke="{N}" stroke-width="5" stroke-linejoin="round"/>')+dos(f'<path d="{d}" fill="{f}"/><path d="{d}" fill="url(#s{u})" opacity=".8"/>')+dos(f'<path d="{br}" fill="none" stroke="#fff" stroke-width="1.8" opacity=".85" stroke-linecap="round"/>')
+    if i == 0: s += ala(f"M0 {by-3} H{bw-8} C{bw+6} {by-3} {bw+13} {by} {bw+17} {by+5} L{bw+10} {by+7} C{bw} {by+4} {bw-12} {by+5} 0 {by+5}Z", f"M0 {by-1.4} H{bw-8} C{bw+2} {by-1.4} {bw+8} {by} {bw+12} {by+3}")
+    if i == 1: s += ala(f"M0 {by-6} C{bw*.6:.0f} {by-6} {bw} {by-4} {bw+10} {by-1} L{bw+13} {by+7} C{bw} {by+3} {bw*.6:.0f} {by+3} 0 {by+3}Z", f"M0 {by-4.4} C{bw*.6:.0f} {by-4.4} {bw} {by-2.6} {bw+8} {by}")
+    if i == 2: s += dos(f'<path d="M44 {by+2} L48 {by-9} H55 L54 {by+2}Z" fill="#11131f" stroke="{N}" stroke-width="2.5"/>')+ala(f"M0 {by-15} C40 {by-15} 70 {by-14} 90 {by-12} L91 {by-6} C70 {by-8} 40 {by-8} 0 {by-8}Z", f"M0 {by-13.4} C40 {by-13.4} 68 {by-12.6} 86 {by-11}")+dos(f'<path d="M88 {by-17} L95 {by-16} L96 {by+1} L89 {by-2}Z" fill="{m}" stroke="{N}" stroke-width="3" stroke-linejoin="round"/>')
+    if i == 3: s += dos(f'<path d="M40 {by+2} L46 {by-11} H53 L51 {by+2}Z" fill="#0f0a1f" stroke="{N}" stroke-width="2.5"/>')+ala(f"M0 {by-13} C26 {by-13} 50 {by-18} 92 {by-18} L93 {by-11} C60 {by-11} 30 {by-6} 0 {by-6}Z", f"M0 {by-11.4} C26 {by-11.4} 50 {by-16.4} 88 {by-16.4}")+dos(f'<path d="M0 {by-7.4} C30 {by-7.4} 60 {by-12.4} 91 {by-12.4}" fill="none" stroke="#ffc22e" stroke-width="2.6"/><path d="M90 {by-25} L99 {by-22} L99 {by-1} L91 {by-6}Z" fill="url(#oro)" stroke="{N}" stroke-width="3" stroke-linejoin="round"/>')+D.corona(100, 47, .78)
     return s

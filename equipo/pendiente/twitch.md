@@ -1,17 +1,17 @@
 # Mejorar el canal de Twitch (2 ene 2027)
 **Pedido de Albert:** "centrásemos en mejorar mi canal de Twitch… overlay, alertas, sobre todo emoticonos que no tengo, emblemas para suscripciones… vayan acorde a lo que jugamos". Después: "Quería preparar un tráiler para el canal" (se entiende que el de Twitch; no lo ha confirmado).
-**Estado (2 ene, cuarta ronda). Gastado: 0 créditos. Nada subido por nosotros.** Todo en `albertesonrrei/marca/twitch/`.
-- **APROBADO:** emotes 1 Guiño, 3 Apolo, 4 Fake, 6 VAR y 7 Ping (`emotes/`); **emblemas de bits, escudos de cristal**, ya sacados a 72/36/18 px (`emblemas_bits/`, para 1, 100, 1.000, 5.000, 10.000 y 25.000 bits); emote de bits **20 Rey Apolo** (`emotes_v2/`); nombre de los puntos, **Albertines**.
-- **Ojo:** el 2 ene a las 11:32 desaparecieron de `emotes/` los 5 PNG grandes (quizá los movió Albert); siguen en git (94fd8da). Preguntado, sin respuesta; no restaurar ni borrar sin saberlo.
-- **Descartado:** emotes 11 a 19 y la piñata 21 ("me gusta el estilo de los emotes, pero no los emotes en sí"); los coches de lado ("no me gusta mucho el estilo"); los puntos Tuercas y Gotas.
-- **Pista de gusto:** lo que elige lleva su cara, a Apolo o una palabra corta que se lee de un vistazo. Los objetos sueltos (claqueta, tubería, mando, sirena, llave) no.
-- **Emotes, borrador esperando su opinión** (`emotes_v2/`, hoja `boceto_emotes_v2.jpg`): animados 22 Jaja, 23 Lag, 24 ¿Eh?, 25 Vamos y 26 Fuera; 27 Crack (nivel 2) y 28 Familia (nivel 3); bits 29 Apolo currante (1.000) y 30 Apolo forrado (5.000); piñata 31 Fiesta (animada, con versión fija).
-- **Emblemas de suscriptor, borrador** (`boceto_traseras.jpg`): pidió "partes de atrás de coches con los faros encendidos y que cada vez sean más chulos". Tartana, tuneado, deportivo, bestia, supercoche y leyenda. Con su sí: `exportar_emblemas.py CARPETA subs`.
-- **Albertines, borrador** (`puntos/`): "que la moneda tenga otro estilo, con el logo más pequeñito". A moneda de oro (recomendada), B ficha neón o C tuerca, a 448/112/56/28 px. La guía de Twitch deja cambiar nombre e icono, pero no da la medida.
-- **Paneles con escenas** (`boceto_paneles_v2.jpg`): enseñados, sin respuesta todavía. Textos en `PUBLICAR_twitch_paneles.md`. Con su sí: sacar a 320 px de ancho (menos de 2,9 MB).
+**Estado (2 ene, quinta ronda). Gastado: 0 créditos. Nada subido por nosotros.** Todo en `albertesonrrei/marca/twitch/`.
+- **APROBADO, junto en `LISTO_PARA_SUBIR/`:** emotes 1 Guiño, 3 Apolo, 4 Fake, 6 VAR y 7 Ping; animados **23 Lag** y **24 ¿Eh?**; **27 Crack** (propuesto para nivel 2); **20 Rey Apolo** (bits, 10.000); **escudos de cristal** para los bits; **Albertines, moneda A**.
+- **Emblemas de suscriptor:** se queda con 4 traseras y este orden: **Bestia, Deportivo, Supercoche y Leyenda** (fuera Tartana y Tuneado). Pidió quitar el brillo de los escapes, bajar los alerones y "que sean un poquito más realistas". Rehechos: `boceto_traseras.jpg`. Propuesto: 1, 3, 6 y 12 meses. **Con su sí:** `exportar_emblemas.py CARPETA subs`.
+- **Emotes fijos nuevos, borrador** (pidió "más emojis normales sin movimiento"): 32 Hola, 33 GG, 34 Ni Dios, 35 Ojo, 36 Malo, 37 Casi, 38 Calma, 39 EZ, 40 Zzz y 41 Amor. `emotes_v3/`, hoja `boceto_emotes_v3.jpg`. Quedan libres los 5 huecos de seguidores, nivel 3, bits de 1.000 y 5.000 y 3 animados.
+- **Paneles:** le gustan, "pero no quiero que tengan el mismo estilo que los emojis". Tres estilos en `boceto_paneles_v3.jpg`: 1 letrero de neón (recomendado), 2 salpicadero y 3 atardecer. **Falta que elija.** Textos en `PUBLICAR_twitch_paneles.md`. Con su sí: sacar los 8 a 320 px de ancho.
+- **Piñata:** "no me gusta. De momento dejamos eso aparte". No volver a proponerla.
+- **Descartado:** emotes 11 a 19, 21, 22, 25, 26, 28 y 31; 29 y 30 (Apolo currante y forrado), sin respuesta; monedas B y C.
+- **Pista de gusto:** su cara, Apolo o una palabra corta que se lee de un vistazo. Los objetos sueltos, no.
+- **Ojo:** el 2 ene a las 11:32 desaparecieron de `emotes/` los 5 PNG grandes (quizá los movió Albert). Hay copia en `LISTO_PARA_SUBIR/` y en git.
 - **Escena en directo:** el boceto le gusta. Falta montarla (marco, fondo del chat y pasos para OBS).
 - **Alertas y tráiler:** propuestos, sin respuesta.
-- **Scripts** (`albertesonrrei/configs/twitch/`, todos con una carpeta temporal): `emotes_rangos.py` primero; `piezas.py` y `dibujos.py` (comunes); `traseras.py`; `emotes_v2.py` por partes (`PARTE=piezas2`, las animaciones a la vez y `PARTE=hoja`; ~20 s); `paneles_v2.py`; `exportar_emblemas.py`.
+- **Scripts** (`albertesonrrei/configs/twitch/`, todos con una carpeta temporal): `emotes_rangos.py` primero; `piezas.py`, `dibujos.py` y `traseras.py` (comunes); `emotes_v2.py` por partes (`PARTE=piezas2`, animaciones a la vez, `PARTE=hoja`); `emotes_v3.py`; `hoja_traseras.py`; `paneles_v3.py`; `exportar_emblemas.py`.
 
 ## La piñata de Twitch (leído el 2 ene)
 Activa en todos los canales con bits y suscripciones desde el 7 dic 2026 ([ayuda](https://help.twitch.tv/s/article/pinata?language=en_US), [blog](https://blog.twitch.tv/en/2026/12/07/pinatas-are-live-time-to-take-a-swing/)). Sale cuando quiere Twitch, no la lanza el streamer. El chat tiene 5 min (hasta 15) para romperla con bits, subs o subs regaladas. Si la rompen, **todos los que están en el chat** ganan el emote del canal 24 h, para usarlo en todo Twitch. Se sube en el Panel de creador; si no, sale FeelingGoated. **La ayuda no dice si admite GIF:** por eso hay versión fija.
