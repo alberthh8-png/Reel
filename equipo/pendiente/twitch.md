@@ -1,6 +1,6 @@
 # Mejorar el canal de Twitch (2 ene 2027)
 **Pedido de Albert:** "centrásemos en mejorar mi canal de Twitch… overlay, alertas, sobre todo emoticonos que no tengo, emblemas para suscripciones… vayan acorde a lo que jugamos". Después: "Quería preparar un tráiler para el canal" (se entiende que el de Twitch; no lo ha confirmado).
-**Estado (2 ene, séptima ronda). Gastado: 0 créditos.** Todo lo aprobado está en `albertesonrrei/marca/twitch/LISTO_PARA_SUBIR/`, con la guía `COMO_SUBIRLO.md`. Medidas y pesos comprobados. **Lo sube Albert; falta que lo suba.**
+**Estado (2 ene, séptima ronda). Gastado: 0 créditos.** Todo lo aprobado está en `albertesonrrei/marca/twitch/LISTO_PARA_SUBIR/`, con la guía `COMO_SUBIRLO.md`. Medidas y pesos comprobados. **Lo sube Albert; falta que lo suba.** Copia para él, sin los de caras: escritorio, `Streams/Canal de Twitch` (con `COMO SUBIRLO.txt` y `TEXTOS DE LOS PANELES.txt`).
 - **Aprobado:**
   - Emotes sin caras: **44 Bolazo, 45 Siniestro, 47 Muerto, 49 Botín, 51 Último segundo y 53 Copa** ("me gusta mucho"). Reparto propuesto: suscriptores 44, 45, 47, 6 VAR y 7 Ping; seguidores 51 y 53; bits de 1.000, 49.
   - **Paneles de neón** ("me encantan"), 8 a 320x200. Textos y bio en `PUBLICAR_twitch_paneles.md`.
@@ -10,8 +10,9 @@
 - **Huecos libres:** 3 de seguidores, nivel 2, nivel 3, bits de 5.000 y 10.000, y 5 animados.
 - **Descartado:** los demás emotes, la piñata ("dejamos eso aparte", no volver a proponerla), monedas B y C, coches de lado, Tartana y Tuneado.
 - **Siguiente:** montar la escena en directo, cuyo boceto le gustó (marco de cámara, fondo del chat y pasos para OBS). Después, alertas y tráiler, propuestos y sin respuesta.
-- **Ojo:** el 2 ene a las 11:32 desaparecieron de `emotes/` 5 PNG grandes (quizá los movió Albert). Hay copia en `LISTO_PARA_SUBIR/` y en git.
-- **Scripts** (`albertesonrrei/configs/twitch/`, todos con una carpeta temporal): `dibujos.py` y `traseras.py` (piezas); `emotes_v4.py`; `paneles_neon.py CARPETA final`; `exportar_emblemas.py CARPETA subs|bits`. Los de rondas descartadas se quedan por si se quiere volver atrás.
+- **Limpieza (2 ene, a petición suya):** borrados mis bocetos y descartes. Si hace falta alguno, está en git, commit `559945d`. Los 5 emotes que faltaban los movió él a la raíz de `Streams` (1, 3, 4, 6 y 7): no se han tocado.
+- **Scripts** (`albertesonrrei/configs/twitch/`, con una carpeta temporal): `dibujos.py` y `traseras.py` (piezas); `boceto_emblemas.py` (tiene `captura()`); `emotes_v4.py`; `hoja_traseras.py`; `paneles_neon.py CARPETA final`; `exportar_emblemas.py CARPETA subs|bits`. Los de la moneda A, VAR y Ping (`emotes_v2.py` y `emotes_rangos.py`), en `559945d`.
+- **Escena que le gustó:** cámara a la izquierda con su marco neón (`marco_cam.py`), chat debajo con fondo oscuro, franja de abajo libre y alertas arriba a la derecha.
 
 ## La piñata de Twitch (leído el 2 ene)
 Activa en todos los canales con bits y suscripciones desde el 7 dic 2026 ([ayuda](https://help.twitch.tv/s/article/pinata?language=en_US), [blog](https://blog.twitch.tv/en/2026/12/07/pinatas-are-live-time-to-take-a-swing/)). Sale cuando quiere Twitch, no la lanza el streamer. El chat tiene 5 min (hasta 15) para romperla con bits, subs o subs regaladas. Si la rompen, **todos los que están en el chat** ganan el emote del canal 24 h, para usarlo en todo Twitch. Se sube en el Panel de creador; si no, sale FeelingGoated. **La ayuda no dice si admite GIF:** por eso hay versión fija.
@@ -30,14 +31,10 @@ Activa en todos los canales con bits y suscripciones desde el 7 dic 2026 ([ayuda
 - **Emblemas** ([guía](https://help.twitch.tv/s/article/subscriber-badge-guide?language=en_US)): PNG transparente de 18, 36 y 72 px, 25 KB como mucho. Huecos hasta 1 año al empezar, y un año más que su antigüedad. El de fundador no se cambia.
 - **Tráiler y paneles** ([Channel Page Setup](https://help.twitch.tv/s/article/channel-page-setup?language=en_US)): hasta 60 s, MP4 H.264/AAC, hasta 1080p60 y 10 Mbps, **música con permiso**; pasa revisión. Paneles: 320 px de ancho, menos de 2,9 MB. Bio: 300 caracteres.
 
-## Primera propuesta (manda el estado de arriba)
-- **Emotes, por orden:** 1 Guiño, 2 Clip, 3 Apolo, 4 Fake, 5 NoEntra, 6 VAR, 7 Ping, 8 Fuga, 9 Casi (diamante roto), 10 Calma (coche). Seguidores gratis: 1, 2, 3, 8 y 9. Suscriptores: 4, 5, 6, 7 y 10. Segunda tanda, animados: 11 coco bailando, 12 Apolo moviendo la cabeza, 13 micro cabreado (Leónidas), 14 copa del torneo.
-- **Emblemas:** A fontanero (recomendada), B Apolo, C diamantes. 6 dibujos: 1, 2, 3, 6, 9 y 12 meses.
-- **Alertas** (4 s, sin tapar el centro, sonidos propios): seguidor = VAR; sub = se abre la válvula; bits = tuerca; raid = coche "Mantengan la calma".
-- **Escenas:** Inicio (bucle hecho, falta su opinión), Directo (marco neón y chat con fondo), Pausa, Torneo y Final.
-- **Paneles:** Horario, Torneos, Normas, Tienda y Donaciones, con el logo nuevo. Bio nueva.
-- **Tráiler (45-55 s, horizontal, solo directos con cámara, música libre):** "¿De qué trabajas? Soy fontanero" (vod7), VAR (`r4_var_real`), atraco con lanzagranadas (vod7), Apolo en Fortnite (vod6), primer suscriptor del mes (vod7) y cierre con horario. Antes de montar: confirmar con él, pasar `critico` y mirar que no salga ningún menor en nada delicado.
-- **Coste:** 2 créditos por imagen (nano_banana_pro 2K, consultado); tiene 999,8. Emotes (10) + emblemas (6): unos 40-60 créditos con repeticiones. Alertas, escenas, paneles y tráiler: con scripts, 0 créditos o casi.
+## Ideas que siguen en pie (sin respuesta)
+- **Alertas** (4 s, sin tapar el centro, sonidos propios): seguidor = VAR; suscripción = se abre la válvula; bits = tuerca; raid = coche, "Mantengan la calma".
+- **Escenas:** Inicio (bucle hecho, falta su opinión), Directo, Pausa, Torneo y Final.
+- **Tráiler** (45-55 s, horizontal, solo directos con cámara y música libre): "¿De qué trabajas? Soy fontanero" (vod7), VAR (`r4_var_real`), atraco con lanzagranadas (vod7), Apolo en Fortnite (vod6), primer suscriptor del mes (vod7) y cierre con horario. Antes de montar: su sí, pasar `critico` y mirar que no salga ningún menor en nada delicado.
 
 ## Lo que tiene que hacer él
 Subir emotes, emblemas, paneles, bio y tráiler en su panel de Twitch, y poner alertas y escenas en StreamElements/OBS. Se le prepara todo con los pasos.
