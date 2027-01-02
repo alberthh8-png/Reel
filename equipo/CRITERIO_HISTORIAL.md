@@ -75,3 +75,4 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Chat del directo con fondo oscuro y borde de neón, y la cámara más arriba para GTA | "Prefiero que el chat no tenga fondo, que simplemente aparezca ahí". El marco de neón de la cámara sí le gusta |
 | 2 ene | Primer boceto de alertas: VAR para seguidor, tren de dibujo y coches parados en la raid | Solo le gusta la de bits. Quiere movimiento por toda la pantalla, tren realista que se estrella distinto en cada nivel, cremallera con personita y drift; "todas con sonido sobre todo" |
 | 2 ene | Alertas del tren estrellándose en cada nivel, aunque lo había pedido él | "No me gusta ninguna": mejor "la típica de un tren recorriendo la pantalla con fiesta y con luces", igual de realista |
+| 2 ene | Tren de fiesta, primera versión: grande y casi igual en todos los niveles | Más pequeño, con techno y "que cada nivel fuera incrementando la fiesta", hasta los fuegos artificiales |
