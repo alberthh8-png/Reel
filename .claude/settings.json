@@ -1,0 +1,23 @@
+{
+  "enabledPlugins": {
+    "social-media-skills@synced": false,
+    "marketing@synced": false,
+    "posty@synced": false
+  },
+  "skillOverrides": {
+    "claude-api": "user-invocable-only",
+    "dataviz": "user-invocable-only",
+    "code-review": "user-invocable-only",
+    "security-review": "user-invocable-only",
+    "simplify": "user-invocable-only",
+    "ship-local": "user-invocable-only",
+    "steward": "user-invocable-only",
+    "eval-builder": "user-invocable-only",
+    "claude-approvals": "user-invocable-only",
+    "plugin-authoring": "user-invocable-only",
+    "fewer-permission-prompts": "user-invocable-only",
+    "run": "user-invocable-only",
+    "init": "user-invocable-only",
+    "keybindings-help": "user-invocable-only"
+  }
+}

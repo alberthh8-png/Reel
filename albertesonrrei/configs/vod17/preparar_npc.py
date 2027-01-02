@@ -1,7 +1,7 @@
 """Recopilación "Los NPC más random de GTA 6" en dos partes (19 dic, boceto aprobado por Albert: "Perfecto hazlo").
 SIN textos, memes ni música: solo el sonido del juego y ZOOM a los subtítulos cuando hablan los NPC (×1,75 hacia la
 franja de abajo: los subtítulos del juego ocupan como mucho ~750 px de ancho y hasta 3 líneas, de y≈880 a y≈990).
-Momentos sacados con OCR de los subtítulos (ocr2.py, receta en equipo/saber/buscador.md) de las grabaciones del Drive
+Momentos sacados con OCR de los subtítulos (ocr2.py, receta en .claude/skills/buscar-momentos/recetas.md) de las grabaciones del Drive
 "13 diciembre": h0 = 2026-12-16 21-29-20.mkv, h1 = 2026-12-17 01-51-09.mkv, g2 = 2026-12-12 02-11-14.mkv,
 g3 = 2026-12-11 11-21-23.mkv.
 

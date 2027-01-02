@@ -1,5 +1,5 @@
 # El equipo de agentes
-Los agentes están en `.claude/agents/`. Albert habla solo con Claude, que es **el director**: reparte, comprueba y devuelve lo que no esté bien, pero no hace el trabajo de los agentes.
+Los agentes están en `.claude/agents/`. Albert habla solo con Claude, que es **el director**: hace él lo pequeño y solo delega cuando compensa (2 ene; el reparto está en `../CLAUDE.md`).
 
 | Agente | Se encarga de |
 |---|---|
@@ -16,7 +16,7 @@ Los agentes están en `.claude/agents/`. Albert habla solo con Claude, que es **
 
 `CRITERIO.md` guarda el gusto de Albert: cuanto más explique por qué sí o por qué no, mejor eligen.
 
-**Cada agente tiene su cuaderno en `saber/`** y, al acabar, deja lecciones para los demás. Las normas están en `../APRENDIZAJES.md` y si mejoran o no se ve en `PROGRESO.md`.
+**Cada agente trae cargada su skill** (`.claude/skills/`) y, al acabar, deja lecciones para los demás. Las normas están en la skill `dirigir` y si mejoran o no se ve en `PROGRESO.md`.
 
 ## El bucle (Albert, 29 dic)
 `tendencias` → `buscador` → `critico` → **Albert elige** → montadores → `critico` → `supervisor` → **Albert da el sí** → `lanzador` sube y mide (1 h, 24 h, 3 días, 7 días) → `RESULTADOS.md` → vuelta a `tendencias`.

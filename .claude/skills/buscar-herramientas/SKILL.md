@@ -1,5 +1,9 @@
-# Cuaderno de `explorador`
-Lo propuesto y lo descartado está en `equipo/NOVEDADES.md`.
+---
+name: buscar-herramientas
+description: Qué problemas tiene el equipo de Albert y dónde tiene que funcionar una herramienta nueva. Usar al buscar skills, plugins o programas que propongan una mejora.
+---
+# Buscar herramientas nuevas
+Lo propuesto y lo descartado está en `equipo/NOVEDADES.md`. Nada se instala sin el sí de Albert.
 
 ## Dónde tiene que funcionar
 - **Ordenador de Albert:** Windows 11, 12 hilos, 16 GB de RAM, sin tarjeta gráfica. Aquí se trabaja desde el 28 dic.
@@ -14,5 +18,5 @@ Lo propuesto y lo descartado está en `equipo/NOVEDADES.md`.
 - Hacen falta 14 clips por semana.
 - TikTok no da retención ni guardados.
 
-## Lecciones de los compañeros
+## Lecciones
 - 🌱 28 dic · de `buscador`: el OCR de Windows ya sustituye a tesseract. No hace falta buscar otro.

@@ -1,5 +1,9 @@
-# Cuaderno de `critico`
-El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se queda o se va, y los fallos que ya nos han pasado.
+---
+name: revisar-video
+description: Cómo se revisa un clip, un largo o una lista de candidatos de Albert: por qué se va la gente, fallos que ya han pasado y comprobaciones. Usar antes de dar un vídeo por APTO o de ordenar candidatos.
+---
+# Revisar un vídeo
+El gusto de Albert está en `equipo/CRITERIO.md`, y cada decisión suya en `equipo/CRITERIO_HISTORIAL.md`. Aquí, por qué la gente se queda o se va, y los fallos que ya nos han pasado.
 
 ## Por qué se van (curvas de retención)
 - **Tiempo muerto:** 3-5 s sin que pase nada y se va un tercio (andar, conducir recto, colocarse, forcejear). Nada de más de ~2 s sin acción ni frase.
@@ -32,7 +36,7 @@ El gusto de Albert está en `equipo/CRITERIO.md`. Aquí, por qué la gente se qu
 - **28 dic:** diste por buenos el repartidor atropellado (7) y la avioneta con cocaína (8), y Albert los tiró sin motivo.
 - **28 dic:** los 6 clips de GTA, "Me gustan todos", después de arreglar 3 que devolviste.
 
-## Lecciones de los compañeros
+## Lecciones
 - 🌱 31 dic · tuya: para saber si un micro está quitado, compara por programa el montado con su pista original (0,02-0,05 quitado; 0,68-0,85 si se oye). Al dar un segundo de corte, di si es el inicio del ruido o el último instante limpio.
 - 🌱 31 dic · tuya (vale para `montador-clips`): ¿voz de Albert o del juego? Compara el centro (L+R) con los lados (L-R): si sale también en los lados, es del juego; solo en el centro, su micro o la radio (que se corta en ~3,5 kHz). Vídeo 21 de la Play, 91,9 y 94,0.
 - 🌱 31 dic · tuya: un espectrograma de ±0,8 s en cada corte enseña palabras cortadas que en fotogramas no se ven («Jason», «Oye», «¡No!»).

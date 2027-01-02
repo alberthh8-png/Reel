@@ -1,5 +1,9 @@
-# Cuaderno de `publicacion`
-Horas y calendario: `equipo/PLAN_PUBLICACION.md`.
+---
+name: textos-publicar
+description: Cómo se escriben los títulos, descripciones, hashtags, etiquetas y comentario fijado de los vídeos de Albert por red. Usar al preparar o cambiar los textos de una publicación.
+---
+# Textos para publicar
+Horas y calendario: `equipo/PLAN_PUBLICACION.md`. Modelo: `PUBLICAR_1ene_play.md`.
 
 ## Títulos
 - **GTA 6:** QUIÉN + QUÉ + "en GTA 6" + emoji, con giro o intriga. "Cuando…" y "¿ROCKSTAR?" son los que mejor han arrancado.
@@ -28,7 +32,7 @@ Horas y calendario: `equipo/PLAN_PUBLICACION.md`.
 - **Si ya está publicado y hay un fallo menor:** no borrar ni resubir; se corrige en el siguiente. Solo se reemplaza si el fallo es grave y lleva <30 min con <50 visitas.
 - **Calidad antes de entregar:** mirar fotogramas de cada momento (mosaico + varios seguidos, para detectar congelados), el primer segundo, el desenlace y el brillo. Marcar "✅ VERSIÓN FINAL" solo lo terminado. Albert lo ve en el móvil a pantalla completa antes de subirlo.
 
-## Lecciones de los compañeros
+## Lecciones
 - 🌱 29 dic · de `tendencias`: el título de un largo, con una persona y un problema, nunca "momentos graciosos" ("Robé bancos hasta ganar 1 MILLÓN", ×87 con 927 subs; "Los Momentos Más Locos", 2,5 K).
 - 🌱 29 dic · tuya: si el gancho es la espera, el título da el marcador y lo que está en juego, no el resultado. Por comprobar con `r_si_meten_gol`.
 - 🌱 28 dic · de `supervisor`: que el texto no prometa algo que no se ve. "Lo que le suelta el mecánico" no salía en el vídeo.

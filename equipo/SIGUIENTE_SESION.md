@@ -1,39 +1,26 @@
-# Relevo para la sesión siguiente (31 dic 2026, tras las respuestas de Albert a la Play)
-Lee `CLAUDE.md`, este archivo, `equipo/CRITERIO.md` y la parte "En marcha" de `PENDIENTE.md`. Nada más para empezar.
+# Relevo para el chat siguiente (2 ene 2027)
+Lee `CLAUDE.md` (**cambió el 2 ene**), este archivo y `equipo/PENDIENTE.md`. Nada más para empezar: las reglas de cada oficio se cargan solas como skills cuando tocan.
 
-## 0. Por aquí se retoma (se paró por el límite de uso; no quedó nada a medias ni ningún render en marcha)
-1. **Clips de la Play 1, 3, 4 y 5:** programados en las tres redes, del 5 al 8 ene. Falta que Albert mire en YouTube Studio si hay avisos de derechos en el 3, el 4 y el 5 (pasan de 60 s).
-2. **Faltan vídeos:** Rocket desde el 5 ene y GTA desde el 9. Lo más cercano: las salvadas, cuando él elija.
-3. **Sin contestar:** si el Jeison sale también en cortos o solo en el largo. Salvadas: las mira él; esperar.
-4. **Reels de prueba:** propuesto el 14 como extra en Instagram; sin respuesta (`PENDIENTE.md`).
-5. `tendencias`: el archivo es del 28 dic; renovarlo antes del próximo directo.
+## 0. Lo primero: medir si los agentes pesan menos
+El 2 ene se cambió la forma de trabajar (sí de Albert a agentes ligeros, quitar skills sin usar, skills por tarea y que el director también haga). **Falta comprobarlo en un chat nuevo,** porque las fichas se leen al abrirlo:
+1. Lanza una prueba mínima: `supervisor` ("prueba de arranque: di qué herramientas tienes, si ves una lista de skills y si tienes cargada `revisar-entrega`") y `lanzador` (lo mismo, con `publicar-y-medir`, y que llame a `vidiq_balance`, gratis).
+2. Mide el arranque con `python equipo/medir_arranque.py`. **Antes: unos 83.000 tokens** (lanzador 82.783, supervisor 81.369).
+3. Si a un agente le falta una herramienta, se añade en `tools` de su ficha. Si no arranca o no baja, la copia de antes está en la etiqueta de git `antes-de-optimizar`.
+4. Mira si han desaparecido las skills `social-media-skills`, `marketing` y `posty`. Si siguen, las apaga Albert en la app.
+5. Cuéntaselo a Albert en 3 líneas, con el antes y el después.
 
-**Tema: directo del 29 dic.** Vídeo (solo lectura): `C:/Users/katia/OneDrive/Escritorio/Streams/2026-12-29 23-42-30.mkv`.
-**Material de trabajo, fuera de git:** `C:/Albert/Grabaciones/trabajo_directo29`. **Antes de montar o encargar nada, leer ahí `LIMITES_directo29.md`** (no se sube a GitHub: lleva datos de menores).
+## 1. Publicaciones
+- Programado hasta el 8 ene (`equipo/PLAN_PUBLICACION.md`). **Faltan vídeos:** Rocket desde el 5 ene y GTA desde el 9.
+- 5 ene, 20:00: mirar si "Misión más rara" resubida (`SEpDoR1A3J0`) pasa de 0 visitas.
+- Albert mira "Restricciones" en YouTube Studio (pasajero, chimpancé y Yago) antes del 6 ene a las 02:00.
 
-## 1. Clips (lo primero, orden de Albert)
-En `entrega_clips_vod29/` (borradores hasta que Albert diga "versión final").
-- **Enviados y APTOS del `critico` (17 en total):** 1, 6, 7, 8, 11, 12, 16, 17, 18, 19+20, 21, 22, 23, 24, 27 y la salvada; también el 29, que ya no vale. **Le gustan el 7 y el 8;** del resto no ha dicho nada.
-- **29b (md5 296271f8…), 26 (4908d9f6…) y 13 corregido (4b7361f8…): APTOS del `critico` y enviados el 31 dic.** Ya están enviados todos los elegidos. Esperando a Albert.
-  - Dudas de subtítulos: 29b, "Esta sí que empuja" (0:21) y "Fuera de aquí" (0:27); 26, "loquito" o "loquita" (0:23) y "Alopro está" (0:00); 22, la frase grave del final.
-  - Mejora propuesta para el 26: acabar con "Mira, el puto Herbie a tope" (añadir 11579,3-11582,3) y pasar el gato a 3,95-4,7. Se hace en un solo render, con lo que conteste.
-- **Preguntas sin respuesta:** ¿música y tamaño de los memes bien? ¿El 8 acaba antes, en "los dos, tío"? ¿Qué dice al final del 18 (2:15:44 de la grabación)?
-- **Después de su sí:** él pone los títulos; `publicacion` hace los textos y `lanzador` programa, con su sí a cada uno. Faltan vídeos desde el 5 ene. El 23 habla de Navidad: pronto. El 13 y el 24 acaban igual: en días separados.
+## 2. Esperando a Albert (no repetir preguntas que ya pasó por alto)
+- **Salvadas A1-A5:** las mira él y dice vídeo y número.
+- Si el Jeison sale también en cortos o solo en el largo.
+- Clips del directo del 29: títulos y versión final.
+- Reel de prueba con el 14: propuesto, sin respuesta.
 
-## 2. Largo del directo: PARADO hasta que él diga
-- Muestra enviada: `C:/Albert/Grabaciones/bocetos/muestra_directo29_v1.mp4` (1:54). No ha opinado. Preguntas: música, 0:47 ("¿en el Rocket?"), 1:35 ("me bloquean, qué puercos") y subtítulos de Leónidas en azul claro.
-- Guion completo (17:40): `trabajo_directo29/guion/guion.json`. Sus voces y scripts: `trabajo_directo29/muestra_largo` y `configs/vod29/largo/`.
-- Frases de Leónidas: usé las que yo recomendaba (intro C, 1B, 2B, 4A, 5A, 11A, cierre B); **no las ha confirmado.** Las letras se refieren a las opciones de `guion.json`, que trae puesta la A en todas: cambiarlas antes de montar. Nada de chistes de fontanero.
-- Título provisional suyo: "Este es el resumen de lo que significa jugar con el alberte".
-
-## 3. Grabaciones de la Play
-- **Le gustan el 1 (con cambio de final), el 3, el 4 y el 5, y las tres partes del Jeison (para el largo).** El 14, flojo; el 6 y el 12, fuera. Los brutos de salvadas los mira luego.
-- Sus palabras, el estado y lo que falta: `PENDIENTE.md`, "GRABACIONES DE LA PLAY". Scripts: `configs/play31/`.
-
-## 4. Largo de GTA 6 sin cámara: aparcado
-"De momento olvidamos el vídeo largo de GTA 6." Sus normas nuevas (historias enteras, en cadena, en orden y con la música) están en `PENDIENTE.md` y `CRITERIO.md`.
-**Nuevo (31 dic):** las tres partes de "El Jeison despues de pasarte el juego" entran en el largo. Sigue parado hasta que él avise.
-
-## 5. Mediciones y varios
-- Hechas las de 24 h de Pepe y de Misión más rara (TikTok e Instagram), y apuntado el short del final, público en las tres redes. La siguiente la hace sola la tarea del `lanzador`, el 31 a las 20:00. Lo primero: Misión más rara en YouTube, con 0 visitas a las 18 h.
-- 31 dic: mirar si bajó el gasto de tokens (`PENDIENTE.md`).
+## 3. Otros
+- `equipo/TENDENCIAS.md` es del 28 dic: renovarlo antes del próximo directo.
+- El largo del directo y los de GTA 6 siguen PARADOS hasta que él diga.
+- La opción "un solo script que mida el vídeo" (menos pasos): **Albert dijo "de momento no".**

@@ -1,5 +1,9 @@
-# Cuaderno de `lanzador`
-Los números de cada vídeo van en `equipo/RESULTADOS.md`; las horas, en `equipo/PLAN_PUBLICACION.md`.
+---
+name: publicar-y-medir
+description: Cómo se sube, programa y mide un vídeo de Albert con vidIQ en YouTube, Instagram y TikTok, y las trampas de cada paso. Usar antes de programar, cambiar o medir una publicación.
+---
+# Publicar y medir
+**Nada sale sin el sí de Albert a ese vídeo y ese texto.** Los números van en `equipo/RESULTADOS.md`; las horas, en `equipo/PLAN_PUBLICACION.md`. Los pasos completos (comprobar, subir, medir) están en la ficha `.claude/agents/lanzador.md`.
 
 ## Su media, para comparar (29 dic, últimos 50 de cada red)
 | Red | Mediana de visitas | Los mejores |
@@ -25,7 +29,7 @@ Los números de cada vídeo van en `equipo/RESULTADOS.md`; las horas, en `equipo
 - Los "seguidores conectados" de Instagram vienen en hora del Pacífico: +9 h para España.
 - **2.000 créditos al mes**, se renuevan el 7. Di siempre lo gastado.
 
-## Lecciones de los compañeros
+## Lecciones
 - 🌱 29 dic · tuya: vidIQ no enseña qué vídeo lleva un borrador. Si cambia el vídeo, haz un post nuevo y marca el viejo "NO PUBLICAR". El aviso `too_close` puede venir de ese borrador viejo.
 - 🌱 29 dic · tuya: YouTube aceptó 10 subidas en un día y frenó la siguiente (`uploadLimitExceeded`). Máximo 10 al día, primero las que salen antes. El límite no sale en el `publish`, sino después, en `status` (`waitingUntil`).
 - 🌱 29 dic · tuya: si se rehace un vídeo con borrador en vidIQ, el borrador se queda con la versión vieja: hay que cambiarle vídeo y textos.
