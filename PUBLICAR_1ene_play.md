@@ -1,5 +1,5 @@
 # Textos · 3 clips de GTA 6 de la Play · 1 ene 2027
-**✅ VERSIÓN FINAL (vídeos). Textos aprobados y programados el 2 ene.** Vídeos en `entrega_clips_play/`. Grabación normal, sin cámara.
+**✅ VERSIÓN FINAL (vídeos). Textos aprobados y programados el 2 ene.** Ese día Albert cambió el título del chimpancé y el del buen amigo: el título 1 de abajo ya es el nuevo. Vídeos en `entrega_clips_play/`. Grabación normal, sin cámara.
 
 ## Orden y horas (vídeo B, hora de España)
 | Día | Vídeo | TikTok | Instagram | YouTube |
@@ -54,7 +54,7 @@ Me secuestran en GTA 6 y encima me mandan saltarme un semáforo 🚦😳 ¿Tú l
 ### YouTube Shorts (02:00 del 7 ene)
 **Título 1 (el tuyo, tal cual):**
 ```
-No se a que programador le toco hacer esta escena XD
+No sé a qué programador le tocó hacer esta escena
 ```
 **Título 2 (opcional, retocado):**
 ```
@@ -90,7 +90,7 @@ El mono de GTA 6 bailando el floss no estaba en mis planes 🐒🕺 ¿Lo sueltas
 ### YouTube Shorts (02:00 del 8 ene)
 **Título 1 (el tuyo, tal cual):**
 ```
-Cuando por fin tienes un buen amigo en GTA 6
+Yago, te recordaremos siempre
 ```
 **Título 2 (opcional, retocado):**
 ```

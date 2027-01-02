@@ -29,7 +29,7 @@ def cc(*p):                # puntos (s, x) en cinemática
 
 CLIPS = {
     "01_coche_secuestra": {
-        "titulo": None,
+        "titulo": "Cuando intentas secuestrar\na un humano pero\nte sale mal la jugada",
         "trozos": [
             T(V20, 107.3, 150.7, g1((107.3, 860), (108.2, 980), (111.8, 985), (113.2, 985), (114.8, 1000), (116.2, 985), (117.8, 990), (119.2, 1100), (120.8, 1020),
                                    (122.2, 990), (125.2, 950), (128.2, 990), (132.8, 1040), (134.2, 990), (141.8, 1020), (144.8, 900), (146.0, 760), (147.0, 760),
@@ -50,7 +50,7 @@ CLIPS = {
             (145.9, 147.6, "Permanezca en la zona.", "🤖"), (147.85, 150.7, "La policía llegará en breve.", "🚓"),
             (163.7, 166.3, "Mantenga la calma.", "🔥"), (167.0, 169.0, "Mantenga la calma.", "🔥😌")]},
     "03_buen_amigo": {
-        "titulo": "Cuando por fin tienes un buen amigo en GTA 6",
+        "titulo": "Yago,\nte recordaremos siempre",
         "trozos": [
             T(V05, 21.55, 25.3, g1((21.55, 960), (25.3, 960)), filtro=LUZ),
             T(V05, 29.6, 33.6, [[29.6, Z, 860, Y], [31.9, Z, 860, Y], [31.93, Z, 900, Y, C], [33.6, Z, 900, Y]], filtro=LUZ),
@@ -108,7 +108,7 @@ CLIPS = {
             (156.6, 158.6, "Y no será por una infracción de tráfico.", "😈"), (158.65, 160.6, "Lo dices como si tuviera que largarme de aquí.", "😰"),
             (161.1, 162.6, "Gracias por el viaje.", "👋😎")]},
     "05_chimpance": {
-        "titulo": "No se a que programador le toco hacer esta escena XD",
+        "titulo": "No sé a qué programador\nle tocó hacer esta escena",
         "trozos": [
             T(V13, 76.3, 83.6, cc((76.3, 780), (77.6, 800), (78.5, 950), (79.6, 950), (81, 760), (83, 830), (83.6, 830)), filtro=LUZ),
             T(V13, 88.6, 95.65, cc((88.6, 900), (90, 950), (91.5, 1000), (93.5, 1040), (94.6, 860), (95.65, 800)), filtro=LUZ),

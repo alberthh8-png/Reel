@@ -2,7 +2,7 @@
 Lee `CLAUDE.md`, este archivo, `equipo/CRITERIO.md` y la parte "En marcha" de `PENDIENTE.md`. Nada más para empezar.
 
 ## 0. Por aquí se retoma (se paró por el límite de uso; no quedó nada a medias ni ningún render en marcha)
-1. **Clip 1 de la Play:** hecho y enviado (1 ene). Falta su título y su versión final.
+1. **Títulos nuevos del 1, el 3 y el 5 (2 ene):** puestos en los vídeos. Falta su sí para cambiar lo programado del 3 y el 5, y para el coche: `PENDIENTE.md`, "TÍTULOS NUEVOS".
 2. **Clips 4, 5 y 3:** programados en las tres redes (5, 6 y 7 ene). Falta que Albert mire en YouTube Studio si hay aviso de derechos. Faltan vídeos: Rocket desde el 5 ene y GTA desde el 8.
 3. **Sin contestar:** si el Jeison sale también en cortos o solo en el largo. Salvadas: las mira él; esperar.
 4. **Reels de prueba:** propuesto el 14 como extra en Instagram; sin respuesta (`PENDIENTE.md`).
