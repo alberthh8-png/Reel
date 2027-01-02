@@ -42,6 +42,7 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Twitch: emotes Lag, ¿Eh? y Crack; moneda A de los Albertines; traseras Bestia, Deportivo, Supercoche y Leyenda | La moneda, "me gusta mucho". Los coches, con alerones más bajos y "un poquito más realistas" |
 | 2 ene | Twitch: paneles de letrero de neón | "Me gustan", pero con dibujos "más impactantes, más elaborados" |
 | 2 ene | Twitch: emotes Bolazo, Siniestro, Muerto, Botín, Último segundo y Copa; paneles de neón elaborados; cuatro traseras de coches | Emotes, "me gusta mucho"; paneles, "me encantan"; emblemas, "perfectos" |
+| 2 ene | Alerta de raid: sus cuatro coches realistas en drift por toda la pantalla; y el coche naranja derrapando | "Me gusta". El naranja lo quiere para el seguidor, con el nombre en la matrícula |
 
 ## ❌ No le gustó
 | Fecha | Qué | Por qué |
@@ -73,3 +74,4 @@ Una línea por decisión, con sus palabras. Lo añade el `critico` o el director
 | 2 ene | Diez emotes de Twitch con su cara o Apolo y una palabra | "No quiero que tengan mi cara ni del Apolo": mejor lo que pasa en el directo, "como explosiones, o un coche de Rocket League, o una pelota" |
 | 2 ene | Chat del directo con fondo oscuro y borde de neón, y la cámara más arriba para GTA | "Prefiero que el chat no tenga fondo, que simplemente aparezca ahí". El marco de neón de la cámara sí le gusta |
 | 2 ene | Primer boceto de alertas: VAR para seguidor, tren de dibujo y coches parados en la raid | Solo le gusta la de bits. Quiere movimiento por toda la pantalla, tren realista que se estrella distinto en cada nivel, cremallera con personita y drift; "todas con sonido sobre todo" |
+| 2 ene | Alertas del tren estrellándose en cada nivel, aunque lo había pedido él | "No me gusta ninguna": mejor "la típica de un tren recorriendo la pantalla con fiesta y con luces", igual de realista |
